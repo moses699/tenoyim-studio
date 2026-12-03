@@ -1,6 +1,6 @@
 # Instructions for the designer's AI (ChatGPT or Claude)
 
-Paste this whole file into ChatGPT or Claude once, with this repository connected (GitHub connector).
+Codex reads this file (AGENTS.md) and Claude Code reads CLAUDE.md automatically. Otherwise paste it once into your AI.
 After that the designer only says what he wants changed, by voice or text. The AI does all the work.
 
 ---

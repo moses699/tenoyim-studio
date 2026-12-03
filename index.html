@@ -28,12 +28,15 @@
   .canvas img.bg { position:absolute; inset:0; width:1080px; height:1440px; }
   .canvas .ln { position:absolute; margin:0; white-space:pre; text-align:center; transform:translateY(-50%); }
   .canvas .ln.sel { background:rgba(26,115,232,.12); box-shadow: inset 0 -3px 0 #1a73e8; }
-  .view { display:grid; grid-template-columns: minmax(0,1fr) 380px; gap:24px; align-items:start; }
+  .view { display:grid; grid-template-columns: minmax(0,1fr) 340px; gap:24px; align-items:start; }
   .panel { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:16px; }
   .panel h3 { margin:0 0 10px; font-size:15px; }
   .muted { color:var(--muted); font-size:13px; }
   textarea { width:100%; min-height:90px; font:inherit; font-size:14px; border:1px solid var(--line); border-radius:8px; padding:8px; }
   .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .pair { display:flex; gap:20px; align-items:flex-start; flex-wrap:wrap; }
+  .lab { font-size:12px; font-weight:600; letter-spacing:.04em; margin-bottom:6px; color:#2d3530; }
+  .lab.his { color:#8a5a2c; }
   .phoneWrap { display:flex; gap:24px; align-items:flex-start; flex-wrap:wrap; }
   .phone { border:10px solid #111; border-radius:28px; padding:0; background:#111; }
   dl { display:grid; grid-template-columns:90px 1fr; gap:4px 8px; margin:0; font-size:13px; }
@@ -61,9 +64,14 @@
 <div class="modal" id="promptModal"><div class="box">
   <h2 style="margin-top:0">Set up your ChatGPT or Claude (once, about 1 minute)</h2>
   <ol class="steps">
-    <li>In ChatGPT or Claude, connect <b>GitHub</b> (Settings, Connectors / Apps) and give it access to this repository: <b id="repoName"></b></li>
-    <li>Start a new chat (a ChatGPT Project or Claude Project is best, so it remembers), paste the prompt below, and send.</li>
-    <li>From then on, just say what to change, by voice or text. Example: <i>"D1, make the names a little bigger and move the date down."</i></li>
+    <li><b>Get access:</b> Moshe adds your GitHub username to this repository (<b id="repoName"></b>), so your AI can save changes.</li>
+    <li><b>Connect your AI to GitHub, with permission to make changes:</b>
+      <ul>
+        <li><b>ChatGPT:</b> open <b>Codex</b> (in the ChatGPT desktop app or chatgpt.com/codex), connect GitHub, and give it access to this repository. (The plain GitHub app in normal ChatGPT chat can only read.)</li>
+        <li><b>Claude:</b> open <b>Claude Code</b> (claude.ai/code or the desktop app) and pick this repository. Or, in Claude settings, add GitHub's own connector (GitHub MCP server) with write access.</li>
+      </ul></li>
+    <li><b>Instructions load by themselves:</b> this repository has AGENTS.md (read by Codex) and CLAUDE.md (read by Claude Code). If your AI doesn't pick them up, paste the prompt below once.</li>
+    <li><b>Then just talk or type:</b> <i>"D1, make the names a little bigger and move the date down."</i> Your AI changes the design, writes down why, and saves it. This page updates in about a minute.</li>
   </ol>
   <pre class="prompt" id="promptText">Loading...</pre>
   <div class="row"><button class="primary" id="copyPrompt">Copy the prompt</button><button id="closePrompt">Close</button></div>
@@ -74,7 +82,7 @@
   <ol class="steps">
     <li>Every new design shows up here by itself.</li>
     <li>Open a design. Tap any line to see its name (like <b>name-1</b>).</li>
-    <li>Tell your AI what to change: press <b>Record a voice note</b>, speak, then press <b>Copy for my AI</b> and paste it in ChatGPT or Claude. Or just talk to your AI directly.</li>
+    <li>Tell your AI what to change, by voice or typing, in ChatGPT (Codex) or Claude (Claude Code), once it is connected (see "Prompt for your AI"). It changes this page directly through GitHub. The voice-note button here is an extra: it turns your speech into text you can paste.</li>
     <li>Your AI changes the design and writes down what changed and why. This page updates in about a minute.</li>
     <li>When a design is good, tell your AI "D1 approved".</li>
   </ol>
@@ -211,7 +219,7 @@ async function view(id) {
           </div>
           <textarea dir="auto" id="note" placeholder="Speak or type, for example: make the names a little bigger, the date is too close to the hall"></textarea>
           <div class="row" style="margin-top:8px"><button class="primary" id="copyNote">Copy for my AI</button><button id="clearNote">Clear</button></div>
-          <p class="muted">Then paste it in ChatGPT or Claude. It makes the change and writes down why.</p>
+          <p class="muted">Easiest: just talk to your connected AI (Codex or Claude Code) and it changes this page itself. Or record here, copy, and paste it to your AI.</p>
         </div>
         <div class="panel" id="linePanel"><h3>Selected line</h3><p class="muted">Tap a line on the design.</p></div>
         <div class="panel">
@@ -224,7 +232,7 @@ async function view(id) {
   let phone = false;
   const draw = () => {
     const wrap = $('#stageWrap'); wrap.innerHTML = '';
-    const avail = Math.min(wrap.clientWidth || 700, 760);
+    const avail = Math.min(wrap.clientWidth || 900, 1000);
     const onPick = (L, el) => {
       document.querySelectorAll('.ln.sel').forEach(e => e.classList.remove('sel')); el.classList.add('sel'); picked = L;
       $('#linePanel').innerHTML = `<h3>Selected line: ${esc(L.id)}</h3><dl>
@@ -232,13 +240,19 @@ async function view(id) {
         <dt>Size</dt><dd>${L.size}px</dd><dt>Colour</dt><dd><span style="display:inline-block;width:12px;height:12px;background:${L.color};vertical-align:middle;border-radius:2px"></span> ${L.color}</dd>
         <dt>Position</dt><dd>x ${L.x}, y ${L.y}</dd></dl><p class="muted">Your voice note will mention this line.</p>`;
     };
-    if (phone) {
-      const pw = document.createElement('div'); pw.className = 'phoneWrap';
-      const ph = document.createElement('div'); ph.className = 'phone'; ph.appendChild(renderCanvas(d, 360 / W, { onPick }));
-      pw.appendChild(ph);
-      pw.insertAdjacentHTML('beforeend', '<p class="muted" style="max-width:260px">This is how it looks on a phone in WhatsApp (about 360px wide). Every line should be easy to read here.</p>');
-      wrap.appendChild(pw);
-    } else wrap.appendChild(renderCanvas(d, avail / W, { onPick }));
+    const pair = document.createElement('div'); pair.className = 'pair';
+    const colW = phone ? 360 : Math.floor((avail - 20) / 2);
+    const ours = document.createElement('div'); ours.innerHTML = '<div class="lab">OURS</div>';
+    const st = renderCanvas(d, colW / W, { onPick });
+    if (phone) { const ph = document.createElement('div'); ph.className = 'phone'; ph.appendChild(st); ours.appendChild(ph); } else ours.appendChild(st);
+    const his = document.createElement('div'); his.innerHTML = `<div class="lab his">COMPETITOR (concept only, never copy)</div>`;
+    if (d.competitor_image) {
+      const img = document.createElement('img'); img.src = d.competitor_image; img.alt = 'Competitor design'; img.style.width = colW + 'px'; img.style.display = 'block'; img.style.borderRadius = '6px';
+      img.onerror = () => { his.insertAdjacentHTML('beforeend', `<p class="muted">Picture not available. <a target="_blank" href="${d.competitor_link}">Open his design</a></p>`); img.remove(); };
+      if (phone) { const ph = document.createElement('div'); ph.className = 'phone'; ph.appendChild(img); his.appendChild(ph); } else his.appendChild(img);
+    } else his.insertAdjacentHTML('beforeend', `<p class="muted"><a target="_blank" href="${d.competitor_link}">Open his design</a></p>`);
+    pair.appendChild(ours); pair.appendChild(his); wrap.appendChild(pair);
+    if (phone) wrap.insertAdjacentHTML('beforeend', '<p class="muted">Phone size, as in WhatsApp (about 360px wide). Every line should be easy to read here.</p>');
   };
   draw();
   $('#sizeBtn').onclick = () => { phone = !phone; $('#sizeBtn').textContent = phone ? 'Full size' : 'Phone size'; draw(); };

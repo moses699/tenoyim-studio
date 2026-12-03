@@ -34,6 +34,15 @@ After every redo, write here what went wrong and the wording that fixes it, and 
 - L8 (address): his address reads bigger on a phone because it is upright, dark and bold. Ours was thin light-grey
   italic at 20px. Rule: address and English lines upright (David Libre Bold or similar), in the main ink colour,
   at least 27px on the 1080 picture. Never light grey italic for information people need to read.
+- L9 (full text check before sending): (1) the Hebrew date, parsha, weekday and English date must all agree
+  (check them with a calendar; our sample was wrong: 19 Kislev 5787 is a Sunday). Sample text now:
+  ביום ה׳ פרשת וישב / כ״ג כסלו תשפ״ז / Thursday, December 3, 2026.
+  (2) English text never in a Hebrew font: put it on its own line in the English font (David Libre Bold), upright, >= 26px.
+  (3) Small text colour must have contrast 4.5 or more against the background (darker than you think).
+  (4) Same lines in every design (no extra lines in one design). (5) Small lines never below 22px after fitting:
+  if it doesn't fit, tighten the spacing (gap_scale), don't shrink the text.
+- L10 (variety): D1, E1 and F1 all use the same centered stack and the same small divider. Next designs should vary
+  the layout too (right-aligned like A1, split columns for the two families, a different ornament), not only the scene and fonts.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
 ## Learned from the designer
