@@ -31,6 +31,9 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   * Two prompts can run at once in two ChatGPT chats.
 - L7 (layout): use the shared layout engine (lay.py): the text stack is centered in a measured rectangle,
   sizes follow L5, and it checks that no line leaves the panel or touches the prop.
+- L8 (address): his address reads bigger on a phone because it is upright, dark and bold. Ours was thin light-grey
+  italic at 20px. Rule: address and English lines upright (David Libre Bold or similar), in the main ink colour,
+  at least 27px on the 1080 picture. Never light grey italic for information people need to read.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
 ## Learned from the designer
