@@ -13,7 +13,7 @@
     {
       "type": "divider",
       "x": 540,
-      "y": 516,
+      "y": 517,
       "width": 160,
       "color": "#8a1c1a"
     }
@@ -27,7 +27,7 @@
       "size": 22.1,
       "color": "#574533",
       "x": 540,
-      "y": 162,
+      "y": 160,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"
@@ -40,7 +40,7 @@
       "size": 22.1,
       "color": "#574533",
       "x": 540,
-      "y": 193,
+      "y": 190,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"
@@ -50,10 +50,10 @@
       "role": "headline",
       "text": "שמחת\nתנאים",
       "font": "Shlomo Semi Stam",
-      "size": 158.4,
+      "size": 161.3,
       "color": "#2a1d14",
       "x": 540,
-      "y": 359,
+      "y": 358,
       "align": "center",
       "line_height": 0.9,
       "shadow": "rgba(255, 250, 235, 0.6) 0px 1px 0px"
@@ -66,7 +66,7 @@
       "size": 34.6,
       "color": "#2a1d14",
       "x": 540,
-      "y": 543,
+      "y": 545,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"
@@ -79,7 +79,7 @@
       "size": 34.6,
       "color": "#2a1d14",
       "x": 540,
-      "y": 587,
+      "y": 590,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"
@@ -92,7 +92,7 @@
       "size": 22.1,
       "color": "#574533",
       "x": 540,
-      "y": 625,
+      "y": 628,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"
@@ -105,7 +105,7 @@
       "size": 22.1,
       "color": "#574533",
       "x": 540,
-      "y": 666,
+      "y": 669,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"
@@ -118,7 +118,7 @@
       "size": 44.2,
       "color": "#2a1d14",
       "x": 540,
-      "y": 711,
+      "y": 713,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"
@@ -131,7 +131,7 @@
       "size": 22.1,
       "color": "#574533",
       "x": 540,
-      "y": 753,
+      "y": 756,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"
@@ -144,7 +144,7 @@
       "size": 27,
       "color": "#2a1d14",
       "x": 540,
-      "y": 785,
+      "y": 787,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.54px",
@@ -159,7 +159,7 @@
       "size": 44.2,
       "color": "#2a1d14",
       "x": 540,
-      "y": 839,
+      "y": 842,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"
@@ -172,7 +172,7 @@
       "size": 27,
       "color": "#2a1d14",
       "x": 540,
-      "y": 884,
+      "y": 887,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.54px",
@@ -187,7 +187,7 @@
       "size": 31.7,
       "color": "#2a1d14",
       "x": 540,
-      "y": 928,
+      "y": 931,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"
@@ -200,7 +200,7 @@
       "size": 22.1,
       "color": "#574533",
       "x": 540,
-      "y": 974,
+      "y": 977,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"
@@ -213,7 +213,7 @@
       "size": 32.6,
       "color": "#2a1d14",
       "x": 540,
-      "y": 1011,
+      "y": 1014,
       "align": "center",
       "line_height": 1.2,
       "shadow": "rgba(255, 250, 235, 0.5) 0px 1px 0px"

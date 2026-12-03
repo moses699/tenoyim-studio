@@ -15,3 +15,4 @@ Every change to this design, newest at the bottom. Written by the designer's AI.
 | 9 | 2026-12-03 | small-6 | size 21.3 -> 22.1 | Owner (Moshe): "go through all the text and check for mistakes" |
 | 10 | 2026-12-03 | small-* | colour darker to #574533 (contrast was too low) | Owner (Moshe): "check for mistakes" |
 | 10 | 2026-12-03 | all lines | re-fitted the whole layout so everything fits with the new lines: spacing tightened, sizes kept (small 22.1px, names 34.6px, day/hall 44px, English 27px) | Owner (Moshe): "check for mistakes" |
+| 11 | 2026-12-03 | headline | size 158.4 -> 161.3 (rule: headline at least 160px) | Claude text check |
