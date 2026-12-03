@@ -129,6 +129,9 @@ function renderCanvas(d, scale, opts = {}) {
   const c = document.createElement('div'); c.className = 'canvas'; c.dir = 'rtl'; c.style.transform = `scale(${scale})`;
   c.innerHTML = `<img class="bg" src="${d.background}${bust()}" alt="">`;
   (d.ornaments || []).forEach(o => {
+    if (o.type === 'rule') {
+      c.insertAdjacentHTML('beforeend', `<div style="position:absolute;left:${o.x - o.width/2}px;top:${o.y}px;width:${o.width}px;height:2px;background:linear-gradient(90deg,transparent,${o.color})"></div>`);
+    }
     if (o.type === 'divider') {
       c.insertAdjacentHTML('beforeend',
         `<div style="position:absolute;left:${o.x - o.width/2}px;top:${o.y}px;width:${o.width}px;height:1px;background:linear-gradient(90deg,transparent,${o.color},transparent)"></div>
@@ -142,7 +145,7 @@ function renderCanvas(d, scale, opts = {}) {
     p.dir = L.dir || 'rtl';
     const half = 700;
     let css = `left:${L.x - half}px;width:${half*2}px;top:${L.y}px;font-family:${familyOf(L.font)};font-weight:${L.italic ? 500 : 400};font-size:${L.size}px;line-height:${L.line_height || 1.2};color:${L.color};`;
-    if (L.align === 'right') css += `text-align:right;left:auto;right:${W - L.x}px;`;
+    if (L.align === 'right') css += `text-align:right;left:auto;width:auto;right:${W - L.x}px;`;
     if (L.italic) css += 'font-style:italic;';
     if (L.letter_spacing) css += `letter-spacing:${L.letter_spacing};`;
     if (L.shadow) css += `text-shadow:${L.shadow};`;

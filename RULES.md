@@ -43,6 +43,14 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   if it doesn't fit, tighten the spacing (gap_scale), don't shrink the text.
 - L10 (variety): D1, E1 and F1 all use the same centered stack and the same small divider. Next designs should vary
   the layout too (right-aligned like A1, split columns for the two families, a different ornament), not only the scene and fonts.
+- L11 (G0): asked for a tall card, got an almost square one; "edit this image" then added lavender, a napkin and jars and changed the
+  angle. Say "a TALL portrait-shaped card, clearly taller than it is wide"; fix by generating FRESH with corrected wording.
+- L12 (Moshe, about a papercut + scissors idea): the prop must belong to a TENOYIM. Scissors belong to an upsherin (first haircut),
+  not a tenoyim. Before using any object or prop ask: "would a Yid see this and think 'tenoyim / engagement'?" If it belongs to
+  another simcha, don't use it. Belongs to tenoyim: the broken plate, the shtar tenoyim (contract), pen/ink for signing, the
+  l'chaim (cake, mezonos, a bottle of wine/schnapps), the vort, the chassan's gift (watch, silver), the kallah's gift (jewelry,
+  a necklace box), Yerushalayim. NOT tenoyim: scissors and hair (upsherin), tefillin and talis (bar mitzvah), baby things
+  (bris, kiddush), chuppah, rings and veil (wedding), dreidel/menorah (Chanukah), wine cup for havdalah, mezuzah (chanukas habayis).
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
 ## Learned from the designer
