@@ -1,0 +1,877 @@
+{
+"2Q5": {
+"tag": "Classic / serif",
+"used": []
+},
+"4Q101": {
+"tag": "Classic / serif",
+"used": []
+},
+"4Q416jan": {
+"tag": "Classic / serif",
+"used": []
+},
+"4Q417kern": {
+"tag": "Classic / serif",
+"used": []
+},
+"4Q418kern": {
+"tag": "Classic / serif",
+"used": []
+},
+"4Q503": {
+"tag": "Classic / serif",
+"used": []
+},
+"Abraham Regular": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Aharoni CLM Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Aharoni CLM Book": {
+"tag": "Classic / serif",
+"used": []
+},
+"Alef Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Alef Regular": {
+"tag": "Modern / sans",
+"used": []
+},
+"Amatic SC Bold": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Amatic SC Regular": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Amatica SC Bold": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Amatica SC Regular": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Anka CLM Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Archay Regualr": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Arimo Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Arimo Regular": {
+"tag": "Modern / sans",
+"used": []
+},
+"Asakim Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Assistant ExtraBold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Assistant Light": {
+"tag": "Modern / sans",
+"used": []
+},
+"Assistant SemiBold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Baznat": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Bellefair": {
+"tag": "Classic / serif",
+"used": []
+},
+"Bona Nova Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Bona Nova Regular": {
+"tag": "Classic / serif",
+"used": []
+},
+"Bona Nova SC Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Bona Nova SC Regular": {
+"tag": "Classic / serif",
+"used": []
+},
+"CJHeb LSm": {
+"tag": "Classic / serif",
+"used": []
+},
+"CJHeb Ltx": {
+"tag": "Classic / serif",
+"used": []
+},
+"Cardo Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Cardo Regular": {
+"tag": "Classic / serif",
+"used": []
+},
+"Carmelabold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Carmelaregular": {
+"tag": "Classic / serif",
+"used": []
+},
+"Carmelitbold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Carmelitregular": {
+"tag": "Classic / serif",
+"used": []
+},
+"Comix No2CLM Bold": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Comix No2CLM Medium": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Cormorant Garamond Italic": {
+"tag": "Classic / serif",
+"used": []
+},
+"Cryptic A Haifa Uni": {
+"tag": "Classic / serif",
+"used": []
+},
+"Dana Yad Normal": {
+"tag": "Handwritten / special",
+"used": []
+},
+"David Libre Bold": {
+"tag": "Classic / serif",
+"used": [
+"D1",
+"E1",
+"F1",
+"G0"
+]
+},
+"David Libre Medium": {
+"tag": "Classic / serif",
+"used": []
+},
+"David Libre Regular": {
+"tag": "Classic / serif",
+"used": []
+},
+"Dina Tal Bal": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Dragon": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Drugulin CLM Bold": {
+"tag": "Classic / serif",
+"used": [
+"D1"
+]
+},
+"E Yehoash Esther": {
+"tag": "Classic / serif",
+"used": []
+},
+"Ellinia CLM Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Ellinia CLM Light": {
+"tag": "Modern / sans",
+"used": []
+},
+"Felix007 Medium": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Frank Ruhl Libre Black": {
+"tag": "Classic / serif",
+"used": [
+"F1"
+]
+},
+"Frank Ruhl Libre Bold": {
+"tag": "Classic / serif",
+"used": [
+"F1"
+]
+},
+"Frank Ruhl Libre Light": {
+"tag": "Classic / serif",
+"used": []
+},
+"Frank Ruhl Libre Medium": {
+"tag": "Classic / serif",
+"used": []
+},
+"Frank Sofer Bold": {
+"tag": "Stam / scribe",
+"used": [
+"E1"
+]
+},
+"Fredoka One": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Fredoka Regular": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Fredoka SemiBold": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Free Sans": {
+"tag": "Modern / sans",
+"used": []
+},
+"Free Sans Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Free Serif": {
+"tag": "Classic / serif",
+"used": []
+},
+"Free Serif Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Gan CLM Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Gladia CLM Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Gveret Levin": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Hadassah Bold": {
+"tag": "Classic / serif",
+"used": [
+"D1"
+]
+},
+"Handjet Bold": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Handjet Regular": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Hasida Tt": {
+"tag": "Classic / serif",
+"used": []
+},
+"Hatkafa Regular": {
+"tag": "Modern / sans",
+"used": []
+},
+"Heebo ExtraBold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Heebo Light": {
+"tag": "Modern / sans",
+"used": []
+},
+"Heebo Medium": {
+"tag": "Modern / sans",
+"used": []
+},
+"Heshbon Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Heshbon Regular": {
+"tag": "Modern / sans",
+"used": []
+},
+"Hillel CLM Medium": {
+"tag": "Classic / serif",
+"used": [
+"D1"
+]
+},
+"Horev CLM Heavy": {
+"tag": "Classic / serif",
+"used": []
+},
+"Hug Regular": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Hummus Chips Salat": {
+"tag": "Fun / decorative",
+"used": []
+},
+"IBM Plex Sans Hebrew Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"IBM Plex Sans Hebrew ExtraLight": {
+"tag": "Modern / sans",
+"used": []
+},
+"IBM Plex Sans Hebrew Regular": {
+"tag": "Modern / sans",
+"used": []
+},
+"IBM Plex Sans Hebrew SemiBold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Journal CLM Light": {
+"tag": "Classic / serif",
+"used": []
+},
+"Karantina Bold": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Karantina Light": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Karantina Regular": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Keter YG Bold": {
+"tag": "Classic / serif",
+"used": [
+"G0"
+]
+},
+"Keter YG Medium": {
+"tag": "Classic / serif",
+"used": [
+"E1"
+]
+},
+"Ktavbold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Ktavmed": {
+"tag": "Classic / serif",
+"used": []
+},
+"Le Patin Helvete": {
+"tag": "Classic / serif",
+"used": []
+},
+"Liber Struct Regular": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Libertinus Serif Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Libertinus Serif Regular": {
+"tag": "Classic / serif",
+"used": []
+},
+"Libertinus Serif SemiBold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Lin Biolinum RBah": {
+"tag": "Classic / serif",
+"used": []
+},
+"Lin Biolinum RIah": {
+"tag": "Classic / serif",
+"used": []
+},
+"Lin Biolinum Rah": {
+"tag": "Classic / serif",
+"used": []
+},
+"Linux Biolinum Keyboard": {
+"tag": "Classic / serif",
+"used": []
+},
+"Linux Biolinum Outline": {
+"tag": "Classic / serif",
+"used": []
+},
+"Linux Biolinum Shadow": {
+"tag": "Classic / serif",
+"used": []
+},
+"Looks Like S'pht": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Lulav CLM": {
+"tag": "Classic / serif",
+"used": []
+},
+"Lunasima Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Lunasima Regular": {
+"tag": "Modern / sans",
+"used": []
+},
+"MPLUS1p Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Maarvon": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Makabi YG": {
+"tag": "Handwritten / special",
+"used": [
+"G0"
+]
+},
+"Mashkit": {
+"tag": "Classic / serif",
+"used": []
+},
+"Meldo Solitreo": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Migdal Fontwin": {
+"tag": "Classic / serif",
+"used": []
+},
+"Miriam Libre Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Miriam Libre Regular": {
+"tag": "Modern / sans",
+"used": [
+"G0"
+]
+},
+"Miriwin": {
+"tag": "Classic / serif",
+"used": []
+},
+"Nachlaot": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Nehama": {
+"tag": "Classic / serif",
+"used": []
+},
+"Nesher Gadol": {
+"tag": "Classic / serif",
+"used": []
+},
+"Nesher Katon": {
+"tag": "Classic / serif",
+"used": []
+},
+"Noa Shalev Regular": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Noot": {
+"tag": "Classic / serif",
+"used": []
+},
+"Noto Rashi Hebrew Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Noto Rashi Hebrew Regular": {
+"tag": "Classic / serif",
+"used": []
+},
+"Noto Sans Hebrew Black": {
+"tag": "Modern / sans",
+"used": []
+},
+"Noto Sans Hebrew Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Noto Sans Hebrew Regular": {
+"tag": "Modern / sans",
+"used": []
+},
+"Noto Serif Hebrew Black": {
+"tag": "Classic / serif",
+"used": []
+},
+"Noto Serif Hebrew Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Noto Serif Hebrew Regular": {
+"tag": "Classic / serif",
+"used": []
+},
+"OS Aran 400FFC": {
+"tag": "Modern / sans",
+"used": []
+},
+"OS Aran R 600FFC": {
+"tag": "Modern / sans",
+"used": []
+},
+"OS Aran W 500FFC": {
+"tag": "Modern / sans",
+"used": []
+},
+"Omega Serif Hebrew": {
+"tag": "Classic / serif",
+"used": []
+},
+"Open Sans Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Open Sans Regular": {
+"tag": "Modern / sans",
+"used": []
+},
+"Ozrad CLM Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Paskol": {
+"tag": "Classic / serif",
+"used": []
+},
+"Pfennig": {
+"tag": "Classic / serif",
+"used": []
+},
+"Pfennig Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Playpen Sans Hebrew Bold": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Playpen Sans Hebrew Regular": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Ptilnarrow Medium Webfont": {
+"tag": "Classic / serif",
+"used": []
+},
+"Ptilnarrow Regular Webfont": {
+"tag": "Classic / serif",
+"used": []
+},
+"Ptilwide Medium Webfont": {
+"tag": "Classic / serif",
+"used": []
+},
+"Ptilwide Regular Webfont": {
+"tag": "Classic / serif",
+"used": []
+},
+"Refoyl": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Ret Per": {
+"tag": "Classic / serif",
+"used": []
+},
+"Romm Vilna Heading": {
+"tag": "Classic / serif",
+"used": [
+"F1"
+]
+},
+"Romm Vilna Regular": {
+"tag": "Classic / serif",
+"used": []
+},
+"Romm Vilna Title": {
+"tag": "Classic / serif",
+"used": [
+"D1"
+]
+},
+"Rubik 80s Fade": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Beastly": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Black": {
+"tag": "Modern / sans",
+"used": []
+},
+"Rubik Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Rubik Broken Fax": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Bubbles": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Burned": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Dirt": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Distressed": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Doodle Shadow": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Doodle Triangles": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik ExtraBold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Rubik Gemstones": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Glitch": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Glitch Pop": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Iso": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Light": {
+"tag": "Modern / sans",
+"used": []
+},
+"Rubik Lines": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Maps": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Marker Hatch": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Maze": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Medium": {
+"tag": "Modern / sans",
+"used": []
+},
+"Rubik Microbe": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Moonrocks": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Pixels": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Puddles": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Regular": {
+"tag": "Modern / sans",
+"used": []
+},
+"Rubik Scribble": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Spray Paint": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Storm": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Vinyl": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Rubik Wet Paint": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Secular One": {
+"tag": "Modern / sans",
+"used": []
+},
+"Shlomo Bold": {
+"tag": "Classic / serif",
+"used": [
+"E1"
+]
+},
+"Shlomo Semi Stam": {
+"tag": "Stam / scribe",
+"used": [
+"E1"
+]
+},
+"Shlomo Stam": {
+"tag": "Stam / scribe",
+"used": []
+},
+"Sofer Stam Ashkenaz": {
+"tag": "Stam / scribe",
+"used": []
+},
+"Sofer Stam Sefarad": {
+"tag": "Stam / scribe",
+"used": []
+},
+"Solitreo": {
+"tag": "Handwritten / special",
+"used": []
+},
+"Squarish Sans CT Regular": {
+"tag": "Modern / sans",
+"used": []
+},
+"Stam Ashkenaz CLM": {
+"tag": "Stam / scribe",
+"used": []
+},
+"Stam Sefarad CLM": {
+"tag": "Stam / scribe",
+"used": []
+},
+"Stopmotion": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Suez One": {
+"tag": "Classic / serif",
+"used": []
+},
+"Tinos Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Tinos Regular": {
+"tag": "Classic / serif",
+"used": []
+},
+"Tnua Libre": {
+"tag": "Classic / serif",
+"used": []
+},
+"Tnua Libre Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Trashim CLM Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Tsukumogami Hebrew": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Tzeva Tari": {
+"tag": "Fun / decorative",
+"used": []
+},
+"Varela Round": {
+"tag": "Modern / sans",
+"used": []
+},
+"Vilna Sofer Bold": {
+"tag": "Stam / scribe",
+"used": [
+"G0"
+]
+},
+"Yarden Bold": {
+"tag": "Modern / sans",
+"used": []
+},
+"Yarden Regular": {
+"tag": "Modern / sans",
+"used": []
+},
+"Yehuda CLM Bold": {
+"tag": "Classic / serif",
+"used": []
+},
+"Yehuda CLM Light": {
+"tag": "Classic / serif",
+"used": []
+},
+"Yiddishkeit Bold": {
+"tag": "Handwritten / special",
+"used": []
+}
+}
