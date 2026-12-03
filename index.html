@@ -55,6 +55,7 @@
 <header>
   <h1>Tenoyim Designer Studio</h1>
   <a class="btn" href="#" id="homeLink">All designs</a>
+  <a class="btn" href="fonts.html">Fonts</a>
   <span class="sp"></span>
   <button id="howBtn">How it works</button>
   <button class="primary" id="promptBtn">Prompt for your AI</button>
@@ -122,6 +123,10 @@ function familyOf(name) {
   const src = catalog[name] || '';
   return src.startsWith('google:') ? `"${src.split(':')[1]}", serif` : `"${name}", serif`;
 }
+function weightOf(name, fallback) {
+  const m = (catalog[name] || '').match(/^google:[^:]+:wght@(\d+)$/);
+  return m ? m[1] : fallback;
+}
 
 function renderCanvas(d, scale, opts = {}) {
   const stage = document.createElement('div'); stage.className = 'stage';
@@ -144,7 +149,7 @@ function renderCanvas(d, scale, opts = {}) {
     p.className = 'ln'; p.dataset.id = L.id;
     p.dir = L.dir || 'rtl';
     const half = 700;
-    let css = `left:${L.x - half}px;width:${half*2}px;top:${L.y}px;font-family:${familyOf(L.font)};font-weight:${L.italic ? 500 : 400};font-size:${L.size}px;line-height:${L.line_height || 1.2};color:${L.color};`;
+    let css = `left:${L.x - half}px;width:${half*2}px;top:${L.y}px;font-family:${familyOf(L.font)};font-weight:${weightOf(L.font, L.italic ? 500 : 400)};font-size:${L.size}px;line-height:${L.line_height || 1.2};color:${L.color};`;
     if (L.align === 'right') css += `text-align:right;left:auto;width:auto;right:${W - L.x}px;`;
     if (L.italic) css += 'font-style:italic;';
     if (L.letter_spacing) css += `letter-spacing:${L.letter_spacing};`;

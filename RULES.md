@@ -51,6 +51,13 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   l'chaim (cake, mezonos, a bottle of wine/schnapps), the vort, the chassan's gift (watch, silver), the kallah's gift (jewelry,
   a necklace box), Yerushalayim. NOT tenoyim: scissors and hair (upsherin), tefillin and talis (bar mitzvah), baby things
   (bris, kiddush), chuppah, rings and veil (wedding), dreidel/menorah (Chanukah), wine cup for havdalah, mezuzah (chanukas habayis).
+- L13 (Moshe: "yours is a little empty, plain wood; his is a full, complete picture"): fill the frame and tell a story.
+  From all 19 of his tenoyim: (1) the object fills 80-90% of the height; (2) things on TWO or more sides (front-left AND
+  back-right), not one prop on a bare surface; (3) a layered background (a room, shelves, lights, bokeh), never a plain
+  table or wall; (4) a mood light (warm lamp, sunset, candle-glow look); (5) no empty corner bigger than about 10% of the picture.
+  Every idea needs a STORY of the tenoyim moment (the signing, the plate, the l'chaim, the gifts), told by 3-5 things around the
+  invitation. Add to prompts: "a full, rich, complete scene: things in front on the left AND behind on the right; the background is
+  a real, detailed room softly out of focus; no empty plain areas".
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
 ## Learned from the designer

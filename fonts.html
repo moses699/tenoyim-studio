@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="he" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fonts · Tenoyim Designer Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#f5f3ef; --ink:#1f2420; --muted:#6c716b; --line:#e3e0d9; --accent:#8a6a2c; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Inter, system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; align-items:center; gap:16px; padding:14px 24px; border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:5; flex-wrap:wrap; }
+  header h1 { font-size:18px; margin:0; font-weight:600; }
+  a.btn, button { font:inherit; font-size:14px; border:1px solid var(--line); background:#fff; border-radius:8px; padding:8px 14px; cursor:pointer; color:var(--ink); text-decoration:none; }
+  button.primary { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .controls { display:flex; gap:10px; flex-wrap:wrap; align-items:center; padding:14px 24px; background:#fff; border-bottom:1px solid var(--line); position:sticky; top:62px; z-index:4; }
+  .controls input[type=text] { font:inherit; font-size:15px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; }
+  #sample { width:280px; } #search { width:180px; }
+  .chip { font-size:13px; padding:6px 12px; border-radius:20px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  .chip.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  main { padding:20px 24px; }
+  .count { color:var(--muted); font-size:13px; margin:0 0 12px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px,1fr)); gap:14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 16px; cursor:pointer; position:relative; min-height:170px; }
+  .card:hover { border-color:#b9b4a8; }
+  .card.sel { outline:3px solid #1a73e8; }
+  .big { font-size:var(--size,48px); line-height:1.1; direction:rtl; text-align:right; overflow-wrap:anywhere; }
+  .line2 { font-size:20px; direction:rtl; text-align:right; margin-top:6px; color:#3a3a35; }
+  .meta { display:flex; justify-content:space-between; align-items:center; margin-top:10px; font-size:12px; color:var(--muted); gap:8px; }
+  .meta b { color:var(--ink); font-weight:600; font-size:13px; }
+  .tag { padding:2px 8px; border-radius:10px; background:#f0ede6; white-space:nowrap; }
+  .used { padding:2px 8px; border-radius:10px; background:#dcefe3; color:#2f7a4b; white-space:nowrap; }
+  .star { position:absolute; top:8px; left:10px; font-size:20px; color:#ccc; background:none; border:0; padding:0; }
+  .star.on { color:#d4a017; }
+  .panel { position:fixed; right:20px; bottom:20px; width:min(420px,92vw); background:#fff; border:1px solid var(--line); border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,.15); padding:16px; display:none; z-index:10; }
+  .panel.show { display:block; }
+  .panel h3 { margin:0 0 8px; font-size:16px; }
+  .panel select { font:inherit; font-size:14px; padding:6px; border:1px solid var(--line); border-radius:8px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:8px; }
+  .muted { color:var(--muted); font-size:13px; }
+  .toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:#1f2420; color:#fff; padding:10px 18px; border-radius:8px; font-size:14px; opacity:0; transition:opacity .3s; z-index:20; }
+  .toast.show { opacity:1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Fonts</h1>
+  <a class="btn" href="./">All designs</a>
+  <span style="flex:1"></span>
+  <button id="favBtn">My picks (0)</button>
+</header>
+<div class="controls">
+  <input type="text" id="sample" value="שמחת תנאים" dir="rtl" aria-label="Sample text">
+  <label class="muted">Size <input type="range" id="size" min="30" max="110" value="48"></label>
+  <input type="text" id="search" placeholder="Search a font name" aria-label="Search">
+  <span id="chips"></span>
+</div>
+<main>
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+</main>
+<div class="panel" id="panel">
+  <h3 id="pName">Font</h3>
+  <div class="big" id="pBig" style="font-size:48px">שמחת תנאים</div>
+  <div class="row">
+    <span class="muted">Use it on</span>
+    <select id="pDesign"></select>
+    <span class="muted">for</span>
+    <select id="pRole">
+      <option value="the headline (שמחת תנאים)">the headline</option>
+      <option value="the names lines (role name)">the names</option>
+      <option value="the day and hall lines (role big)">day &amp; hall</option>
+      <option value="the small connector lines (role small)">small lines</option>
+      <option value="the families line at the bottom">the families line</option>
+    </select>
+  </div>
+  <div class="row">
+    <button class="primary" id="pCopy">Copy for my AI</button>
+    <button id="pStar">Add to my picks</button>
+    <button id="pClose">Close</button>
+  </div>
+  <p class="muted" style="margin-bottom:0">Paste it to your ChatGPT (Codex) or Claude. It changes the design and logs why.</p>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const $ = s => document.querySelector(s);
+const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1800); };
+const bust = () => '?t=' + Date.now();
+let catalog = {}, meta = {}, designs = [], filter = 'All', picked = null;
+let favs = []; try { favs = JSON.parse(localStorage.getItem('favFonts') || '[]'); } catch (e) {}
+const saveFavs = () => { try { localStorage.setItem('favFonts', JSON.stringify(favs)); } catch (e) {} $('#favBtn').textContent = `My picks (${favs.length})`; };
+const loaded = new Set();
+function famCss(name) {
+  const src = catalog[name] || '';
+  if (src.startsWith('google:')) {
+    const [, fam, spec] = src.split(':');
+    const w = (spec || '').match(/wght@(?:\d,)?(\d+)/);
+    return { family: `"${fam}", serif`, weight: w ? w[1] : 400 };
+  }
+  return { family: `"${name}", serif`, weight: 400 };
+}
+function load(name) {
+  if (loaded.has(name)) return; loaded.add(name);
+  const src = catalog[name]; if (!src) return;
+  if (src.startsWith('google:')) {
+    const l = document.createElement('link'); l.rel = 'stylesheet';
+    l.href = 'https://fonts.googleapis.com/css2?family=' + src.split(':').slice(1).join(':').replace(/ /g, '+') + '&display=swap';
+    document.head.appendChild(l);
+  } else {
+    const st = document.createElement('style'); st.textContent = `@font-face{font-family:"${name}";src:url("fonts/${src.replace(/^fonts\//, '')}")}`;
+    document.head.appendChild(st);
+  }
+}
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { load(e.target.dataset.name); io.unobserve(e.target); } }), { rootMargin: '400px' });
+function render() {
+  const q = $('#search').value.trim().toLowerCase();
+  const names = Object.keys(catalog).filter(n => (filter === 'All' || (filter === 'Used in our designs' ? (meta[n] && meta[n].used.length) : filter === 'My picks' ? favs.includes(n) : (meta[n] && meta[n].tag === filter))) && (!q || n.toLowerCase().includes(q)));
+  $('#count').textContent = `${names.length} fonts. Tap a font to use it on a design.`;
+  const g = $('#grid'); g.innerHTML = '';
+  const sample = $('#sample').value || 'שמחת תנאים';
+  names.forEach(n => {
+    const f = famCss(n), m = meta[n] || { tag: '', used: [] };
+    const c = document.createElement('div'); c.className = 'card'; c.dataset.name = n;
+    c.innerHTML = `<button class="star ${favs.includes(n) ? 'on' : ''}" title="Add to my picks">★</button>
+      <div class="big"></div>
+      <div class="line2">ביום ה׳ פרשת וישב · בננו החתן</div>
+      <div class="meta"><b></b><span>${m.used.length ? `<span class="used">in ${m.used.join(', ')}</span> ` : ''}<span class="tag">${m.tag}</span></span></div>`;
+    c.querySelector('.big').textContent = sample; c.querySelector('b').textContent = n;
+    c.querySelectorAll('.big,.line2').forEach(el => { el.style.fontFamily = f.family; el.style.fontWeight = f.weight; });
+    c.querySelector('.star').onclick = ev => { ev.stopPropagation(); const i = favs.indexOf(n); if (i < 0) favs.push(n); else favs.splice(i, 1); saveFavs(); ev.target.classList.toggle('on'); };
+    c.onclick = () => openPanel(n, c);
+    g.appendChild(c); io.observe(c);
+  });
+  document.documentElement.style.setProperty('--size', $('#size').value + 'px');
+}
+function openPanel(n, el) {
+  document.querySelectorAll('.card.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel'); picked = n;
+  const f = famCss(n); $('#pName').textContent = n; $('#pBig').style.fontFamily = f.family; $('#pBig').style.fontWeight = f.weight;
+  $('#pBig').textContent = $('#sample').value || 'שמחת תנאים';
+  $('#pStar').textContent = favs.includes(n) ? 'Remove from my picks' : 'Add to my picks';
+  $('#panel').classList.add('show');
+}
+$('#pCopy').onclick = async () => {
+  const msg = `Design ${$('#pDesign').value}: change the font of ${$('#pRole').value} to "${picked}" (from fonts/catalog.json). Keep every line inside the panel and at least the minimum sizes in RULES.md; if it gets wider, reduce the size a little or move lines. Log it in changes.md with my reason: "I picked this font on the fonts page".`;
+  try { await navigator.clipboard.writeText(msg); toast('Copied. Paste it to your AI.'); } catch (e) { prompt('Copy this:', msg); }
+};
+$('#pStar').onclick = () => { const i = favs.indexOf(picked); if (i < 0) favs.push(picked); else favs.splice(i, 1); saveFavs(); render(); $('#pStar').textContent = favs.includes(picked) ? 'Remove from my picks' : 'Add to my picks'; };
+$('#pClose').onclick = () => $('#panel').classList.remove('show');
+$('#favBtn').onclick = async () => {
+  if (!favs.length) { toast('Tap ★ on fonts you like first'); return; }
+  const msg = `My favourite fonts for the tenoyim designs (from the fonts page): ${favs.join(', ')}. Please use these for the next designs and add them to RULES.md under "Learned from the designer".`;
+  try { await navigator.clipboard.writeText(msg); toast('Your picks are copied. Paste them to your AI.'); } catch (e) { prompt('Copy this:', msg); }
+};
+['sample', 'search'].forEach(id => $('#' + id).addEventListener('input', render));
+$('#size').addEventListener('input', () => document.documentElement.style.setProperty('--size', $('#size').value + 'px'));
+(async () => {
+  catalog = await fetch('fonts/catalog.json' + bust()).then(r => r.json());
+  meta = await fetch('fonts/meta.json' + bust()).then(r => r.json()).catch(() => ({}));
+  designs = (await fetch('designs/index.json' + bust()).then(r => r.json())).designs;
+  $('#pDesign').innerHTML = designs.map(d => `<option value="${d.id}">${d.title}</option>`).join('');
+  const tags = ['All', 'Used in our designs', 'Classic / serif', 'Modern / sans', 'Stam / scribe', 'Handwritten / special', 'Fun / decorative', 'My picks'];
+  $('#chips').innerHTML = tags.map(t => `<button class="chip ${t === 'All' ? 'on' : ''}">${t}</button>`).join(' ');
+  document.querySelectorAll('.chip').forEach(b => b.onclick = () => { filter = b.textContent; document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); render(); });
+  saveFavs(); render();
+})();
+</script>
+</body>
+</html>
