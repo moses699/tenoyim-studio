@@ -34,6 +34,10 @@
   .muted { color:var(--muted); font-size:13px; }
   textarea { width:100%; min-height:90px; font:inherit; font-size:14px; border:1px solid var(--line); border-radius:8px; padding:8px; }
   .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .tabs { display:flex; gap:8px; margin:0 0 16px; flex-wrap:wrap; }
+  .tab { font-size:15px; padding:9px 18px; border-radius:22px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  .tab.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .tab .n { font-size:12px; opacity:.7; margin-left:4px; }
   .pair { display:flex; gap:20px; align-items:flex-start; flex-wrap:wrap; }
   .lab { font-size:12px; font-weight:600; letter-spacing:.04em; margin-bottom:6px; color:#2d3530; }
   .lab.his { color:#8a5a2c; }
@@ -166,11 +170,19 @@ function renderCanvas(d, scale, opts = {}) {
 
 async function getJSON(u) { const r = await fetch(u + bust()); if (!r.ok) throw new Error(u); return r.json(); }
 
+let currentCat = null;
 async function home() {
   const idx = await getJSON('designs/index.json');
+  const cats = idx.categories || [{ id: 'tenoyim', title: 'Tenoyim' }];
+  if (!currentCat) { try { currentCat = sessionStorage.getItem('cat'); } catch (e) {} }
+  if (!cats.some(c => c.id === currentCat)) currentCat = cats[0].id;
   const app = $('#app');
-  app.innerHTML = `<p class="muted" style="margin-top:0">Tap a design to review it. ${idx.designs.length} designs.</p><div class="grid" id="grid"></div>`;
-  for (const it of idx.designs) {
+  const list = idx.designs.filter(d => (d.category || 'tenoyim') === currentCat);
+  app.innerHTML = `<div class="tabs">${cats.map(c => `<button class="tab ${c.id === currentCat ? 'on' : ''}" data-cat="${c.id}">${esc(c.title)} <span class="n">${idx.designs.filter(d => (d.category || 'tenoyim') === c.id).length}</span></button>`).join('')}</div>
+    <p class="muted" style="margin-top:0">Tap a design to review it.</p><div class="grid" id="grid"></div>`;
+  document.querySelectorAll('.tab').forEach(b => b.onclick = () => { currentCat = b.dataset.cat; try { sessionStorage.setItem('cat', currentCat); } catch (e) {} home(); });
+  if (!list.length) $('#grid').innerHTML = '<p class="muted">No designs here yet.</p>';
+  for (const it of list) {
     const d = await getJSON(`designs/${it.id}/design.json`);
     const card = document.createElement('div'); card.className = 'card';
     const thumbW = 260; card.appendChild(renderCanvas(d, thumbW / W));

@@ -58,6 +58,14 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   Every idea needs a STORY of the tenoyim moment (the signing, the plate, the l'chaim, the gifts), told by 3-5 things around the
   invitation. Add to prompts: "a full, rich, complete scene: things in front on the left AND behind on the right; the background is
   a real, detailed room softly out of focus; no empty plain areas".
+- L14 (Wedding + Bavarfen): the same rules apply to every simcha, with that simcha's own things only (L12 for each):
+  Wedding: the veil, the kallah's jewelry, the ring box and ring, the glass wrapped for breaking, the chuppah, the hall.
+  Bavarfen/aufruf: the candies thrown at the chassan, the bimah, a Torah pointer (yad), seforim. Not his: shtreimel, silver
+  candlesticks, whisky or schnapps bottles, wine glasses, violins, saxophones, pianos, lanterns, flowers.
+  Sample text: wedding = Tuesday, parshas Vayigash, 5 Teves 5787 = December 15, 2026 (reception 6:00, chuppah 7:00);
+  aufruf = Shabbos parshas Mikeitz, 2 Teves 5787 = December 12, 2026. Each design.json has "category" (tenoyim/wedding/bavarfen),
+  and the studio shows each in its own tab.
+- Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
 ## Learned from the designer
