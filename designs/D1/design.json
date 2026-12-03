@@ -1,0 +1,208 @@
+{
+  "id": "D1",
+  "title": "D1 Broken Plate",
+  "status": "new",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/D1/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/tcs-001",
+  "idea": "White porcelain platter with a gold rim on a stand; pieces of the broken tenoyim plate in front.",
+  "ornaments": [
+    {
+      "type": "divider",
+      "x": 561,
+      "y": 566,
+      "width": 140,
+      "color": "#9a7430"
+    }
+  ],
+  "lines": [
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "שמחת\nתנאים",
+      "font": "Romm Vilna Title",
+      "size": 163.2,
+      "color": "#9a7430",
+      "x": 561,
+      "y": 395,
+      "align": "center",
+      "line_height": 0.95,
+      "gradient": "linear-gradient(rgb(201, 162, 83) 0%, rgb(143, 106, 38) 55%, rgb(184, 145, 63) 100%)",
+      "filter": "drop-shadow(rgba(255, 255, 255, 0.9) 0px 1px 0px) drop-shadow(rgba(80, 55, 15, 0.45) 0px -0.5px 0.5px)"
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "ברוב שבח והודיה להשי״ת",
+      "font": "Hillel CLM Medium",
+      "size": 23.0,
+      "color": "#6b7468",
+      "x": 561,
+      "y": 184,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "מתכבדים להזמין את מע״כ וב״ב לשמחתינו",
+      "font": "Hillel CLM Medium",
+      "size": 23.0,
+      "color": "#6b7468",
+      "x": 561,
+      "y": 216,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "שמחת התקשרות",
+      "font": "Hillel CLM Medium",
+      "size": 23.0,
+      "color": "#6b7468",
+      "x": 561,
+      "y": 594,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "name",
+      "text": "בננו החתן יוסף נ״י",
+      "font": "Hadassah Bold",
+      "size": 34.6,
+      "color": "#2d3530",
+      "x": 561,
+      "y": 634,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "name",
+      "text": "עב״ג הכלה מרים תחי׳",
+      "font": "Hadassah Bold",
+      "size": 34.6,
+      "color": "#2d3530",
+      "x": 561,
+      "y": 679,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "בת מחותנינו מו״ה דוד לוי הי״ו",
+      "font": "Hillel CLM Medium",
+      "size": 22.1,
+      "color": "#6b7468",
+      "x": 561,
+      "y": 718,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+      "font": "Hillel CLM Medium",
+      "size": 22.1,
+      "color": "#6b7468",
+      "x": 561,
+      "y": 767,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "Drugulin CLM Bold",
+      "size": 42.2,
+      "color": "#2d3530",
+      "x": 561,
+      "y": 811,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "י״ט כסלו תשפ״ז  ·  December 10, 2026",
+      "font": "Hillel CLM Medium",
+      "size": 21.1,
+      "color": "#6b7468",
+      "x": 561,
+      "y": 852,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "באולם ארמון",
+      "font": "Drugulin CLM Bold",
+      "size": 42.2,
+      "color": "#2d3530",
+      "x": 561,
+      "y": 909,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1250 Ocean Ave  |  Brooklyn, NY",
+      "font": "Cormorant Garamond Italic",
+      "size": 20.2,
+      "color": "#6b7468",
+      "x": 561,
+      "y": 950,
+      "align": "center",
+      "line_height": 1.2,
+      "italic": true,
+      "letter_spacing": "0.8064px",
+      "dir": "ltr"
+    },
+    {
+      "id": "name-3",
+      "role": "name",
+      "text": "בשעה 8:00 בערב",
+      "font": "Hadassah Bold",
+      "size": 30.7,
+      "color": "#2d3530",
+      "x": 561,
+      "y": 995,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "המצפים לקבל פניכם",
+      "font": "Hillel CLM Medium",
+      "size": 21.1,
+      "color": "#6b7468",
+      "x": 561,
+      "y": 1049,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "משה כהן וב״ב  ·  יעקב שטרן וב״ב",
+      "font": "Drugulin CLM Bold",
+      "size": 32.6,
+      "color": "#2d3530",
+      "x": 561,
+      "y": 1086,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ]
+}
