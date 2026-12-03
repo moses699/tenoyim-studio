@@ -1,0 +1,37 @@
+# RULES.md - what we have learned so far
+
+Read before every change. The owner's Claude updates this file as it learns from the designer's changes.
+
+## The 5 rules (his concept)
+1. The invitation is a PHYSICAL OBJECT in a real scene (plaque, frame, scroll, slab, tag), never a flat card.
+2. ONE story prop sits IN FRONT of the object and overlaps its edge (plants, vase, fruit, quill, cup).
+3. "שמחת תנאים" is the HERO: huge, heavy, two stacked lines, about 2/3 of the panel width, with a carved or pressed look.
+4. The text below sits in clear tiers: bold names, small connector words, the date and hall in mid-size bold, with air between groups.
+5. Palette: warm stone and wood with soft daylight, OR moody plum, navy or black with gold.
+
+## Lessons log (every redo becomes a rule, so the FIRST prompt comes out right)
+After every redo, write here what went wrong and the wording that fixes it, and put that wording into the prompt pattern.
+- L1 (B1 test): a frame + fruit + mantel came out looking like his. Fix: rule 1 above; pick ideas from the tenoyim itself.
+- L2 (Broken plate v1): the shards came out small, far away and not in front of the platter.
+  Fix wording for the first prompt: "three or four LARGE shards, close to the camera, in the lower-left foreground;
+  the biggest shard leans against the lower-left rim of the [object], clearly in front of it."
+- L3 (Broken plate v1): what worked first time: "faces the camera straight on, not tilted" and "blank" said twice. Keep these.
+
+- L4 (D1 layout): a round or oval object takes CENTERED text, not right-aligned; keep every line inside an
+  inner oval about 80% of the rim, and the prop can stay outside the text (no cut-out layer needed).
+- L5 (D1 on WhatsApp): text too small on a phone. People see these at about 390px wide, so on the 1080 picture:
+  small lines at least 22px, names at least 34px, day/hall at least 42px, headline 160px or more.
+  Crop so the object fills about 85% of the width, but keep the prop in the picture.
+  Fewer lines: join short lines ("date · English date", "family · family"). Always check the phone-size side-by-side.
+- L6 (E1 + F1): both came out right on the FIRST try. What made it work:
+  * The L2 wording for the prop (LARGE, close to the camera, clearly overlaps the lower-left corner, in front of it).
+  * Size asked in the prompt: "fills about 75% of the image width and about 70% of the height".
+  * A "no" list of HIS things in every prompt (no water, no lake, no mountains, no balustrade, no columns, no vases,
+    no flower pots, no flowers/fruit/plants), so ChatGPT cannot drift toward his look.
+  * Two prompts can run at once in two ChatGPT chats.
+- L7 (layout): use the shared layout engine (lay.py): the text stack is centered in a measured rectangle,
+  sizes follow L5, and it checks that no line leaves the panel or touches the prop.
+- Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
+
+## Learned from the designer
+(Claude adds rules here as it learns from the changes in designs/*/changes.md.)

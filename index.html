@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="he" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tenoyim Designer Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#f5f3ef; --card:#fff; --ink:#1f2420; --muted:#6c716b; --line:#e3e0d9; --accent:#8a6a2c; --ok:#2f7a4b; --warn:#b5651d; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Inter, system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; align-items:center; gap:16px; padding:14px 24px; border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:5; }
+  header h1 { font-size:18px; margin:0; font-weight:600; }
+  header .sp { flex:1; }
+  button, .btn { font:inherit; font-size:14px; border:1px solid var(--line); background:#fff; border-radius:8px; padding:8px 14px; cursor:pointer; color:var(--ink); text-decoration:none; display:inline-flex; align-items:center; gap:6px; }
+  button.primary { background:var(--ink); color:#fff; border-color:var(--ink); }
+  button.rec { background:#b3261e; color:#fff; border-color:#b3261e; }
+  button.rec.on { animation: pulse 1s infinite; }
+  @keyframes pulse { 50% { opacity:.6 } }
+  main { max-width:1400px; margin:0 auto; padding:24px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, 260px); gap:20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; cursor:pointer; }
+  .card .meta { padding:10px 12px; display:flex; justify-content:space-between; align-items:center; font-size:14px; }
+  .badge { font-size:12px; padding:3px 8px; border-radius:20px; background:#eee; }
+  .badge.approved { background:#dcefe3; color:var(--ok); } .badge.needs-work { background:#fbe7d6; color:var(--warn); } .badge.new { background:#e8e6f5; color:#4a3f8f; }
+  .stage { position:relative; overflow:hidden; background:#ddd; }
+  .canvas { position:absolute; left:0; top:0; width:1080px; height:1440px; transform-origin:0 0; }
+  .canvas img.bg { position:absolute; inset:0; width:1080px; height:1440px; }
+  .canvas .ln { position:absolute; margin:0; white-space:pre; text-align:center; transform:translateY(-50%); }
+  .canvas .ln.sel { background:rgba(26,115,232,.12); box-shadow: inset 0 -3px 0 #1a73e8; }
+  .view { display:grid; grid-template-columns: minmax(0,1fr) 380px; gap:24px; align-items:start; }
+  .panel { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:16px; }
+  .panel h3 { margin:0 0 10px; font-size:15px; }
+  .muted { color:var(--muted); font-size:13px; }
+  textarea { width:100%; min-height:90px; font:inherit; font-size:14px; border:1px solid var(--line); border-radius:8px; padding:8px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .phoneWrap { display:flex; gap:24px; align-items:flex-start; flex-wrap:wrap; }
+  .phone { border:10px solid #111; border-radius:28px; padding:0; background:#111; }
+  dl { display:grid; grid-template-columns:90px 1fr; gap:4px 8px; margin:0; font-size:13px; }
+  dt { color:var(--muted); }
+  .toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:#1f2420; color:#fff; padding:10px 18px; border-radius:8px; font-size:14px; opacity:0; transition:opacity .3s; z-index:20; }
+  .toast.show { opacity:1; }
+  .modal { position:fixed; inset:0; background:rgba(0,0,0,.45); display:none; align-items:center; justify-content:center; z-index:10; }
+  .modal.show { display:flex; }
+  .modal .box { background:#fff; border-radius:12px; width:min(820px,94vw); max-height:88vh; overflow:auto; padding:20px; }
+  pre.prompt { white-space:pre-wrap; background:#f7f6f2; border:1px solid var(--line); border-radius:8px; padding:12px; font-size:12.5px; max-height:50vh; overflow:auto; }
+  ol.steps li { margin-bottom:6px; }
+  @media (max-width: 900px) { .view { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tenoyim Designer Studio</h1>
+  <a class="btn" href="#" id="homeLink">All designs</a>
+  <span class="sp"></span>
+  <button id="howBtn">How it works</button>
+  <button class="primary" id="promptBtn">Prompt for your AI</button>
+</header>
+<main id="app"></main>
+
+<div class="modal" id="promptModal"><div class="box">
+  <h2 style="margin-top:0">Set up your ChatGPT or Claude (once, about 1 minute)</h2>
+  <ol class="steps">
+    <li>In ChatGPT or Claude, connect <b>GitHub</b> (Settings, Connectors / Apps) and give it access to this repository: <b id="repoName"></b></li>
+    <li>Start a new chat (a ChatGPT Project or Claude Project is best, so it remembers), paste the prompt below, and send.</li>
+    <li>From then on, just say what to change, by voice or text. Example: <i>"D1, make the names a little bigger and move the date down."</i></li>
+  </ol>
+  <pre class="prompt" id="promptText">Loading...</pre>
+  <div class="row"><button class="primary" id="copyPrompt">Copy the prompt</button><button id="closePrompt">Close</button></div>
+</div></div>
+
+<div class="modal" id="howModal"><div class="box">
+  <h2 style="margin-top:0">How it works</h2>
+  <ol class="steps">
+    <li>Every new design shows up here by itself.</li>
+    <li>Open a design. Tap any line to see its name (like <b>name-1</b>).</li>
+    <li>Tell your AI what to change: press <b>Record a voice note</b>, speak, then press <b>Copy for my AI</b> and paste it in ChatGPT or Claude. Or just talk to your AI directly.</li>
+    <li>Your AI changes the design and writes down what changed and why. This page updates in about a minute.</li>
+    <li>When a design is good, tell your AI "D1 approved".</li>
+  </ol>
+  <p class="muted">You never need to edit files. About 10-15 designs is all we need: every change teaches the system the look you want.</p>
+  <button id="closeHow">Close</button>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const W = 1080, H = 1440;
+const bust = () => '?t=' + Date.now();
+let catalog = {}, loadedFonts = new Set();
+const $ = s => document.querySelector(s);
+const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1800); };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+// repo info (works on GitHub Pages: user.github.io/repo/)
+const ghUser = location.hostname.endsWith('github.io') ? location.hostname.split('.')[0] : null;
+const ghRepo = ghUser ? location.pathname.split('/').filter(Boolean)[0] : null;
+const repoUrl = ghUser ? `https://github.com/${ghUser}/${ghRepo}` : null;
+
+function fontFace(name) {
+  const src = catalog[name];
+  if (!src || loadedFonts.has(name)) return;
+  loadedFonts.add(name);
+  if (src.startsWith('google:')) {
+    const l = document.createElement('link'); l.rel = 'stylesheet';
+    l.href = 'https://fonts.googleapis.com/css2?family=' + src.split(':').slice(1).join(':').replace(/ /g, '+') + '&display=swap';
+    document.head.appendChild(l);
+  } else {
+    const st = document.createElement('style');
+    st.textContent = `@font-face{font-family:"${name}";src:url("${src}")}`;
+    document.head.appendChild(st);
+  }
+}
+function familyOf(name) {
+  const src = catalog[name] || '';
+  return src.startsWith('google:') ? `"${src.split(':')[1]}", serif` : `"${name}", serif`;
+}
+
+function renderCanvas(d, scale, opts = {}) {
+  const stage = document.createElement('div'); stage.className = 'stage';
+  stage.style.width = W * scale + 'px'; stage.style.height = H * scale + 'px';
+  const c = document.createElement('div'); c.className = 'canvas'; c.dir = 'rtl'; c.style.transform = `scale(${scale})`;
+  c.innerHTML = `<img class="bg" src="${d.background}${bust()}" alt="">`;
+  (d.ornaments || []).forEach(o => {
+    if (o.type === 'divider') {
+      c.insertAdjacentHTML('beforeend',
+        `<div style="position:absolute;left:${o.x - o.width/2}px;top:${o.y}px;width:${o.width}px;height:1px;background:linear-gradient(90deg,transparent,${o.color},transparent)"></div>
+         <div style="position:absolute;left:${o.x-4}px;top:${o.y-4}px;width:8px;height:8px;transform:rotate(45deg);background:${o.color}"></div>`);
+    }
+  });
+  d.lines.forEach(L => {
+    fontFace(L.font);
+    const p = document.createElement(L.role === 'headline' ? 'h1' : 'p');
+    p.className = 'ln'; p.dataset.id = L.id;
+    p.dir = L.dir || 'rtl';
+    const half = 700;
+    let css = `left:${L.x - half}px;width:${half*2}px;top:${L.y}px;font-family:${familyOf(L.font)};font-weight:${L.italic ? 500 : 400};font-size:${L.size}px;line-height:${L.line_height || 1.2};color:${L.color};`;
+    if (L.align === 'right') css += `text-align:right;left:auto;right:${W - L.x}px;`;
+    if (L.italic) css += 'font-style:italic;';
+    if (L.letter_spacing) css += `letter-spacing:${L.letter_spacing};`;
+    if (L.shadow) css += `text-shadow:${L.shadow};`;
+    if (L.gradient) css += `background:${L.gradient};-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;` + (L.filter && L.filter !== 'none' ? `filter:${L.filter};` : '');
+    p.style.cssText = css;
+    p.textContent = L.text;
+    if (opts.onPick) p.addEventListener('click', ev => { ev.stopPropagation(); opts.onPick(L, p); });
+    c.appendChild(p);
+  });
+  stage.appendChild(c);
+  return stage;
+}
+
+async function getJSON(u) { const r = await fetch(u + bust()); if (!r.ok) throw new Error(u); return r.json(); }
+
+async function home() {
+  const idx = await getJSON('designs/index.json');
+  const app = $('#app');
+  app.innerHTML = `<p class="muted" style="margin-top:0">Tap a design to review it. ${idx.designs.length} designs.</p><div class="grid" id="grid"></div>`;
+  for (const it of idx.designs) {
+    const d = await getJSON(`designs/${it.id}/design.json`);
+    const card = document.createElement('div'); card.className = 'card';
+    const thumbW = 260; card.appendChild(renderCanvas(d, thumbW / W));
+    card.insertAdjacentHTML('beforeend', `<div class="meta"><b>${esc(d.title)}</b><span class="badge ${d.status}">${d.status}</span></div>`);
+    card.onclick = () => { location.hash = d.id; };
+    $('#grid').appendChild(card);
+  }
+}
+
+// voice notes: speech -> text, ready to paste into the designer's AI
+let rec = null, recOn = false;
+function setupVoice(designId, getLine) {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const btn = $('#recBtn'), out = $('#note'), lang = $('#lang');
+  if (!SR) { btn.disabled = true; btn.textContent = 'Voice needs Chrome or Edge'; return; }
+  btn.onclick = () => {
+    if (recOn) { rec.stop(); return; }
+    rec = new SR(); rec.lang = lang.value; rec.continuous = true; rec.interimResults = true;
+    const base = out.value ? out.value + ' ' : '';
+    rec.onresult = e => { let t = ''; for (const r of e.results) t += r[0].transcript; out.value = base + t; };
+    rec.onend = () => { recOn = false; btn.classList.remove('on'); btn.textContent = 'Record a voice note'; };
+    rec.start(); recOn = true; btn.classList.add('on'); btn.textContent = 'Stop recording';
+  };
+  $('#copyNote').onclick = async () => {
+    const L = getLine();
+    const msg = `Design ${designId}${L ? `, line ${L.id} ("${L.text.replace(/\n/g,' ')}")` : ''}: ${out.value.trim()}`;
+    await navigator.clipboard.writeText(msg); toast('Copied. Paste it in your ChatGPT or Claude.');
+  };
+}
+
+async function view(id) {
+  const d = await getJSON(`designs/${id}/design.json`);
+  let picked = null;
+  const app = $('#app');
+  const histLink = repoUrl ? `${repoUrl}/commits/main/designs/${id}` : '#';
+  const logLink = repoUrl ? `${repoUrl}/blob/main/designs/${id}/changes.md` : `designs/${id}/changes.md`;
+  app.innerHTML = `
+    <div class="view">
+      <div>
+        <div class="row" style="margin-bottom:12px">
+          <h2 style="margin:0">${esc(d.title)}</h2><span class="badge ${d.status}">${d.status}</span>
+          <span class="sp" style="flex:1"></span>
+          <button id="sizeBtn">Phone size</button>
+        </div>
+        <div id="stageWrap"></div>
+        <p class="muted">Tap any line to see its name. Idea: ${esc(d.idea || '')}</p>
+      </div>
+      <div>
+        <div class="panel">
+          <h3>Tell your AI what to change</h3>
+          <div class="row" style="margin-bottom:8px">
+            <button class="rec" id="recBtn">Record a voice note</button>
+            <select id="lang"><option value="he-IL">עברית</option><option value="en-US">English</option><option value="yi">Yiddish</option></select>
+          </div>
+          <textarea dir="auto" id="note" placeholder="Speak or type, for example: make the names a little bigger, the date is too close to the hall"></textarea>
+          <div class="row" style="margin-top:8px"><button class="primary" id="copyNote">Copy for my AI</button><button id="clearNote">Clear</button></div>
+          <p class="muted">Then paste it in ChatGPT or Claude. It makes the change and writes down why.</p>
+        </div>
+        <div class="panel" id="linePanel"><h3>Selected line</h3><p class="muted">Tap a line on the design.</p></div>
+        <div class="panel">
+          <h3>History</h3>
+          <div class="row"><a class="btn" target="_blank" href="${logLink}">Change log</a><a class="btn" target="_blank" href="${histLink}">All versions</a></div>
+          <p class="muted" style="margin-top:10px">Competitor (concept only, never copy): <a target="_blank" href="${d.competitor_link}">${esc(d.competitor_link)}</a></p>
+        </div>
+      </div>
+    </div>`;
+  let phone = false;
+  const draw = () => {
+    const wrap = $('#stageWrap'); wrap.innerHTML = '';
+    const avail = Math.min(wrap.clientWidth || 700, 760);
+    const onPick = (L, el) => {
+      document.querySelectorAll('.ln.sel').forEach(e => e.classList.remove('sel')); el.classList.add('sel'); picked = L;
+      $('#linePanel').innerHTML = `<h3>Selected line: ${esc(L.id)}</h3><dl>
+        <dt>Text</dt><dd dir="auto">${esc(L.text).replace(/\n/g,'<br>')}</dd><dt>Font</dt><dd>${esc(L.font)}</dd>
+        <dt>Size</dt><dd>${L.size}px</dd><dt>Colour</dt><dd><span style="display:inline-block;width:12px;height:12px;background:${L.color};vertical-align:middle;border-radius:2px"></span> ${L.color}</dd>
+        <dt>Position</dt><dd>x ${L.x}, y ${L.y}</dd></dl><p class="muted">Your voice note will mention this line.</p>`;
+    };
+    if (phone) {
+      const pw = document.createElement('div'); pw.className = 'phoneWrap';
+      const ph = document.createElement('div'); ph.className = 'phone'; ph.appendChild(renderCanvas(d, 360 / W, { onPick }));
+      pw.appendChild(ph);
+      pw.insertAdjacentHTML('beforeend', '<p class="muted" style="max-width:260px">This is how it looks on a phone in WhatsApp (about 360px wide). Every line should be easy to read here.</p>');
+      wrap.appendChild(pw);
+    } else wrap.appendChild(renderCanvas(d, avail / W, { onPick }));
+  };
+  draw();
+  $('#sizeBtn').onclick = () => { phone = !phone; $('#sizeBtn').textContent = phone ? 'Full size' : 'Phone size'; draw(); };
+  $('#clearNote').onclick = () => { $('#note').value = ''; };
+  setupVoice(id, () => picked);
+}
+
+async function route() {
+  const id = location.hash.slice(1);
+  if (id) await view(id); else await home();
+}
+
+(async () => {
+  catalog = await getJSON('fonts/catalog.json');
+  const prompt = await fetch('AI-INSTRUCTIONS.md' + bust()).then(r => r.text());
+  const repoLine = repoUrl ? `This repository: ${repoUrl}\n\n` : '';
+  $('#promptText').textContent = repoLine + prompt;
+  $('#repoName').textContent = repoUrl || 'this repository';
+  $('#promptBtn').onclick = () => $('#promptModal').classList.add('show');
+  $('#closePrompt').onclick = () => $('#promptModal').classList.remove('show');
+  $('#copyPrompt').onclick = async () => { await navigator.clipboard.writeText($('#promptText').textContent); toast('Prompt copied'); };
+  $('#howBtn').onclick = () => $('#howModal').classList.add('show');
+  $('#closeHow').onclick = () => $('#howModal').classList.remove('show');
+  $('#homeLink').onclick = e => { e.preventDefault(); location.hash = ''; };
+  window.addEventListener('hashchange', route);
+  if (!localStorage.getItem('seenHow')) { $('#howModal').classList.add('show'); try { localStorage.setItem('seenHow', '1'); } catch (e) {} }
+  route();
+})();
+</script>
+</body>
+</html>
