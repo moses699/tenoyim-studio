@@ -5,3 +5,12 @@ Every change to this design, newest at the bottom. Written by the designer's AI.
 | # | Date | Line | What changed (before -> after) | Why (designer's words) |
 |---|---|---|---|---|
 | 1 | 2026-12-03 | english-1 | address: Cormorant Garamond Italic italic 20.2px #6b7468 -> David Libre Bold upright 27px #2d3530 | Owner (Moshe): "his address is a drop bigger, ours is too small on the phone" |
+| 2 | 2026-12-03 | small-3 | removed "שמחת התקשרות" (repeats the headline) | Owner (Moshe): "go through all the text and check for mistakes" |
+| 3 | 2026-12-03 | small-4 | size 22.1 -> 22.1 | Owner (Moshe): "go through all the text and check for mistakes" |
+| 4 | 2026-12-03 | small-5 | size 22.1 -> 22.1 | Owner (Moshe): "go through all the text and check for mistakes" |
+| 5 | 2026-12-03 | small-6 | size 21.1 -> 22.1 | Owner (Moshe): "go through all the text and check for mistakes" |
+| 6 | 2026-12-03 | small-6 | date fixed: "י״ט כסלו ... December 10, 2026" -> "כ״ג כסלו תשפ״ז" (19 Kislev is a Sunday; Thursday of Vayeshev 5787 is 23 Kislev) | Owner (Moshe): "go through all the text and check for mistakes" |
+| 7 | 2026-12-03 | english-2 | new line: English date in the English font, 26px upright (rule L8) | Owner (Moshe): "go through all the text and check for mistakes" |
+| 8 | 2026-12-03 | small-7 | size 21.1 -> 22.1 | Owner (Moshe): "go through all the text and check for mistakes" |
+| 9 | 2026-12-03 | small-* | colour darker to #4f5650 (contrast was too low) | Owner (Moshe): "check for mistakes" |
+| 10 | 2026-12-03 | all lines | re-fitted the whole layout so everything fits with the new lines: spacing tightened, sizes kept (small 22.1px, names 34.6px, day/hall 44px, English 27px) | Owner (Moshe): "check for mistakes" |
