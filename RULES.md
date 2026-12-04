@@ -242,5 +242,8 @@ L54 (2026-12-03, Moshe): A voice note is DONE only when the design itself is red
   not enough. After reading notes: redo every noted design in the same session, then list it in NOTES DONE.md.
 L55 (2026-12-03, Moshe): No round or oval tray with foods placed around a card: it looks like a seder plate (k'arah). Never
   arrange items in a ring around the card.
+  PROMPT WORDING (put in every prompt that has a tray, plate or food): "The objects are NOT arranged in a circle around the card,
+  there is no round tray or plate under the card, and it must not look like a Passover seder plate." Before sending, re-read
+  the prompt: if the card sits on a round tray/plate or foods surround it, rewrite the scene.
 L56 (2026-12-03, Moshe): Dark posters (text on a dark wall/velvet/slate) get the SHORT text set (headline, names, date, place)
   so the text has air; never squeeze the full invitation into the dark area.
