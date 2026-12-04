@@ -360,3 +360,8 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   his b-014); C2-BD2 = classic serif (Cardo Bold, like his b-022); C2-U1 = child's name Suez One, and Frank Ruhl -> Suez One (5 font
   families -> 3, L38; layout Moshe approved on Dec 3 kept). Check run Dec 4: no C2 design uses Gveret Levin, Dana Yad or Nachlaot.
   Also L67 check on Wedding: W1 thin modern, W2 brush, W3 heavy one-colour block (Gan CLM Bold, like wc-002).
+- L69 (Dec 4, noon) L67 TYPE CHECK, BAVARFEN + SHEVA BRACHOS. Bavarfen passes as it is (B1 medium modern Hadassah, B2 ornate Keter,
+  B3 heavy rounded Gan, B4 sefer Drugulin, B5 tall condensed Karantina, B6 light calligraphic Ellinia). Sheva Brachos fixed:
+  C2-S4 heavy Suez One (same type as S3) -> light thin Heebo Light; C2-S5 brush Lulav (same type as S2) -> ornate Keter YG;
+  C2-S1 Frank Ruhl -> Keter YG (4 families -> 3). Now S1 sefer Vilna Sofer, S2 brush Lulav, S3 heavy block Hadassah, S4 thin
+  Heebo, S5 ornate Keter, S6 tall condensed Karantina.
