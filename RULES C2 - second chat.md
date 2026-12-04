@@ -248,3 +248,29 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   work/export_straight.py (no rotation; a soft glow behind the text is baked into background.jpg). The main chat adds to
   designs/index.json at the same time: ALWAYS fetch the newest index.json right before uploading, add only our lines, and check
   the newest index commit is still the one you merged with just before clicking "Commit changes".
+
+- L45 (Dec 3 10pm, batch 2) ChatGPT box: clear it, check it holds exactly ONE prompt, send, wait for /c/<id>. Stop any "Creating 2+ images".
+  Numbers in a prompt must add up. A poster prompt says there is NO card. A schedule card is at least 62% wide, 70% tall. A frame
+  picture is padded to 3:4 (mirrored strip), never cropped. Reuse the prompts.json pattern (13/13 first try).
+- L46 (Dec 3 11pm, batch 4) STUDY FIRST: 647 more of his cards studied card by card (Bar Mitzvah, Boy, Girl, Siyum, Hachnosas Sefer Torah,
+  Seudas Hoiduah, Chusen Bereishis, Birthday, Melava Malka, Chanukas Habayis). Rule book on Moshe's computer:
+  "Tools\Rule books\C2 RB simchas - 10 more categories.md" (with what he does NOT have yet).
+- L47 The new-chat box keeps a copy of the LAST SENT prompt as a draft - the "leftover text" of L61/L66 is often our own sent prompt.
+  If the box holds one of OUR prompts exactly, clear it; anything else: do not touch it (the other chat's), wait or use a new tab.
+- L48 Own tabs, 3 chats side by side (send, next tab, come back to grab). "Which image do you like more?" = ChatGPT's own test, take the
+  one that fits, do not answer it.
+- L49 English words or numbers inside a Hebrew line come out in the wrong order: wrap each English/number run in U+2066 ... U+2069.
+- L50 Grabbing a picture through the browser: keep the data under ~780,000 characters (else it is cut and the picture is half grey).
+- L51 His categories: Its-a-Boy = shalom zachor, vach nacht, bris, pidyon haben, sholosh l'milah + combined cards; Its-a-Girl = almost all
+  "קידושא רבא"; Birthday = ENGLISH; bar mitzvah tefillin bag is his mark (~30 cards) - avoid.
+- L52 FILL THE CARD TO THE BOTTOM. Moshe's voice note on C2-W2 (23:41): "I think the fonts has to be spread out more to the bottom a
+  little bit more spacing ... look at the competition look at the rules". The text uses the whole free area of the card top to bottom;
+  the last line ends close to the card's inner bottom edge (or just above the object at the bottom); spare room goes BETWEEN the groups
+  (blessing / headline / names / date + time / hall + address / families), never a big empty band at the bottom. "המזמינים בשמחה"
+  small over the families. Compare with his card from the same category before saving. lay4.py "TO" stretches every block by itself.
+- L53 EVERY FIX BECOMES A RULE, THE SAME TURN. Moshe (23:44): "Make sure any mistakes that you correct and fix goes into the rules. It
+  shouldn't happen again." Any fix - voice note, Moshe in the chat, or a mistake we find ourselves - is written here and in READ FIRST
+  with the person's own words BEFORE the fix is reported done; if a script can check it, add the check.
+- L54 Our own batch-4 fixes: body text under ~26px looks empty on a phone - grow the text before adding space; every text colour needs
+  contrast 4.5 against the picture (cc4.py; darken the accent); nothing closer than 25px to the picture edge (break a long script name
+  into 2 lines); 2 font families + 1 signature script at most.
