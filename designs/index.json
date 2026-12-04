@@ -1,164 +1,246 @@
 {
-  "designs": [
-    {
-      "id": "D1",
-      "title": "D1 Broken Plate",
-      "category": "tenoyim"
-    },
-    {
-      "id": "E1",
-      "title": "E1 Shtar",
-      "category": "tenoyim"
-    },
-    {
-      "id": "F1",
-      "title": "F1 Jerusalem Dawn",
-      "category": "tenoyim"
-    },
-    {
-      "id": "G0",
-      "title": "G0 L'chaim Table",
-      "category": "tenoyim"
-    },
-    {
-      "id": "W1",
-      "title": "W1 Getting Ready",
-      "category": "wedding"
-    },
-    {
-      "id": "W2",
-      "title": "W2 The Kallah's Chair",
-      "category": "wedding"
-    },
-    {
-      "id": "W3",
-      "title": "W3 The Ring and the Glass",
-      "category": "wedding"
-    },
-    {
-      "id": "B1",
-      "title": "B1 Candies at the Aufruf",
-      "category": "bavarfen"
-    },
-    {
-      "id": "B2",
-      "title": "B2 At the Tisch",
-      "category": "bavarfen"
-    },
-    {
-      "id": "B3",
-      "title": "B3 L'chaim Decanter",
-      "category": "bavarfen"
-    },
-    {
-      "id": "B4",
-      "title": "B4 Seder HaShabbos",
-      "category": "bavarfen"
-    },
-    {
-      "id": "C2-S1",
-      "title": "C2-S1 Sheva Brachos - The Seudah",
-      "category": "sheva-brachos",
-      "made_by": "[CLAUDE-2]"
-    },
-    {
-      "id": "C2-U1",
-      "title": "C2-U1 Upsherin - First Yarmulka",
-      "category": "upsherin",
-      "made_by": "[CLAUDE-2]"
-    },
-    {
-      "id": "B5",
-      "title": "B5 The New Hat",
-      "category": "bavarfen"
-    },
-    {
-      "id": "C2-T1",
-      "title": "C2-T1 Tenoyim - The Plate Breaks",
-      "category": "tenoyim",
-      "made_by": "[CLAUDE-2]"
-    },
-    {
-      "id": "C2-W1",
-      "title": "C2-W1 Wedding - The Hall",
-      "category": "wedding",
-      "made_by": "[CLAUDE-2]"
-    },
-    {
-      "id": "C2-B1",
-      "title": "C2-B1 Bavarfen - The Torah Mantel",
-      "category": "bavarfen",
-      "made_by": "[CLAUDE-2]"
-    },
-    {
-      "id": "T1R",
-      "title": "T1R Gold Rings"
-    },
-    {
-      "id": "T2R",
-      "title": "T2R The Shas Gift"
-    },
-    {
-      "id": "T3",
-      "title": "T3 Marble at Dusk"
-    },
-    {
-      "id": "T4",
-      "title": "T4 Clarinet and Accordion"
-    },
-    {
-      "id": "W5R",
-      "title": "W5R The Kittel"
-    },
-    {
-      "id": "W6",
-      "title": "W6 The Violin"
-    },
-    {
-      "id": "W7",
-      "title": "W7 The Scroll"
-    },
-    {
-      "id": "W8",
-      "title": "W8 The Staircase"
-    },
-    {
-      "id": "B7",
-      "title": "B7 The Gold Frame"
-    },
-    {
-      "id": "B8",
-      "title": "B8 The Whisky Barrel"
-    },
-    {
-      "id": "B9",
-      "title": "B9 The Slate"
-    },
-    {
-      "id": "T6",
-      "title": "T6 Two Becher"
-    }
-  ],
-  "categories": [
-    {
-      "id": "tenoyim",
-      "title": "Tenoyim"
-    },
-    {
-      "id": "wedding",
-      "title": "Wedding"
-    },
-    {
-      "id": "bavarfen",
-      "title": "Bavarfen"
-    },
-    {
-      "id": "sheva-brachos",
-      "title": "Sheva Brachos"
-    },
-    {
-      "id": "upsherin",
-      "title": "Upsherin"
-    }
-  ]
+ "designs": [
+  {
+   "id": "D1",
+   "title": "D1 Broken Plate",
+   "category": "tenoyim"
+  },
+  {
+   "id": "E1",
+   "title": "E1 Shtar",
+   "category": "tenoyim"
+  },
+  {
+   "id": "F1",
+   "title": "F1 Jerusalem Dawn",
+   "category": "tenoyim"
+  },
+  {
+   "id": "G0",
+   "title": "G0 L'chaim Table",
+   "category": "tenoyim"
+  },
+  {
+   "id": "W1",
+   "title": "W1 Getting Ready",
+   "category": "wedding"
+  },
+  {
+   "id": "W2",
+   "title": "W2 The Kallah's Chair",
+   "category": "wedding"
+  },
+  {
+   "id": "W3",
+   "title": "W3 The Ring and the Glass",
+   "category": "wedding"
+  },
+  {
+   "id": "B1",
+   "title": "B1 Candies at the Aufruf",
+   "category": "bavarfen"
+  },
+  {
+   "id": "B2",
+   "title": "B2 At the Tisch",
+   "category": "bavarfen"
+  },
+  {
+   "id": "B3",
+   "title": "B3 L'chaim Decanter",
+   "category": "bavarfen"
+  },
+  {
+   "id": "B4",
+   "title": "B4 Seder HaShabbos",
+   "category": "bavarfen"
+  },
+  {
+   "id": "C2-S1",
+   "title": "C2-S1 Sheva Brachos - The Seudah",
+   "category": "sheva-brachos",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-U1",
+   "title": "C2-U1 Upsherin - First Yarmulka",
+   "category": "upsherin",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "B5",
+   "title": "B5 The New Hat",
+   "category": "bavarfen"
+  },
+  {
+   "id": "C2-T1",
+   "title": "C2-T1 Tenoyim - The Plate Breaks",
+   "category": "tenoyim",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-W1",
+   "title": "C2-W1 Wedding - The Hall",
+   "category": "wedding",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-B1",
+   "title": "C2-B1 Bavarfen - The Torah Mantel",
+   "category": "bavarfen",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "T1R",
+   "title": "T1R Gold Rings"
+  },
+  {
+   "id": "T2R",
+   "title": "T2R The Shas Gift"
+  },
+  {
+   "id": "T3",
+   "title": "T3 Marble at Dusk"
+  },
+  {
+   "id": "T4",
+   "title": "T4 Clarinet and Accordion"
+  },
+  {
+   "id": "W5R",
+   "title": "W5R The Kittel"
+  },
+  {
+   "id": "W6",
+   "title": "W6 The Violin"
+  },
+  {
+   "id": "W7",
+   "title": "W7 The Scroll"
+  },
+  {
+   "id": "W8",
+   "title": "W8 The Staircase"
+  },
+  {
+   "id": "B7",
+   "title": "B7 The Gold Frame"
+  },
+  {
+   "id": "B8",
+   "title": "B8 The Whisky Barrel"
+  },
+  {
+   "id": "B9",
+   "title": "B9 The Slate"
+  },
+  {
+   "id": "T6",
+   "title": "T6 Two Becher"
+  },
+  {
+   "id": "C2-T2",
+   "title": "C2-T2 Tenoyim - Olive Branches",
+   "category": "tenoyim",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-T3",
+   "title": "C2-T3 Tenoyim - The Vort Table",
+   "category": "tenoyim",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-W2",
+   "title": "C2-W2 Wedding - Purple and Gold",
+   "category": "wedding",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-W3",
+   "title": "C2-W3 Wedding - Chuppah Candles",
+   "category": "wedding",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-B2",
+   "title": "C2-B2 Bavarfen - Shabbos Schedule, Black and Gold",
+   "category": "bavarfen",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-B3",
+   "title": "C2-B3 Bavarfen - The Candies",
+   "category": "bavarfen",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-B4",
+   "title": "C2-B4 Bavarfen - Shul Notice Board",
+   "category": "bavarfen",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-S2",
+   "title": "C2-S2 Sheva Brachos - The Cello",
+   "category": "sheva-brachos",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-S3",
+   "title": "C2-S3 Sheva Brachos - Seven Arches",
+   "category": "sheva-brachos",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-S4",
+   "title": "C2-S4 Sheva Brachos - The Two Cups",
+   "category": "sheva-brachos",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-S5",
+   "title": "C2-S5 Sheva Brachos - Shabbos Schedule",
+   "category": "sheva-brachos",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-M1",
+   "title": "C2-M1 Mazel Tov - Birth of a Son",
+   "category": "mazel-tov",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-M2",
+   "title": "C2-M2 Mazel Tov - From the Shul",
+   "category": "mazel-tov",
+   "made_by": "[CLAUDE-2]"
+  }
+ ],
+ "categories": [
+  {
+   "id": "tenoyim",
+   "title": "Tenoyim"
+  },
+  {
+   "id": "wedding",
+   "title": "Wedding"
+  },
+  {
+   "id": "bavarfen",
+   "title": "Bavarfen"
+  },
+  {
+   "id": "sheva-brachos",
+   "title": "Sheva Brachos"
+  },
+  {
+   "id": "upsherin",
+   "title": "Upsherin"
+  },
+  {
+   "id": "mazel-tov",
+   "title": "Mazel Tov"
+  }
+ ]
 }
