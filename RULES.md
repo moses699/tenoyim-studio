@@ -138,6 +138,14 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   -> layout with the rule-book fonts and colours (rulebooks/12) -> check_text + side by side with his, full and phone size -> self-score
   vs his (headline size ratio, two-treatment headline, signature, colours from the picture, fullness) and redo anything weaker ->
   upload with [CLAUDE-MAIN] -> add to CONCEPT LOG -> write every new lesson as a rule (L23).
+- L33 Readable, never squeezed (Moshe's voice note on W2, Dec 3 7:57: "I don't like this font ... we don't use this font ever again ...
+  the left side it's all squeezed in, it's not pulled out ... I don't think this is going to work with this image. I have to be able to
+  read it"). (1) Nesher Katon is BANNED (W2 headline) - also Refoyl (unreadable earlier). Any decorative headline font must read at a
+  glance at phone size; if in doubt use a sefer/Stam font. (2) Text must have a wide, calm area: never squeeze lines into a narrow
+  strip beside or above an object. If the picture has no wide calm area for the text, the PICTURE is wrong - make a new one, don't
+  shrink the text. W2's picture is retired.
+- L34 Reading notes: notes are public at designs/<ID>/notes/ in github.com/moses699/tenoyim-studio. Every session starts by reading
+  ALL notes newer than the last "Notes read up to" line in NOTES DONE.md, acting on each, writing each as a rule, then updating that line.
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
