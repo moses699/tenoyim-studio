@@ -5,3 +5,4 @@ Every change to this design, newest at the bottom. Sign every row with the WHO c
 | # | Date | By | Line | What changed (before -> after) | Why (in the person's words) |
 |---|---|---|---|---|---|
 | 1 | 2026-12-03 | [CLAUDE-2] | all | first version (picture from ChatGPT in the browser, first try) | Moshe: "2 3 of each category" (2 each for now) |
+| 2 | 2026-12-04 | [CLAUDE-2] | all | Vilna Sofer + Frank Ruhl -> brush Lulav CLM like his k-167 + Miriam Libre. Rules L66, L67. | Moshe (11:23): "The fonts are all the same fonts ... different types of fonts" / "go on" |
