@@ -342,3 +342,8 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   Dana Yad, Nachlaot, any marker hand. Two-word headline = same family, first word smaller, straight, ABOVE (never laid over).
   Check before upload: no line uses Gveret Levin / Dana Yad Normal / Nachlaot (script in redo/). Still to fix when their category
   comes: C2-BD1, BD2, BM1, BM2, U1 (Gveret Levin).
+- L66 (Dec 4, 11:05am) THREE AT A TIME. Moshe: "do 3 at a time so ur more carefull". Never more than 3 designs in one round:
+  (1) reread the font rules (L38, L39, L42, L43, L65) and each design's changes.md; (2) study his cards for that category;
+  (3) build the 3; (4) check each one: no banned font, no tilt, nothing over an edge, contrast 4.5+, fills the card, keeps every
+  earlier fix by Moshe; (5) post the 3 and send Moshe one sheet with them next to his cards; then the next 3.
+  This replaces the "whole category in one go" part of L59/L62.
