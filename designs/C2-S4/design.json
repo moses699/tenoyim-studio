@@ -11,7 +11,7 @@
   "background": "designs/C2-S4/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/category/sheva-broches",
   "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/sb-014-thumb-wm-1789762299941.jpg?width=480&quality=72&resize=contain",
-  "idea": "The two cups of wine of sheva brachos: two silver goblets, a crystal decanter and white roses on a black table; rounded-top card on a gold easel. Redone Dec 4 like HIS sb-005 / sb-002: \"שבע / ברכות\" stacked in heavy Suez One (wine red), small text in David Libre, host handwritten at the bottom (Dana Yad).",
+  "idea": "The two cups of wine of sheva brachos: two silver goblets, a crystal decanter and white roses on a black table; rounded-top card on a gold easel. Redone Dec 4 like HIS sb-005 / sb-002: \"שבע / ברכות\" stacked in heavy Suez One (wine red), small text in David Libre, host in Suez One at the bottom (Suez One).",
   "ornaments": [],
   "lines": [
     {
@@ -139,13 +139,13 @@
       "id": "big-1",
       "role": "big",
       "text": "דוד לוי ומשפחתו",
-      "font": "Dana Yad Normal",
-      "size": 52,
-      "color": "#2a1c10",
+      "font": "Suez One",
+      "size": 40,
+      "color": "#6b1a22",
       "x": 282,
-      "y": 941,
+      "y": 936,
       "align": "center",
-      "line_height": 1.05
+      "line_height": 1.1
     }
   ]
 }
