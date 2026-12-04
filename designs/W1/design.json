@@ -19,7 +19,7 @@
       "size": 30.7,
       "color": "#4a3a40",
       "x": 545,
-      "y": 159,
+      "y": 161,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.307px"
@@ -32,7 +32,7 @@
       "size": 30.7,
       "color": "#4a3a40",
       "x": 545,
-      "y": 200,
+      "y": 201,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.307px"
@@ -41,14 +41,14 @@
       "id": "script-1",
       "role": "script",
       "text": "שמחת",
-      "font": "Gveret Levin",
-      "size": 99.1,
+      "font": "Hadassah Bold",
+      "size": 82.6,
       "color": "#2a1d24",
       "x": 545,
-      "y": 297,
+      "y": 292,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.991px"
+      "letter_spacing": "0.826px"
     },
     {
       "id": "headline",
@@ -58,7 +58,7 @@
       "size": 230.1,
       "color": "#2a1d24",
       "x": 545,
-      "y": 457,
+      "y": 439,
       "align": "center",
       "line_height": 0.95
     },
@@ -70,7 +70,7 @@
       "size": 30.7,
       "color": "#4a3a40",
       "x": 545,
-      "y": 596,
+      "y": 582,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.307px"
@@ -83,7 +83,7 @@
       "size": 66.1,
       "color": "#2a1d24",
       "x": 545,
-      "y": 669,
+      "y": 658,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.661px"
@@ -96,7 +96,7 @@
       "size": 30.7,
       "color": "#4a3a40",
       "x": 545,
-      "y": 731,
+      "y": 720,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.307px"
@@ -109,7 +109,7 @@
       "size": 66.1,
       "color": "#2a1d24",
       "x": 545,
-      "y": 806,
+      "y": 799,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.661px"
@@ -122,7 +122,7 @@
       "size": 31.9,
       "color": "#2a1d24",
       "x": 545,
-      "y": 869,
+      "y": 862,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.319px",
@@ -136,7 +136,7 @@
       "size": 30.7,
       "color": "#4a3a40",
       "x": 545,
-      "y": 928,
+      "y": 926,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.307px"
@@ -145,11 +145,11 @@
       "id": "name-1",
       "role": "name",
       "text": "יוסף יצחק",
-      "font": "Gveret Levin",
+      "font": "Lulav CLM",
       "size": 68.4,
       "color": "#8a3a4a",
       "x": 545,
-      "y": 991,
+      "y": 990,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.684px"
@@ -158,11 +158,11 @@
       "id": "name-2",
       "role": "name",
       "text": "כהן",
-      "font": "Gveret Levin",
+      "font": "Lulav CLM",
       "size": 68.4,
       "color": "#8a3a4a",
       "x": 640,
-      "y": 1077,
+      "y": 1076,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.684px"
