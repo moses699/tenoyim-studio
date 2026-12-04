@@ -146,6 +146,8 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   shrink the text. W2's picture is retired.
 - L34 Reading notes: notes are public at designs/<ID>/notes/ in github.com/moses699/tenoyim-studio. Every session starts by reading
   ALL notes newer than the last "Notes read up to" line in NOTES DONE.md, acting on each, writing each as a rule, then updating that line.
+- L35 Which chat reads which notes (Moshe, Dec 3: "How do I know the other chat to tell him to check only his?"): the second chat acts
+  only on notes for designs whose IDs start with C2-; the main chat acts on all other notes. Both use NOTES DONE.md so no note is done twice.
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
