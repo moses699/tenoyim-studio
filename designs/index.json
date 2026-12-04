@@ -92,51 +92,63 @@
     },
     {
       "id": "T1R",
-      "title": "T1R Gold Rings"
+      "title": "T1R Gold Rings",
+      "category": "tenoyim"
     },
     {
       "id": "T2R",
-      "title": "T2R The Shas Gift"
+      "title": "T2R The Shas Gift",
+      "category": "tenoyim"
     },
     {
       "id": "T3",
-      "title": "T3 Marble at Dusk"
+      "title": "T3 Marble at Dusk",
+      "category": "tenoyim"
     },
     {
       "id": "T4",
-      "title": "T4 Clarinet and Accordion"
+      "title": "T4 Clarinet and Accordion",
+      "category": "tenoyim"
     },
     {
       "id": "W5R",
-      "title": "W5R The Kittel"
+      "title": "W5R The Kittel",
+      "category": "wedding"
     },
     {
       "id": "W6",
-      "title": "W6 The Violin"
+      "title": "W6 The Violin",
+      "category": "wedding"
     },
     {
       "id": "W7",
-      "title": "W7 The Scroll"
+      "title": "W7 The Scroll",
+      "category": "wedding"
     },
     {
       "id": "W8",
-      "title": "W8 The Staircase"
+      "title": "W8 The Staircase",
+      "category": "wedding"
     },
     {
       "id": "B7",
-      "title": "B7 The Gold Frame"
+      "title": "B7 The Gold Frame",
+      "category": "bavarfen"
     },
     {
       "id": "B8",
-      "title": "B8 The Whisky Barrel"
+      "title": "B8 The Whisky Barrel",
+      "category": "bavarfen"
     },
     {
       "id": "B9",
-      "title": "B9 The Slate"
+      "title": "B9 The Slate",
+      "category": "bavarfen"
     },
     {
       "id": "T6",
-      "title": "T6 Two Becher"
+      "title": "T6 Two Becher",
+      "category": "tenoyim"
     },
     {
       "id": "C2-T2",
