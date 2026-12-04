@@ -54,6 +54,18 @@
    "id": "B4",
    "title": "B4 Seder HaShabbos",
    "category": "bavarfen"
+  },
+  {
+   "id": "C2-S1",
+   "title": "C2-S1 Sheva Brachos - The Seudah",
+   "category": "sheva-brachos",
+   "made_by": "[CLAUDE-2]"
+  },
+  {
+   "id": "C2-U1",
+   "title": "C2-U1 Upsherin - First Yarmulka",
+   "category": "upsherin",
+   "made_by": "[CLAUDE-2]"
   }
  ],
  "categories": [
@@ -68,6 +80,14 @@
   {
    "id": "bavarfen",
    "title": "Bavarfen"
+  },
+  {
+   "id": "sheva-brachos",
+   "title": "Sheva Brachos"
+  },
+  {
+   "id": "upsherin",
+   "title": "Upsherin"
   }
  ]
 }
