@@ -319,3 +319,17 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   6 faint letter-spaced "קול ששון וקול שמחה": TAKEN - wc-007 top and bottom; wc-021 bottom only.
   Font name "Gveret Levin" (not "Gveret Levin Regular"): correct. CHECK BEFORE EVERY UPLOAD: every font name in design.json must be
   a key in the studio fonts/catalog.json (checked Dec 4: all 20 names we use are there).
+- L62 (Dec 4, 10:33am) DON'T STOP BETWEEN CATEGORIES. Moshe: "You [don't] have to ask me, just do it." I ended the tenoyim report with
+  "Bavarfen is next" and waited - wrong. After a category is posted, go straight on to the next one in the same turn; report at the end.
+- L63 (Dec 4) BEFORE REDOING A DESIGN, READ ITS changes.md AND THE RULES THAT NAME IT. On C2-B1 the redo put "שמחת" back above
+  "באווארפן", which Moshe had removed on Dec 3 (L43: "I don't like the word simchas over there"). Caught before posting and fixed.
+  A redo must keep every earlier fix Moshe asked for. Check: grep the design's changes.md rows by Moshe before the new layout is built.
+- L64 (Dec 4) HIS BAVARFEN / AUFRUF LAYOUTS (32 cards: bfm-, bfc-, ss-): (a) "שמחת / באווארפן" or "שבת / אויפרוף" on 2 lines, chassan
+  under, shul + time, father at the bottom (bfm-016/017/014) - for us WITHOUT "שמחת" (L43); (b) tall condensed "שבת / אויפרוף"
+  (bfm-001/005/006/009/011); (c) poster: huge heavy yellow "באווארפן", big "שב״ק", chassan name huge (bfc-006/007); (d) handwritten
+  "שמחת אויפרוף" (bfc-011); (e) schedules ss-003..008: "שבת באווארפן", gold "שב״ק פרשת ...", candle-lighting time, 2 columns
+  (small label / bold place / address / time), motzei Shabbos time, family at the bottom - handwritten in ss-003/004/006;
+  (f) ss-002: one column of "בשעה 3:00 - ביתי" rows; (g) English Aufruf with script names.
+  Done + posted Dec 4: C2-B1 = (a) Hadassah + Heebo Light, "באווארפן" alone; C2-B2 = (e) Keter YG + Heebo Light + Gveret Levin;
+  C2-B3 = (c) Gan CLM Bold + Heebo Light; C2-B4 = (e) Lulav CLM + Drugulin CLM + Miriam Libre; C2-B5 = (b)+(e) Karantina +
+  David Libre + Dana Yad; C2-B6 = (f) Ellinia CLM + Bellefair.
