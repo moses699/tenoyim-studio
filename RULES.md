@@ -29,6 +29,7 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   * A "no" list of HIS things in every prompt (no water, no lake, no mountains, no balustrade, no columns, no vases,
     no flower pots, no flowers/fruit/plants), so ChatGPT cannot drift toward his look.
   * Two prompts can run at once in two ChatGPT chats.
+  (The "no" list of HIS things is retired by L40.)
 - L7 (layout): use the shared layout engine (lay.py): the text stack is centered in a measured rectangle,
   sizes follow L5, and it checks that no line leaves the panel or touches the prop.
 - L8 (address): his address reads bigger on a phone because it is upright, dark and bold. Ours was thin light-grey
@@ -65,6 +66,7 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   Sample text: wedding = Tuesday, parshas Vayigash, 5 Teves 5787 = December 15, 2026 (reception 6:00, chuppah 7:00);
   aufruf = Shabbos parshas Mikeitz, 2 Teves 5787 = December 12, 2026. Each design.json has "category" (tenoyim/wedding/bavarfen),
   and the studio shows each in its own tab.
+  (The "Not his" list is retired by L40.)
 - L15 (Moshe, Dec 3: "you're catering to a modern crowd... he's more catering to Hasidic crowd, shtreimel, wine, whiskey").
   From all 32 of his bavarfen: the crowd is CHASSIDISH. Props he uses: shtreimel (on a stand, in its box, on a fur
   background), whisky bottles and l'chaim glasses (about 8 of 32), a wine glass, silver candlesticks for Shabbos, a schnapps
@@ -81,6 +83,8 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   (Sofer Stam Ashkenaz, Shlomo Semi Stam, Vilna Sofer Bold, Romm Vilna Title, Lulav CLM, Ozrad CLM); Big lines = a sefer serif
   (Frank Ruhl Libre, Keter YG, Drugulin); Small = David Libre / Frank Ruhl Medium. For a Chassidish card, prefer Stam/sefer
   letters over modern sans (Horev, Aharoni, Tnua are modern: use them only for a modern card).
+  MERGE C2 (Dec 3): default headline = a SEFER font (Vilna Sofer Bold, Shlomo Bold, Romm Vilna Title, Frank Sofer Bold, Keter YG).
+  Stam only for a writing/shtar/Torah scene, only without crowns, after checking every word at full size. Shlomo Semi Stam's ח reads like "זז": risky.
 - L17 Layout (Moshe on B1: "very square on the right side"): not every line in one block flush to one edge. Mix sizes, center
   the headline, let the names breathe; at most one right-aligned design per batch.
 - L18 Whole object, never cut off (Moshe on J1 v4: "the right side goes all the way to the top, it gets hacked off").
@@ -88,7 +92,7 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   in the picture with empty space above it (about 12% of the height) and below it; nothing is cut off at the top".
   Our crop: never crop blindly in the middle; choose the crop so the top of the object is at least 40px below the top edge
   (only the PROP may be cut by the edge). Look at bg_<ID>.jpg before laying text.
-- L19 Hand-lettered "life" (Moshe: "like the calligraphy, crooked, small, nice, the name in different sizes"; his TCS-024):
+- L19 ON HOLD (see L42, L43: Moshe disliked crooked lines and marker hands) - Hand-lettered "life" (Moshe: "like the calligraphy, crooked, small, nice, the name in different sizes"; his TCS-024):
   every design gets at least one HUMAN line: the families (or the names) in a handwritten Hebrew script (Dana Yad, Gveret Levin,
   Solitreo), slightly tilted (-3 to -6 degrees), in mixed sizes (the family name bigger, "וב״ב" smaller), placed partly
   OUTSIDE the panel on the scene, in the prop's colour (gold pen -> gold ink). Its style must match the prop (pen -> handwriting).
@@ -118,11 +122,13 @@ After every redo, write here what went wrong and the wording that fixes it, and 
 - L24 Fonts, technical: Lulav CLM and Ozrad CLM have NO ״ (gershayim) - never put נ״י, ב״ב, בס״ד in them. A handwritten script word
   (Dana Yad) is too thin on a phone: give it a 1-2px stroke in its own colour and at least ~120px for a headline word, ~70px for a
   signature. The studio now loads fonts from fonts/more/ correctly (before Dec 3 those showed a stand-in font on the website).
-- L25 Two-font headline, how (B3 v2): the script word smaller, tilted about -8 degrees, overlapping the top of the big block word,
+- L25 ON HOLD (see L42, L43) - Two-font headline, how (B3 v2): the script word smaller, tilted about -8 degrees, overlapping the top of the big block word,
   in the metal/accent colour; the block word one line, as wide as the card allows. The family = signature script, tilted -4, ink colour.
 - L26 Who posted what (Moshe, Dec 3: "I need to know who is posting what ... a code"). Every save starts with a WHO code: [MOSHE],
   [DESIGNER], [DESIGNER-AI], [CLAUDE-MAIN] (main chat), [CLAUDE-2] (second chat). Commit message starts with it; note files end with
   _CODE.md; every changes.md row says "By: [CODE]". The website asks "Who are you?" once and signs every voice note. See WHO.md.
+  IDs (from the second chat's L34): every design from the second chat has an ID starting with "C2-" (C2-T tenoyim, C2-W wedding,
+  C2-B bavarfen, C2-S sheva brachos, C2-U upsherin, numbered); its design.json has "made_by": "[CLAUDE-2]".
 - L27 Push back on ChatGPT (Moshe, Dec 3: "if ChatGPT gives it back to you wrong based on your prompt, push back and make a rule next
   time to give him the prompt clearer"). Check every picture against the prompt (blank panel? size? things where asked? nothing from
   the no-list? whole object in frame?). If wrong: reply in the SAME ChatGPT chat with the exact fix ("the panel has letters - make it
@@ -137,7 +143,14 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   read RULES + rule books + CONCEPT LOG -> pick 5-10 NEW concepts (mix categories and card kinds) -> prompts -> ChatGPT (L27 push back)
   -> layout with the rule-book fonts and colours (rulebooks/12) -> check_text + side by side with his, full and phone size -> self-score
   vs his (headline size ratio, two-treatment headline, signature, colours from the picture, fullness) and redo anything weaker ->
-  upload with [CLAUDE-MAIN] -> add to CONCEPT LOG -> write every new lesson as a rule (L23).
+  upload signed with your own WHO code (L26) -> add to CONCEPT LOG -> write every new lesson as a rule (L23).
+- L30 REJECTED by Moshe (never offer again, not even changed a little): papercut + scissors (upsherin); tallis bag
+  (bar mitzvah); handkerchief on a gold-edged board (looks like a frame); jewelry box with pearls (feminine, not chassidish, not his
+  style); writing box with the text on the open lid ("a jewelry box for Shabbos"; an open box lid always reads as a jewelry box);
+  a plain cream card on a windowsill ("a box in a scene"). Feminine ideas are out for a chassidish crowd.
+- L31 No cropping (Moshe: "I don't want cropping, I wanted to bring it down a little"): never cut into the object to make 2:3 into 3:4.
+  Ask ChatGPT to place the object lower with space above; take the 3:4 window only from empty sky/wall; otherwise generate again.
+- L32 Show Moshe the idea in words before generating when he is present; a rejected idea goes into L30 the same minute.
 - L33 Readable, never squeezed (Moshe's voice note on W2, Dec 3 7:57: "I don't like this font ... we don't use this font ever again ...
   the left side it's all squeezed in, it's not pulled out ... I don't think this is going to work with this image. I have to be able to
   read it"). (1) Nesher Katon is BANNED (W2 headline) - also Refoyl (unreadable earlier). Any decorative headline font must read at a
@@ -151,9 +164,11 @@ After every redo, write here what went wrong and the wording that fixes it, and 
 - L36 Be fast on Moshe's computer (Moshe, Dec 3: "go in, create fast. Don't wait till he gives you back. Go out, come back two,
   three minutes later, check what he did, save it. I need a computer"): send ALL prompts in one go (one new ChatGPT chat each),
   release the computer at once, come back after ~3 minutes to check, push back (L27/L31) and download, then release again.
-- L37 ChatGPT app, technical (Dec 3): on a NEW chat the message box is in the MIDDLE of the screen (about x 850, y 390 on the
-  LS27D36xG monitor), not at the bottom. Click it, type, press Return right away (no extra click in between), then check that
-  "Creating image" appears. A missed click makes the next prompt pile onto the old one in the same box.
+  (Merged with the second chat's L36: never hold Moshe's screen while ChatGPT works.)
+- L37 ChatGPT app, technical (merged, Dec 3): bring ChatGPT to the front (open_application) -> check the "Chat" tab is selected, not
+  "Work" (if it asks "Local projects don't support Chat", choose "Don't work in a project") -> click the box ONCE (on a NEW chat it is
+  in the MIDDLE of the screen, about x 850, y 390; in an open chat at the bottom) -> paste -> Return at once -> check "Creating image"
+  appears. If it does not appear, click the box once and press Return again; never paste a second time (it piles onto the old text).
 - L38 Read before every prompt (Moshe, Dec 3: "Before you create a prompt every single time, you go to the rule book for that specific
   one and for the general rule book"): before EVERY prompt read rulebooks/00 HOW HE THINKS, the category's rule book, rulebooks/12
   Font colours, RULES.md (all of it) and CONCEPT LOG.md. Also check what the other chat is making right now (its ChatGPT chat titles
@@ -168,14 +183,50 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   marble) is RETIRED: it blocked half his range and made our scenes samey. Now every prompt says only: no people, no hands, no text,
   no letters, no logos, no watermark - plus things that truly do not belong in THAT scene. Flowers in pots/vases, greenery, columns,
   arches, carved or gold frames, violins and other music, candlesticks, marble, stone, silk drapes are all allowed when they fit the
-  simcha (rule books) and the composition is ours (L1, L22). Still out: anything feminine for a chassidish crowd (L26), and the
-  REJECTED list (L26).
-- L41 Poster text needs air (Moshe on B6, Dec 3: "too squeezed on top, we need to be able to read it"). On a text-on-scene / poster
+  simcha (rule books) and the composition is ours (L1, L22). Still out: anything feminine for a chassidish crowd (L30), and the
+  REJECTED list (L30).
+- L41 Never stretch a real object (Moshe on C2-B1: "the Torah ... it's too wide. It doesn't look real"): never ask ChatGPT to change an
+  object's real proportions. For more text room ask for the CAMERA CLOSER ("at its real proportions fills 80% of the picture height")
+  or pick an object whose real shape is wide enough. Prompt fix: always add "at its real, natural proportions".
+- L42 Fonts must be elegant and few (Moshe on C2-T1: "the font is not right ... it's bad"): wrong were (1) six fonts on one card;
+  (2) a casual marker handwriting (Gveret Levin) - cheap and childish; (3) a Stam font with crowns and a gap inside "תנאים" that looks
+  broken, Stam in a party scene; (4) headline only ~45% of the width (his: 55-75%). Rule: at most 3 font families per card
+  (headline, body, one script); the script must be refined calligraphy, never a marker hand; the headline font matches the scene's
+  mood; look at every headline word at full size for broken spacing or odd marks before showing.
+- L43 Straight, not crooked, for now (Moshe on C2-S1/C2-U1: "the name in the bottom is crooked"; "you could make it aligned
+  together"): until Moshe says otherwise, NO tilted lines - every line straight and centred; the first word of a two-word headline
+  in the same family of letters, smaller, straight. Overrides the tilt in L19 and L25. Gold/honey text on cream must reach contrast
+  >= 4.5 (#76561a or darker; #5c4111 on light cream).
+- L44 "Read the voice notes" = the whole job (Moshe, Dec 3 8:16pm: "I'm not going to send you a prompt every time, but I'm going to
+  tell you, read the voice notes"). Then: list designs/*/notes/ in the repo + read NOTES DONE.md; act only on your own designs
+  (second chat: IDs starting C2-; main chat: all others, L35) and only notes newer than "Notes read up to"; for each: who (code in
+  the file name), what it says, a numbered rule with the speaker's words, fix the design or mark needs-work, add a row to
+  NOTES DONE.md and move the line. Sign with your WHO code. If nothing new, say so. If a design isn't on the live site yet, say so.
+- L45 Lettering method (second chat, Dec 3): our set has NO refined Hebrew calligraphy script (Gveret Levin = marker, banned; Solitreo
+  = hard Sephardic cursive; Dana Yad = too thin). Until we find one, the "two treatments" = ONE stately family in two sizes and two
+  colours (small word in the accent, big word in ink). Rotate headline families: Vilna Sofer Bold, Shlomo Bold, Romm Vilna Title,
+  Frank Sofer Bold, Yiddishkeit. Families line = the headline family or Keter YG Bold, accent colour, straight. Measure gold contrast
+  every time. Text over bokeh: a soft dark glow behind the stack. Framed panel: 30px+ inside the border, headline <= ~80% of panel width.
+- L46 No "שמחת" above the bavarfen word (Moshe on C2-B1: "I don't like the word simchas over there"): bavarfen headline is "באווארפן"
+  alone (or "שבת אויפרוף"), big. Ask before adding a small "שמחת" on any other simcha too.
+- L47 Posting: ALWAYS fetch the newest designs/index.json right before uploading, add only your lines, and check nobody committed in
+  between (both chats add designs).
+- L48 Poster text needs air (Moshe on B6, Dec 3: "too squeezed on top, we need to be able to read it"). On a text-on-scene / poster
   design: keep at least 60px empty above the first line and below the last line; normal line spacing (gap_scale >= 0.6); fewer lines
   rather than smaller or tighter lines (merge "של בננו החתן" + name into one line, drop the opener). In the prompt ask for the calm
   dark area to be the UPPER 60% (not 55%), and crop so the object sits low without cutting it (L27).
+- L49 How HIS posters work (Moshe, Dec 3: "its weird all his pics, check if he does this"; checked 15 of his posters): ONE clean iconic
+  object (a bottle, a glass, a cello, a sax, a wine splash) on a PLAIN dark or plain light background - not a busy room; the object on
+  one side and the text as a column on the other side, or the object at the bottom with a plain background above; the headline HUGE
+  (fills 70-90% of the width); food is almost never the hero. Our B6 (kugel in a room) and W4 (chandelier in a hall) missed this.
+- L50 Fonts not squeezed (Moshe on B6: "its not just background its the fonts like squeezed in"): no narrow/condensed fonts for poster
+  text; headline in a WIDE heavy face (Vilna Sofer Bold, Shlomo Bold); body line-height >= 1.35 and a little letter-spacing
+  (0.01-0.03em); fewer lines, never tighter lines.
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
 ## Learned from the designer
 (Claude adds rules here as it learns from the changes in designs/*/changes.md.)
+
+
+(Numbering: RULES.md here is the ONE master for both chats. New rules start at L51. Before writing a rule, re-read this file and take the next free number.)

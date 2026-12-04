@@ -32,3 +32,4 @@ Jerusalem image, papercut, wedding/bridal card images. Count those as used.
 | (planned) B7 | Bavarfen | gold baroque frame on emerald damask, silver candlesticks | frame on wall | emerald, gold, silver |
 | (planned) B8 | Bavarfen | round card on an oak whisky barrel head, gift crate, tumblers | flat lay, round | oak, amber, iron |
 | (planned) B9 | Bavarfen | chipped black slate on seforim in a shul window, silver snuff box | off-centre, chipped slate | slate, stone, silver |
+| C2 status | - | Moshe's verdicts (Dec 3): C2-S1 sheva brachos seudah + C2-U1 first yarmulka = good, posted. C2-T1 plate, C2-W1 wedding hall, C2-B1 Torah mantel = redone v2 and posted; C2-B1 "everything else looks beautiful" once שמחת was gone | | |
