@@ -11,7 +11,7 @@
   "background": "designs/C2-T2/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
   "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-023-thumb-wm-1791827793813.jpg?width=480&quality=72&resize=contain",
-  "idea": "Flat lay: scalloped cream card with pressed gold olive branches in the corners on sage silk moire. Redone Dec 4 in HIS one-line tenoyim layout (tbs-047 / tbs-049): blessing lines, \"שמחת תנאים\" on ONE line in heavy Suez One, chosson and kallah names BELOW the headline in gold, small text in Miriam Libre, parents handwritten at the bottom (Dana Yad).",
+  "idea": "Flat lay: scalloped cream card with pressed gold olive branches in the corners on sage silk moire. Redone Dec 4 in HIS one-line tenoyim layout (tbs-047 / tbs-049): blessing lines, \"שמחת תנאים\" on ONE line in heavy Suez One, chosson and kallah names BELOW the headline in gold, small text in Miriam Libre, parents in brush calligraphy at the bottom (Lulav CLM).",
   "ornaments": [],
   "lines": [
     {
@@ -223,25 +223,25 @@
       "id": "big-5",
       "role": "big",
       "text": "משה כהן וב״ב",
-      "font": "Dana Yad Normal",
-      "size": 50,
+      "font": "Lulav CLM",
+      "size": 42,
       "color": "#2f3b26",
       "x": 545,
-      "y": 1098,
+      "y": 1096,
       "align": "center",
-      "line_height": 1.05
+      "line_height": 1.1
     },
     {
       "id": "big-6",
       "role": "big",
       "text": "יעקב שטרן וב״ב",
-      "font": "Dana Yad Normal",
-      "size": 50,
+      "font": "Lulav CLM",
+      "size": 42,
       "color": "#2f3b26",
       "x": 545,
-      "y": 1152,
+      "y": 1142,
       "align": "center",
-      "line_height": 1.05
+      "line_height": 1.1
     }
   ]
 }

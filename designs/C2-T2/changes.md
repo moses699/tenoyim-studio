@@ -6,3 +6,4 @@ Every change to this design, newest at the bottom. Sign every row with the WHO c
 |---|---|---|---|---|---|
 | 1 | 2026-12-03 | [CLAUDE-2] | all | first version (picture from ChatGPT in the browser, first try) | Moshe: "Yes, make them all" |
 | 2 | 2026-12-04 | [CLAUDE-2] | all | fonts and layout redone like his tbs-047/tbs-049: one-line Suez One headline, names below it in gold, Miriam Libre small text, Dana Yad handwritten parents. Rule L57. | Moshe (Dec 4): "You gave me all the same fonts. He has different fonts, different layouts" / "You finish, you post them." |
+| 3 | 2026-12-04 | [CLAUDE-2] | all | Dana Yad (casual/thin handwriting, banned by L38/L42) -> Lulav CLM; nothing else changed. Rules L38, L65. | Moshe (voice note on C2-T1, 10:42): "this whole fonts doesn't make sense check it against your the competitor"; L38 (Dec 3): "the font is not right ... it's bad" |
