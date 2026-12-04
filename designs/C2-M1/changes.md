@@ -6,3 +6,4 @@ Every change to this design, newest at the bottom. Sign every row with the WHO c
 |---|---|---|---|---|---|
 | 1 | 2026-12-03 | [CLAUDE-2] | all | first version (picture from ChatGPT in the browser, first try) | Moshe: "Yes, make them all" |
 | 2 | 2026-12-04 | [CLAUDE-2] | all | Shlomo Bold + Frank Ruhl -> thin light Heebo like his mt-018. Rules L66, L67, L74. | Moshe (11:23): "The fonts are all the same fonts ... different types of fonts" / "Go on - next 3" |
+| 3 | 2026-12-04 | [CLAUDE-2] | all | round thin Heebo Light -> tall condensed Karantina Light headline/name/friends + Karantina Bold small text, like his mt-018. Rule L77. | Moshe (15:06): "skim through every one of them ... see which one it's similar to. Because you're using very blah fonts." |
