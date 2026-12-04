@@ -333,3 +333,12 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   Done + posted Dec 4: C2-B1 = (a) Hadassah + Heebo Light, "באווארפן" alone; C2-B2 = (e) Keter YG + Heebo Light + Gveret Levin;
   C2-B3 = (c) Gan CLM Bold + Heebo Light; C2-B4 = (e) Lulav CLM + Drugulin CLM + Miriam Libre; C2-B5 = (b)+(e) Karantina +
   David Libre + Dana Yad; C2-B6 = (f) Ellinia CLM + Bellefair.
+- L65 (Dec 4, 10:42am voice note on C2-T1) REREAD THE FONT RULES BEFORE EVERY REDO - NO CASUAL HANDWRITING. Moshe: "this is very very
+  bad ... the word on tenoyim says simchas it doesn't make sense this whole fonts doesn't make sense check it against your the
+  competitor". What went wrong: the Dec 4 font-variety redo (L57) broke L38/L39/L42 - a casual handwritten "שמחת" (Nachlaot) laid
+  OVER a thin "תנאים", and marker / thin hands (Gveret Levin, Dana Yad) for names and families on W3, T2, T3, B2, B5, S2, S4.
+  "Mix the fonts like he does" never overrides L38/L39: variety comes from DIFFERENT STATELY FAMILIES per design, not from handwriting.
+  Allowed script for names/families = Lulav CLM brush calligraphy (approved on W2) or the headline family. Banned: Gveret Levin,
+  Dana Yad, Nachlaot, any marker hand. Two-word headline = same family, first word smaller, straight, ABOVE (never laid over).
+  Check before upload: no line uses Gveret Levin / Dana Yad Normal / Nachlaot (script in redo/). Still to fix when their category
+  comes: C2-BD1, BD2, BM1, BM2, U1 (Gveret Levin).
