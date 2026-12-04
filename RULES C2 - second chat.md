@@ -404,3 +404,7 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   S4 Heebo Light -> Shlomo Bold (sb-014) | S5 Keter -> Lulav (sss-002) | SH1 Ellinia -> Makabi YG (sh-003) | SI1 Keter -> Makabi
   YG (s-009) | U1 Yiddishkeit -> Karantina Light (up-121) | W3 Gan -> Romm Vilna Title (wc-014).
   KEEP the headline (already like his), fix only thin small text: B2, B3, B5, BD2, BM1, BM2, G2, MM1, MM2, S1, S3, S6, SH2, SI2, W1, W2.
+- L78 (Dec 4, 3:50pm) L77 round 2 done: C2-M1 = tall thin condensed Karantina Light + Karantina Bold small (his mt-018); C2-M2 =
+  Shlomo Bold + Frank Ruhl Libre Bold small (his mt-019); C2-BO2 = huge Karantina Light "פדיון הבן" (his ph-017, the card it was
+  copied from) + Karantina Bold day/hall/parents + Frank Ruhl Bold small. Karantina Light has no "!" - an exclamation mark in it
+  falls back to a heavy wrong glyph, so leave it out ("מזל / טוב").
