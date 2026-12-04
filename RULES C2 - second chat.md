@@ -281,3 +281,19 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
 - L56 Main chat check (Dec 4, 1:45am), RULES.md L67-L70: L67 (max 3 font families, no tilt) TAKEN; L68 = our L52/L54; L69 (category in
   index.json for every design) TAKEN; L70 (send in an older chat when the box is busy) NOT TAKEN - an old chat carries its old picture
   and may repeat it, wasting credits; we wait or use a fresh tab (L47).
+- L57 (Dec 4) FONT + LAYOUT VARIETY. Moshe: "You gave me all the same fonts. He has different fonts, different layouts. You have to
+  review it and redo some of them." and "Yes, the mixed fonts based on he mixes it up." Before redoing a category: open HIS cards for
+  that category (seed tab, sheetT sheets), write down which fonts and layouts he uses, then give each of OUR designs in that category a
+  DIFFERENT font set and a DIFFERENT layout taken from his. Only redo our own C2 designs ("Only review the ones that you did").
+  Show Moshe ONE redone design first and wait for his OK ("Show me one design before you do all of them"), then do the rest and post.
+  One category at a time, in this order: Wedding (done), Tenoyim, Bavarfen, Sheva Brachos, then the rest.
+- L58 (Dec 4) HIS WEDDING FONTS AND LAYOUTS (from his wc- cards) + studio font mapping:
+  a) His most common layout (~14 cards): tiny Yiddish lines -> brush "שמחת / חתונה" big -> tiny "וואס וועט פארקומען בשעטו״מ" ->
+     bold weekday -> tiny date -> bold hall -> English address -> tiny "החתן" -> groom name in the accent colour. No kallah, no parents.
+  b) Classic full text, names in the accent colour, parents at the bottom.
+  c) Right-aligned text with a thin gold vertical line and a one-letter monogram.
+  d) "פערזענליכע איינלאדענונג" written outside the card, personal text inside.
+  Studio fonts that match: brush = Lulav CLM / Ozrad; bold block = Hadassah Bold / Keter YG Bold; handwriting = Gveret Levin / Dana Yad;
+  tiny text = David Libre / Heebo Light; modern names = Karantina Bold.
+  Done: C2-W2 = (a) Lulav + Hadassah + David Libre; C2-W1 = (c) Heebo Light + Karantina, gold line + monogram;
+  C2-W3 = (d) Keter YG + David Libre + Gveret Levin. All three posted Dec 4.
