@@ -386,3 +386,21 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   C2-T1, W2, W3, BM1 and BO1 still have a small "שמחת" word above the headline (his cards do the same) - wait for his answer.
 - L76 (Dec 4, 2:35pm) Moshe answered the L75 question: KEEP the small "שמחת" word above the headline on C2-T1, W2, W3, BM1 and
   BO1 (it matches his cards). L43 stays for bavarfen only: there the headline "באווארפן" stands alone.
+- L77 (Dec 4, 3:30pm) "BLAH FONTS" (Moshe 15:06: "skim through every one of them that you created, which you copied, and see which
+  one it's similar to. Because you're using very blah fonts."). Before any design: put it NEXT TO THE CARD IT WAS COPIED FROM
+  (its competitor_image) and match HIS kind of lettering. His headlines are rich: bold chassidish serif, brush calligraphy, STaM,
+  decorative. His small text is BOLD and full. So: no thin Heebo Light / Miriam / Bellefair for a headline or small text unless
+  his card is thin. Use the richer studio fonts: Shlomo Bold, Shlomo Semi Stam, Stam Ashkenaz CLM, Makabi YG, Romm Vilna Title,
+  Vilna Sofer Bold, Keter YG Bold/Medium, Frank Ruhl Libre Bold; Karantina Light only where his card is thin and condensed.
+  Shlomo Semi Stam draws ח like a Sefer Torah (two zayins) - not for a big headline. Fonts without English letters: put English
+  lines in Frank Ruhl Libre Bold (still max 3 families). Round 1 done: C2-T1 Shlomo Bold (his tcs-024), C2-T2 Lulav + Keter
+  small (his tcs-023), C2-T3 Makabi YG (his tks-001).
+  PLAN for the rest (his card -> new headline font; every design also gets full small text):
+  B1 Hadassah -> Shlomo Bold (ss-004) | B4 Drugulin -> Romm Vilna Title (ss-004) | B6 Ellinia -> Vilna Sofer Bold (ss-002)
+  BO1 Frank Ruhl Black -> Shlomo Bold (br-011) | BO2 Hadassah -> Karantina Light (ph-017) | BD1 -> Cormorant Italic name (b-013)
+  CB1 Gan -> Lulav (card-001) | CB2 Karantina -> Makabi YG (cb-019) | CH1 Hadassah -> Lulav (chb-001) | CH2 Drugulin -> Shlomo Bold
+  G1 Heebo Light -> Shlomo Bold (k-158) | H1 Heebo Light -> Stam Ashkenaz CLM (hst-003) | H2 Drugulin -> Vilna Sofer (hst-002)
+  M1 Heebo Light -> Karantina Light (mt-018) | M2 Frank Ruhl Black -> Shlomo Bold (mt-019) | S2 Lulav -> Frank Ruhl Black (sb-022)
+  S4 Heebo Light -> Shlomo Bold (sb-014) | S5 Keter -> Lulav (sss-002) | SH1 Ellinia -> Makabi YG (sh-003) | SI1 Keter -> Makabi
+  YG (s-009) | U1 Yiddishkeit -> Karantina Light (up-121) | W3 Gan -> Romm Vilna Title (wc-014).
+  KEEP the headline (already like his), fix only thin small text: B2, B3, B5, BD2, BM1, BM2, G2, MM1, MM2, S1, S3, S6, SH2, SI2, W1, W2.
