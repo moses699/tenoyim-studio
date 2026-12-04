@@ -6,3 +6,8 @@
 - Chanukah (5): menorah lit, sufganiyot on a plate, dreidels, an olive-oil jug with olive branch, "חנוכה פארטי" / "מסיבת חנוכה".
 - Purim: wine barrel + grapes + a Purim jester; Mazel Tov: a blue pacifier, "מזל טוב!" huge; Melava Malka: carved frame on dark wood;
   Chanukas Habayis: carved wood frame; Birthday (English, kids): balloons, confetti, cupcakes, rounded sans + handwriting, pastel candy.
+
+## Chanukah fonts - checked by [CLAUDE-MAIN] (Dec 4)
+His chanukah cards (ch-030/031/032): heavy rounded modern navy headline ("חנוכה / פארטי", Yiddish lines), day + time bold in ORANGE (darken to #9a3e0c for contrast),
+shalom zachor / bris on chanukah in heavy block navy with two columns. Studio fonts: Gladia CLM Bold (heavy rounded); Makabi YG gold on dark posters.
+Done: CH1 = heavy rounded navy + orange (ch-030); CH2 = calligraphic gold on navy poster.

@@ -10,3 +10,4 @@ His upsherin cards (up-006..026): "אפשערן" mostly in a TALL CONDENSED heav
 brown (up-017), brush teal (up-015), thin tall modern (up-026), Yiddish "מיין אפשערן" scroll (up-023). Name bold under it, family bold condensed.
 Keep the details (day, place, time) in a wider bold face (David Bold) so they stay readable (L33, L50).
 Done: U1 = condensed heavy navy (up-013).
+Done: U2 = heavy classic dark brown, Frank Ruhl Black (up-017).
