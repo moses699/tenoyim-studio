@@ -297,3 +297,25 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   tiny text = David Libre / Heebo Light; modern names = Karantina Bold.
   Done: C2-W2 = (a) Lulav + Hadassah + David Libre; C2-W1 = (c) Heebo Light + Karantina, gold line + monogram;
   C2-W3 = (d) Keter YG + David Libre + Gveret Levin. All three posted Dec 4.
+- L59 (Dec 4, 10:22am) NO NEED TO SHOW FIRST ANY MORE. Moshe: "Yes, you don't have to ask me. You finish, you post them. If I have
+  comments, I'll tell you there." This replaces "show one first" in L57: redo the whole category, post it, then send Moshe the
+  side-by-side sheet. Ask only before something that cannot be undone.
+- L60 (Dec 4) HIS TENOYIM LAYOUTS (his tbs-/tcs- cards): (a) classic: blessing lines, names, then "שמחת / תנאים" on 2 lines, date + hall,
+  parents HANDWRITTEN at the bottom (his most common one); (b) "שמחת תנאים" on ONE line in a heavy font, names below it (tbs-047,
+  tbs-049); (c) mixed: handwritten "שמחת" laid over a huge thin "תנאים", day | hall in two columns (tbs-022); (d) small "לשמחת תנאים"
+  with the chosson and kallah first names BIG in handwriting (tbs-037); (e) personal tag "איך וויל דיר פערזענליך איינלאדענען" + bold
+  "תנאים" (tca-002); (f) English vort cards with script names. His parents' names are almost always handwriting, not bold.
+  Done + posted Dec 4: C2-T1 = (c) Nachlaot + Heebo Light + David Libre; C2-T2 = (b) Suez One + Miriam Libre + Dana Yad;
+  C2-T3 = (d) Gladia CLM + Gveret Levin + Bellefair.
+  Known gap: design.json has no letter-spacing / word-spacing, so a script name that needed tighter word spacing in our preview
+  (C2-T1 parents, Nachlaot) can show wider gaps in the studio. Prefer script fonts that look right with normal spacing.
+- L61 (Dec 4, 10:23am) MAIN CHAT WEDDING NOTE CHECKED (Moshe: "If you disagree, let me know. The idea is to make sure we have accuracy."):
+  1 two-font headline: PARTLY - "שמחת" is almost always smaller than "חתונה", but a real 2-font mix (thin hand "שמחת" + heavy
+    "חתונה") is only w-037; wc-007 is one font in 2 sizes; wc-027/025/026 are one brush font. TAKEN as an option, not the rule.
+  2 groom name in bold block letters in wc-027/025/026, w-035/034: NOT TAKEN - in those 5 the groom name is the SAME BRUSH lettering
+    as the headline. Bold block groom name is only wc-002 / w-002. Handwritten groom in 5 cards: correct.
+  3 classic cards with no big headline (wc-030, wc-019, uyo-001): TAKEN.  4 wc-002 / w-002 all heavy bold in one colour + thin gold
+    frame lines: TAKEN.  5 text centred in the free side next to the object (w-034, wc-003): TAKEN.
+  6 faint letter-spaced "קול ששון וקול שמחה": TAKEN - wc-007 top and bottom; wc-021 bottom only.
+  Font name "Gveret Levin" (not "Gveret Levin Regular"): correct. CHECK BEFORE EVERY UPLOAD: every font name in design.json must be
+  a key in the studio fonts/catalog.json (checked Dec 4: all 20 names we use are there).
