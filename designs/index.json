@@ -215,6 +215,24 @@
       "title": "C2-M2 Mazel Tov - From the Shul",
       "category": "mazel-tov",
       "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-B5",
+      "title": "C2-B5 Bavarfen - Schedule with the Shabbos Clock",
+      "category": "bavarfen",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-B6",
+      "title": "C2-B6 Bavarfen - Schedule on the Shtender",
+      "category": "bavarfen",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-S6",
+      "title": "C2-S6 Sheva Brachos - The Whole Week",
+      "category": "sheva-brachos",
+      "made_by": "[CLAUDE-2]"
     }
   ],
   "categories": [
