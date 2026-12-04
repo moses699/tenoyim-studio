@@ -1,0 +1,115 @@
+{
+  "id": "C2-SI2",
+  "title": "C2-SI2 Siyum - The Last Daf",
+  "status": "new",
+  "category": "siyum",
+  "made_by": "[CLAUDE-2]",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/C2-SI2/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/category/siyam",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/s-020-thumb-wm-1780319644889.jpg?width=480&quality=72&resize=contain",
+  "idea": "Poster: night in the beis medrash - a big open sefer, reading glasses and gold ribbon under a brass lamp. \"הדרן עלך\" on top, \"סיום\" big in gold.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "הדרן עלך",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#dcae55",
+      "x": 420,
+      "y": 102,
+      "align": "center",
+      "line_height": 1.15,
+      "letter_spacing": 0.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "לרגל שמחת",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 36,
+      "color": "#f2e3c4",
+      "x": 420,
+      "y": 187,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "headline-1",
+      "role": "headline",
+      "text": "סיום",
+      "font": "Vilna Sofer Bold",
+      "size": 179,
+      "color": "#dcae55",
+      "x": 420,
+      "y": 304,
+      "align": "center",
+      "line_height": 1.0
+    },
+    {
+      "id": "headline-2",
+      "role": "headline",
+      "text": "מסכת שבת",
+      "font": "Vilna Sofer Bold",
+      "size": 97,
+      "color": "#f2e3c4",
+      "x": 420,
+      "y": 452,
+      "align": "center",
+      "line_height": 1.05
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "יתקיים אי״ה ביום א׳ פרשת שמות",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#f2e3c4",
+      "x": 420,
+      "y": 570,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "בביהמ״ד אהלי שם  ·  ⁦1712 53rd St.⁩",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#f2e3c4",
+      "x": 420,
+      "y": 642,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-5",
+      "role": "big",
+      "text": "בשעה ⁦8:30⁩ בערב",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 37,
+      "color": "#dcae55",
+      "x": 420,
+      "y": 718,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-6",
+      "role": "big",
+      "text": "המזמינים בשמחה  ·  נפתלי הערצקא",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 42,
+      "color": "#dcae55",
+      "x": 420,
+      "y": 809,
+      "align": "center",
+      "line_height": 1.15
+    }
+  ]
+}
