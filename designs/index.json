@@ -233,6 +233,126 @@
       "title": "C2-S6 Sheva Brachos - The Whole Week",
       "category": "sheva-brachos",
       "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-BM1",
+      "title": "C2-BM1 Bar Mitzvah - The Wax Seal",
+      "category": "bar-mitzvah",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-BM2",
+      "title": "C2-BM2 Bar Mitzvah - The Pocket Watch",
+      "category": "bar-mitzvah",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-BO1",
+      "title": "C2-BO1 Bris - Kisei Shel Eliyahu",
+      "category": "its-a-boy",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-BO2",
+      "title": "C2-BO2 Pidyon Haben - The Tray",
+      "category": "its-a-boy",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-G1",
+      "title": "C2-G1 Kiddush - Pressed Flowers",
+      "category": "its-a-girl",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-G2",
+      "title": "C2-G2 Kiddush - The Pink Cake",
+      "category": "its-a-girl",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-SI1",
+      "title": "C2-SI1 Siyum - The Laurel",
+      "category": "siyum",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-SI2",
+      "title": "C2-SI2 Siyum - The Last Daf",
+      "category": "siyum",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-H2",
+      "title": "C2-H2 Hachnosas Sefer Torah - The Yad",
+      "category": "hachnosas-sefer-torah",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-H1",
+      "title": "C2-H1 Hachnosas Sefer Torah - The Chuppah at Night",
+      "category": "hachnosas-sefer-torah",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-SH1",
+      "title": "C2-SH1 Seudas Hoiduah - Fruit of Thanks",
+      "category": "seudas-hoiduah",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-SH2",
+      "title": "C2-SH2 Seudas Hoiduah - Wheat Border",
+      "category": "seudas-hoiduah",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-CB2",
+      "title": "C2-CB2 Chusen Bereishis - The Rimonim",
+      "category": "chusen-bereishis",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-CB1",
+      "title": "C2-CB1 Chusen Bereishis - Simchas Torah Flags",
+      "category": "chusen-bereishis",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-MM2",
+      "title": "C2-MM2 Melava Malka - Three Stars",
+      "category": "melava-malka",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-MM1",
+      "title": "C2-MM1 Melava Malka - The Samovar",
+      "category": "melava-malka",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-CH1",
+      "title": "C2-CH1 Chanukas Habayis - Key and Mezuzah",
+      "category": "chanukas-habayis",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-CH2",
+      "title": "C2-CH2 Chanukas Habayis - The Blueprint",
+      "category": "chanukas-habayis",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-BD1",
+      "title": "C2-BD1 Birthday - Gift Tower (boy)",
+      "category": "birthday",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-BD2",
+      "title": "C2-BD2 Birthday - Macaron Tower (girl)",
+      "category": "birthday",
+      "made_by": "[CLAUDE-2]"
     }
   ],
   "categories": [
@@ -259,6 +379,46 @@
     {
       "id": "mazel-tov",
       "title": "Mazel Tov"
+    },
+    {
+      "id": "bar-mitzvah",
+      "title": "Bar Mitzvah"
+    },
+    {
+      "id": "its-a-boy",
+      "title": "Its a Boy"
+    },
+    {
+      "id": "its-a-girl",
+      "title": "Its a Girl"
+    },
+    {
+      "id": "siyum",
+      "title": "Siyum"
+    },
+    {
+      "id": "hachnosas-sefer-torah",
+      "title": "Hachnosas Sefer Torah"
+    },
+    {
+      "id": "seudas-hoiduah",
+      "title": "Seudas Hoiduah"
+    },
+    {
+      "id": "chusen-bereishis",
+      "title": "Chusen Bereishis"
+    },
+    {
+      "id": "melava-malka",
+      "title": "Melava Malka"
+    },
+    {
+      "id": "chanukas-habayis",
+      "title": "Chanukas Habayis"
+    },
+    {
+      "id": "birthday",
+      "title": "Birthday"
     }
   ]
 }
