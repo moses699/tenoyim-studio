@@ -384,3 +384,5 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   C2-M2 = heavy serif Frank Ruhl Libre Black like his mt-019 (shul card). FINAL CHECK of all 41 C2 designs: no banned font,
   at most 3 families, and in every category the headline type is different on each design. Open question for Moshe (L43):
   C2-T1, W2, W3, BM1 and BO1 still have a small "שמחת" word above the headline (his cards do the same) - wait for his answer.
+- L76 (Dec 4, 2:35pm) Moshe answered the L75 question: KEEP the small "שמחת" word above the headline on C2-T1, W2, W3, BM1 and
+  BO1 (it matches his cards). L43 stays for bavarfen only: there the headline "באווארפן" stands alone.
