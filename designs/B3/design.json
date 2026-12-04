@@ -9,15 +9,7 @@
  "background": "designs/B3/background.jpg",
  "competitor_link": "https://ihopetoseeyou.com/card/bfm-008",
  "idea": "L'chaim at the kiddush: crystal whisky decanter, l'chaim cups and lekach on a silver tray",
- "ornaments": [
-  {
-   "type": "divider",
-   "x": 578,
-   "y": 574,
-   "width": 160,
-   "color": "#a8843a"
-  }
- ],
+ "ornaments": [],
  "lines": [
   {
    "id": "small-1",
@@ -27,7 +19,7 @@
    "size": 22.1,
    "color": "#46301f",
    "x": 578,
-   "y": 166,
+   "y": 132,
    "align": "center",
    "line_height": 1.2
   },
@@ -39,7 +31,7 @@
    "size": 22.1,
    "color": "#46301f",
    "x": 578,
-   "y": 196,
+   "y": 162,
    "align": "center",
    "line_height": 1.2
   },
@@ -51,21 +43,37 @@
    "size": 22.1,
    "color": "#46301f",
    "x": 578,
-   "y": 224,
+   "y": 189,
    "align": "center",
    "line_height": 1.2
   },
   {
+   "id": "script-1",
+   "role": "script",
+   "text": "שבת",
+   "font": "Dana Yad Normal",
+   "size": 124.8,
+   "color": "#7a4f12",
+   "x": 708,
+   "y": 285,
+   "align": "center",
+   "line_height": 1.2,
+   "shadow": "rgba(90, 50, 10, 0.25) 0px 2px 3px",
+   "rotate": -8,
+   "stroke": "2.2px #7a4f12"
+  },
+  {
    "id": "headline",
    "role": "headline",
-   "text": "שבת\nאויפרוף",
+   "text": "אויפרוף",
    "font": "Shlomo Semi Stam",
-   "size": 165.1,
+   "size": 174.7,
    "color": "#6e1424",
    "x": 578,
-   "y": 403,
+   "y": 418,
    "align": "center",
-   "line_height": 0.95
+   "line_height": 0.95,
+   "shadow": "rgba(255, 245, 225, 0.5) 0px 2px 0px"
   },
   {
    "id": "small-4",
@@ -75,7 +83,7 @@
    "size": 22.1,
    "color": "#46301f",
    "x": 578,
-   "y": 591,
+   "y": 528,
    "align": "center",
    "line_height": 1.2
   },
@@ -84,10 +92,10 @@
    "role": "name",
    "text": "יוסף נ״י",
    "font": "Romm Vilna Title",
-   "size": 38.4,
+   "size": 44.2,
    "color": "#3a2414",
    "x": 578,
-   "y": 630,
+   "y": 571,
    "align": "center",
    "line_height": 1.2
   },
@@ -99,7 +107,7 @@
    "size": 22.1,
    "color": "#46301f",
    "x": 578,
-   "y": 670,
+   "y": 615,
    "align": "center",
    "line_height": 1.2
   },
@@ -108,10 +116,10 @@
    "role": "big",
    "text": "שבת קודש פרשת מקץ",
    "font": "Keter YG Bold",
-   "size": 40.3,
+   "size": 38.4,
    "color": "#3a2414",
    "x": 578,
-   "y": 720,
+   "y": 663,
    "align": "center",
    "line_height": 1.2
   },
@@ -123,7 +131,7 @@
    "size": 22.1,
    "color": "#46301f",
    "x": 578,
-   "y": 760,
+   "y": 702,
    "align": "center",
    "line_height": 1.2
   },
@@ -135,7 +143,7 @@
    "size": 27,
    "color": "#3a2414",
    "x": 578,
-   "y": 791,
+   "y": 733,
    "align": "center",
    "line_height": 1.2,
    "letter_spacing": "0.54px",
@@ -146,10 +154,10 @@
    "role": "big",
    "text": "בביהמ״ד בית יוסף",
    "font": "Keter YG Bold",
-   "size": 38.4,
+   "size": 36.5,
    "color": "#3a2414",
    "x": 578,
-   "y": 841,
+   "y": 782,
    "align": "center",
    "line_height": 1.2
   },
@@ -161,7 +169,7 @@
    "size": 27,
    "color": "#3a2414",
    "x": 578,
-   "y": 882,
+   "y": 822,
    "align": "center",
    "line_height": 1.2,
    "letter_spacing": "0.54px",
@@ -172,10 +180,10 @@
    "role": "name",
    "text": "קידושא רבה אחר התפילה",
    "font": "Romm Vilna Title",
-   "size": 31.7,
+   "size": 30.7,
    "color": "#3a2414",
    "x": 578,
-   "y": 925,
+   "y": 865,
    "align": "center",
    "line_height": 1.2
   },
@@ -187,21 +195,23 @@
    "size": 22.1,
    "color": "#46301f",
    "x": 578,
-   "y": 969,
+   "y": 906,
    "align": "center",
    "line_height": 1.2
   },
   {
-   "id": "big-3",
-   "role": "big",
+   "id": "script-2",
+   "role": "script",
    "text": "משה כהן וב״ב",
-   "font": "Keter YG Bold",
-   "size": 34.6,
-   "color": "#3a2414",
-   "x": 578,
-   "y": 1007,
+   "font": "Dana Yad Normal",
+   "size": 69.1,
+   "color": "#6e1424",
+   "x": 608,
+   "y": 963,
    "align": "center",
-   "line_height": 1.2
+   "line_height": 1.2,
+   "rotate": -4,
+   "stroke": "1.2px #6e1424"
   }
  ],
  "category": "bavarfen",

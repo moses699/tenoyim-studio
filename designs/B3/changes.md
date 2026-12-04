@@ -4,3 +4,4 @@ Every change to this design, newest at the bottom. Written by the designer's AI.
 
 | # | Date | Line | What changed (before -> after) | Why (designer's words) |
 |---|---|---|---|---|
+| 1 | 2026-12-03 | headline, script lines | 'שבת אויפרוף' both Shlomo Semi Stam 172px -> handwritten gold 'שבת' (Dana Yad, tilted) over one big Stam 'אויפרוף' 175px; family 'משה כהן וב״ב' -> handwritten signature in burgundy | Voice note 19:24: "your font is all on the right side and the top left is empty"; Moshe: two-font headline + signature (rule books, L19, L21) |
