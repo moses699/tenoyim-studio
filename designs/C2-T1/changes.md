@@ -5,3 +5,4 @@ Every change to this design, newest at the bottom. Sign every row with the WHO c
 | # | Date | By | Line | What changed (before -> after) | Why (in the person's words) |
 |---|---|---|---|---|---|
 | 1 | 2026-12-03 | [CLAUDE-2] | all | v1 had 6 fonts, marker handwriting, a Stam "תנאים" with crowns and a gap, headline 45% wide -> 3 families (Shlomo Bold, Keter YG Bold, David Libre), all straight, headline 63% wide | Moshe: "The font is not right... It's bad" |
+| 2 | 2026-12-04 | [CLAUDE-2] | all | fonts and layout redone like his tbs-022: Nachlaot handwritten "שמחת" over a thin Heebo Light "תנאים"; day | hall in two columns; parents in handwriting; small text up to 27px. Rule L57. | Moshe (Dec 4): "You gave me all the same fonts. He has different fonts, different layouts" / "You finish, you post them." |
