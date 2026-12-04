@@ -23,3 +23,12 @@ Jerusalem image, papercut, wedding/bridal card images. Count those as used.
 | W5 | Wedding | layered cards on the chassan's folded kittel, black silk gartel | layered, from above | white, ivory, black, walnut |
 | B5 | Bavarfen | the chassan's new black Shabbos hat on a shul bench, siddur, crimson bimah | off-centre scene, torn-edge card | crimson, black, gold |
 | B6 | Bavarfen | kiddush: lukshen kugel on silver platter, l'chaim glasses, text on the dark kiddush room | poster, text on scene | golden brown, silver, dark wood |
+| (planned) T3 | Tenoyim | chipped white marble slab in an olive garden at dusk, chilled vodka l'chaim | off-centre, chipped stone | marble, olive, silver |
+| (planned) T4 | Tenoyim | klezmer clarinet on a red accordion, text on dark burgundy | poster | burgundy, black, silver |
+| (planned) T5 | Tenoyim | oval card on a silver tray with split pomegranates, walnuts, honey | flat lay, oval | teal, silver, red |
+| (planned) W6 | Wedding | violin close-up on plum velvet, white roses in a silver bowl, text on dark plum | close-up bleed poster | plum, gold, ivory |
+| (planned) W7 | Wedding | open parchment scroll on wooden rollers, white roses | off-centre, scroll | parchment, wood, silver |
+| (planned) W8 | Wedding | grand staircase, white roses in urns, text on the navy wall | poster | navy, gold, white |
+| (planned) B7 | Bavarfen | gold baroque frame on emerald damask, silver candlesticks | frame on wall | emerald, gold, silver |
+| (planned) B8 | Bavarfen | round card on an oak whisky barrel head, gift crate, tumblers | flat lay, round | oak, amber, iron |
+| (planned) B9 | Bavarfen | chipped black slate on seforim in a shul window, silver snuff box | off-centre, chipped slate | slate, stone, silver |
