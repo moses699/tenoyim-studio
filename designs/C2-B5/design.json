@@ -11,7 +11,7 @@
   "background": "designs/C2-B5/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/category/bavarfen",
   "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/preview-ss-004-1779683277518.png?width=480&quality=72&resize=contain",
-  "idea": "Ivory schedule card with notched corners on a walnut mantel, brass Shabbos clock at the side. Redone Dec 4: headline \"שבת / אויפרוף\" in tall condensed Karantina Bold on two lines like HIS bfm-001 / bfm-005, his ss-007 two columns (places in Karantina, labels / addresses / times in David Libre), family handwritten (Dana Yad).",
+  "idea": "Ivory schedule card with notched corners on a walnut mantel, brass Shabbos clock at the side. Redone Dec 4: headline \"שבת / אויפרוף\" in tall condensed Karantina Bold on two lines like HIS bfm-001 / bfm-005, his ss-007 two columns (places in Karantina, labels / addresses / times in David Libre), family in Karantina Bold (Karantina Bold).",
   "ornaments": [],
   "lines": [
     {
@@ -396,7 +396,7 @@
       "id": "big-2",
       "role": "big",
       "text": "משה כהן ומשפחתו",
-      "font": "Dana Yad Normal",
+      "font": "Karantina Bold",
       "size": 50,
       "color": "#2e1f10",
       "x": 430,
