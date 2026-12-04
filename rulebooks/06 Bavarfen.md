@@ -14,3 +14,9 @@ with gold small-caps labels.
 ## Ours
 B1 candies (modern - too modern for this crowd), B2 tisch, B3 l'chaim decanter, B4 schedule (ours is centered one-line rows; next time try
 two columns like a real schedule).
+
+## Fonts and layouts - checked card by card by [CLAUDE-MAIN] (Dec 4)
+His bavarfen cards (bfm-014..017, bfc-008/010/011, ss-006/008): the headline is mostly a LIGHT brush or thin hand ("שמחת / באווארפן" bfm-016/017,
+thin white on dark bfm-014/010), a heavy brush one line "באווארפן" (bfc-008), or "שבת באווארפן" one line with a 2-column meal schedule (ss-006/008).
+We still never put "שמחת" above (L46): "שבת" smaller above in the same font is fine. Never his handwriting/marker hands (L42).
+Done: B13 Frank Sofer, B14 Shlomo, B15 Romm Vilna Title, B2 = thin classic gold, Keter YG Medium (bfm-014). Next: B3, B4, B5, B7, B8, B9, B11, B12 (all still Vilna Sofer).

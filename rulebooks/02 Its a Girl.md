@@ -14,3 +14,8 @@ the opening pasuk "אודה ה' מאד בפי" sometimes in an arc above. Englis
 ## Our ideas
 A silver tray with petit-fours and a rosé bottle on a pink marble kitchen counter; a vineyard picnic basket with a wine bottle; a nursery
 dresser with pink peonies and a small silver becher.
+
+## Fonts and layouts - checked card by card by [CLAUDE-MAIN] (Dec 4)
+His its-a-girl kiddush cards (k-159..170): "קידושא / רבא" on 2 lines in a heavy dark pen/serif (k-170, k-168, k-165), thin gold (k-166), one line gold brush
+(k-167) or thin grey modern (k-164); "לרגל הולדת בתי שתחי׳" in a script under it; family in a signature script. Cream, blush, gold, plum.
+Done: G1 = heavy scribe pen, Frank Sofer Bold (k-170); G2 = thin modern gold, Yehuda CLM Light (k-164/k-166).
