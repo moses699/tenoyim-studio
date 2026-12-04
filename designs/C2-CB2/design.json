@@ -1,0 +1,151 @@
+{
+  "id": "C2-CB2",
+  "title": "C2-CB2 Chusen Bereishis - The Rimonim",
+  "status": "new",
+  "category": "chusen-bereishis",
+  "made_by": "[CLAUDE-2]",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/C2-CB2/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/category/chusen-beryeishes",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/cb-019-thumb-wm-1789904621933.jpg?width=480&quality=72&resize=contain",
+  "idea": "Arched ivory card standing between a pair of silver rimonim with bells, on blue velvet with warm bokeh. \"חתן / בראשית\" + \"קידוש\" in his 3-line order.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "לרגל שזכיתי",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#6b4f12",
+      "x": 527,
+      "y": 273,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "לעלות לחתן בראשית",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 36,
+      "color": "#6b4f12",
+      "x": 527,
+      "y": 319,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "headline-1",
+      "role": "headline",
+      "text": "חתן",
+      "font": "Vilna Sofer Bold",
+      "size": 118,
+      "color": "#1b2c5a",
+      "x": 527,
+      "y": 408,
+      "align": "center",
+      "line_height": 1.0
+    },
+    {
+      "id": "headline-2",
+      "role": "headline",
+      "text": "בראשית",
+      "font": "Vilna Sofer Bold",
+      "size": 118,
+      "color": "#1b2c5a",
+      "x": 527,
+      "y": 540,
+      "align": "center",
+      "line_height": 1.0
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "קידוש",
+      "font": "Vilna Sofer Bold",
+      "size": 82,
+      "color": "#6b4f12",
+      "x": 527,
+      "y": 638,
+      "align": "center",
+      "line_height": 1.05
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "ביום שב״ק פרשת בראשית",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#1b2c5a",
+      "x": 527,
+      "y": 730,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-5",
+      "role": "big",
+      "text": "בביהמ״ד שערי תורה",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 45,
+      "color": "#1b2c5a",
+      "x": 527,
+      "y": 802,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1414 46th St.",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 31,
+      "color": "#1b2c5a",
+      "x": 527,
+      "y": 855,
+      "align": "center",
+      "line_height": 1.15,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-6",
+      "role": "big",
+      "text": "אחר התפילה",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 36,
+      "color": "#6b4f12",
+      "x": 527,
+      "y": 910,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-7",
+      "role": "big",
+      "text": "המזמין בשמחה",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 31,
+      "color": "#1b2c5a",
+      "x": 527,
+      "y": 988,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-8",
+      "role": "big",
+      "text": "אהרן יוסף גראס",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 55,
+      "color": "#1b2c5a",
+      "x": 527,
+      "y": 1046,
+      "align": "center",
+      "line_height": 1.15
+    }
+  ]
+}
