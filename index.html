@@ -140,7 +140,7 @@ function fontFace(name) {
     document.head.appendChild(l);
   } else {
     const st = document.createElement('style');
-    st.textContent = `@font-face{font-family:"${name}";src:url("${src}")}`;
+    st.textContent = `@font-face{font-family:"${name}";src:url("fonts/${src.replace(/^fonts\//, '')}")}`;
     document.head.appendChild(st);
   }
 }
@@ -179,6 +179,8 @@ function renderCanvas(d, scale, opts = {}) {
     if (L.italic) css += 'font-style:italic;';
     if (L.letter_spacing) css += `letter-spacing:${L.letter_spacing};`;
     if (L.shadow) css += `text-shadow:${L.shadow};`;
+    if (L.rotate) css += `rotate:${L.rotate}deg;`;
+    if (L.stroke) css += `-webkit-text-stroke:${L.stroke};`;
     if (L.gradient) css += `background:${L.gradient};-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;` + (L.filter && L.filter !== 'none' ? `filter:${L.filter};` : '');
     p.style.cssText = css;
     p.textContent = L.text;

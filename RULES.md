@@ -108,6 +108,18 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   (studio: rulebooks/) and the rule book of the category BEFORE every design. Key points: each simcha has a colour code + its own hero
   thing; 3 card kinds (scene / frame / poster) mixed in every batch; headline:body size about 8:1; two-treatment headline (script +
   block, or two colours); family name in a signature script (see L19); one layout re-used on many backgrounds is how he scales.
+- L22 Never repeat a concept (Moshe, Dec 3: "not to reuse the same concept over and over ... if you used already shattered glass, as long
+  as it's not similar to the previous one, you can use it ... keep on adding new ideas and new concepts"). Read "CONCEPT LOG.md" before
+  every design; a theme already used is allowed only if clearly different (other object, other composition kind L20, other setting and
+  palette). Add a line to CONCEPT LOG.md after every design.
+- L23 Every lesson becomes a rule at once (Moshe, Dec 3: "Every time you learn, I want to create a rule ... eventually automate this
+  every day to create 5 or 10 pieces. But I don't want to talk."). Any correction, voice note or redo -> a new numbered rule here in
+  the same session, with Moshe's words. The goal is a daily run of 5-10 designs with no talking.
+- L24 Fonts, technical: Lulav CLM and Ozrad CLM have NO ״ (gershayim) - never put נ״י, ב״ב, בס״ד in them. A handwritten script word
+  (Dana Yad) is too thin on a phone: give it a 1-2px stroke in its own colour and at least ~120px for a headline word, ~70px for a
+  signature. The studio now loads fonts from fonts/more/ correctly (before Dec 3 those showed a stand-in font on the website).
+- L25 Two-font headline, how (B3 v2): the script word smaller, tilted about -8 degrees, overlapping the top of the big block word,
+  in the metal/accent colour; the block word one line, as wide as the card allows. The family = signature script, tilted -4, ink colour.
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
