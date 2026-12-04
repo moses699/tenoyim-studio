@@ -1,6 +1,9 @@
 # Voice notes already read and acted on
-Notes read up to: 2026-12-03_19-57-09 (by [CLAUDE-MAIN])
+Notes read up to: 2026-12-03_21-53-53 (by [CLAUDE-MAIN])
 | Note | By | What it said | What we did |
 |---|---|---|---|
 | B3 2026-12-03_19-24 | Moshe's login | font all on the right side, top left empty | B3 REDONE: new centered scene + centered text (2026-12-03) |
 | W2 2026-12-03_19-57-09 | [MOSHE] | don't like this font, never again; left side squeezed; must be readable | rule L33; Nesher banned; W2 REDONE with new picture + straight wide font (2026-12-03) |
+| T2R 2026-12-03_21-51-54 | [MOSHE] | check the competition, (very empty) | T2R filled: names above headline, bigger headline, text down to the books |
+| T4 2026-12-03_21-52-34 | [MOSHE] | not good, must be a full page idea, match the competition | T4 REDONE: new picture, instruments left, text right-aligned on the free side |
+| W6 2026-12-03_21-53-53 | [MOSHE] | put the competition next to it, go through all of them | his closest card added next to all 14 of our new designs |
