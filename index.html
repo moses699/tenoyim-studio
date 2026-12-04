@@ -49,6 +49,9 @@
   dt { color:var(--muted); }
   .toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:#1f2420; color:#fff; padding:10px 18px; border-radius:8px; font-size:14px; opacity:0; transition:opacity .3s; z-index:20; }
   .toast.show { opacity:1; }
+  .rec.big { font-size:18px; padding:10px 22px; font-weight:700; }
+  .state { min-height:20px; margin-top:6px; font-weight:600; } .state.ok { color:#1f6b3a; } .state.bad { color:#a33; }
+  .connbar { background:#fff6d6; border:1px solid #e8cf7a; border-radius:8px; padding:8px 10px; margin:8px 0; font-size:14px; }
   .modal { position:fixed; inset:0; background:rgba(0,0,0,.45); display:none; align-items:center; justify-content:center; z-index:10; }
   .modal.show { display:flex; }
   .modal .box { background:#fff; border-radius:12px; width:min(820px,94vw); max-height:88vh; overflow:auto; padding:20px; }
@@ -84,6 +87,18 @@
   <div class="row"><button class="primary" id="copyPrompt">Copy the prompt</button><button id="closePrompt">Close</button></div>
 </div></div>
 
+<div class="modal" id="connectModal"><div class="box">
+  <h2>Connect this computer to GitHub (one time)</h2>
+  <ol>
+    <li>Open <a target="_blank" href="https://github.com/settings/personal-access-tokens/new?name=Tenoyim+studio+notes&description=Save+voice+notes+from+the+studio&target_name=moses699&expires_in=none&contents=write">this GitHub page</a> (you must be signed in to GitHub as moses699 or a collaborator).</li>
+    <li>Repository access: choose <b>Only select repositories</b> &rarr; <b>tenoyim-studio</b>. Permissions: <b>Contents: Read and write</b> (the link tries to fill this in).</li>
+    <li>Click <b>Generate token</b>, copy the key it shows, paste it here and press Connect.</li>
+  </ol>
+  <input id="tokIn" type="password" placeholder="Paste the key here" style="width:100%;padding:8px;font-size:15px">
+  <div class="row" style="margin-top:10px"><button class="primary" id="connBtn" onclick="connectSave()">Connect</button><button onclick="$('#connectModal').classList.remove('show')">Cancel</button></div>
+  <p id="tokMsg" class="muted"></p>
+  <p class="muted">The key stays only in this browser on this computer. It can only touch the tenoyim-studio repository. You do this once; after that every Stop saves by itself.</p>
+</div></div>
 <div class="modal" id="howModal"><div class="box">
   <h2 style="margin-top:0">How it works</h2>
   <ol class="steps">
@@ -218,43 +233,72 @@ async function home() {
   }
 }
 
-// voice notes: speech -> text, ready to paste into the designer's AI
-let rec = null, recOn = false;
+// voice notes: one button. Record -> Stop -> saved straight into GitHub (designs/<ID>/notes/), no GitHub page.
+const REPO_API = 'https://api.github.com/repos/moses699/tenoyim-studio';
+const getTok = () => { try { return localStorage.getItem('ghToken') || ''; } catch (e) { return ''; } };
+const b64 = s => btoa(unescape(encodeURIComponent(s)));
+async function saveToGitHub(path, text, message) {
+  const tok = getTok(); if (!tok) throw new Error('not connected');
+  const r = await fetch(`${REPO_API}/contents/${path.split('/').map(encodeURIComponent).join('/')}`, {
+    method: 'PUT', headers: { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' },
+    body: JSON.stringify({ message, content: b64(text) }) });
+  if (!r.ok) throw new Error('GitHub said ' + r.status);
+}
+function openConnect() { $('#connectModal').classList.add('show'); $('#tokIn').value = ''; $('#tokMsg').textContent = ''; }
+async function connectSave() {
+  const tok = $('#tokIn').value.trim(); if (!tok) return;
+  $('#tokMsg').textContent = 'Checking...';
+  try {
+    const r = await fetch(REPO_API, { headers: { Authorization: 'Bearer ' + tok } }); const j = await r.json();
+    if (!r.ok || !(j.permissions && j.permissions.push)) throw new Error();
+    localStorage.setItem('ghToken', tok); $('#connectModal').classList.remove('show'); toast('Connected. Notes now save by themselves.');
+    if (window.afterConnect) window.afterConnect();
+  } catch (e) { $('#tokMsg').textContent = 'That key did not work. Make sure it is for tenoyim-studio with Contents: Read and write.'; }
+}
+let rec = null, recOn = false, userStop = false;
 function setupVoice(designId, getLine) {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  const btn = $('#recBtn'), out = $('#note'), lang = $('#lang');
-  if (!SR) { btn.disabled = true; btn.textContent = 'Voice needs Chrome or Edge'; return; }
-  // remember the last language he picked, on every design, every visit
+  const btn = $('#recBtn'), out = $('#note'), lang = $('#lang'), st = $('#saveState');
   try { const saved = localStorage.getItem('voiceLang'); if (saved) lang.value = saved; } catch (e) {}
   lang.onchange = () => { try { localStorage.setItem('voiceLang', lang.value); } catch (e) {} };
-  btn.onclick = () => {
-    if (recOn) { rec.stop(); return; }
+  const setState = (t, cls) => { st.textContent = t; st.className = 'state ' + (cls || ''); };
+  const showConn = () => { $('#connBar').style.display = getTok() ? 'none' : 'block'; };
+  showConn(); window.afterConnect = () => { showConn(); if (out.value.trim()) save(); };
+  async function save() {
+    const text = out.value.trim(); if (!text) { setState(''); return; }
+    if (!getTok()) { setState('Not saved yet: connect once (yellow box above), then it saves by itself.', 'bad'); openConnect(); return; }
+    const L = getLine(), now = new Date(), pad = n => String(n).padStart(2, '0');
+    const stamp = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}_${pad(now.getHours())}-${pad(now.getMinutes())}-${pad(now.getSeconds())}`;
+    const body = `# Voice note, design ${designId}\n\nDate: ${now.toLocaleString()}\n` +
+      (L ? `Line: ${L.id} ("${L.text.replace(/\n/g,' ')}"), font ${L.font}, ${L.size}px\n` : '') + `\n${text}\n`;
+    setState('Saving...');
+    try {
+      await saveToGitHub(`designs/${designId}/notes/${stamp}.md`, body, 'Voice note on ' + designId);
+      setState('Saved ✓', 'ok'); out.value = ''; if (window.onNoteSaved) window.onNoteSaved();
+    } catch (e) { setState('Could not save (' + e.message + '). Your words are still in the box; press Stop again or Save.', 'bad'); }
+  }
+  const startRec = () => {
     rec = new SR(); rec.lang = lang.value; rec.continuous = true; rec.interimResults = true;
     const base = out.value ? out.value + ' ' : '';
     rec.onresult = e => { let t = ''; for (const r of e.results) t += r[0].transcript; out.value = base + t; };
-    rec.onerror = e => { if (e.error === 'language-not-supported') toast('This browser cannot listen in that language. Pick עברית instead.'); };
-    rec.onend = () => { recOn = false; btn.classList.remove('on'); btn.textContent = 'Record a voice note'; };
-    rec.start(); recOn = true; btn.classList.add('on'); btn.textContent = 'Stop recording';
+    rec.onerror = e => {
+      if (e.error === 'language-not-supported') { userStop = true; toast('This browser cannot listen in that language. Pick עברית instead.'); }
+      if (e.error === 'not-allowed' || e.error === 'audio-capture' || e.error === 'service-not-allowed') { userStop = true; toast('Allow the microphone for this page (the icon in the address bar), then press Record again.'); }
+    };
+    // Chrome stops by itself after a pause: keep listening until HE presses Stop, then save
+    rec.onend = () => { if (!userStop) { try { startRec(); } catch (e) {} return; } recOn = false; btn.classList.remove('on'); btn.textContent = '● Record'; save(); };
+    rec.start();
   };
+  if (!SR) { btn.textContent = 'Voice needs Chrome or Edge (you can type)'; btn.disabled = true; }
+  else btn.onclick = () => {
+    if (recOn) { userStop = true; rec.stop(); btn.textContent = 'Saving...'; return; }
+    userStop = false; recOn = true; setState(''); btn.classList.add('on'); btn.textContent = '■ Stop'; startRec();
+  };
+  $('#saveNote').onclick = save;
   $('#copyNote').onclick = async () => {
     const L = getLine();
     const msg = `Design ${designId}${L ? `, line ${L.id} ("${L.text.replace(/\n/g,' ')}")` : ''}: ${out.value.trim()}`;
     await navigator.clipboard.writeText(msg); toast('Copied. Paste it in your ChatGPT or Claude.');
-  };
-  // Save: opens GitHub with the note already written as a new file in designs/<ID>/notes/. He only clicks "Commit changes".
-  $('#saveNote').onclick = () => {
-    const text = out.value.trim();
-    if (!text) { toast('Record or type a note first.'); return; }
-    const L = getLine(), now = new Date(), pad = n => String(n).padStart(2, '0');
-    const stamp = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}_${pad(now.getHours())}-${pad(now.getMinutes())}`;
-    const body = `# Voice note, design ${designId}\n\nDate: ${now.toLocaleString()}\n` +
-      (L ? `Line: ${L.id} ("${L.text.replace(/\n/g,' ')}"), font ${L.font}, ${L.size}px\n` : '') + `\n${text}\n`;
-    const url = `https://github.com/moses699/tenoyim-studio/new/main/designs/${designId}/notes` +
-      `?filename=${encodeURIComponent(stamp + '.md')}&value=${encodeURIComponent(body)}` +
-      `&message=${encodeURIComponent('Voice note on ' + designId)}`;
-    window.open(url, '_blank');
-    if (window.onNoteSaved) window.onNoteSaved();
-    toast('GitHub opened with your note. Click the green "Commit changes" button to save it.');
   };
 }
 
@@ -271,7 +315,7 @@ async function view(id) {
           <h2 style="margin:0">${esc(d.title)}</h2><span class="badge ${d.status}">${d.status}</span>
           <span id="notedBadge"></span>
           <span class="sp" style="flex:1"></span>
-          <button id="sizeBtn">Phone size</button>
+          <button id="sizeBtn">Full size</button>
           <button id="prevBtn">← Previous</button>
           <button class="primary" id="nextBtn">Next design →</button>
         </div>
@@ -282,12 +326,14 @@ async function view(id) {
         <div class="panel">
           <h3>Tell your AI what to change</h3>
           <div class="row" style="margin-bottom:8px">
-            <button class="rec" id="recBtn">Record a voice note</button>
+            <button class="rec big" id="recBtn">● Record</button>
             <select id="lang"><option value="he-IL">עברית</option><option value="en-US">English</option><option value="yi">Yiddish</option></select>
           </div>
-          <textarea dir="auto" id="note" placeholder="Speak or type, for example: make the names a little bigger, the date is too close to the hall"></textarea>
-          <div class="row" style="margin-top:8px"><button class="primary" id="saveNote">Save note</button><button id="copyNote">Copy for my AI</button><button id="clearNote">Clear</button></div>
-          <p class="muted">Talk, then press <b>Save note</b>. GitHub opens with the note already filled in; click the green <b>Commit changes</b> and it is saved for Claude to read. All notes: <a target="_blank" href="https://github.com/moses699/tenoyim-studio/tree/main/designs/${id}/notes">notes for this design</a>.</p>
+          <textarea dir="auto" id="note" placeholder="Press Record and talk, or type, for example: make the names a little bigger, the date is too close to the hall"></textarea>
+          <div id="saveState" class="state"></div>
+          <div class="row" style="margin-top:8px"><button id="saveNote">Save typed note</button><button id="copyNote">Copy for my AI</button><button id="clearNote">Clear</button></div>
+          <div id="connBar" class="connbar">One time only: <a href="#" onclick="openConnect();return false">connect this computer to GitHub</a> so notes save by themselves.</div>
+          <p class="muted">Press <b>● Record</b>, talk, press <b>■ Stop</b>. It saves by itself (you see "Saved ✓"), then press Next. All notes: <a target="_blank" href="https://github.com/moses699/tenoyim-studio/tree/main/designs/${id}/notes">notes for this design</a>.</p>
         </div>
         <div class="panel" id="linePanel"><h3>Selected line</h3><p class="muted">Tap a line on the design.</p></div>
         <div class="panel">
@@ -297,7 +343,7 @@ async function view(id) {
         </div>
       </div>
     </div>`;
-  let phone = false;
+  let phone = true;   // Moshe: phone size is the default view
   const draw = () => {
     const wrap = $('#stageWrap'); wrap.innerHTML = '';
     const avail = Math.min(wrap.clientWidth || 900, 1000);
