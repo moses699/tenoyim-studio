@@ -52,6 +52,10 @@
   .rec.big { font-size:18px; padding:10px 22px; font-weight:700; }
   .state { min-height:20px; margin-top:6px; font-weight:600; } .state.ok { color:#1f6b3a; } .state.bad { color:#a33; }
   .connbar { background:#fff6d6; border:1px solid #e8cf7a; border-radius:8px; padding:8px 10px; margin:8px 0; font-size:14px; }
+  .setup { max-width:760px; margin:10px auto; background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px 26px; }
+  .setup h2 { margin-top:0; } .step { display:flex; gap:14px; align-items:flex-start; padding:12px 0; border-top:1px solid var(--line); font-size:16px; line-height:1.5; }
+  .step .n { flex:none; width:32px; height:32px; border-radius:50%; background:#1d1d1d; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; }
+  button.big { font-size:17px; padding:10px 22px; }
   .modal { position:fixed; inset:0; background:rgba(0,0,0,.45); display:none; align-items:center; justify-content:center; z-index:10; }
   .modal.show { display:flex; }
   .modal .box { background:#fff; border-radius:12px; width:min(820px,94vw); max-height:88vh; overflow:auto; padding:20px; }
@@ -66,6 +70,7 @@
   <a class="btn" href="#" id="homeLink">All designs</a>
   <a class="btn" href="fonts.html">Fonts</a>
   <span class="sp"></span>
+  <a class="btn" href="#setup">Setup</a>
   <button id="howBtn">How it works</button>
   <button class="primary" id="promptBtn">Prompt for your AI</button>
 </header>
@@ -90,14 +95,13 @@
 <div class="modal" id="connectModal"><div class="box">
   <h2>Connect this computer to GitHub (one time)</h2>
   <ol>
-    <li>Open <a target="_blank" href="https://github.com/settings/personal-access-tokens/new?name=Tenoyim+studio+notes&description=Save+voice+notes+from+the+studio&target_name=moses699&expires_in=none&contents=write">this GitHub page</a> (you must be signed in to GitHub as moses699 or a collaborator).</li>
-    <li>Repository access: choose <b>Only select repositories</b> &rarr; <b>tenoyim-studio</b>. Permissions: <b>Contents: Read and write</b> (the link tries to fill this in).</li>
-    <li>Click <b>Generate token</b>, copy the key it shows, paste it here and press Connect.</li>
+    <li>Click <a target="_blank" href="https://github.com/settings/tokens/new?scopes=public_repo&description=Tenoyim%20studio%20voice%20notes">Make my key</a>. Expiration: <b>No expiration</b>. Keep <b>public_repo</b> ticked. Click <b>Generate token</b> and copy the key (starts with ghp_).</li>
+    <li>Paste it here and press Connect. (Your GitHub account must be a collaborator on moses699/tenoyim-studio.)</li>
   </ol>
   <input id="tokIn" type="password" placeholder="Paste the key here" style="width:100%;padding:8px;font-size:15px">
   <div class="row" style="margin-top:10px"><button class="primary" id="connBtn" onclick="connectSave()">Connect</button><button onclick="$('#connectModal').classList.remove('show')">Cancel</button></div>
   <p id="tokMsg" class="muted"></p>
-  <p class="muted">The key stays only in this browser on this computer. It can only touch the tenoyim-studio repository. You do this once; after that every Stop saves by itself.</p>
+  <p class="muted">The key stays only in this browser on this computer. Full steps: the <a href="#setup" onclick="$('#connectModal').classList.remove('show')">Setup</a> page.</p>
 </div></div>
 <div class="modal" id="howModal"><div class="box">
   <h2 style="margin-top:0">How it works</h2>
@@ -381,8 +385,40 @@ async function view(id) {
   window.onNoteSaved = () => { markNoted(id); showNoted(notedCache[id]); $('#note').value = ''; $('#nextBtn').textContent = 'Saved ✓  Next design →'; };
 }
 
+
+// One-page first-time setup (Moshe: "1 page in front, instructions for the first time only")
+function setupPage() {
+  const done = !!getTok();
+  $('#app').innerHTML = `<div class="setup">
+  <h2>Welcome! First time only (about 2 minutes)</h2>
+  <p class="muted">Do this once on this computer. After that you never see this page again.</p>
+  <div class="step"><span class="n">1</span><div><b>Use Chrome or Edge.</b> When the page asks to use the microphone, click <b>Allow</b>.</div></div>
+  <div class="step"><span class="n">2</span><div><b>Moshe adds you to the project</b> (he does this once): on GitHub, moses699/tenoyim-studio &rarr; Settings &rarr; Collaborators &rarr; Add people &rarr; your GitHub name. You get an email: click <b>Accept invitation</b>.</div></div>
+  <div class="step"><span class="n">3</span><div><b>Make your key.</b> Click <a class="btn primary" target="_blank" href="https://github.com/settings/tokens/new?scopes=public_repo&description=Tenoyim%20studio%20voice%20notes">Make my key</a> (GitHub opens, already filled in).<br>
+    Expiration: choose <b>No expiration</b>. Leave the box <b>public_repo</b> ticked. Scroll down, click the green <b>Generate token</b>. Click the copy icon next to the key (it starts with <code>ghp_</code>).</div></div>
+  <div class="step"><span class="n">4</span><div><b>Paste the key here and press Connect.</b><br>
+    <input id="tokIn2" type="password" placeholder="Paste the key here (ghp_...)" style="width:min(460px,100%);padding:9px;font-size:15px;margin-top:6px">
+    <button class="primary" id="connBtn2">Connect</button> <span id="tokMsg2" class="state ${done ? 'ok' : ''}">${done ? 'Connected ✓' : ''}</span></div></div>
+  <div class="step"><span class="n">5</span><div><b>That's it.</b> Every day: open a design &rarr; press <b>● Record</b> &rarr; say what to change &rarr; press <b>■ Stop</b> (you see <b>Saved ✓</b>) &rarr; press <b>Next design &rarr;</b>. Nothing else. Claude reads your notes.</div></div>
+  <p style="margin-top:18px"><button class="primary big" id="goDesigns">Go to the designs &rarr;</button></p>
+  <p class="muted">The key stays only in this browser. Need to change it later? Click <b>Setup</b> at the top.</p>
+  </div>`;
+  $('#connBtn2').onclick = async () => {
+    const tok = $('#tokIn2').value.trim(); if (!tok) return; const m = $('#tokMsg2'); m.className = 'state'; m.textContent = 'Checking...';
+    try {
+      const r = await fetch(REPO_API, { headers: { Authorization: 'Bearer ' + tok } }); const j = await r.json();
+      if (!r.ok || !(j.permissions && j.permissions.push)) throw new Error(r.ok ? 'no-push' : 'bad');
+      localStorage.setItem('ghToken', tok); m.className = 'state ok'; m.textContent = 'Connected ✓ You are ready.';
+    } catch (e) { m.className = 'state bad'; m.textContent = e.message === 'no-push' ? 'The key works, but your GitHub account is not on the project yet: do step 2 (accept the email invitation), then press Connect again.' : 'That key did not work. Copy it again from GitHub (starts with ghp_) and paste it.'; }
+  };
+  $('#goDesigns').onclick = () => { try { localStorage.setItem('setupSeen', '1'); } catch (e) {} location.hash = ''; route(); };
+}
+
 async function route() {
   const id = location.hash.slice(1);
+  if (id === 'setup') return setupPage();
+  let first = false; try { first = !localStorage.getItem('setupSeen') && !getTok(); } catch (e) {}
+  if (first) return setupPage();
   if (id) await view(id); else await home();
 }
 
@@ -399,7 +435,6 @@ async function route() {
   $('#closeHow').onclick = () => $('#howModal').classList.remove('show');
   $('#homeLink').onclick = e => { e.preventDefault(); location.hash = ''; };
   window.addEventListener('hashchange', route);
-  if (!localStorage.getItem('seenHow')) { $('#howModal').classList.add('show'); try { localStorage.setItem('seenHow', '1'); } catch (e) {} }
   route();
 })();
 </script>
