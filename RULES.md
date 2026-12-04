@@ -65,6 +65,24 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   Sample text: wedding = Tuesday, parshas Vayigash, 5 Teves 5787 = December 15, 2026 (reception 6:00, chuppah 7:00);
   aufruf = Shabbos parshas Mikeitz, 2 Teves 5787 = December 12, 2026. Each design.json has "category" (tenoyim/wedding/bavarfen),
   and the studio shows each in its own tab.
+- L15 (Moshe, Dec 3: "you're catering to a modern crowd... he's more catering to Hasidic crowd, shtreimel, wine, whiskey").
+  From all 32 of his bavarfen: the crowd is CHASSIDISH. Props he uses: shtreimel (on a stand, in its box, on a fur
+  background), whisky bottles and l'chaim glasses (about 8 of 32), a wine glass, silver candlesticks for Shabbos, a schnapps
+  bottle; gold baroque frames and filigree corners; black + gold, whisky amber, dark wood, cream parchment. About 10 of 32 are a
+  "סדר השבת" SCHEDULE card (each part of the Shabbos with its place and time, in two columns).
+  Rule: Chassidish things ARE allowed for bavarfen (shtreimel, l'chaim whisky, a silver kiddush becher, seforim, a tisch, a
+  gold frame), and this replaces the "Not his" list in L14 for bavarfen. To stay OURS: never his exact pairing or placement
+  (no shtreimel on a stand, no whisky bottle standing beside the card, no two glasses clinking, no candlesticks beside the
+  card). Use our own combination and story: e.g. the shtreimel resting on gilded seforim at the tisch; a crystal decanter on a
+  silver tray with l'chaim cups and lekach; a silver kiddush becher on the Shabbos table.
+- L16 Fonts (Moshe: "It's all the same and it's all square"; "a little bit more life into the fonts"):
+  his headlines are hand-lettered, Stam/sofer letters, or a flowing script word over a heavy word, in two sizes; names in
+  script; families like a signature. Ours: never two blocky sans fonts together. Headline = a sofer/Stam or calligraphic font
+  (Sofer Stam Ashkenaz, Shlomo Semi Stam, Vilna Sofer Bold, Romm Vilna Title, Lulav CLM, Ozrad CLM); Big lines = a sefer serif
+  (Frank Ruhl Libre, Keter YG, Drugulin); Small = David Libre / Frank Ruhl Medium. For a Chassidish card, prefer Stam/sefer
+  letters over modern sans (Horev, Aharoni, Tnua are modern: use them only for a modern card).
+- L17 Layout (Moshe on B1: "very square on the right side"): not every line in one block flush to one edge. Mix sizes, center
+  the headline, let the names breathe; at most one right-aligned design per batch.
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
