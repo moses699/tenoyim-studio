@@ -297,3 +297,6 @@ L72 (2026-12-04, Moshe: "do 3 at a time so ur more carefull" + "review all the r
   blurred extension of its own background (no cropping, L31).
 
 L73 (2026-12-04): A ONE-line "שמחת תנאים" headline (his tbs-053) may be 110px+ (a 2-line headline stays 158px+). check_text.py knows this. Font files are checked by LOOKING at a sample sheet before use: the Ozrad CLM Bold file is a thin sans, not a brush.
+L74 (2026-12-04, Moshe: "The fonts are all the same fonts ... check again every single time the competitions with fonts"): every design's headline
+lettering is taken from ONE of his cards of the same category (named in its changes.md row), and no two designs made in the same round share a lettering type.
+Before any new design, read that category's "Fonts and layouts" section in its rule book. Vilna Sofer Bold is retired as a headline font (it was on 40 designs).
