@@ -30,3 +30,9 @@ columns, parchment scroll, die-cut shaped card on velvet. Scene: nursery, beer +
 ## Our ideas (examples, ours)
 Shalom Zachar: a wooden tray of arbes in small glass bowls + a cold bottle sweating on a Friday-night tisch. Vachnacht: a white
 wicker bassinet with a folded blue blanket and a silver kiddush cup for the bris. Pidyon Haben: five silver coins on a velvet cloth.
+
+## Fonts and layouts - checked card by card by [CLAUDE-MAIN] (Dec 4)
+His its-a-boy cards: shalom zachor "שלום / זכר" in a heavy brush/calligraphy (z-001 dark, z-105 brown); vach nacht "וואך נאכט" on ONE line in a clean
+modern face (vnb-235, vnb-231) or heavy serif navy (vnb-236) or heavy brush blue (vnb-228), followed by a second section "הברית מילה" in the same face,
+family in a signature script. Light blue + navy + cream.
+Done: BO1 = calligraphic dark brown, Makabi YG (z-001); BO2 = one-line modern bold navy + bris section, Yehuda CLM Bold (vnb-235).

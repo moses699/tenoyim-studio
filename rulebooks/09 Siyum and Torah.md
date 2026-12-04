@@ -10,3 +10,4 @@ wine glass, kiddush food platter, roses.
 His siyum cards (si-001, s-002..019): small "לרגל שמחת" on top, then "סיום" + the masechta in a heavy BRUSH (s-008, s-010 green, si-001) or a heavy
 classic serif ("סיום / הש״ס", s-002/s-003/s-007); family in a signature script at the bottom.
 Done: SI1 = brush, Lulav CLM (s-008).
+Done: SI2 = heavy classic sefer gold, Shlomo Bold (s-002/s-003).
