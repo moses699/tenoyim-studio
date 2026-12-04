@@ -5,3 +5,4 @@ Every change to this design, newest at the bottom. Written by the designer's AI.
 | # | Date | Line | What changed (before -> after) | Why (designer's words) |
 |---|---|---|---|---|
 | 1 | 2026-12-03 | whole design | status new -> needs-work; picture retired; Nesher Katon banned | By: [CLAUDE-MAIN] from voice note [MOSHE] 19:57: "I don't like this font ... the left side it's all squeezed in ... I have to be able to read it" (rule L33) |
+| - | 2026-12-03 | all | NEW picture + new layout: horseshoe-arch card on a velvet chair; headline font Nesher -> Vilna Sofer Bold (straight, wide); text centered with air | Moshe's note: "I don't like this font... left side all squeezed... I have to be able to read it". By: [CLAUDE-MAIN] |

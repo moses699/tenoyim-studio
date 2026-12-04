@@ -27,7 +27,7 @@
     },
     {
       "id": "W2",
-      "title": "W2 Chuppah Under the Stars",
+      "title": "W2 The Kallah's Chair",
       "category": "wedding"
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "id": "B3",
-      "title": "B3 Lchaim",
+      "title": "B3 L'chaim Decanter",
       "category": "bavarfen"
     },
     {
@@ -133,6 +133,10 @@
     {
       "id": "B9",
       "title": "B9 The Slate"
+    },
+    {
+      "id": "T6",
+      "title": "T6 Two Becher"
     }
   ],
   "categories": [
