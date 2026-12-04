@@ -163,6 +163,13 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   shape, chosen from his range (our own version): chipped stone / marble slab with rough edges, torn or deckled paper, rolled scroll,
   arched top, die-cut cartouche (corners cut in), scalloped edge, gift tag with a hole, oval, ornate cut-out frame, rounded corners.
   At most ONE plain rectangle in every five designs. Check the shape in the picture before saving; push back if it came out square.
+- L40 Use his whole range of things (Moshe, Dec 3: "We use sometimes flower pots. We use the same things. Why are we not looking at other
+  options that you use?"). The old fixed no-list (no flowers, vases, plants, columns, arches, frames, instruments, candles, candlesticks,
+  marble) is RETIRED: it blocked half his range and made our scenes samey. Now every prompt says only: no people, no hands, no text,
+  no letters, no logos, no watermark - plus things that truly do not belong in THAT scene. Flowers in pots/vases, greenery, columns,
+  arches, carved or gold frames, violins and other music, candlesticks, marble, stone, silk drapes are all allowed when they fit the
+  simcha (rule books) and the composition is ours (L1, L22). Still out: anything feminine for a chassidish crowd (L26), and the
+  REJECTED list (L26).
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
