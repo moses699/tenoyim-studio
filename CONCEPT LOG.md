@@ -99,3 +99,9 @@ CH1 chanukah: stepped art-deco card, lit oil menorah | CH2 chanukah poster: sufg
 Shapes used now (do not repeat soon): cut-corner, arch, chipped marble, scalloped, scroll, gold frame, round, slate, gothic arch,
 horseshoe arch, deckle, notched ticket, octagon, paper lace, medallion top, hexagon, double arch, shield, cartouche, pillow, tent,
 arched wood frame, stepped art-deco.
+
+## Bavarfen round of 3 - 2026-12-04 (by [CLAUDE-MAIN]) - each follows one of his cards, 2 font families each (his bavarfen rule)
+B13 silver-bound siddur in front of a capsule card, navy velvet; one-word "אויפרוף" navy (his bfc-005) - Frank Sofer Bold + Frank Ruhl Libre Bold
+B14 poster: one silver becher overflowing with red wine on plain black, text column on the left (his bfm-008) - Shlomo Bold + David Libre Bold
+B15 open Chumash with a red ribbon lying left, leaf-shaped card on the right (his bfm-012); one-word "באווארפן", black + wine red - Romm Vilna Title + David Libre Medium
+Shapes used now also: capsule, leaf.

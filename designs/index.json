@@ -465,6 +465,21 @@
       "id": "CH2",
       "title": "CH2 Chanukah - Sufganiyot",
       "category": "chanukah"
+    },
+    {
+      "id": "B13",
+      "title": "B13 The Silver Siddur",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B14",
+      "title": "B14 The Overflowing Becher",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B15",
+      "title": "B15 The Open Chumash",
+      "category": "bavarfen"
     }
   ],
   "categories": [

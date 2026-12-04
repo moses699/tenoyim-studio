@@ -288,3 +288,10 @@ L71 (2026-12-04, Moshe: "You gave me all the same fonts. He has different fonts,
   never one fixed set for everything. Per category: study his cards one by one (fonts on each line, layout, colours), write it in
   the category rule book, make a sample sheet of studio fonts, then give each of our designs its own set-up from his range - no
   two the same. Redo ONE, show it next to his card, wait for Moshe's OK, then the rest. Still at most 3 families per design.
+L72 (2026-12-04, Moshe: "do 3 at a time so ur more carefull" + "review all the rules before making each card so u dont lose the
+  rules") Never more than 3 designs in one round. Before each round: reread RULES.md + the category rule books (ours + C2 RB) + the
+  changes.md of any design being redone. Pick ONE card of his for each design and follow its fonts and layout. After building,
+  check each: no tilted line, nothing over an edge or a border (headline <= ~80% of the panel), contrast >= 4.5, text fills the
+  card, every font name is a key in fonts/catalog.json, at most 3 families (bavarfen: 2). Post, then send ONE sheet with each
+  design next to the card of his it follows. A picture that came back with the object touching the top/bottom is shrunk onto a
+  blurred extension of its own background (no cropping, L31).
