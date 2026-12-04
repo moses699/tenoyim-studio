@@ -11,7 +11,7 @@
   "background": "designs/C2-T3/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
   "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tks-001-thumb-wm-1789762570987.jpg?width=480&quality=72&resize=contain",
-  "idea": "A vort in a chassidish dining room: silver stand of rugelach, babka and truffles, arched-top card, seforim and brass lamps behind. Redone Dec 4 in HIS big-names tenoyim layout (tbs-037): small \"לשמחת תנאים\" headline (Gladia CLM Bold, burgundy), chosson and kallah first names LARGE in handwriting (Gveret Levin), small text in Bellefair, day / hall / parents in Gladia.",
+  "idea": "A vort in a chassidish dining room: silver stand of rugelach, babka and truffles, arched-top card, seforim and brass lamps behind. Redone Dec 4 in HIS big-names tenoyim layout (tbs-037): small \"לשמחת תנאים\" headline (Gladia CLM Bold, burgundy), chosson and kallah first names LARGE in brush calligraphy (Lulav CLM), small text in Bellefair, day / hall / parents in Gladia.",
   "ornaments": [],
   "lines": [
     {
@@ -78,11 +78,11 @@
       "id": "big-2",
       "role": "big",
       "text": "יוסף",
-      "font": "Gveret Levin",
-      "size": 80,
+      "font": "Lulav CLM",
+      "size": 84,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 547,
+      "y": 548,
       "align": "center",
       "line_height": 0.95
     },
@@ -94,7 +94,7 @@
       "size": 24,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 598,
+      "y": 601,
       "align": "center",
       "line_height": 1.15
     },
@@ -106,7 +106,7 @@
       "size": 25,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 632,
+      "y": 636,
       "align": "center",
       "line_height": 1.15
     },
@@ -114,11 +114,11 @@
       "id": "big-3",
       "role": "big",
       "text": "מרים",
-      "font": "Gveret Levin",
-      "size": 80,
+      "font": "Lulav CLM",
+      "size": 84,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 695,
+      "y": 700,
       "align": "center",
       "line_height": 0.95
     },
@@ -130,7 +130,7 @@
       "size": 24,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 746,
+      "y": 754,
       "align": "center",
       "line_height": 1.15
     },
@@ -142,7 +142,7 @@
       "size": 25,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 780,
+      "y": 788,
       "align": "center",
       "line_height": 1.15
     },
@@ -154,7 +154,7 @@
       "size": 24,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 814,
+      "y": 822,
       "align": "center",
       "line_height": 1.15
     },
@@ -166,7 +166,7 @@
       "size": 32,
       "color": "#6a2a1c",
       "x": 307,
-      "y": 848,
+      "y": 856,
       "align": "center",
       "line_height": 1.15
     },
@@ -178,7 +178,7 @@
       "size": 24,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 881,
+      "y": 888,
       "align": "center",
       "line_height": 1.15
     },
@@ -190,7 +190,7 @@
       "size": 32,
       "color": "#6a2a1c",
       "x": 307,
-      "y": 916,
+      "y": 924,
       "align": "center",
       "line_height": 1.15
     },
@@ -202,7 +202,7 @@
       "size": 24,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 949,
+      "y": 957,
       "align": "center",
       "line_height": 1.15,
       "dir": "ltr"
@@ -215,7 +215,7 @@
       "size": 25,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 980,
+      "y": 986,
       "align": "center",
       "line_height": 1.15
     },
@@ -227,7 +227,7 @@
       "size": 22,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 1014,
+      "y": 1022,
       "align": "center",
       "line_height": 1.15
     },
@@ -239,7 +239,7 @@
       "size": 28,
       "color": "#6a2a1c",
       "x": 307,
-      "y": 1044,
+      "y": 1052,
       "align": "center",
       "line_height": 1.1
     },
@@ -251,7 +251,7 @@
       "size": 28,
       "color": "#6a2a1c",
       "x": 307,
-      "y": 1076,
+      "y": 1082,
       "align": "center",
       "line_height": 1.1
     }
