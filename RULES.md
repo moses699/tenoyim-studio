@@ -158,6 +158,11 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   one and for the general rule book"): before EVERY prompt read rulebooks/00 HOW HE THINKS, the category's rule book, rulebooks/12
   Font colours, RULES.md (all of it) and CONCEPT LOG.md. Also check what the other chat is making right now (its ChatGPT chat titles
   and CONCEPT LOG) so the two chats never make the same idea (B5 Torah crown was swapped for a Shabbos hat for this reason).
+- L39 The card is not a plain rectangle (Moshe, Dec 3: "every card of ours is square. He has some marble chipped. He has some different
+  designs. Go back to the rule book"). L20f was not followed: T1, T2, W5 came out as plain rectangles. Every prompt must NAME the card's
+  shape, chosen from his range (our own version): chipped stone / marble slab with rough edges, torn or deckled paper, rolled scroll,
+  arched top, die-cut cartouche (corners cut in), scalloped edge, gift tag with a hole, oval, ornate cut-out frame, rounded corners.
+  At most ONE plain rectangle in every five designs. Check the shape in the picture before saving; push back if it came out square.
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
