@@ -11,7 +11,7 @@
   "background": "designs/C2-S2/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/category/sheva-broches",
   "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/preview-sb-022-1780211498053.png?width=480&quality=72&resize=contain",
-  "idea": "Poster: close-up of a cello scroll in golden light on plain black. Redone Dec 4 like HIS sb-007 (cello on black): RIGHT-ALIGNED text in the free side, \"שבע ברכות\" on ONE line in gold handwriting (Gveret Levin), day and hall in Ozrad CLM Bold, small text in Heebo Light, host handwritten at the bottom.",
+  "idea": "Poster: close-up of a cello scroll in golden light on plain black. Redone Dec 4 like HIS sb-007 (cello on black): RIGHT-ALIGNED text in the free side, \"שבע ברכות\" on ONE line in gold brush calligraphy (Lulav CLM), day and hall in Ozrad CLM Bold, small text in Heebo Light, host in brush calligraphy at the bottom.",
   "ornaments": [],
   "lines": [
     {
@@ -42,11 +42,11 @@
       "id": "big-1",
       "role": "big",
       "text": "שבע ברכות",
-      "font": "Gveret Levin",
-      "size": 86,
+      "font": "Lulav CLM",
+      "size": 72,
       "color": "#e2bd6e",
-      "x": 820,
-      "y": 387,
+      "x": 808,
+      "y": 379,
       "align": "center",
       "line_height": 1.15
     },
@@ -58,7 +58,7 @@
       "size": 26,
       "color": "#f3ead8",
       "x": 852,
-      "y": 461,
+      "y": 445,
       "align": "center",
       "line_height": 1.15
     },
@@ -70,7 +70,7 @@
       "size": 42,
       "color": "#f3ead8",
       "x": 858,
-      "y": 504,
+      "y": 488,
       "align": "center",
       "line_height": 1.15
     },
@@ -82,7 +82,7 @@
       "size": 26,
       "color": "#f3ead8",
       "x": 936,
-      "y": 623,
+      "y": 607,
       "align": "center",
       "line_height": 1.15
     },
@@ -94,7 +94,7 @@
       "size": 44,
       "color": "#e2bd6e",
       "x": 814,
-      "y": 666,
+      "y": 650,
       "align": "center",
       "line_height": 1.15
     },
@@ -106,7 +106,7 @@
       "size": 27,
       "color": "#f3ead8",
       "x": 830,
-      "y": 710,
+      "y": 694,
       "align": "center",
       "line_height": 1.15
     },
@@ -118,7 +118,7 @@
       "size": 44,
       "color": "#e2bd6e",
       "x": 874,
-      "y": 821,
+      "y": 805,
       "align": "center",
       "line_height": 1.15
     },
@@ -130,7 +130,7 @@
       "size": 25,
       "color": "#f3ead8",
       "x": 806,
-      "y": 864,
+      "y": 848,
       "align": "center",
       "line_height": 1.15,
       "dir": "ltr"
@@ -139,23 +139,35 @@
       "id": "big-5",
       "role": "big",
       "text": "דוד שמחה",
-      "font": "Gveret Levin",
-      "size": 60,
+      "font": "Lulav CLM",
+      "size": 46,
       "color": "#e2bd6e",
-      "x": 893,
-      "y": 1024,
+      "x": 892,
+      "y": 980,
       "align": "center",
       "line_height": 1.15
     },
     {
       "id": "big-6",
       "role": "big",
-      "text": "ברקוביץ ומשפחתו",
-      "font": "Gveret Levin",
-      "size": 60,
+      "text": "ברקוביץ",
+      "font": "Lulav CLM",
+      "size": 46,
       "color": "#e2bd6e",
-      "x": 813,
-      "y": 1089,
+      "x": 916,
+      "y": 1028,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-7",
+      "role": "big",
+      "text": "ומשפחתו",
+      "font": "Lulav CLM",
+      "size": 46,
+      "color": "#e2bd6e",
+      "x": 906,
+      "y": 1078,
       "align": "center",
       "line_height": 1.15
     }
