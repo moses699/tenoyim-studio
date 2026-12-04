@@ -9,15 +9,7 @@
   "background": "designs/T2R/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/tks-013",
   "idea": "Arch card with the Shas gift and pocket watch",
-  "ornaments": [
-    {
-      "type": "divider",
-      "x": 618,
-      "y": 814,
-      "width": 160,
-      "color": "#6a4a12"
-    }
-  ],
+  "ornaments": [],
   "lines": [
     {
       "id": "small-1",
@@ -40,7 +32,7 @@
       "size": 44,
       "color": "#2a1a0e",
       "x": 618,
-      "y": 314,
+      "y": 315,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.88px"
@@ -53,7 +45,7 @@
       "size": 25,
       "color": "#3e2a18",
       "x": 618,
-      "y": 357,
+      "y": 358,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.5px"
@@ -79,7 +71,7 @@
       "size": 84,
       "color": "#6a4a12",
       "x": 618,
-      "y": 495,
+      "y": 496,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "1.68px"
@@ -89,13 +81,13 @@
       "role": "headline",
       "text": "תנאים",
       "font": "Vilna Sofer Bold",
-      "size": 185,
+      "size": 180,
       "color": "#6e1424",
       "x": 618,
-      "y": 624,
+      "y": 622,
       "align": "center",
       "line_height": 0.95,
-      "letter_spacing": "3.7px"
+      "letter_spacing": "3.6px"
     },
     {
       "id": "big-1",
@@ -105,7 +97,7 @@
       "size": 36,
       "color": "#2a1a0e",
       "x": 618,
-      "y": 749,
+      "y": 747,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.72px"
@@ -118,7 +110,7 @@
       "size": 25,
       "color": "#3e2a18",
       "x": 618,
-      "y": 789,
+      "y": 786,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.5px"
@@ -131,7 +123,7 @@
       "size": 27,
       "color": "#2a1a0e",
       "x": 618,
-      "y": 823,
+      "y": 820,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.54px",
@@ -145,7 +137,7 @@
       "size": 36,
       "color": "#2a1a0e",
       "x": 618,
-      "y": 876,
+      "y": 875,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.72px"
@@ -158,7 +150,7 @@
       "size": 27,
       "color": "#2a1a0e",
       "x": 618,
-      "y": 917,
+      "y": 916,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.54px",

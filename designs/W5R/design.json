@@ -9,15 +9,7 @@
   "background": "designs/W5R/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/wc-025",
   "idea": "The Kittel",
-  "ornaments": [
-    {
-      "type": "divider",
-      "x": 535,
-      "y": 734,
-      "width": 160,
-      "color": "#6a4a12"
-    }
-  ],
+  "ornaments": [],
   "lines": [
     {
       "id": "small-1",
@@ -27,7 +19,7 @@
       "size": 25,
       "color": "#3e2a18",
       "x": 535,
-      "y": 288,
+      "y": 287,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.5px"
@@ -66,7 +58,7 @@
       "size": 82,
       "color": "#6a4a12",
       "x": 535,
-      "y": 437,
+      "y": 438,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "1.64px"
@@ -76,13 +68,13 @@
       "role": "headline",
       "text": "חתונה",
       "font": "Vilna Sofer Bold",
-      "size": 170,
+      "size": 165,
       "color": "#111111",
       "x": 535,
-      "y": 558,
+      "y": 555,
       "align": "center",
       "line_height": 0.95,
-      "letter_spacing": "3.4px"
+      "letter_spacing": "3.3px"
     },
     {
       "id": "name-1",
@@ -92,7 +84,7 @@
       "size": 44,
       "color": "#2a1a0e",
       "x": 535,
-      "y": 680,
+      "y": 676,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.88px"
@@ -105,7 +97,7 @@
       "size": 25,
       "color": "#3e2a18",
       "x": 535,
-      "y": 723,
+      "y": 719,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.5px"
@@ -118,7 +110,7 @@
       "size": 44,
       "color": "#2a1a0e",
       "x": 535,
-      "y": 766,
+      "y": 762,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.88px"
@@ -131,7 +123,7 @@
       "size": 36,
       "color": "#2a1a0e",
       "x": 535,
-      "y": 830,
+      "y": 828,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.72px"
@@ -144,7 +136,7 @@
       "size": 25,
       "color": "#3e2a18",
       "x": 535,
-      "y": 870,
+      "y": 867,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.5px"
@@ -157,7 +149,7 @@
       "size": 27,
       "color": "#2a1a0e",
       "x": 535,
-      "y": 903,
+      "y": 901,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.54px",
@@ -171,7 +163,7 @@
       "size": 36,
       "color": "#2a1a0e",
       "x": 535,
-      "y": 955,
+      "y": 954,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.72px"
@@ -184,7 +176,7 @@
       "size": 27,
       "color": "#2a1a0e",
       "x": 535,
-      "y": 996,
+      "y": 995,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.54px",

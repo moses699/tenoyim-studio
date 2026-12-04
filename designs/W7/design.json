@@ -9,15 +9,7 @@
   "background": "designs/W7/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/wc-029",
   "idea": "The Scroll",
-  "ornaments": [
-    {
-      "type": "divider",
-      "x": 692,
-      "y": 734,
-      "width": 160,
-      "color": "#6a4a12"
-    }
-  ],
+  "ornaments": [],
   "lines": [
     {
       "id": "small-1",

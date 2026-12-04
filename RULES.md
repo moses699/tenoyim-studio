@@ -271,3 +271,15 @@ L66 (2026-12-03) BOTH chats use the SAME ChatGPT account in the same built-in br
   other chat may be writing. Always open your OWN tab (tabs_create), never use the other chat's tab, and check the box is EMPTY
   before typing. If it holds someone else's text, do NOT clear it: wait, or send your prompt as a follow-up inside one of your own
   older chats (its box is separate). This is probably what caused the "leftover text" lost chats in L61.
+L67 (2026-12-04, Moshe: "check all the mistakes ... make sure you fix them and correct them") Old designs are fixed to the newest rules,
+  not left behind: D1 E1 F1 G0 W1 W3 B1 B2 B4 B5 went from 4-6 font families to 3 (Vilna Sofer Bold / Frank Ruhl Libre Bold /
+  David Libre Bold; a headline that would get too small keeps its own font) and B5's tilted line was straightened. Tool:
+  /home/claude/refont/refont.py (keeps every line's width; fonts must load from fonts/<file> - strip a leading "fonts/").
+  Check before saving any design: families <= 3, no "rotate", check_text ALL OK.
+L68 (= C2 L52 + L54, Moshe on C2-W2 23:41) FILL THE CARD: text grows first (body never under ~26px on a phone), then the spare room
+  goes BETWEEN the groups, down to just above the bottom object. No empty band at the bottom. fit2.py picks the biggest text that
+  fits with spacing >= 0.75, then the most spacing.
+L69 (2026-12-04) Every design needs its category in designs/index.json too (not only in design.json) - without it the studio puts it
+  under Tenoyim. add_to_studio.py now writes it.
+L70 (2026-12-04) Sending prompts: if the new-chat box holds text that is not ours, send the prompt as a follow-up in one of OUR older
+  chats (its box is separate). Insert with execCommand('insertText'), check the box holds exactly the prompt, then press Enter.

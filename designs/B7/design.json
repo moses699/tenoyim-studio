@@ -9,158 +9,150 @@
   "background": "designs/B7/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/bfm-001",
   "idea": "The Gold Frame",
-  "ornaments": [
-    {
-      "type": "divider",
-      "x": 545,
-      "y": 786,
-      "width": 160,
-      "color": "#6a4a12"
-    }
-  ],
+  "ornaments": [],
   "lines": [
     {
       "id": "small-1",
       "role": "small",
       "text": "בס״ד",
       "font": "Frank Ruhl Libre Bold",
-      "size": 25,
+      "size": 27,
       "color": "#3e2a18",
       "x": 545,
-      "y": 298,
+      "y": 272,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.5px"
+      "letter_spacing": "0.54px"
     },
     {
       "id": "small-2",
       "role": "small",
       "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
       "font": "Frank Ruhl Libre Bold",
-      "size": 25,
+      "size": 27,
       "color": "#3e2a18",
       "x": 545,
-      "y": 336,
+      "y": 314,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.5px"
+      "letter_spacing": "0.54px"
     },
     {
       "id": "small-3",
       "role": "small",
       "text": "להשתתף בשמחתינו",
       "font": "Frank Ruhl Libre Bold",
-      "size": 25,
+      "size": 27,
       "color": "#3e2a18",
       "x": 545,
-      "y": 368,
+      "y": 348,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.5px"
+      "letter_spacing": "0.54px"
     },
     {
       "id": "script-1",
       "role": "script",
       "text": "שבת",
       "font": "Vilna Sofer Bold",
-      "size": 82,
+      "size": 88.6,
       "color": "#6a4a12",
       "x": 545,
-      "y": 447,
+      "y": 435,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "1.64px"
+      "letter_spacing": "1.772px"
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "אויפרוף",
       "font": "Vilna Sofer Bold",
-      "size": 200,
+      "size": 194.4,
       "color": "#1f3a2a",
       "x": 545,
-      "y": 582,
+      "y": 569,
       "align": "center",
       "line_height": 0.95,
-      "letter_spacing": "4px"
+      "letter_spacing": "3.888px"
     },
     {
       "id": "small-4",
       "role": "small",
       "text": "של בננו החתן",
       "font": "Frank Ruhl Libre Bold",
-      "size": 25,
+      "size": 27,
       "color": "#3e2a18",
       "x": 545,
-      "y": 707,
+      "y": 695,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.5px"
+      "letter_spacing": "0.54px"
     },
     {
       "id": "name-1",
       "role": "name",
       "text": "יוסף נ״י",
       "font": "Vilna Sofer Bold",
-      "size": 46,
+      "size": 49.7,
       "color": "#2a1a0e",
       "x": 545,
-      "y": 753,
+      "y": 744,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.92px"
+      "letter_spacing": "0.994px"
     },
     {
       "id": "small-5",
       "role": "small",
       "text": "לרגל נישואיו בשעטו״מ",
       "font": "Frank Ruhl Libre Bold",
-      "size": 25,
+      "size": 27,
       "color": "#3e2a18",
       "x": 545,
-      "y": 798,
+      "y": 794,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.5px"
+      "letter_spacing": "0.54px"
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "שבת קודש פרשת מקץ",
       "font": "Frank Ruhl Libre Bold",
-      "size": 36,
+      "size": 38.9,
       "color": "#2a1a0e",
       "x": 545,
       "y": 851,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.72px"
+      "letter_spacing": "0.778px"
     },
     {
       "id": "small-6",
       "role": "small",
       "text": "ב׳ טבת תשפ״ז",
       "font": "Frank Ruhl Libre Bold",
-      "size": 25,
+      "size": 27,
       "color": "#3e2a18",
       "x": 545,
-      "y": 890,
+      "y": 894,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.5px"
+      "letter_spacing": "0.54px"
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "Shabbos, December 12, 2026",
       "font": "David Libre Bold",
-      "size": 27,
+      "size": 29.2,
       "color": "#2a1a0e",
       "x": 545,
-      "y": 924,
+      "y": 931,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.54px",
+      "letter_spacing": "0.584px",
       "dir": "ltr"
     },
     {
@@ -168,26 +160,26 @@
       "role": "big",
       "text": "בביהמ״ד בית יוסף",
       "font": "Frank Ruhl Libre Bold",
-      "size": 36,
+      "size": 38.9,
       "color": "#2a1a0e",
       "x": 545,
-      "y": 976,
+      "y": 988,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.72px"
+      "letter_spacing": "0.778px"
     },
     {
       "id": "english-2",
       "role": "english",
       "text": "1250 Ocean Ave  |  Brooklyn, NY",
       "font": "David Libre Bold",
-      "size": 27,
+      "size": 29.2,
       "color": "#2a1a0e",
       "x": 545,
-      "y": 1017,
+      "y": 1032,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.54px",
+      "letter_spacing": "0.584px",
       "dir": "ltr"
     },
     {
@@ -195,26 +187,26 @@
       "role": "name",
       "text": "קידושא רבה אחר התפילה",
       "font": "Vilna Sofer Bold",
-      "size": 30,
+      "size": 32.4,
       "color": "#2a1a0e",
       "x": 545,
-      "y": 1061,
+      "y": 1080,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.6px"
+      "letter_spacing": "0.648px"
     },
     {
       "id": "script-2",
       "role": "script",
       "text": "משה כהן וב״ב",
       "font": "Vilna Sofer Bold",
-      "size": 38,
+      "size": 41,
       "color": "#6a4a12",
       "x": 545,
-      "y": 1119,
+      "y": 1144,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.76px"
+      "letter_spacing": "0.82px"
     }
   ],
   "category": "bavarfen",

@@ -9,93 +9,85 @@
   "background": "designs/W2/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/wc-027",
   "idea": "Redo of W2 after Moshe's note: horseshoe-arch card on a velvet chair, kallah's bouquet",
-  "ornaments": [
-    {
-      "type": "divider",
-      "x": 542,
-      "y": 623,
-      "width": 160,
-      "color": "#6a4a12"
-    }
-  ],
+  "ornaments": [],
   "lines": [
     {
       "id": "script-1",
       "role": "script",
       "text": "שמחת",
       "font": "Vilna Sofer Bold",
-      "size": 82,
+      "size": 77.9,
       "color": "#6a4a12",
       "x": 542,
-      "y": 341,
+      "y": 343,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "1.64px"
+      "letter_spacing": "1.558px"
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "חתונה",
       "font": "Vilna Sofer Bold",
-      "size": 160,
+      "size": 171,
       "color": "#13224a",
       "x": 542,
-      "y": 457,
+      "y": 461,
       "align": "center",
       "line_height": 0.95,
-      "letter_spacing": "3.2px"
+      "letter_spacing": "3.42px"
     },
     {
       "id": "name-1",
       "role": "name",
       "text": "החתן יוסף נ״י",
       "font": "Vilna Sofer Bold",
-      "size": 44,
+      "size": 41.8,
       "color": "#2a1a0e",
       "x": 542,
-      "y": 576,
+      "y": 584,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.88px"
+      "letter_spacing": "0.836px"
     },
     {
       "id": "name-2",
       "role": "name",
       "text": "עב״ג הכלה מרים תחי׳",
       "font": "Vilna Sofer Bold",
-      "size": 44,
+      "size": 41.8,
       "color": "#2a1a0e",
       "x": 542,
-      "y": 633,
+      "y": 639,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.88px"
+      "letter_spacing": "0.836px"
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "ביום ג׳ פרשת ויגש",
       "font": "Frank Ruhl Libre Bold",
-      "size": 36,
+      "size": 34.2,
       "color": "#2a1a0e",
       "x": 542,
-      "y": 699,
+      "y": 702,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.72px"
+      "letter_spacing": "0.684px"
     },
     {
       "id": "small-1",
       "role": "small",
       "text": "ה׳ טבת תשפ״ז",
       "font": "Frank Ruhl Libre Bold",
-      "size": 25,
+      "size": 23.8,
       "color": "#3e2a18",
       "x": 542,
-      "y": 738,
+      "y": 740,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.5px"
+      "letter_spacing": "0.476px"
     },
     {
       "id": "english-1",
@@ -116,13 +108,13 @@
       "role": "big",
       "text": "באולם ארמון",
       "font": "Frank Ruhl Libre Bold",
-      "size": 36,
+      "size": 34.2,
       "color": "#2a1a0e",
       "x": 542,
-      "y": 823,
+      "y": 821,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.72px"
+      "letter_spacing": "0.684px"
     },
     {
       "id": "english-2",
@@ -132,7 +124,7 @@
       "size": 27,
       "color": "#2a1a0e",
       "x": 542,
-      "y": 864,
+      "y": 860,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.54px",

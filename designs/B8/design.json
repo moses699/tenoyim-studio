@@ -9,106 +9,98 @@
   "background": "designs/B8/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/bfm-006",
   "idea": "The Whisky Barrel",
-  "ornaments": [
-    {
-      "type": "divider",
-      "x": 540,
-      "y": 763,
-      "width": 160,
-      "color": "#6a4a12"
-    }
-  ],
+  "ornaments": [],
   "lines": [
     {
       "id": "script-1",
       "role": "script",
       "text": "שבת",
       "font": "Vilna Sofer Bold",
-      "size": 82,
+      "size": 96.8,
       "color": "#6a4a12",
       "x": 540,
-      "y": 424,
+      "y": 378,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "1.64px"
+      "letter_spacing": "1.936px"
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "אויפרוף",
       "font": "Vilna Sofer Bold",
-      "size": 200,
+      "size": 194.7,
       "color": "#4a2410",
       "x": 540,
-      "y": 559,
+      "y": 513,
       "align": "center",
       "line_height": 0.95,
-      "letter_spacing": "4px"
+      "letter_spacing": "3.894px"
     },
     {
       "id": "small-1",
       "role": "small",
       "text": "של בננו החתן",
       "font": "Frank Ruhl Libre Bold",
-      "size": 25,
+      "size": 29.5,
       "color": "#3e2a18",
       "x": 540,
-      "y": 682,
+      "y": 644,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.5px"
+      "letter_spacing": "0.59px"
     },
     {
       "id": "name-1",
       "role": "name",
       "text": "יוסף נ״י",
       "font": "Vilna Sofer Bold",
-      "size": 46,
+      "size": 54.3,
       "color": "#2a1a0e",
       "x": 540,
-      "y": 728,
+      "y": 699,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.92px"
+      "letter_spacing": "1.086px"
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "שבת קודש פרשת מקץ",
       "font": "Frank Ruhl Libre Bold",
-      "size": 36,
+      "size": 42.5,
       "color": "#2a1a0e",
       "x": 540,
-      "y": 791,
+      "y": 780,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.72px"
+      "letter_spacing": "0.85px"
     },
     {
       "id": "small-2",
       "role": "small",
       "text": "ב׳ טבת תשפ״ז",
       "font": "Frank Ruhl Libre Bold",
-      "size": 25,
+      "size": 29.5,
       "color": "#3e2a18",
       "x": 540,
-      "y": 831,
+      "y": 827,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.5px"
+      "letter_spacing": "0.59px"
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "Shabbos, December 12, 2026",
       "font": "David Libre Bold",
-      "size": 27,
+      "size": 31.9,
       "color": "#2a1a0e",
       "x": 540,
-      "y": 865,
+      "y": 867,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.54px",
+      "letter_spacing": "0.638px",
       "dir": "ltr"
     },
     {
@@ -116,26 +108,26 @@
       "role": "big",
       "text": "בביהמ״ד בית יוסף",
       "font": "Frank Ruhl Libre Bold",
-      "size": 36,
+      "size": 42.5,
       "color": "#2a1a0e",
       "x": 540,
-      "y": 915,
+      "y": 932,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.72px"
+      "letter_spacing": "0.85px"
     },
     {
       "id": "english-2",
       "role": "english",
       "text": "1250 Ocean Ave  |  Brooklyn, NY",
       "font": "David Libre Bold",
-      "size": 27,
+      "size": 31.9,
       "color": "#2a1a0e",
       "x": 540,
-      "y": 956,
+      "y": 981,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.54px",
+      "letter_spacing": "0.638px",
       "dir": "ltr"
     },
     {
@@ -143,26 +135,26 @@
       "role": "name",
       "text": "קידושא רבה אחר התפילה",
       "font": "Vilna Sofer Bold",
-      "size": 30,
+      "size": 35.4,
       "color": "#2a1a0e",
       "x": 540,
-      "y": 999,
+      "y": 1034,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.6px"
+      "letter_spacing": "0.708px"
     },
     {
       "id": "script-2",
       "role": "script",
       "text": "משה כהן וב״ב",
       "font": "Vilna Sofer Bold",
-      "size": 38,
+      "size": 44.8,
       "color": "#6a4a12",
       "x": 540,
-      "y": 1054,
+      "y": 1104,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.76px"
+      "letter_spacing": "0.896px"
     }
   ],
   "category": "bavarfen",
