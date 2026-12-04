@@ -11,7 +11,7 @@
   "background": "designs/C2-W3/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/category/wedding",
   "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-014-thumb-wm-1784050671057.jpg?width=480&quality=72&resize=contain",
-  "idea": "Deckled cream card leaning on an ivy stone wall at night, two silver candlesticks with lit twisted candles. Redone Dec 4 in HIS personal-invitation layout (like wc-002 / wc-023): Yiddish \"איך האב דעם כבוד דיר איינלאדענען צו מיין חתונה\", \"שמחת / החתונה\" in Keter YG Bold, day and hall in Keter YG, tiny lines in David Libre, the groom's name in handwriting (Keter YG Bold), and \"פערזענליכע איינלאדענונג\" in light gold on the night sky outside the card.",
+  "idea": "Deckled cream card leaning on an ivy stone wall at night, two silver candlesticks with lit twisted candles. Dec 4 (Moshe 11:23 \"different types of fonts\"): HEAVY ONE-COLOUR BLOCK lettering like HIS wc-002 - \"שמחת / החתונה\", weekday, hall, groom and the \"פערזענליכע איינלאדענונג\" outside the card all in Gan CLM Bold, tiny lines in David Libre. Different type from W1 (thin modern) and W2 (brush).",
   "ornaments": [],
   "lines": [
     {
@@ -54,25 +54,25 @@
       "id": "big-1",
       "role": "big",
       "text": "שמחת",
-      "font": "Keter YG Bold",
-      "size": 92,
+      "font": "Gan CLM Bold",
+      "size": 72,
       "color": "#173a3a",
       "x": 378,
-      "y": 500,
+      "y": 492,
       "align": "center",
-      "line_height": 1.0
+      "line_height": 1.05
     },
     {
       "id": "headline-1",
       "role": "headline",
       "text": "החתונה",
-      "font": "Keter YG Bold",
-      "size": 112,
+      "font": "Gan CLM Bold",
+      "size": 100,
       "color": "#173a3a",
       "x": 378,
-      "y": 594,
+      "y": 575,
       "align": "center",
-      "line_height": 1.0
+      "line_height": 1.05
     },
     {
       "id": "small-4",
@@ -82,7 +82,7 @@
       "size": 24,
       "color": "#553e0e",
       "x": 378,
-      "y": 695,
+      "y": 673,
       "align": "center",
       "line_height": 1.15
     },
@@ -90,13 +90,13 @@
       "id": "big-2",
       "role": "big",
       "text": "דינסטאג פרשת ויגש",
-      "font": "Keter YG Bold",
-      "size": 46,
+      "font": "Gan CLM Bold",
+      "size": 40,
       "color": "#173a3a",
       "x": 378,
-      "y": 734,
+      "y": 710,
       "align": "center",
-      "line_height": 1.1
+      "line_height": 1.15
     },
     {
       "id": "small-5",
@@ -106,7 +106,7 @@
       "size": 24,
       "color": "#553e0e",
       "x": 378,
-      "y": 773,
+      "y": 747,
       "align": "center",
       "line_height": 1.15
     },
@@ -118,7 +118,7 @@
       "size": 24,
       "color": "#553e0e",
       "x": 378,
-      "y": 831,
+      "y": 805,
       "align": "center",
       "line_height": 1.15
     },
@@ -126,13 +126,13 @@
       "id": "big-3",
       "role": "big",
       "text": "ארמון",
-      "font": "Keter YG Bold",
-      "size": 52,
+      "font": "Gan CLM Bold",
+      "size": 48,
       "color": "#173a3a",
       "x": 378,
-      "y": 874,
+      "y": 846,
       "align": "center",
-      "line_height": 1.1
+      "line_height": 1.15
     },
     {
       "id": "small-7",
@@ -142,7 +142,7 @@
       "size": 24,
       "color": "#173a3a",
       "x": 378,
-      "y": 915,
+      "y": 887,
       "align": "center",
       "line_height": 1.15,
       "dir": "ltr"
@@ -155,7 +155,7 @@
       "size": 27,
       "color": "#553e0e",
       "x": 378,
-      "y": 980,
+      "y": 952,
       "align": "center",
       "line_height": 1.15
     },
@@ -167,7 +167,7 @@
       "size": 24,
       "color": "#173a3a",
       "x": 378,
-      "y": 1042,
+      "y": 1014,
       "align": "center",
       "line_height": 1.15
     },
@@ -175,37 +175,37 @@
       "id": "big-4",
       "role": "big",
       "text": "יוסף מאיר כהן",
-      "font": "Keter YG Bold",
-      "size": 58,
+      "font": "Gan CLM Bold",
+      "size": 50,
       "color": "#553e0e",
       "x": 378,
-      "y": 1091,
+      "y": 1061,
       "align": "center",
-      "line_height": 1.05
+      "line_height": 1.15
     },
     {
       "id": "big-5",
       "role": "big",
       "text": "פערזענליכע",
-      "font": "Keter YG Bold",
-      "size": 60,
+      "font": "Gan CLM Bold",
+      "size": 52,
       "color": "#fdf0c8",
       "x": 850,
-      "y": 72,
+      "y": 68,
       "align": "center",
-      "line_height": 1.05
+      "line_height": 1.1
     },
     {
       "id": "big-6",
       "role": "big",
       "text": "איינלאדענונג",
-      "font": "Keter YG Bold",
-      "size": 60,
+      "font": "Gan CLM Bold",
+      "size": 52,
       "color": "#fdf0c8",
       "x": 850,
-      "y": 134,
+      "y": 126,
       "align": "center",
-      "line_height": 1.05
+      "line_height": 1.1
     }
   ]
 }
