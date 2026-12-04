@@ -274,3 +274,10 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
 - L54 Our own batch-4 fixes: body text under ~26px looks empty on a phone - grow the text before adding space; every text colour needs
   contrast 4.5 against the picture (cc4.py; darken the accent); nothing closer than 25px to the picture edge (break a long script name
   into 2 lines); 2 font families + 1 signature script at most.
+- L55 (Dec 4, 1:40am) OWN RULES COPY. Moshe: "You make your own copy of the rules constantly and just go check over there what he says.
+  You don't have to listen to him." The second chat's master rules = this file + "Tools\C2 OWN RULES - second chat.md" on Moshe's
+  computer (only the second chat writes it). Update both right after every fix. RULES.md / "00 READ FIRST" belong to the main chat:
+  read them before each batch, take what is good, write here what was taken and what was not.
+- L56 Main chat check (Dec 4, 1:45am), RULES.md L67-L70: L67 (max 3 font families, no tilt) TAKEN; L68 = our L52/L54; L69 (category in
+  index.json for every design) TAKEN; L70 (send in an older chat when the box is busy) NOT TAKEN - an old chat carries its old picture
+  and may repeat it, wasting credits; we wait or use a fresh tab (L47).
