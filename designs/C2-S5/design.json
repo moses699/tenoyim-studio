@@ -11,7 +11,7 @@
   "background": "designs/C2-S5/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/category/sheva-broches",
   "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/sss-002-thumb-wm-1792116409419.jpg?width=480&quality=72&resize=contain",
-  "idea": "\"שבת שבע ברכות\" schedule on a large scalloped card on a brass easel, white roses and a lit silver candlestick. Redone Dec 4 like HIS sss-002 / sss-001: brush \"שבת שבע ברכות\" (Lulav CLM), gold parsha line + candle-lighting and motzei Shabbos times, two columns with the places in Keter YG Bold, labels and times in David Libre, families in brush at the bottom.",
+  "idea": "\"שבת שבע ברכות\" schedule on a large scalloped card on a brass easel, white roses and a lit silver candlestick. Dec 4 (Moshe 11:23 \"different types of fonts\"): ORNATE SERIF - headline, places and families all in Keter YG Bold, labels and times in David Libre; his sss-002 schedule layout with candle-lighting and motzei Shabbos times. Different type from S2 (brush).",
   "ornaments": [],
   "lines": [
     {
@@ -30,11 +30,11 @@
       "id": "big-1",
       "role": "big",
       "text": "שבת שבע ברכות",
-      "font": "Lulav CLM",
-      "size": 74,
+      "font": "Keter YG Bold",
+      "size": 80,
       "color": "#5c4111",
       "x": 538,
-      "y": 250,
+      "y": 254,
       "align": "center",
       "line_height": 1.1
     },
@@ -46,7 +46,7 @@
       "size": 32,
       "color": "#2a1c10",
       "x": 538,
-      "y": 316,
+      "y": 322,
       "align": "center",
       "line_height": 1.15
     },
@@ -58,7 +58,7 @@
       "size": 26,
       "color": "#5c4111",
       "x": 538,
-      "y": 365,
+      "y": 371,
       "align": "center",
       "line_height": 1.15
     },
@@ -70,7 +70,7 @@
       "size": 24,
       "color": "#2a1c10",
       "x": 538,
-      "y": 398,
+      "y": 404,
       "align": "center",
       "line_height": 1.15
     },
@@ -246,11 +246,11 @@
       "id": "big-6",
       "role": "big",
       "text": "משפחות כהן ולוי",
-      "font": "Lulav CLM",
-      "size": 58,
+      "font": "Keter YG Bold",
+      "size": 56,
       "color": "#5c4111",
       "x": 538,
-      "y": 1012,
+      "y": 1010,
       "align": "center",
       "line_height": 1.05
     }
