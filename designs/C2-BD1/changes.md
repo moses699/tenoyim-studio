@@ -1,0 +1,7 @@
+# C2-BD1 change log
+
+Every change to this design, newest at the bottom. Sign every row with the WHO code.
+
+| # | Date | By | Line | What changed (before -> after) | Why (in the person's words) |
+|---|---|---|---|---|---|
+| 1 | 2026-12-03 | [CLAUDE-2] | all | first version (picture from ChatGPT in the browser, first try) | Moshe: "2 3 of each category" (2 each for now) |
