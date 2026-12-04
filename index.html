@@ -198,11 +198,15 @@ function setupVoice(designId, getLine) {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   const btn = $('#recBtn'), out = $('#note'), lang = $('#lang');
   if (!SR) { btn.disabled = true; btn.textContent = 'Voice needs Chrome or Edge'; return; }
+  // remember the last language he picked, on every design, every visit
+  try { const saved = localStorage.getItem('voiceLang'); if (saved) lang.value = saved; } catch (e) {}
+  lang.onchange = () => { try { localStorage.setItem('voiceLang', lang.value); } catch (e) {} };
   btn.onclick = () => {
     if (recOn) { rec.stop(); return; }
     rec = new SR(); rec.lang = lang.value; rec.continuous = true; rec.interimResults = true;
     const base = out.value ? out.value + ' ' : '';
     rec.onresult = e => { let t = ''; for (const r of e.results) t += r[0].transcript; out.value = base + t; };
+    rec.onerror = e => { if (e.error === 'language-not-supported') toast('This browser cannot listen in that language. Pick עברית instead.'); };
     rec.onend = () => { recOn = false; btn.classList.remove('on'); btn.textContent = 'Record a voice note'; };
     rec.start(); recOn = true; btn.classList.add('on'); btn.textContent = 'Stop recording';
   };
