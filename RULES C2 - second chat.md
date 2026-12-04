@@ -408,3 +408,7 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   Shlomo Bold + Frank Ruhl Libre Bold small (his mt-019); C2-BO2 = huge Karantina Light "פדיון הבן" (his ph-017, the card it was
   copied from) + Karantina Bold day/hall/parents + Frank Ruhl Bold small. Karantina Light has no "!" - an exclamation mark in it
   falls back to a heavy wrong glyph, so leave it out ("מזל / טוב").
+- L79 (Dec 4, 4:05pm) L77 round 3 done: C2-G1 = Shlomo Bold "קידושא רבא" + Frank Ruhl Bold small (his k-158); C2-BO1 = Shlomo
+  Bold "ברית" smaller above "מילה" (L39) + Frank Ruhl Bold small (his br-011); C2-G2 = Lulav brush kept + Keter YG Medium small.
+  A font swap changes the line box, so RUN THE CONTRAST CHECK AGAIN after every font change: C2-G2's light plum accent line fell
+  to 4.2 and was darkened to #5c1d39.
