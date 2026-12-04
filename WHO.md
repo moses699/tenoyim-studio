@@ -15,3 +15,5 @@ How to see it: github.com/moses699/tenoyim-studio/commits (each line starts with
 All commits under moses699 before this file were made by [CLAUDE-MAIN], EXCEPT "Create 2026-12-03_19-24.md" (the B3 voice note
 "your font is all on the right side and the top left is empty"), saved from the website by a person on Moshe's GitHub login
 (Moshe or whoever used his computer). Anything the other chat uploaded would be from [CLAUDE-2].
+
+Since Dec 3, 8:10 pm: [CLAUDE-MAIN] saves straight to GitHub through the Claude GitHub app (no Chrome).
