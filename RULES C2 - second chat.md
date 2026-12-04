@@ -412,3 +412,7 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   Bold "ברית" smaller above "מילה" (L39) + Frank Ruhl Bold small (his br-011); C2-G2 = Lulav brush kept + Keter YG Medium small.
   A font swap changes the line box, so RUN THE CONTRAST CHECK AGAIN after every font change: C2-G2's light plum accent line fell
   to 4.2 and was darkened to #5c1d39.
+- L80 (Dec 4, 4:20pm) L77 round 4 done: C2-H1 = Sefer Torah letters Stam Ashkenaz CLM (crowns) + Frank Ruhl Bold small (his
+  hst-003); C2-H2 = Vilna Sofer Bold + Frank Ruhl Bold small (his hst-002); C2-S4 = Shlomo Bold "שבע" smaller above "ברכות" (L39)
+  + Frank Ruhl Bold small (his sb-014). STaM letters with crowns are right for a Sefer Torah card; keep them for that kind of
+  simcha, not for a plain headline.
