@@ -33,3 +33,11 @@ Jerusalem image, papercut, wedding/bridal card images. Count those as used.
 | (planned) B8 | Bavarfen | round card on an oak whisky barrel head, gift crate, tumblers | flat lay, round | oak, amber, iron |
 | (planned) B9 | Bavarfen | chipped black slate on seforim in a shul window, silver snuff box | off-centre, chipped slate | slate, stone, silver |
 | C2 status | - | Moshe's verdicts (Dec 3): C2-S1 sheva brachos seudah + C2-U1 first yarmulka = good, posted. C2-T1 plate, C2-W1 wedding hall, C2-B1 Torah mantel = redone v2 and posted; C2-B1 "everything else looks beautiful" once שמחת was gone | | |
+
+## Batch of 12 - DONE 2026-12-03 (by [CLAUDE-MAIN]) - on the studio
+T1R cut-corner card, gold rings, green velvet, calla lilies | T2R arch card, Shas gift + pocket watch | T3 chipped marble, olive garden, vodka |
+T4 clarinet on accordion (poster) | W5R scalloped card on the kittel + gartel | W6 violin + white roses (poster) | W7 scroll on rollers |
+W8 marble staircase, navy wall (poster) | B7 gold baroque frame, candlesticks | B8 round card on a whisky barrel | B9 black slate on seforim (poster).
+T5 (oval card on a silver tray with pomegranates) REJECTED: looks like a seder plate (L55).
+Asked for next: T6 gothic-arch card + two becher touching; W9 horseshoe-arch card on a velvet chair + bouquet (W2 redo);
+B10 deckle card centered behind whisky decanter (B3 redo, balanced).

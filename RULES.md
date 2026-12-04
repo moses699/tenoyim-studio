@@ -238,3 +238,9 @@ L52 (2026-12-03): Make pictures in chatgpt.com inside the Claude built-in browse
   ChatGPT desktop app and never his screen. Send all prompts first, keep each chat URL, come back and pull each picture
   with the canvas -> dataURL JS (no Download click: that opens a Save box on his screen).
 L53 (2026-12-03): Spelling of the aufruf word = his spelling: אויפרוף (and באווארפן). Check every Yiddish word against his site.
+L54 (2026-12-03, Moshe): A voice note is DONE only when the design itself is redone and back on the studio. Writing a rule is
+  not enough. After reading notes: redo every noted design in the same session, then list it in NOTES DONE.md.
+L55 (2026-12-03, Moshe): No round or oval tray with foods placed around a card: it looks like a seder plate (k'arah). Never
+  arrange items in a ring around the card.
+L56 (2026-12-03, Moshe): Dark posters (text on a dark wall/velvet/slate) get the SHORT text set (headline, names, date, place)
+  so the text has air; never squeeze the full invitation into the dark area.

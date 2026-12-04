@@ -1,0 +1,183 @@
+{
+  "id": "T2R",
+  "title": "T2R The Shas Gift",
+  "status": "new",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/T2R/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
+  "idea": "The Shas Gift",
+  "ornaments": [
+    {
+      "type": "divider",
+      "x": 602,
+      "y": 604,
+      "width": 160,
+      "color": "#6a4a12"
+    }
+  ],
+  "lines": [
+    {
+      "id": "script-1",
+      "role": "script",
+      "text": "שמחת",
+      "font": "Vilna Sofer Bold",
+      "size": 73,
+      "color": "#6a4a12",
+      "x": 602,
+      "y": 321,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": "1.46px"
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "תנאים",
+      "font": "Vilna Sofer Bold",
+      "size": 164.7,
+      "color": "#6e1424",
+      "x": 602,
+      "y": 434,
+      "align": "center",
+      "line_height": 0.95,
+      "letter_spacing": "3.294px"
+    },
+    {
+      "id": "name-1",
+      "role": "name",
+      "text": "החתן יוסף נ״י",
+      "font": "Vilna Sofer Bold",
+      "size": 39.2,
+      "color": "#2a1a0e",
+      "x": 602,
+      "y": 549,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": "0.784px"
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "עב״ג",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 22.2,
+      "color": "#3e2a18",
+      "x": 602,
+      "y": 587,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": "0.444px"
+    },
+    {
+      "id": "name-2",
+      "role": "name",
+      "text": "הכלה מרים תחי׳",
+      "font": "Vilna Sofer Bold",
+      "size": 39.2,
+      "color": "#2a1a0e",
+      "x": 602,
+      "y": 625,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": "0.784px"
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#2a1a0e",
+      "x": 602,
+      "y": 681,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": "0.64px"
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 22.2,
+      "color": "#3e2a18",
+      "x": 602,
+      "y": 716,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": "0.444px"
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3, 2026",
+      "font": "David Libre Bold",
+      "size": 27,
+      "color": "#2a1a0e",
+      "x": 602,
+      "y": 746,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": "0.54px",
+      "dir": "ltr"
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "באולם ארמון",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#2a1a0e",
+      "x": 602,
+      "y": 791,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": "0.64px"
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1250 Ocean Ave  |  Brooklyn, NY",
+      "font": "David Libre Bold",
+      "size": 27,
+      "color": "#2a1a0e",
+      "x": 602,
+      "y": 828,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": "0.54px",
+      "dir": "ltr"
+    },
+    {
+      "id": "script-2",
+      "role": "script",
+      "text": "משה כהן וב״ב",
+      "font": "Vilna Sofer Bold",
+      "size": 33.8,
+      "color": "#6a4a12",
+      "x": 602,
+      "y": 876,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": "0.676px"
+    },
+    {
+      "id": "script-3",
+      "role": "script",
+      "text": "יעקב שטרן וב״ב",
+      "font": "Vilna Sofer Bold",
+      "size": 33.8,
+      "color": "#6a4a12",
+      "x": 602,
+      "y": 919,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": "0.676px"
+    }
+  ],
+  "category": "tenoyim",
+  "made_by": "[CLAUDE-MAIN]"
+}
