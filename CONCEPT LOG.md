@@ -105,3 +105,9 @@ B13 silver-bound siddur in front of a capsule card, navy velvet; one-word "או�
 B14 poster: one silver becher overflowing with red wine on plain black, text column on the left (his bfm-008) - Shlomo Bold + David Libre Bold
 B15 open Chumash with a red ribbon lying left, leaf-shaped card on the right (his bfm-012); one-word "באווארפן", black + wine red - Romm Vilna Title + David Libre Medium
 Shapes used now also: capsule, leaf.
+
+## English cards - 2026-12-04 (by [CLAUDE-MAIN]) - his English set-up: script hero word + serif/sans caps details, script hosts
+EN1 Sheva Brachos (English): ogee-arch ivory card, crystal bowl of sugared almonds + stephanotis, gold-rimmed table - Great Vibes + Cinzel (his sb-025)
+EN2 Vach Nacht (English): white card with a top tab, glass hurricane candle + white siddur, powder-blue night room - Pinyon Script + Montserrat (his vn-115)
+EN3 Aufruf (English): banner card with a swallowtail bottom on a walnut stand, brass ner tamid, aron kodesh behind - Alex Brush + Playfair Display (his bfm-015)
+Shapes used now also: ogee arch, top tab, swallowtail banner.

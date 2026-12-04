@@ -480,6 +480,21 @@
       "id": "B15",
       "title": "B15 The Open Chumash",
       "category": "bavarfen"
+    },
+    {
+      "id": "EN1",
+      "title": "EN1 Sheva Brachos (English) - Sugared Almonds",
+      "category": "sheva-brachos"
+    },
+    {
+      "id": "EN3",
+      "title": "EN3 Aufruf (English) - The Ner Tamid",
+      "category": "bavarfen"
+    },
+    {
+      "id": "EN2",
+      "title": "EN2 Vach Nacht (English) - Hurricane Candle",
+      "category": "its-a-boy"
     }
   ],
   "categories": [

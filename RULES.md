@@ -300,3 +300,7 @@ L73 (2026-12-04): A ONE-line "שמחת תנאים" headline (his tbs-053) may be
 L74 (2026-12-04, Moshe: "The fonts are all the same fonts ... check again every single time the competitions with fonts"): every design's headline
 lettering is taken from ONE of his cards of the same category (named in its changes.md row), and no two designs made in the same round share a lettering type.
 Before any new design, read that category's "Fonts and layouts" section in its rule book. Vilna Sofer Bold is retired as a headline font (it was on 40 designs).
+L75 (2026-12-04): English cards follow HIS English set-up: a script hero word (Great Vibes / Pinyon Script / Alex Brush), small caps details in ONE clean
+face (Cinzel / Montserrat / Playfair Display), the day / place / hosts in the script. Script fonts are ONLY for English cards - English lines on Hebrew
+cards stay plain David / Frank Ruhl (L8). design.json gets "language": "en" (check_text then skips the Hebrew date check). Google fonts must be
+loaded as local files when measuring (the sandbox browser can't reach fonts.googleapis.com): fetch them through the built-in browser first.
