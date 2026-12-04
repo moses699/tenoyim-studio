@@ -374,3 +374,5 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
 - L72 (Dec 4, 1pm) Round done: C2-H2 = classic sefer Drugulin CLM (his hst-007), different type from H1 (thin); C2-SH1 = light
   calligraphic Ellinia CLM with small "למעמד" (his sh-006/sh-004); C2-SH2 = tall condensed Karantina with small "למעמד" (his
   sh-008/sh-002). Bidi check: English address and time go on their OWN line, never mixed with "·" into a Hebrew line.
+- L73 (Dec 4, 1:20pm) Round done: C2-CB1 = heavy block Gan CLM, "קידושא רבא" big like his cb-015; C2-CB2 = tall condensed
+  Karantina "חתן בראשית / קידוש" like his cb-001; C2-MM1 = ornate serif Keter YG (his only Melava Malka card is English).
