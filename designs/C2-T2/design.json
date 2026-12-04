@@ -11,7 +11,7 @@
   "background": "designs/C2-T2/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
   "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-023-thumb-wm-1791827793813.jpg?width=480&quality=72&resize=contain",
-  "idea": "Flat lay: scalloped cream card with pressed gold olive branches in the corners on sage silk moire. Redone Dec 4 in HIS one-line tenoyim layout (tbs-047 / tbs-049): blessing lines, \"שמחת תנאים\" on ONE line in heavy Suez One, chosson and kallah names BELOW the headline in gold, small text in Miriam Libre, parents in brush calligraphy at the bottom (Lulav CLM).",
+  "idea": "Flat lay: scalloped cream card with pressed gold olive branches in the corners on sage silk moire. Dec 4 (Moshe 11:23 \"all the same fonts\"): BRUSH lettering like HIS tcs-024 / tcs-0188 - \"שמחת תנאים\" on one line and the chosson / kallah names in Lulav CLM brush, day / hall / parents in heavy Suez One, small text in Miriam Libre. His tbs-047 layout (one-line headline, names below).",
   "ornaments": [],
   "lines": [
     {
@@ -66,13 +66,13 @@
       "id": "headline-1",
       "role": "headline",
       "text": "שמחת תנאים",
-      "font": "Suez One",
-      "size": 118,
+      "font": "Lulav CLM",
+      "size": 112,
       "color": "#2f3b26",
       "x": 545,
-      "y": 431,
+      "y": 426,
       "align": "center",
-      "line_height": 1.1
+      "line_height": 1.15
     },
     {
       "id": "small-5",
@@ -82,7 +82,7 @@
       "size": 26,
       "color": "#2f3b26",
       "x": 545,
-      "y": 529,
+      "y": 524,
       "align": "center",
       "line_height": 1.15
     },
@@ -90,13 +90,13 @@
       "id": "big-1",
       "role": "big",
       "text": "יוסף נ״י",
-      "font": "Suez One",
-      "size": 46,
+      "font": "Lulav CLM",
+      "size": 50,
       "color": "#5c4111",
       "x": 545,
-      "y": 571,
+      "y": 568,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.1
     },
     {
       "id": "small-6",
@@ -106,7 +106,7 @@
       "size": 26,
       "color": "#2f3b26",
       "x": 546,
-      "y": 618,
+      "y": 615,
       "align": "center",
       "line_height": 1.15
     },
@@ -114,13 +114,13 @@
       "id": "big-2",
       "role": "big",
       "text": "מרים תחי׳",
-      "font": "Suez One",
-      "size": 46,
+      "font": "Lulav CLM",
+      "size": 50,
       "color": "#5c4111",
       "x": 545,
-      "y": 660,
+      "y": 658,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.1
     },
     {
       "id": "small-7",
@@ -215,33 +215,33 @@
       "size": 24,
       "color": "#5c4111",
       "x": 545,
-      "y": 1056,
+      "y": 1054,
       "align": "center",
       "line_height": 1.15
     },
     {
-      "id": "big-5",
-      "role": "big",
+      "id": "small-13",
+      "role": "small",
       "text": "משה כהן וב״ב",
-      "font": "Lulav CLM",
-      "size": 42,
+      "font": "Suez One",
+      "size": 36,
       "color": "#2f3b26",
       "x": 545,
-      "y": 1096,
+      "y": 1092,
       "align": "center",
-      "line_height": 1.1
+      "line_height": 1.15
     },
     {
-      "id": "big-6",
-      "role": "big",
+      "id": "small-14",
+      "role": "small",
       "text": "יעקב שטרן וב״ב",
-      "font": "Lulav CLM",
-      "size": 42,
+      "font": "Suez One",
+      "size": 36,
       "color": "#2f3b26",
       "x": 545,
-      "y": 1142,
+      "y": 1134,
       "align": "center",
-      "line_height": 1.1
+      "line_height": 1.15
     }
   ]
 }
