@@ -1,0 +1,139 @@
+{
+  "id": "C2-G2",
+  "title": "C2-G2 Kiddush - The Pink Cake",
+  "status": "new",
+  "category": "its-a-girl",
+  "made_by": "[CLAUDE-2]",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/C2-G2/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/category/its-a-girl",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/preview-k-020-1779682626706.png?width=480&quality=72&resize=contain",
+  "idea": "Poster: a pink-iced cake on a glass stand and one silver becher of wine against a blush wall; \"קידושא / רבא\" big at the top, details in the free left column.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "בשבח והודיה להשי״ת על הולדת בתנו שתחי׳",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 37,
+      "color": "#66223a",
+      "x": 540,
+      "y": 90,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "headline-1",
+      "role": "headline",
+      "text": "קידושא",
+      "font": "Vilna Sofer Bold",
+      "size": 192,
+      "color": "#4a1830",
+      "x": 540,
+      "y": 224,
+      "align": "center",
+      "line_height": 0.98
+    },
+    {
+      "id": "headline-2",
+      "role": "headline",
+      "text": "רבא",
+      "font": "Vilna Sofer Bold",
+      "size": 192,
+      "color": "#4a1830",
+      "x": 540,
+      "y": 438,
+      "align": "center",
+      "line_height": 0.98
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "לרגל הולדת בתי שתחי׳",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 45,
+      "color": "#66223a",
+      "x": 540,
+      "y": 569,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "שבת קודש פרשת בשלח",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 44,
+      "color": "#4a1830",
+      "x": 290,
+      "y": 714,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "בביהמ״ד דברי חיים",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 51,
+      "color": "#4a1830",
+      "x": 290,
+      "y": 858,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1520 50th St.",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 33,
+      "color": "#4a1830",
+      "x": 290,
+      "y": 928,
+      "align": "center",
+      "line_height": 1.15,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-5",
+      "role": "big",
+      "text": "אחר התפילה",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 38,
+      "color": "#66223a",
+      "x": 290,
+      "y": 1016,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-6",
+      "role": "big",
+      "text": "המזמינים בשמחה",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 33,
+      "color": "#4a1830",
+      "x": 290,
+      "y": 1188,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-7",
+      "role": "big",
+      "text": "יוסף ורייזי ווייס",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 59,
+      "color": "#4a1830",
+      "x": 290,
+      "y": 1263,
+      "align": "center",
+      "line_height": 1.15
+    }
+  ]
+}
