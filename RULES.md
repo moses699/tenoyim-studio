@@ -148,6 +148,16 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   ALL notes newer than the last "Notes read up to" line in NOTES DONE.md, acting on each, writing each as a rule, then updating that line.
 - L35 Which chat reads which notes (Moshe, Dec 3: "How do I know the other chat to tell him to check only his?"): the second chat acts
   only on notes for designs whose IDs start with C2-; the main chat acts on all other notes. Both use NOTES DONE.md so no note is done twice.
+- L36 Be fast on Moshe's computer (Moshe, Dec 3: "go in, create fast. Don't wait till he gives you back. Go out, come back two,
+  three minutes later, check what he did, save it. I need a computer"): send ALL prompts in one go (one new ChatGPT chat each),
+  release the computer at once, come back after ~3 minutes to check, push back (L27/L31) and download, then release again.
+- L37 ChatGPT app, technical (Dec 3): on a NEW chat the message box is in the MIDDLE of the screen (about x 850, y 390 on the
+  LS27D36xG monitor), not at the bottom. Click it, type, press Return right away (no extra click in between), then check that
+  "Creating image" appears. A missed click makes the next prompt pile onto the old one in the same box.
+- L38 Read before every prompt (Moshe, Dec 3: "Before you create a prompt every single time, you go to the rule book for that specific
+  one and for the general rule book"): before EVERY prompt read rulebooks/00 HOW HE THINKS, the category's rule book, rulebooks/12
+  Font colours, RULES.md (all of it) and CONCEPT LOG.md. Also check what the other chat is making right now (its ChatGPT chat titles
+  and CONCEPT LOG) so the two chats never make the same idea (B5 Torah crown was swapped for a Shabbos hat for this reason).
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
