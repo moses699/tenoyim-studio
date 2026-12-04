@@ -20,6 +20,7 @@ request really can't be understood.
   - `ornaments`: the small divider line under the headline (`x`, `y`, `width`, `color`).
   - `status`: `new`, `needs-work` or `approved`. `background`: the scene picture. Don't replace it unless asked.
 - `designs/<ID>/changes.md`: the change log for that design (a table). YOU must add to it.
+- In every changes.md row write the exact before -> after for colour, font, size and position (e.g. colour #3a2414 -> #6e1424), so Claude can learn the designer's taste.
 - WHO CODE (required): every commit message you make starts with `[DESIGNER-AI]`, and every row you add to changes.md says `By: [DESIGNER-AI]`. See WHO.md.
 - `CONCEPT LOG.md`: every idea already used. Read it before a new design; add a line after.
 - `rulebooks/`: one rule book per category + `00 HOW HE THINKS - read first.md`. Read 00 and the design's category book before any change.

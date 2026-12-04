@@ -123,6 +123,21 @@ After every redo, write here what went wrong and the wording that fixes it, and 
 - L26 Who posted what (Moshe, Dec 3: "I need to know who is posting what ... a code"). Every save starts with a WHO code: [MOSHE],
   [DESIGNER], [DESIGNER-AI], [CLAUDE-MAIN] (main chat), [CLAUDE-2] (second chat). Commit message starts with it; note files end with
   _CODE.md; every changes.md row says "By: [CODE]". The website asks "Who are you?" once and signs every voice note. See WHO.md.
+- L27 Push back on ChatGPT (Moshe, Dec 3: "if ChatGPT gives it back to you wrong based on your prompt, push back and make a rule next
+  time to give him the prompt clearer"). Check every picture against the prompt (blank panel? size? things where asked? nothing from
+  the no-list? whole object in frame?). If wrong: reply in the SAME ChatGPT chat with the exact fix ("the panel has letters - make it
+  completely blank, change nothing else"), and add the cause to "PROMPT FIXES" below as a new prompt sentence for next time.
+  PROMPT FIXES (add here): (1) say "completely blank: no text, no letters, no Hebrew, no logos" at the START and the END; (2) give
+  sizes as % of image height and width; (3) say "clearly overlaps only the lower-left corner" for props.
+- L28 Learn from the designer (Moshe, Dec 3: "whatever the designer gives you, you learn from him ... look at how he changed colors").
+  After each designer round run tools/learn_from_designer.py (lists every [DESIGNER]/[DESIGNER-AI] change: font, size, colour,
+  position, text) and read his voice notes; any change he makes 2+ times becomes a rule here; a colour change -> update
+  rulebooks/12 Font colours.md. His taste beats our rules when they disagree.
+- L29 The automated day (goal, Moshe: "I'm not involved with this anymore ... over and over until you have this down to a science"):
+  read RULES + rule books + CONCEPT LOG -> pick 5-10 NEW concepts (mix categories and card kinds) -> prompts -> ChatGPT (L27 push back)
+  -> layout with the rule-book fonts and colours (rulebooks/12) -> check_text + side by side with his, full and phone size -> self-score
+  vs his (headline size ratio, two-treatment headline, signature, colours from the picture, fullness) and redo anything weaker ->
+  upload with [CLAUDE-MAIN] -> add to CONCEPT LOG -> write every new lesson as a rule (L23).
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
