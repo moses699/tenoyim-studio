@@ -1,0 +1,103 @@
+{
+  "id": "C2-CB1",
+  "title": "C2-CB1 Chusen Bereishis - Simchas Torah Flags",
+  "status": "new",
+  "category": "chusen-bereishis",
+  "made_by": "[CLAUDE-2]",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/C2-CB1/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/category/chusen-beryeishes",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/card-001-thumb-wm-1791257981829.jpg?width=480&quality=72&resize=contain",
+  "idea": "Poster: three vintage Simchas Torah flags (lions + Torah, no words) and the apple with a candle, on deep navy. Nostalgic chassidish Simchas Torah, which none of his cards show.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "ושמחת בחגך",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 34,
+      "color": "#e6b85c",
+      "x": 540,
+      "y": 79,
+      "align": "center",
+      "line_height": 1.15,
+      "letter_spacing": 0.12
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "לרגל שזכיתי לעלות לחתן בראשית",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 37,
+      "color": "#f3ead6",
+      "x": 540,
+      "y": 134,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "headline-1",
+      "role": "headline",
+      "text": "חתן בראשית",
+      "font": "Vilna Sofer Bold",
+      "size": 135,
+      "color": "#e6b85c",
+      "x": 540,
+      "y": 228,
+      "align": "center",
+      "line_height": 1.0
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "קידושא רבא",
+      "font": "Vilna Sofer Bold",
+      "size": 74,
+      "color": "#f3ead6",
+      "x": 540,
+      "y": 334,
+      "align": "center",
+      "line_height": 1.05
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "ביום שב״ק פרשת בראשית",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 37,
+      "color": "#f3ead6",
+      "x": 540,
+      "y": 408,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-5",
+      "role": "big",
+      "text": "בביהמ״ד שערי תורה  ·  אחר התפילה",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 37,
+      "color": "#f3ead6",
+      "x": 540,
+      "y": 458,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-6",
+      "role": "big",
+      "text": "המזמין בשמחה  ·  אהרן יוסף גראס",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 41,
+      "color": "#e6b85c",
+      "x": 540,
+      "y": 516,
+      "align": "center",
+      "line_height": 1.15
+    }
+  ]
+}
