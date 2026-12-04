@@ -7,7 +7,7 @@
     1440
   ],
   "background": "designs/T6/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
+  "competitor_link": "https://ihopetoseeyou.com/card/tbs-055",
   "idea": "Two silver becher touching in l'chaim, gothic-arch card",
   "ornaments": [
     {
@@ -179,5 +179,6 @@
     }
   ],
   "category": "tenoyim",
-  "made_by": "[CLAUDE-MAIN]"
+  "made_by": "[CLAUDE-MAIN]",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tbs-055-thumb-wm-1792596688274.jpg?width=480&quality=72&resize=contain"
 }

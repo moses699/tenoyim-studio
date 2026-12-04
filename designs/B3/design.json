@@ -7,7 +7,7 @@
     1440
   ],
   "background": "designs/B3/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/bavarfen",
+  "competitor_link": "https://ihopetoseeyou.com/card/bfm-012",
   "idea": "Redo of B3 after Moshe's note: centered deckle card behind whisky decanter, balanced",
   "ornaments": [
     {
@@ -218,5 +218,6 @@
     }
   ],
   "category": "bavarfen",
-  "made_by": "[CLAUDE-MAIN]"
+  "made_by": "[CLAUDE-MAIN]",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/preview-bfm-012-1779682786834.png?width=480&quality=72&resize=contain"
 }

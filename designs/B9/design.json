@@ -7,7 +7,7 @@
     1440
   ],
   "background": "designs/B9/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/bavarfen",
+  "competitor_link": "https://ihopetoseeyou.com/card/bfm-005",
   "idea": "The Slate",
   "ornaments": [
     {
@@ -150,5 +150,6 @@
     }
   ],
   "category": "bavarfen",
-  "made_by": "[CLAUDE-MAIN]"
+  "made_by": "[CLAUDE-MAIN]",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/preview-bfm-005-1779682423322.png?width=480&quality=72&resize=contain"
 }

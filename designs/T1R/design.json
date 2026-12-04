@@ -7,7 +7,7 @@
     1440
   ],
   "background": "designs/T1R/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
+  "competitor_link": "https://ihopetoseeyou.com/card/tcs-003",
   "idea": "Gold Rings",
   "ornaments": [
     {
@@ -218,5 +218,6 @@
     }
   ],
   "category": "tenoyim",
-  "made_by": "[CLAUDE-MAIN]"
+  "made_by": "[CLAUDE-MAIN]",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-003-thumb-wm-1792599186596.jpg?width=480&quality=72&resize=contain"
 }

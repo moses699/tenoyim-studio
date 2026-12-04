@@ -7,7 +7,7 @@
     1440
   ],
   "background": "designs/W2/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/wedding",
+  "competitor_link": "https://ihopetoseeyou.com/card/wc-027",
   "idea": "Redo of W2 after Moshe's note: horseshoe-arch card on a velvet chair, kallah's bouquet",
   "ornaments": [
     {
@@ -140,5 +140,6 @@
     }
   ],
   "category": "wedding",
-  "made_by": "[CLAUDE-MAIN]"
+  "made_by": "[CLAUDE-MAIN]",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-027-thumb-wm-1789765513216.jpg?width=480&quality=72&resize=contain"
 }

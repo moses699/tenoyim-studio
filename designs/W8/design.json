@@ -7,7 +7,7 @@
     1440
   ],
   "background": "designs/W8/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/wedding",
+  "competitor_link": "https://ihopetoseeyou.com/card/wc-003",
   "idea": "The Staircase",
   "ornaments": [
     {
@@ -150,5 +150,6 @@
     }
   ],
   "category": "wedding",
-  "made_by": "[CLAUDE-MAIN]"
+  "made_by": "[CLAUDE-MAIN]",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-003-thumb-wm-1789765475174.jpg?width=480&quality=72&resize=contain"
 }

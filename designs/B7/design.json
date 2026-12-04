@@ -7,7 +7,7 @@
     1440
   ],
   "background": "designs/B7/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/bavarfen",
+  "competitor_link": "https://ihopetoseeyou.com/card/bfm-001",
   "idea": "The Gold Frame",
   "ornaments": [
     {
@@ -218,5 +218,6 @@
     }
   ],
   "category": "bavarfen",
-  "made_by": "[CLAUDE-MAIN]"
+  "made_by": "[CLAUDE-MAIN]",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/bfm-001-thumb-wm-1784144416757.jpg?width=480&quality=72&resize=contain"
 }

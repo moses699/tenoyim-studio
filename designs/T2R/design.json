@@ -7,7 +7,7 @@
     1440
   ],
   "background": "designs/T2R/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
+  "competitor_link": "https://ihopetoseeyou.com/card/tks-013",
   "idea": "Arch card with the Shas gift and pocket watch",
   "ornaments": [
     {
@@ -192,5 +192,6 @@
     }
   ],
   "category": "tenoyim",
-  "made_by": "[CLAUDE-MAIN]"
+  "made_by": "[CLAUDE-MAIN]",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tks-013-thumb-wm-1789762583182.jpg?width=480&quality=72&resize=contain"
 }
