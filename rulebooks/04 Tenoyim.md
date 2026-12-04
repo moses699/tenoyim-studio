@@ -21,8 +21,10 @@ His tenoyim use different TYPES of lettering for "שמחת / תנאים" (always
   family at the bottom in his signature script -> we use Lulav CLM (no ״ in it, so write "כהן - שטרן", not "וב״ב").
 - HEAVY BLOCK, one strong colour (tbs-051 teal, tbs-047): Hadassah Bold; weekday/hall and family in the same colour (Frank Ruhl Black / Hadassah).
 - THIN CLASSIC (tcs-001 on a stone slab): Keter YG Medium; names bold right under the headline; time bold; family bold at the bottom.
-- THIN TALL MODERN (tbs-022, script "שמחת" over huge narrow "תנאים", details in 2 columns): still to do (second chat used Heebo Light).
-- NAMES AS THE HEADLINE (tbs-037: small "לשמחת תנאים", then chassan and kallah big): still to do.
-- ONE LINE "שמחת תנאים" (tbs-053, purple brush): still to do.
+- THIN MODERN on a dark poster (tbs-022): Yehuda CLM Light, "שמחת" smaller ABOVE a huge "תנאים" (same font, straight); names + family Yehuda CLM Bold; short text (L56).
+- NAMES AS THE HEADLINE (tbs-037): small bold "לשמחת תנאים" (Frank Ruhl Black), then "יוסף" and "מרים" big in Lulav CLM, נ״י / תחי׳ tiny under each.
+- ONE LINE "שמחת תנאים" (tbs-053, plum calligraphic pen): Makabi YG at 110px+, family in the same pen at the bottom.
+- NOTE: the Ozrad CLM Bold file is a THIN sans, not a brush - never use it as "brush".
 Never: Gveret Levin / Dana Yad / Nachlaot (marker). At most 3 families. Every design in a round gets a DIFFERENT type.
-Done so far: T1R = heavy block (tbs-051); T2R = brush (tbs-055); T3 = thin classic (tcs-001).
+Done so far: T1R = heavy block (tbs-051); T2R = brush (tbs-055); T3 = thin classic (tcs-001); T4 = thin modern dark (tbs-022);
+T6 = names as headline (tbs-037); T7 = one-line calligraphic (tbs-053). Next: T8, D1, E1, then F1, G0.

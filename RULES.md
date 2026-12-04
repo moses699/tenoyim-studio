@@ -295,3 +295,5 @@ L72 (2026-12-04, Moshe: "do 3 at a time so ur more carefull" + "review all the r
   card, every font name is a key in fonts/catalog.json, at most 3 families (bavarfen: 2). Post, then send ONE sheet with each
   design next to the card of his it follows. A picture that came back with the object touching the top/bottom is shrunk onto a
   blurred extension of its own background (no cropping, L31).
+
+L73 (2026-12-04): A ONE-line "שמחת תנאים" headline (his tbs-053) may be 110px+ (a 2-line headline stays 158px+). check_text.py knows this. Font files are checked by LOOKING at a sample sheet before use: the Ozrad CLM Bold file is a thin sans, not a brush.
