@@ -41,3 +41,21 @@ W8 marble staircase, navy wall (poster) | B7 gold baroque frame, candlesticks | 
 T5 (oval card on a silver tray with pomegranates) REJECTED: looks like a seder plate (L55).
 Asked for next: T6 gothic-arch card + two becher touching; W9 horseshoe-arch card on a velvet chair + bouquet (W2 redo);
 B10 deckle card centered behind whisky decanter (B3 redo, balanced).
+
+## Batch 2 of the second chat - DONE 2026-12-03 (by [CLAUDE-2]) - on the studio (pictures: ChatGPT in the browser, 13 of 13 right on the first clean prompt)
+| ID | Simcha | Concept (story + hero things) | Card kind / composition | Palette |
+|---|---|---|---|---|
+| C2-T2 | Tenoyim | scalloped cream card, pressed gold olive branches in the corners, fresh olive sprigs | frame, flat lay, scalloped | sage silk, cream, gold |
+| C2-T3 | Tenoyim | the vort table: 3-tier silver stand of rugelach, babka, truffles; seforim + brass lamps | scene, arched-top card | chocolate, cream, gold |
+| C2-W2 | Wedding | art-deco stepped-arch card on purple velvet, grapes lower-right | frame, die-cut deco arch | purple, ivory, gold |
+| C2-W3 | Wedding | chuppah candles: two twisted candles in silver, ivy wall, blue hour; names as headline | scene, deckled card | navy, ivory, candle gold |
+| C2-B2 | Bavarfen | schedule "שבת אויפרוף": black notched-corner card, gold deco lines, two columns | frame, schedule | black, gold |
+| C2-B3 | Bavarfen | one crystal candy jar of gold-wrapped candies on plain black; one-word "באווארפן" | poster (L49), short text (L56) | black, gold |
+| C2-B4 | Bavarfen | schedule "שבת באווארפן" pinned on a walnut shul notice board, bimah velvet | scene, torn parchment, schedule | walnut, parchment, green |
+| C2-S2 | Sheva Brachos | cello scroll close-up in golden light on plain black | poster, short text | black, gold, wood |
+| C2-S3 | Sheva Brachos | black card, gold top edge of SEVEN arches (seven brachos), slate | frame | black, slate, gold |
+| C2-S4 | Sheva Brachos | the two cups: two silver goblets of wine, decanter, white roses | scene, rounded-top card on easel | black, gold, ivory, wine |
+| C2-S5 | Sheva Brachos | schedule "שבת שבע ברכות": scalloped card on brass easel, roses, silver candlestick | scene, schedule | black, gold, ivory |
+| C2-M1 | Mazel Tov | birth of a son, from friends: oval card on blue knit blanket, silver rattle, booties | flat lay, oval | powder blue, white, silver |
+| C2-M2 | Mazel Tov | from the shul to its gabbai on his son's engagement: gold-tooled burgundy leather like a sefer cover | frame (whole picture) | burgundy, gold |
+NOTE for both chats: C2-S4 (two silver goblets, sheva brachos) and T6 (two becher, tenoyim) share the "two cups" idea - different simcha and scene, but do not use two cups a third time.
