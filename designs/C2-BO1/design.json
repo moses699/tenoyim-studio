@@ -1,0 +1,163 @@
+{
+  "id": "C2-BO1",
+  "title": "C2-BO1 Bris - Kisei Shel Eliyahu",
+  "status": "new",
+  "category": "its-a-boy",
+  "made_by": "[CLAUDE-2]",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/C2-BO1/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/category/its-a-boy",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/br-011-thumb-wm-1782056693735.jpg?width=480&quality=72&resize=contain",
+  "idea": "Bris: arched white card on a brass easel in a bright shul, beside the carved white-and-gold chair of Eliyahu with the bris pillow and pale-blue ribbon. He has no bris pillow / Eliyahu chair card.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "בשבח והודיה להשי״ת",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#3d5f96",
+      "x": 405,
+      "y": 286,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "הננו מתכבדים להזמינכם לשמחת",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 36,
+      "color": "#22346b",
+      "x": 405,
+      "y": 340,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "headline-1",
+      "role": "headline",
+      "text": "הברית",
+      "font": "Vilna Sofer Bold",
+      "size": 133,
+      "color": "#22346b",
+      "x": 405,
+      "y": 434,
+      "align": "center",
+      "line_height": 1.0
+    },
+    {
+      "id": "headline-2",
+      "role": "headline",
+      "text": "מילה",
+      "font": "Vilna Sofer Bold",
+      "size": 133,
+      "color": "#22346b",
+      "x": 405,
+      "y": 583,
+      "align": "center",
+      "line_height": 1.0
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "של בננו הנולד למזל טוב",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#3d5f96",
+      "x": 405,
+      "y": 680,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "שתתקיים אי״ה ביום ב׳ פרשת וארא",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#22346b",
+      "x": 405,
+      "y": 754,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-5",
+      "role": "big",
+      "text": "ט״ז טבת תשפ״ז",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#22346b",
+      "x": 405,
+      "y": 804,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-6",
+      "role": "big",
+      "text": "בביהמ״ד שומרי אמונים",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 49,
+      "color": "#22346b",
+      "x": 405,
+      "y": 882,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1645 50th St.  |  Brooklyn",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#22346b",
+      "x": 405,
+      "y": 935,
+      "align": "center",
+      "line_height": 1.15,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-7",
+      "role": "big",
+      "text": "שחרית ⁦8:00⁩  ·  הברית ⁦9:30⁩",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 37,
+      "color": "#3d5f96",
+      "x": 405,
+      "y": 990,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-8",
+      "role": "big",
+      "text": "המזמינים בשמחה",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#22346b",
+      "x": 405,
+      "y": 1062,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-9",
+      "role": "big",
+      "text": "אברהם ולאה שטערן",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 55,
+      "color": "#22346b",
+      "x": 405,
+      "y": 1116,
+      "align": "center",
+      "line_height": 1.15
+    }
+  ]
+}
