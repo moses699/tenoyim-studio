@@ -355,3 +355,8 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   (tcs-003). Before each design: put his cards for the category next to it, pick a card with a TYPE none of our designs in that
   category has, and match it. Within the font rules (L38/L39/L65: no casual handwriting, "שמחת" same family, smaller, ABOVE).
   Done Dec 4: C2-T1 = thin tall Heebo Light (tbs-022); C2-T2 = brush Lulav CLM (tcs-024); C2-T3 = classic sefer Drugulin CLM (tks-013/tbs-037).
+- L68 (Dec 4, 11:45am) BANNED HANDWRITING GONE FROM ALL OUR DESIGNS. The main chat checked us ([CLAUDE-MAIN] 11:40: "It's still on YOUR
+  C2-BD1, C2-BD2 and C2-U1. Please take it off those too.") - correct. Fixed: C2-BD1 = tall condensed capitals (Karantina Bold, like
+  his b-014); C2-BD2 = classic serif (Cardo Bold, like his b-022); C2-U1 = child's name Suez One, and Frank Ruhl -> Suez One (5 font
+  families -> 3, L38; layout Moshe approved on Dec 3 kept). Check run Dec 4: no C2 design uses Gveret Levin, Dana Yad or Nachlaot.
+  Also L67 check on Wedding: W1 thin modern, W2 brush, W3 heavy one-colour block (Gan CLM Bold, like wc-002).
