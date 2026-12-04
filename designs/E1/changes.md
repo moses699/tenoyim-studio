@@ -16,3 +16,4 @@ Every change to this design, newest at the bottom. Written by the designer's AI.
 | 10 | 2026-12-03 | small-* | colour darker to #574533 (contrast was too low) | Owner (Moshe): "check for mistakes" |
 | 10 | 2026-12-03 | all lines | re-fitted the whole layout so everything fits with the new lines: spacing tightened, sizes kept (small 22.1px, names 34.6px, day/hall 44px, English 27px) | Owner (Moshe): "check for mistakes" |
 | 11 | 2026-12-03 | headline | size 158.4 -> 161.3 (rule: headline at least 160px) | Claude text check |
+| - | 2026-12-03 | all lines | fonts 5 families (David Libre Bold, Frank Sofer Bold, Keter YG Medium, Shlomo Bold, Shlomo Semi Stam) -> 3 (David Libre Bold, Frank Ruhl Libre Bold, Vilna Sofer Bold); sizes kept or reduced so every line keeps its width | Rules L38/L42 (at most 3 fonts, elegant, wide), L39/L43 (straight). By: [CLAUDE-MAIN] |

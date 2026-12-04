@@ -14,3 +14,4 @@ Every change to this design, newest at the bottom. Written by the designer's AI.
 | 8 | 2026-12-03 | small-7 | size 21.1 -> 22.1 | Owner (Moshe): "go through all the text and check for mistakes" |
 | 9 | 2026-12-03 | small-* | colour darker to #4f5650 (contrast was too low) | Owner (Moshe): "check for mistakes" |
 | 10 | 2026-12-03 | all lines | re-fitted the whole layout so everything fits with the new lines: spacing tightened, sizes kept (small 22.1px, names 34.6px, day/hall 44px, English 27px) | Owner (Moshe): "check for mistakes" |
+| - | 2026-12-03 | all lines | fonts 5 families (David Libre Bold, Drugulin CLM Bold, Hadassah Bold, Hillel CLM Medium, Romm Vilna Title) -> 3 (David Libre Bold, Frank Ruhl Libre Bold, Romm Vilna Title); sizes kept or reduced so every line keeps its width | Rules L38/L42 (at most 3 fonts, elegant, wide), L39/L43 (straight). By: [CLAUDE-MAIN] |
