@@ -22,6 +22,8 @@
   .card { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; cursor:pointer; }
   .card .meta { padding:10px 12px; display:flex; justify-content:space-between; align-items:center; font-size:14px; }
   .badge { font-size:12px; padding:3px 8px; border-radius:20px; background:#eee; }
+  .badge.noted { background:#dcefe3; color:#1f6b3a; font-weight:600; }
+  .card.noted { outline:3px solid #2e8b57; }
   .badge.approved { background:#dcefe3; color:var(--ok); } .badge.needs-work { background:#fbe7d6; color:var(--warn); } .badge.new { background:#e8e6f5; color:#4a3f8f; }
   .stage { position:relative; overflow:hidden; background:#ddd; }
   .canvas { position:absolute; left:0; top:0; width:1080px; height:1440px; transform-origin:0 0; }
@@ -168,6 +170,29 @@ function renderCanvas(d, scale, opts = {}) {
   return stage;
 }
 
+// Which designs already have a saved voice note: read from GitHub, plus ones saved from this browser just now
+let notedCache = null;
+async function notedCounts() {
+  if (notedCache) return notedCache;
+  const counts = {};
+  try {
+    const r = await fetch('https://api.github.com/repos/moses699/tenoyim-studio/git/trees/main?recursive=1');
+    if (r.ok) (await r.json()).tree.forEach(t => { const m = t.path.match(/^designs\/([^/]+)\/notes\/[^/]+\.md$/); if (m) counts[m[1]] = (counts[m[1]] || 0) + 1; });
+  } catch (e) {}
+  try { JSON.parse(localStorage.getItem('notedHere') || '[]').forEach(id => { if (!counts[id]) counts[id] = 1; }); } catch (e) {}
+  return (notedCache = counts);
+}
+function markNoted(id) {
+  try { const a = JSON.parse(localStorage.getItem('notedHere') || '[]'); if (!a.includes(id)) a.push(id); localStorage.setItem('notedHere', JSON.stringify(a)); } catch (e) {}
+  if (notedCache) notedCache[id] = (notedCache[id] || 0) + 1;
+}
+// order for Next: category by category, as in index.json
+async function designOrder() {
+  const idx = await getJSON('designs/index.json');
+  const cats = (idx.categories || [{ id: 'tenoyim' }]).map(c => c.id);
+  return cats.flatMap(c => idx.designs.filter(d => (d.category || 'tenoyim') === c).map(d => d.id));
+}
+
 async function getJSON(u) { const r = await fetch(u + bust()); if (!r.ok) throw new Error(u); return r.json(); }
 
 let currentCat = null;
@@ -182,11 +207,12 @@ async function home() {
     <p class="muted" style="margin-top:0">Tap a design to review it.</p><div class="grid" id="grid"></div>`;
   document.querySelectorAll('.tab').forEach(b => b.onclick = () => { currentCat = b.dataset.cat; try { sessionStorage.setItem('cat', currentCat); } catch (e) {} home(); });
   if (!list.length) $('#grid').innerHTML = '<p class="muted">No designs here yet.</p>';
+  const noted = await notedCounts();
   for (const it of list) {
     const d = await getJSON(`designs/${it.id}/design.json`);
-    const card = document.createElement('div'); card.className = 'card';
+    const card = document.createElement('div'); card.className = 'card' + (noted[d.id] ? ' noted' : '');
     const thumbW = 260; card.appendChild(renderCanvas(d, thumbW / W));
-    card.insertAdjacentHTML('beforeend', `<div class="meta"><b>${esc(d.title)}</b><span class="badge ${d.status}">${d.status}</span></div>`);
+    card.insertAdjacentHTML('beforeend', `<div class="meta"><b>${esc(d.title)}</b><span>${noted[d.id] ? `<span class="badge noted">✓ commented${noted[d.id] > 1 ? ' (' + noted[d.id] + ')' : ''}</span> ` : ''}<span class="badge ${d.status}">${d.status}</span></span></div>`);
     card.onclick = () => { location.hash = d.id; };
     $('#grid').appendChild(card);
   }
@@ -227,6 +253,7 @@ function setupVoice(designId, getLine) {
       `?filename=${encodeURIComponent(stamp + '.md')}&value=${encodeURIComponent(body)}` +
       `&message=${encodeURIComponent('Voice note on ' + designId)}`;
     window.open(url, '_blank');
+    if (window.onNoteSaved) window.onNoteSaved();
     toast('GitHub opened with your note. Click the green "Commit changes" button to save it.');
   };
 }
@@ -242,8 +269,11 @@ async function view(id) {
       <div>
         <div class="row" style="margin-bottom:12px">
           <h2 style="margin:0">${esc(d.title)}</h2><span class="badge ${d.status}">${d.status}</span>
+          <span id="notedBadge"></span>
           <span class="sp" style="flex:1"></span>
           <button id="sizeBtn">Phone size</button>
+          <button id="prevBtn">← Previous</button>
+          <button class="primary" id="nextBtn">Next design →</button>
         </div>
         <div id="stageWrap"></div>
         <p class="muted">Tap any line to see its name. Idea: ${esc(d.idea || '')}</p>
@@ -296,6 +326,13 @@ async function view(id) {
   $('#sizeBtn').onclick = () => { phone = !phone; $('#sizeBtn').textContent = phone ? 'Full size' : 'Phone size'; draw(); };
   $('#clearNote').onclick = () => { $('#note').value = ''; };
   setupVoice(id, () => picked);
+  const order = await designOrder(), pos = order.indexOf(id);
+  const go = k => { const t = order[pos + k]; if (t) { location.hash = t; window.scrollTo(0, 0); } else toast(k > 0 ? 'That was the last design. All done!' : 'This is the first design.'); };
+  $('#nextBtn').onclick = () => go(1); $('#prevBtn').onclick = () => go(-1);
+  if (pos >= 0) $('#nextBtn').title = `${pos + 1} of ${order.length}`;
+  const showNoted = n => { $('#notedBadge').innerHTML = n ? `<span class="badge noted">✓ commented${n > 1 ? ' (' + n + ')' : ''}</span>` : ''; };
+  showNoted((await notedCounts())[id]);
+  window.onNoteSaved = () => { markNoted(id); showNoted(notedCache[id]); $('#note').value = ''; $('#nextBtn').textContent = 'Saved ✓  Next design →'; };
 }
 
 async function route() {
