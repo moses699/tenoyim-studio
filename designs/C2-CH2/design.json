@@ -1,0 +1,140 @@
+{
+  "id": "C2-CH2",
+  "title": "C2-CH2 Chanukas Habayis - The Blueprint",
+  "status": "new",
+  "category": "chanukas-habayis",
+  "made_by": "[CLAUDE-2]",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/C2-CH2/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/category/chanukas-habayis",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/chb-001-thumb-wm-1796320278029.jpg?width=480&quality=72&resize=contain",
+  "idea": "Deckled white card on an architect's blueprint of the house, with a brass compass and a gold key - for the builder. \"אם ה׳ לא יבנה בית\" on top.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "אם ה׳ לא יבנה בית",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 36,
+      "color": "#6d5217",
+      "x": 533,
+      "y": 170,
+      "align": "center",
+      "line_height": 1.15,
+      "letter_spacing": 0.08
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "בשבח והודיה להשי״ת נתכבד להזמינכם לשמחת",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 37,
+      "color": "#14306b",
+      "x": 533,
+      "y": 272,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "headline-1",
+      "role": "headline",
+      "text": "חנכת",
+      "font": "Vilna Sofer Bold",
+      "size": 166,
+      "color": "#14306b",
+      "x": 533,
+      "y": 397,
+      "align": "center",
+      "line_height": 0.98
+    },
+    {
+      "id": "headline-2",
+      "role": "headline",
+      "text": "הבית",
+      "font": "Vilna Sofer Bold",
+      "size": 166,
+      "color": "#14306b",
+      "x": 533,
+      "y": 582,
+      "align": "center",
+      "line_height": 0.98
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ג׳ פרשת משפטים  ·  בשעה ⁦8:00⁩ בערב",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#14306b",
+      "x": 533,
+      "y": 736,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "בביתנו החדש",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 50,
+      "color": "#14306b",
+      "x": 533,
+      "y": 836,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1515 Avenue L  |  Brooklyn",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#14306b",
+      "x": 533,
+      "y": 905,
+      "align": "center",
+      "line_height": 1.15,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-5",
+      "role": "big",
+      "text": "קביעת מזוזה ⁦8:00⁩",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 35,
+      "color": "#6d5217",
+      "x": 690,
+      "y": 1020,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "המזמינים בשמחה",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 29,
+      "color": "#14306b",
+      "x": 690,
+      "y": 1116,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-6",
+      "role": "big",
+      "text": "ברוך ושרה לעבאוויטש",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 46,
+      "color": "#14306b",
+      "x": 690,
+      "y": 1164,
+      "align": "center",
+      "line_height": 1.15
+    }
+  ]
+}
