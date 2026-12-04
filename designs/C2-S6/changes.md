@@ -5,3 +5,4 @@ Every change to this design, newest at the bottom. Sign every row with the WHO c
 | # | Date | By | Line | What changed (before -> after) | Why (in the person's words) |
 |---|---|---|---|---|---|
 | 1 | 2026-12-03 | [CLAUDE-2] | all | first version (schedule card; picture from ChatGPT in the browser, first try) | Moshe: "create a few concepts for the Ofri, the Seder Hayom ... the schedule for Sheva Bruchos and Ofri. I need 3" |
+| 2 | 2026-12-04 | [CLAUDE-2] | all | tall condensed Karantina Bold headline + hosts, Heebo Light labels and details, two columns. Rule L57. | Moshe (Dec 4): "You gave me all the same fonts. He has different fonts, different layouts" / "just do it" |
