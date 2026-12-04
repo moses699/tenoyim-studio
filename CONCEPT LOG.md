@@ -59,3 +59,7 @@ B10 deckle card centered behind whisky decanter (B3 redo, balanced).
 | C2-M1 | Mazel Tov | birth of a son, from friends: oval card on blue knit blanket, silver rattle, booties | flat lay, oval | powder blue, white, silver |
 | C2-M2 | Mazel Tov | from the shul to its gabbai on his son's engagement: gold-tooled burgundy leather like a sefer cover | frame (whole picture) | burgundy, gold |
 NOTE for both chats: C2-S4 (two silver goblets, sheva brachos) and T6 (two becher, tenoyim) share the "two cups" idea - different simcha and scene, but do not use two cups a third time.
+| C2-B5 | Bavarfen (schedule) | Shabbos aufruf schedule on a notched ivory card beside a brass mantel clock; his layout: candle-lighting top, events with place/address/time, motzei bottom | text card on photo | ivory, brass, deep brown |
+| C2-B6 | Bavarfen (schedule) | single-column schedule on a rounded card resting on a shtender | text card on photo | warm wood, rust accent |
+| C2-S6 | Sheva Brachos (schedule) | the whole week - six nights with their hosts, gold-bow card on navy velvet | text card on photo | navy, gold |
+NOTE for both chats: schedule cards (seder hayom) are now C2-B2, C2-B4, C2-S5, C2-B5, C2-B6, C2-S6 - next schedule should not use a clock, shtender or velvet again.
