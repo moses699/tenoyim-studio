@@ -365,6 +365,106 @@
       "title": "C2-BD2 Birthday - Macaron Tower (girl)",
       "category": "birthday",
       "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "BO1",
+      "title": "BO1 Shalom Zachor - Arbes and Beer",
+      "category": "its-a-boy"
+    },
+    {
+      "id": "BO2",
+      "title": "BO2 Vach Nacht - The Lantern",
+      "category": "its-a-boy"
+    },
+    {
+      "id": "G1",
+      "title": "G1 Kiddush - Paper Lace",
+      "category": "its-a-girl"
+    },
+    {
+      "id": "G2",
+      "title": "G2 Kiddush - Ranunculus",
+      "category": "its-a-girl"
+    },
+    {
+      "id": "BM1",
+      "title": "BM1 Bar Mitzvah - The Shtender",
+      "category": "bar-mitzvah"
+    },
+    {
+      "id": "BM2",
+      "title": "BM2 Bar Mitzvah - Seforim and Becher",
+      "category": "bar-mitzvah"
+    },
+    {
+      "id": "T7",
+      "title": "T7 Tenoyim - The Bentchers",
+      "category": "tenoyim"
+    },
+    {
+      "id": "T8",
+      "title": "T8 Tenoyim - White Roses",
+      "category": "tenoyim"
+    },
+    {
+      "id": "W10",
+      "title": "W10 Wedding - The Harp",
+      "category": "wedding"
+    },
+    {
+      "id": "W11",
+      "title": "W11 Wedding - Twilight Garden",
+      "category": "wedding"
+    },
+    {
+      "id": "B11",
+      "title": "B11 Bavarfen - The Wine Fountain",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B12",
+      "title": "B12 Bavarfen - Challos under the Cover",
+      "category": "bavarfen"
+    },
+    {
+      "id": "SB1",
+      "title": "SB1 Sheva Brachos - Seven Candles",
+      "category": "sheva-brachos"
+    },
+    {
+      "id": "SB2",
+      "title": "SB2 Sheva Brachos - Wine Pitcher",
+      "category": "sheva-brachos"
+    },
+    {
+      "id": "U1",
+      "title": "U1 Upsherin - Tzitzis and Honey",
+      "category": "upsherin"
+    },
+    {
+      "id": "U2",
+      "title": "U2 Upsherin - Little Chumash",
+      "category": "upsherin"
+    },
+    {
+      "id": "SI1",
+      "title": "SI1 Siyum - The Reading Lamp",
+      "category": "siyum"
+    },
+    {
+      "id": "SI2",
+      "title": "SI2 Siyum - The Open Gemara",
+      "category": "siyum"
+    },
+    {
+      "id": "CH1",
+      "title": "CH1 Chanukah - The Oil Menorah",
+      "category": "chanukah"
+    },
+    {
+      "id": "CH2",
+      "title": "CH2 Chanukah - Sufganiyot",
+      "category": "chanukah"
     }
   ],
   "categories": [
@@ -431,6 +531,10 @@
     {
       "id": "birthday",
       "title": "Birthday"
+    },
+    {
+      "id": "chanukah",
+      "title": "Chanukah"
     }
   ]
 }

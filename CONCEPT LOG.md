@@ -84,3 +84,18 @@ NOTE for both chats: schedule cards (seder hayom) are now C2-B2, C2-B4, C2-S5, C
 | C2-BD1 | Birthday | English party invitation like his (script name, small "8th", condensed "BIRTHDAY PARTY"): light blue with a stack of navy, blue and white gifts. | poster (no card) | light blue, navy, gold |
 | C2-BD2 | Birthday | English party invitation: blush pink with a pastel macaron tower; script name, condensed "BIRTHDAY PARTY", details in the free right column. | poster (no card) | blush, plum, pastel |
 NOTE for both chats (Dec 3, batch 4): 10 new categories studied card by card (rule book "Tools/Rule books/C2 RB simchas - 10 more categories.md"). Bar mitzvah: he uses the tefillin bag on ~30 cards - we used none. Boy: shalom zachor nuts/arbes/beer are his - avoid.
+
+## Batch of 20 - DONE 2026-12-04 (by [CLAUDE-MAIN]) - 2 per category, every card a new shape
+BO1 shalom zachor: notched ticket card, arbes + beer, Friday-night table | BO2 vach nacht: octagon card, lantern + knitted booties, nursery |
+G1 kiddush: paper-lace card, silver becher with blush ribbon + peonies | G2 kiddush poster: ranunculus vase on plum silk |
+BM1 bar mitzvah: medallion-top card, shtender with open Gemara | BM2 bar mitzvah poster: seforim + silver becher on navy velvet |
+T7 tenoyim: hexagon card, stack of gold bentchers + white rose | T8 tenoyim poster: silver urn of white roses, black-green |
+W10 wedding poster: golden harp, plum velvet | W11 wedding: double-arch card, twilight garden, lantern + hydrangeas |
+B11 bavarfen: shield card, silver kiddush wine fountain | B12 bavarfen poster: challos under a velvet cover |
+SB1 sheva brachos: cartouche card, seven candlesticks behind, decanter | SB2 sheva brachos poster: crystal wine pitcher + grapes |
+U1 upsherin: pillow card, tzitzis on a cushion + honey jar | U2 upsherin: tent card, little Chumash + child's becher |
+SI1 siyum: arched walnut frame, green reading lamp, wall of Gemaras | SI2 siyum poster: open antique Gemara by candle |
+CH1 chanukah: stepped art-deco card, lit oil menorah | CH2 chanukah poster: sufganiyot on a silver stand + dreidels.
+Shapes used now (do not repeat soon): cut-corner, arch, chipped marble, scalloped, scroll, gold frame, round, slate, gothic arch,
+horseshoe arch, deckle, notched ticket, octagon, paper lace, medallion top, hexagon, double arch, shield, cartouche, pillow, tent,
+arched wood frame, stepped art-deco.
