@@ -1,0 +1,210 @@
+{
+ "id": "B2",
+ "title": "B2 At the Tisch",
+ "status": "new",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/B2/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/card/bfc-005",
+ "idea": "The tisch: a shtreimel resting on gilded seforim with a silver kiddush becher, Chassidish beis medrash behind",
+ "ornaments": [
+  {
+   "type": "divider",
+   "x": 605,
+   "y": 541,
+   "width": 160,
+   "color": "#d6b56c"
+  }
+ ],
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "בס״ד",
+   "font": "Keter YG Medium",
+   "size": 22.3,
+   "color": "#e9dab6",
+   "x": 605,
+   "y": 133,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
+   "font": "Keter YG Medium",
+   "size": 22.3,
+   "color": "#e9dab6",
+   "x": 605,
+   "y": 163,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "להשתתף בשמחתינו",
+   "font": "Keter YG Medium",
+   "size": 22.3,
+   "color": "#e9dab6",
+   "x": 605,
+   "y": 191,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "שמחת\nאויפרוף",
+   "font": "Sofer Stam Ashkenaz",
+   "size": 159.1,
+   "color": "#e3c278",
+   "x": 605,
+   "y": 371,
+   "align": "center",
+   "line_height": 0.98,
+   "shadow": "rgba(227, 194, 120, 0.25) 0px 2px 10px"
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "של בננו החתן",
+   "font": "Keter YG Medium",
+   "size": 22.3,
+   "color": "#e9dab6",
+   "x": 605,
+   "y": 561,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "name-1",
+   "role": "name",
+   "text": "יוסף נ״י",
+   "font": "Shlomo Bold",
+   "size": 38.8,
+   "color": "#f4e8cc",
+   "x": 605,
+   "y": 600,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "לרגל נישואיו בשעטו״מ",
+   "font": "Keter YG Medium",
+   "size": 22.3,
+   "color": "#e9dab6",
+   "x": 605,
+   "y": 641,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "שבת קודש פרשת מקץ",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 40.7,
+   "color": "#f4e8cc",
+   "x": 605,
+   "y": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "ב׳ טבת תשפ״ז",
+   "font": "Keter YG Medium",
+   "size": 22.3,
+   "color": "#e9dab6",
+   "x": 605,
+   "y": 735,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "Shabbos, December 12, 2026",
+   "font": "David Libre Bold",
+   "size": 27,
+   "color": "#f4e8cc",
+   "x": 605,
+   "y": 767,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.54px",
+   "dir": "ltr"
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "בביהמ״ד בית יוסף",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 38.8,
+   "color": "#f4e8cc",
+   "x": 605,
+   "y": 818,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "1250 Ocean Ave  |  Brooklyn, NY",
+   "font": "David Libre Bold",
+   "size": 27,
+   "color": "#f4e8cc",
+   "x": 605,
+   "y": 860,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.54px",
+   "dir": "ltr"
+  },
+  {
+   "id": "name-2",
+   "role": "name",
+   "text": "קידושא רבה אחר התפילה",
+   "font": "Shlomo Bold",
+   "size": 32,
+   "color": "#f4e8cc",
+   "x": 605,
+   "y": 905,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-7",
+   "role": "small",
+   "text": "המצפים לראותכם",
+   "font": "Keter YG Medium",
+   "size": 22.3,
+   "color": "#e9dab6",
+   "x": 605,
+   "y": 951,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-3",
+   "role": "big",
+   "text": "משה כהן וב״ב",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 34.9,
+   "color": "#f4e8cc",
+   "x": 605,
+   "y": 989,
+   "align": "center",
+   "line_height": 1.2
+  }
+ ],
+ "category": "bavarfen",
+ "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/preview-bfc-005-1779683572680.png?width=480&quality=72&resize=contain"
+}
