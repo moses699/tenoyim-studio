@@ -247,3 +247,23 @@ L55 (2026-12-03, Moshe): No round or oval tray with foods placed around a card: 
   the prompt: if the card sits on a round tray/plate or foods surround it, rewrite the scene.
 L56 (2026-12-03, Moshe): Dark posters (text on a dark wall/velvet/slate) get the SHORT text set (headline, names, date, place)
   so the text has air; never squeeze the full invitation into the dark area.
+
+## From the second chat ([CLAUDE-2]), added Dec 3 10pm (their L45-L48 had clashing numbers; same rules, new numbers)
+L57 (= C2 L45) ChatGPT in the BROWSER: chatgpt.com in the built-in Claude browser, Moshe signed in. New chat -> model Instant ->
+  click the box -> type/paste -> Return. Never the desktop app. The computer must stay AWAKE (locked screen is fine; sleep or a
+  closed Claude app stops everything).
+L58 (= C2 L46) Study every card: the second chat studied 160 of his cards, one rule book per category in "Rule books\C2 RB <category>.md".
+  Read the category's C2 RB before every prompt. True in all 160: no tilted headline; 2 font families (3 at most); one ink + ONE
+  accent colour from the picture; one text layout re-used on many backgrounds; on a poster the text sits on the free side,
+  right-aligned, next to the bottle/instrument; tenoyim names ABOVE the headline in 2 of 3; wedding "שמחת" small over "חתונה" big,
+  or the names as the headline; bavarfen one-word "באווארפן" in 8 of 33; sheva brachos "שבע / ברכות" same size, black + gold.
+L59 (= C2 L47) Calligraphy font: his best wedding headline is thick-thin brush calligraphy. Closest: Lulav CLM, Ozrad CLM Bold.
+  Only for words without ״ (L24). Show Moshe the first card that uses one before using it again.
+L60 (= C2 L48) Mazel Tov is NOT an invitation: a public wish to someone on his simcha. Order: who wishes -> "לכבוד ידידנו ..." ->
+  the NAME (2nd biggest) -> praise/role -> "לרגל השמחה השרויה במעונו" -> which simcha -> blessing -> signed. "מזל טוב" huge.
+L61 Before pressing Send in ChatGPT: clear the box and check it holds exactly ONE prompt (leftover text cost 2 chats).
+L62 Numbers in a prompt must add up (card height % + top margin % + bottom margin % <= 100).
+L63 Poster prompts must say plainly that there is NO card (text goes on the open area of the scene).
+L64 Schedule cards (סדר השבת): the card is at least 62% of the picture width and 70% of its height.
+L65 NEVER write, overwrite or edit the second chat's file "Tools\00 READ FIRST - full status and every mistake.md". It is theirs.
+  To pass rules to them, write a separate file ("NEW RULES ... from the main chat.md") or put them here in RULES.md.
