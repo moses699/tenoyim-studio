@@ -371,3 +371,6 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
 - L71 (Dec 4) Round done: C2-SI1 = stately calligraphic Keter YG (his s-002/s-019), headline moved BELOW the gold laurel in the
   picture; C2-SI2 = brush Lulav (his s-008/s-010); C2-H1 = thin Heebo Light + his 3-column schedule (hst-006/hst-004).
   Pidyon / Kiddush round: C2-BO2 heavy one-line Hadassah (ph-029), C2-G1 thin one-line Heebo Light (k-164), C2-G2 brush Lulav (k-167).
+- L72 (Dec 4, 1pm) Round done: C2-H2 = classic sefer Drugulin CLM (his hst-007), different type from H1 (thin); C2-SH1 = light
+  calligraphic Ellinia CLM with small "למעמד" (his sh-006/sh-004); C2-SH2 = tall condensed Karantina with small "למעמד" (his
+  sh-008/sh-002). Bidi check: English address and time go on their OWN line, never mixed with "·" into a Hebrew line.
