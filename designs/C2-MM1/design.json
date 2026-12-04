@@ -1,0 +1,152 @@
+{
+  "id": "C2-MM1",
+  "title": "C2-MM1 Melava Malka - The Samovar",
+  "status": "new",
+  "category": "melava-malka",
+  "made_by": "[CLAUDE-2]",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/C2-MM1/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/category/melava-malka",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/mm-001-thumb-wm-1784053525226.jpg?width=480&quality=72&resize=contain",
+  "idea": "Poster: a steaming copper samovar and a burning havdalah candle in a dark warm room; gold headline on top, details in the free right column.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "לכבוד דוד מלכא משיחא",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 36,
+      "color": "#e0b060",
+      "x": 540,
+      "y": 80,
+      "align": "center",
+      "line_height": 1.15,
+      "letter_spacing": 0.1
+    },
+    {
+      "id": "headline-1",
+      "role": "headline",
+      "text": "מלוה מלכה",
+      "font": "Vilna Sofer Bold",
+      "size": 159,
+      "color": "#e0b060",
+      "x": 540,
+      "y": 216,
+      "align": "center",
+      "line_height": 1.0
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "שנערוך אי״ה לטובת קרן הכנסת כלה",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#efe3cc",
+      "x": 540,
+      "y": 360,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "במוצאי שב״ק",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 44,
+      "color": "#efe3cc",
+      "x": 785,
+      "y": 544,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "פרשת וארא",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 44,
+      "color": "#efe3cc",
+      "x": 785,
+      "y": 610,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-5",
+      "role": "big",
+      "text": "בשעה ⁦9:00⁩ בערב",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 44,
+      "color": "#e0b060",
+      "x": 785,
+      "y": 690,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-6",
+      "role": "big",
+      "text": "באולם ארמון",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 50,
+      "color": "#efe3cc",
+      "x": 785,
+      "y": 834,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "5000 15th Ave.",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#efe3cc",
+      "x": 785,
+      "y": 900,
+      "align": "center",
+      "line_height": 1.15,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-7",
+      "role": "big",
+      "text": "בהשתתפות הבדחן",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 36,
+      "color": "#e0b060",
+      "x": 785,
+      "y": 1040,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-8",
+      "role": "big",
+      "text": "ר׳ יואל ליכטנשטיין",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 42,
+      "color": "#efe3cc",
+      "x": 785,
+      "y": 1101,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-9",
+      "role": "big",
+      "text": "הועד",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 49,
+      "color": "#e0b060",
+      "x": 785,
+      "y": 1268,
+      "align": "center",
+      "line_height": 1.15
+    }
+  ]
+}
