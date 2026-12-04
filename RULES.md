@@ -83,10 +83,31 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   letters over modern sans (Horev, Aharoni, Tnua are modern: use them only for a modern card).
 - L17 Layout (Moshe on B1: "very square on the right side"): not every line in one block flush to one edge. Mix sizes, center
   the headline, let the names breathe; at most one right-aligned design per batch.
-- L18 (Moshe, Dec 3: "go into every category ... create a different rule book ... how he thinks"): read rulebooks/00 HOW HE THINKS
-  and the rule book of the category BEFORE every design. Key points: each simcha has a colour code + its own hero thing; 3 card kinds
-  (scene / frame / poster) mixed in every batch; headline:body size about 8:1; two-treatment headline (script + block, or two colours);
-  family name in a signature script; one layout re-used on many backgrounds is how he scales.
+- L18 Whole object, never cut off (Moshe on J1 v4: "the right side goes all the way to the top, it gets hacked off").
+  ChatGPT makes 2:3 and we crop to 3:4, so a centred crop cuts the top of a tall object. Prompt: "the whole [object] is fully
+  in the picture with empty space above it (about 12% of the height) and below it; nothing is cut off at the top".
+  Our crop: never crop blindly in the middle; choose the crop so the top of the object is at least 40px below the top edge
+  (only the PROP may be cut by the edge). Look at bg_<ID>.jpg before laying text.
+- L19 Hand-lettered "life" (Moshe: "like the calligraphy, crooked, small, nice, the name in different sizes"; his TCS-024):
+  every design gets at least one HUMAN line: the families (or the names) in a handwritten Hebrew script (Dana Yad, Gveret Levin,
+  Solitreo), slightly tilted (-3 to -6 degrees), in mixed sizes (the family name bigger, "וב״ב" smaller), placed partly
+  OUTSIDE the panel on the scene, in the prop's colour (gold pen -> gold ink). Its style must match the prop (pen -> handwriting).
+  Not every line straight, centred and the same size.
+- L20 Not always "a box in a scene" (Moshe: "everything we have is a square, inside a small drop"). Every prompt names ONE
+  composition type, and two designs in a row never use the same one:
+  a) TILTED: "the card lies at an angle of about 8 degrees" (his TCS-024 tilt idea, our own object).
+  b) FLAT LAY: "top-down, camera directly above"; the object and props cut off by the picture edges.
+  c) TEXT ON THE SCENE (no card): "the upper 60% of the picture is an open, softly lit area (sky / glowing wall / silk),
+     completely empty, so text sits on the scene itself" (F1, his TCS-012).
+  d) CLOSE-UP BLEED: "the paper is so close it fills 85% of the picture and runs off the right edge".
+  e) LAYERED: "two or three papers overlap at different angles, the top one blank" (his wedding w-037 idea).
+  f) SILHOUETTE: torn edge, arched top, scalloped, round, tag, die-cut, never a plain rectangle.
+  g) SEE-THROUGH: "a frosted vellum / glass panel through which the scene shows softly".
+  h) OFF-CENTRE: "the card on the right two-thirds, the prop big on the left third".
+- L21 (Moshe, Dec 3: "go into every category ... create a different rule book ... how he thinks"): read "Rule books\00 HOW HE THINKS"
+  (studio: rulebooks/) and the rule book of the category BEFORE every design. Key points: each simcha has a colour code + its own hero
+  thing; 3 card kinds (scene / frame / poster) mixed in every batch; headline:body size about 8:1; two-treatment headline (script +
+  block, or two colours); family name in a signature script (see L19); one layout re-used on many backgrounds is how he scales.
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
