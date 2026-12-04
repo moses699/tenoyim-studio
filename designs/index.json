@@ -1,58 +1,73 @@
 {
-  "designs": [
-    {
-      "id": "D1",
-      "title": "D1 Broken Plate",
-      "category": "tenoyim"
-    },
-    {
-      "id": "E1",
-      "title": "E1 Shtar",
-      "category": "tenoyim"
-    },
-    {
-      "id": "F1",
-      "title": "F1 Jerusalem Dawn",
-      "category": "tenoyim"
-    },
-    {
-      "id": "G0",
-      "title": "G0 L'chaim Table",
-      "category": "tenoyim"
-    },
-    {
-      "id": "W1",
-      "title": "W1 Getting Ready",
-      "category": "wedding"
-    },
-    {
-      "id": "W2",
-      "title": "W2 Chuppah Under the Stars",
-      "category": "wedding"
-    },
-    {
-      "id": "W3",
-      "title": "W3 The Ring and the Glass",
-      "category": "wedding"
-    },
-    {
-      "id": "B1",
-      "title": "B1 Candies at the Aufruf",
-      "category": "bavarfen"
-    }
-  ],
-  "categories": [
-    {
-      "id": "tenoyim",
-      "title": "Tenoyim"
-    },
-    {
-      "id": "wedding",
-      "title": "Wedding"
-    },
-    {
-      "id": "bavarfen",
-      "title": "Bavarfen"
-    }
-  ]
+ "designs": [
+  {
+   "id": "D1",
+   "title": "D1 Broken Plate",
+   "category": "tenoyim"
+  },
+  {
+   "id": "E1",
+   "title": "E1 Shtar",
+   "category": "tenoyim"
+  },
+  {
+   "id": "F1",
+   "title": "F1 Jerusalem Dawn",
+   "category": "tenoyim"
+  },
+  {
+   "id": "G0",
+   "title": "G0 L'chaim Table",
+   "category": "tenoyim"
+  },
+  {
+   "id": "W1",
+   "title": "W1 Getting Ready",
+   "category": "wedding"
+  },
+  {
+   "id": "W2",
+   "title": "W2 Chuppah Under the Stars",
+   "category": "wedding"
+  },
+  {
+   "id": "W3",
+   "title": "W3 The Ring and the Glass",
+   "category": "wedding"
+  },
+  {
+   "id": "B1",
+   "title": "B1 Candies at the Aufruf",
+   "category": "bavarfen"
+  },
+  {
+   "id": "B2",
+   "title": "B2 At the Tisch",
+   "category": "bavarfen"
+  },
+  {
+   "id": "B3",
+   "title": "B3 Lchaim",
+   "category": "bavarfen"
+  },
+  {
+   "id": "B4",
+   "title": "B4 Seder HaShabbos",
+   "category": "bavarfen"
+  }
+ ],
+ "categories": [
+  {
+   "id": "tenoyim",
+   "title": "Tenoyim"
+  },
+  {
+   "id": "wedding",
+   "title": "Wedding"
+  },
+  {
+   "id": "bavarfen",
+   "title": "Bavarfen"
+  }
+ ]
 }
