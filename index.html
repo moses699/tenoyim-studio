@@ -211,6 +211,20 @@ function setupVoice(designId, getLine) {
     const msg = `Design ${designId}${L ? `, line ${L.id} ("${L.text.replace(/\n/g,' ')}")` : ''}: ${out.value.trim()}`;
     await navigator.clipboard.writeText(msg); toast('Copied. Paste it in your ChatGPT or Claude.');
   };
+  // Save: opens GitHub with the note already written as a new file in designs/<ID>/notes/. He only clicks "Commit changes".
+  $('#saveNote').onclick = () => {
+    const text = out.value.trim();
+    if (!text) { toast('Record or type a note first.'); return; }
+    const L = getLine(), now = new Date(), pad = n => String(n).padStart(2, '0');
+    const stamp = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}_${pad(now.getHours())}-${pad(now.getMinutes())}`;
+    const body = `# Voice note, design ${designId}\n\nDate: ${now.toLocaleString()}\n` +
+      (L ? `Line: ${L.id} ("${L.text.replace(/\n/g,' ')}"), font ${L.font}, ${L.size}px\n` : '') + `\n${text}\n`;
+    const url = `https://github.com/moses699/tenoyim-studio/new/main/designs/${designId}/notes` +
+      `?filename=${encodeURIComponent(stamp + '.md')}&value=${encodeURIComponent(body)}` +
+      `&message=${encodeURIComponent('Voice note on ' + designId)}`;
+    window.open(url, '_blank');
+    toast('GitHub opened with your note. Click the green "Commit changes" button to save it.');
+  };
 }
 
 async function view(id) {
@@ -238,8 +252,8 @@ async function view(id) {
             <select id="lang"><option value="he-IL">עברית</option><option value="en-US">English</option><option value="yi">Yiddish</option></select>
           </div>
           <textarea dir="auto" id="note" placeholder="Speak or type, for example: make the names a little bigger, the date is too close to the hall"></textarea>
-          <div class="row" style="margin-top:8px"><button class="primary" id="copyNote">Copy for my AI</button><button id="clearNote">Clear</button></div>
-          <p class="muted">Easiest: just talk to your connected AI (Codex or Claude Code) and it changes this page itself. Or record here, copy, and paste it to your AI.</p>
+          <div class="row" style="margin-top:8px"><button class="primary" id="saveNote">Save note</button><button id="copyNote">Copy for my AI</button><button id="clearNote">Clear</button></div>
+          <p class="muted">Talk, then press <b>Save note</b>. GitHub opens with the note already filled in; click the green <b>Commit changes</b> and it is saved for Claude to read. All notes: <a target="_blank" href="https://github.com/moses699/tenoyim-studio/tree/main/designs/${id}/notes">notes for this design</a>.</p>
         </div>
         <div class="panel" id="linePanel"><h3>Selected line</h3><p class="muted">Tap a line on the design.</p></div>
         <div class="panel">
