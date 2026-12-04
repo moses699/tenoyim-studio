@@ -170,6 +170,10 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   arches, carved or gold frames, violins and other music, candlesticks, marble, stone, silk drapes are all allowed when they fit the
   simcha (rule books) and the composition is ours (L1, L22). Still out: anything feminine for a chassidish crowd (L26), and the
   REJECTED list (L26).
+- L41 Poster text needs air (Moshe on B6, Dec 3: "too squeezed on top, we need to be able to read it"). On a text-on-scene / poster
+  design: keep at least 60px empty above the first line and below the last line; normal line spacing (gap_scale >= 0.6); fewer lines
+  rather than smaller or tighter lines (merge "של בננו החתן" + name into one line, drop the opener). In the prompt ask for the calm
+  dark area to be the UPPER 60% (not 55%), and crop so the object sits low without cutting it (L27).
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 

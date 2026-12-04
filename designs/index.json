@@ -1,126 +1,126 @@
 {
- "designs": [
-  {
-   "id": "D1",
-   "title": "D1 Broken Plate",
-   "category": "tenoyim"
-  },
-  {
-   "id": "E1",
-   "title": "E1 Shtar",
-   "category": "tenoyim"
-  },
-  {
-   "id": "F1",
-   "title": "F1 Jerusalem Dawn",
-   "category": "tenoyim"
-  },
-  {
-   "id": "G0",
-   "title": "G0 L'chaim Table",
-   "category": "tenoyim"
-  },
-  {
-   "id": "W1",
-   "title": "W1 Getting Ready",
-   "category": "wedding"
-  },
-  {
-   "id": "W2",
-   "title": "W2 Chuppah Under the Stars",
-   "category": "wedding"
-  },
-  {
-   "id": "W3",
-   "title": "W3 The Ring and the Glass",
-   "category": "wedding"
-  },
-  {
-   "id": "B1",
-   "title": "B1 Candies at the Aufruf",
-   "category": "bavarfen"
-  },
-  {
-   "id": "B2",
-   "title": "B2 At the Tisch",
-   "category": "bavarfen"
-  },
-  {
-   "id": "B3",
-   "title": "B3 Lchaim",
-   "category": "bavarfen"
-  },
-  {
-   "id": "B4",
-   "title": "B4 Seder HaShabbos",
-   "category": "bavarfen"
-  },
-  {
-   "id": "C2-S1",
-   "title": "C2-S1 Sheva Brachos - The Seudah",
-   "category": "sheva-brachos",
-   "made_by": "[CLAUDE-2]"
-  },
-  {
-   "id": "C2-U1",
-   "title": "C2-U1 Upsherin - First Yarmulka",
-   "category": "upsherin",
-   "made_by": "[CLAUDE-2]"
-  },
-  {
-   "id": "W4",
-   "title": "W4 Under the Chandelier",
-   "category": "wedding"
-  },
-  {
-   "id": "B5",
-   "title": "B5 The New Hat",
-   "category": "bavarfen"
-  },
-  {
-   "id": "B6",
-   "title": "B6 Kugel Kiddush",
-   "category": "bavarfen"
-  },
-  {
-   "id": "C2-T1",
-   "title": "C2-T1 Tenoyim - The Plate Breaks",
-   "category": "tenoyim",
-   "made_by": "[CLAUDE-2]"
-  },
-  {
-   "id": "C2-W1",
-   "title": "C2-W1 Wedding - The Hall",
-   "category": "wedding",
-   "made_by": "[CLAUDE-2]"
-  },
-  {
-   "id": "C2-B1",
-   "title": "C2-B1 Bavarfen - The Torah Mantel",
-   "category": "bavarfen",
-   "made_by": "[CLAUDE-2]"
-  }
- ],
- "categories": [
-  {
-   "id": "tenoyim",
-   "title": "Tenoyim"
-  },
-  {
-   "id": "wedding",
-   "title": "Wedding"
-  },
-  {
-   "id": "bavarfen",
-   "title": "Bavarfen"
-  },
-  {
-   "id": "sheva-brachos",
-   "title": "Sheva Brachos"
-  },
-  {
-   "id": "upsherin",
-   "title": "Upsherin"
-  }
- ]
+  "designs": [
+    {
+      "id": "D1",
+      "title": "D1 Broken Plate",
+      "category": "tenoyim"
+    },
+    {
+      "id": "E1",
+      "title": "E1 Shtar",
+      "category": "tenoyim"
+    },
+    {
+      "id": "F1",
+      "title": "F1 Jerusalem Dawn",
+      "category": "tenoyim"
+    },
+    {
+      "id": "G0",
+      "title": "G0 L'chaim Table",
+      "category": "tenoyim"
+    },
+    {
+      "id": "W1",
+      "title": "W1 Getting Ready",
+      "category": "wedding"
+    },
+    {
+      "id": "W2",
+      "title": "W2 Chuppah Under the Stars",
+      "category": "wedding"
+    },
+    {
+      "id": "W3",
+      "title": "W3 The Ring and the Glass",
+      "category": "wedding"
+    },
+    {
+      "id": "B1",
+      "title": "B1 Candies at the Aufruf",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B2",
+      "title": "B2 At the Tisch",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B3",
+      "title": "B3 Lchaim",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B4",
+      "title": "B4 Seder HaShabbos",
+      "category": "bavarfen"
+    },
+    {
+      "id": "C2-S1",
+      "title": "C2-S1 Sheva Brachos - The Seudah",
+      "category": "sheva-brachos",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-U1",
+      "title": "C2-U1 Upsherin - First Yarmulka",
+      "category": "upsherin",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "W4",
+      "title": "W4 Under the Chandelier",
+      "category": "wedding"
+    },
+    {
+      "id": "B5",
+      "title": "B5 The New Hat",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B6",
+      "title": "B6 Kugel Kiddush",
+      "category": "bavarfen"
+    },
+    {
+      "id": "C2-T1",
+      "title": "C2-T1 Tenoyim - The Plate Breaks",
+      "category": "tenoyim",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-W1",
+      "title": "C2-W1 Wedding - The Hall",
+      "category": "wedding",
+      "made_by": "[CLAUDE-2]"
+    },
+    {
+      "id": "C2-B1",
+      "title": "C2-B1 Bavarfen - The Torah Mantel",
+      "category": "bavarfen",
+      "made_by": "[CLAUDE-2]"
+    }
+  ],
+  "categories": [
+    {
+      "id": "tenoyim",
+      "title": "Tenoyim"
+    },
+    {
+      "id": "wedding",
+      "title": "Wedding"
+    },
+    {
+      "id": "bavarfen",
+      "title": "Bavarfen"
+    },
+    {
+      "id": "sheva-brachos",
+      "title": "Sheva Brachos"
+    },
+    {
+      "id": "upsherin",
+      "title": "Upsherin"
+    }
+  ]
 }
