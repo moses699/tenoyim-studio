@@ -16,3 +16,9 @@ English: thin spaced caps "BAR MITZVAH" or Didone, with italic script "Kiddush" 
 ## Our ideas
 The tefillin bag embroidered (no letters visible) lying on a closed Chumash with a silver yad; a bimah with the Torah open under a
 tallis edge; a new velvet tallis bag + tefillin box on a mahogany shtender in the morning light.
+
+## Fonts and layouts - checked card by card by [CLAUDE-MAIN] (Dec 4)
+His bar mitzvah cards (bmi-005..012, bmk-041/042): small "שמחת" above, "בר / מצוה" on 2 lines (or one line), "של בננו היקר" small, the BOY'S NAME big
+(usually in a script hand), then day, hall, time, family bold. Headline types: heavy block black (bmi-011, Hadassah), heavy rounded brown (bmi-010),
+thin modern navy (bmi-009, Yehuda Light), one-line heavy serif navy (bmi-008), light grey one-line (bmi-007/006).
+Done: BM1 = heavy block + brush name (bmi-011); BM2 = thin modern gold + brush name (bmi-009).
