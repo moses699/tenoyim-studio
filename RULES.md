@@ -267,3 +267,7 @@ L63 Poster prompts must say plainly that there is NO card (text goes on the open
 L64 Schedule cards (סדר השבת): the card is at least 62% of the picture width and 70% of its height.
 L65 NEVER write, overwrite or edit the second chat's file "Tools\00 READ FIRST - full status and every mistake.md". It is theirs.
   To pass rules to them, write a separate file ("NEW RULES ... from the main chat.md") or put them here in RULES.md.
+L66 (2026-12-03) BOTH chats use the SAME ChatGPT account in the same built-in browser. The new-chat box keeps an unsent draft that the
+  other chat may be writing. Always open your OWN tab (tabs_create), never use the other chat's tab, and check the box is EMPTY
+  before typing. If it holds someone else's text, do NOT clear it: wait, or send your prompt as a follow-up inside one of your own
+  older chats (its box is separate). This is probably what caused the "leftover text" lost chats in L61.
