@@ -11,7 +11,7 @@
   "background": "designs/C2-T3/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
   "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tks-001-thumb-wm-1789762570987.jpg?width=480&quality=72&resize=contain",
-  "idea": "A vort in a chassidish dining room: silver stand of rugelach, babka and truffles, arched-top card, seforim and brass lamps behind. Redone Dec 4 in HIS big-names tenoyim layout (tbs-037): small \"לשמחת תנאים\" headline (Gladia CLM Bold, burgundy), chosson and kallah first names LARGE in brush calligraphy (Lulav CLM), small text in Bellefair, day / hall / parents in Gladia.",
+  "idea": "A vort in a chassidish dining room: silver stand of rugelach, babka and truffles, arched-top card. Dec 4 (Moshe 11:23 \"all the same fonts\"): CLASSIC SEFER lettering - \"לשמחת תנאים\", the chosson / kallah first names BIG, day, hall and parents all in Drugulin CLM Bold, small text in Bellefair. His tbs-037 layout (big first names).",
   "ornaments": [],
   "lines": [
     {
@@ -54,11 +54,11 @@
       "id": "big-1",
       "role": "big",
       "text": "לשמחת תנאים",
-      "font": "Gladia CLM Bold",
-      "size": 50,
+      "font": "Drugulin CLM Bold",
+      "size": 54,
       "color": "#6a2a1c",
       "x": 307,
-      "y": 432,
+      "y": 434,
       "align": "center",
       "line_height": 1.1
     },
@@ -70,7 +70,7 @@
       "size": 25,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 484,
+      "y": 488,
       "align": "center",
       "line_height": 1.15
     },
@@ -78,13 +78,13 @@
       "id": "big-2",
       "role": "big",
       "text": "יוסף",
-      "font": "Lulav CLM",
+      "font": "Drugulin CLM Bold",
       "size": 84,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 548,
+      "y": 549,
       "align": "center",
-      "line_height": 0.95
+      "line_height": 1.0
     },
     {
       "id": "small-5",
@@ -94,7 +94,7 @@
       "size": 24,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 601,
+      "y": 604,
       "align": "center",
       "line_height": 1.15
     },
@@ -106,7 +106,7 @@
       "size": 25,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 636,
+      "y": 638,
       "align": "center",
       "line_height": 1.15
     },
@@ -114,13 +114,13 @@
       "id": "big-3",
       "role": "big",
       "text": "מרים",
-      "font": "Lulav CLM",
+      "font": "Drugulin CLM Bold",
       "size": 84,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 700,
+      "y": 699,
       "align": "center",
-      "line_height": 0.95
+      "line_height": 1.0
     },
     {
       "id": "small-7",
@@ -154,7 +154,7 @@
       "size": 24,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 822,
+      "y": 823,
       "align": "center",
       "line_height": 1.15
     },
@@ -162,11 +162,11 @@
       "id": "small-10",
       "role": "small",
       "text": "ביום ה׳ פרשת וישב",
-      "font": "Gladia CLM Bold",
+      "font": "Drugulin CLM Bold",
       "size": 32,
       "color": "#6a2a1c",
       "x": 307,
-      "y": 856,
+      "y": 857,
       "align": "center",
       "line_height": 1.15
     },
@@ -178,7 +178,7 @@
       "size": 24,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 888,
+      "y": 889,
       "align": "center",
       "line_height": 1.15
     },
@@ -186,11 +186,11 @@
       "id": "small-12",
       "role": "small",
       "text": "באולם ארמון",
-      "font": "Gladia CLM Bold",
+      "font": "Drugulin CLM Bold",
       "size": 32,
       "color": "#6a2a1c",
       "x": 307,
-      "y": 924,
+      "y": 926,
       "align": "center",
       "line_height": 1.15
     },
@@ -215,7 +215,7 @@
       "size": 25,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 986,
+      "y": 988,
       "align": "center",
       "line_height": 1.15
     },
@@ -227,7 +227,7 @@
       "size": 22,
       "color": "#2b1a0e",
       "x": 307,
-      "y": 1022,
+      "y": 1024,
       "align": "center",
       "line_height": 1.15
     },
@@ -235,7 +235,7 @@
       "id": "small-16",
       "role": "small",
       "text": "משה כהן וב״ב",
-      "font": "Gladia CLM Bold",
+      "font": "Drugulin CLM Bold",
       "size": 28,
       "color": "#6a2a1c",
       "x": 307,
@@ -247,11 +247,11 @@
       "id": "small-17",
       "role": "small",
       "text": "יעקב שטרן וב״ב",
-      "font": "Gladia CLM Bold",
+      "font": "Drugulin CLM Bold",
       "size": 28,
       "color": "#6a2a1c",
       "x": 307,
-      "y": 1082,
+      "y": 1084,
       "align": "center",
       "line_height": 1.1
     }
