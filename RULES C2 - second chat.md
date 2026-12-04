@@ -380,3 +380,7 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   block Hadassah "חנכת / הבית" like his chb-001; C2-CH2 = classic sefer Drugulin CLM. When he has only ONE card in a category,
   follow its type for one design and give the other a clearly different type. No "לשמחת" line right above a headline -
   write "להשתתף בשמחתנו" and then the headline (same reason as L43).
+- L75 (Dec 4, 2:20pm) Round done: C2-M1 = thin light Heebo all through like his mt-018 ("מזל" smaller above a big thin "טוב!");
+  C2-M2 = heavy serif Frank Ruhl Libre Black like his mt-019 (shul card). FINAL CHECK of all 41 C2 designs: no banned font,
+  at most 3 families, and in every category the headline type is different on each design. Open question for Moshe (L43):
+  C2-T1, W2, W3, BM1 and BO1 still have a small "שמחת" word above the headline (his cards do the same) - wait for his answer.
