@@ -416,3 +416,8 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   hst-003); C2-H2 = Vilna Sofer Bold + Frank Ruhl Bold small (his hst-002); C2-S4 = Shlomo Bold "שבע" smaller above "ברכות" (L39)
   + Frank Ruhl Bold small (his sb-014). STaM letters with crowns are right for a Sefer Torah card; keep them for that kind of
   simcha, not for a plain headline.
+- L81 (Dec 4, 4:55pm) L77 round 5 done: C2-CH1 = brush Lulav CLM "חנכת / הבית" + Frank Ruhl Bold small (his chb-001); C2-CH2 =
+  Shlomo Bold (a different type from CH1) + Frank Ruhl Bold small; C2-U1 = huge tall thin Karantina Light "אפשערן" (his up-121)
+  + Karantina Bold name/day/home/time/parents + Frank Ruhl Bold small. C2-U1 and C2-S1 are TILTED cards with no script: change
+  their fonts in design.json itself (keep x, y and colours) and check them with a render that tilts each line by
+  card_rotation_deg (redo/u1f.py).
