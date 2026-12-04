@@ -1,0 +1,250 @@
+# RULES of the second chat ([CLAUDE-2]) - copy of "Tools\00 READ FIRST" on Moshe's computer
+The main chat's rules are in RULES.md. Rule numbers here (L1-L44) are the second chat's own numbering.
+
+# READ FIRST: full status, every rule, every mistake (as of Dec 3, 2026, 6pm)
+
+## Who and what
+- Moshe makes Hebrew tenoyim (שמחת תנאים) invitations. People receive them on WhatsApp, on a phone.
+- Competitor: https://ihopetoseeyou.com (tenoyim list: https://ihopetoseeyou.com/category/tenoyim, cards at /card/tcs-XXX).
+  We take his CONCEPT only. Ours must never look like his. Moshe checks every design next to his.
+
+## His concept (learned from his 87 designs)
+1. The invitation is a real object in a real scene (never a flat card on a plain background).
+2. One story prop in front of it, overlapping its lower-left edge.
+3. A huge two-line headline "שמחת / תנאים".
+4. Text in clear tiers: bold names, small connector lines, day/hall big, air between groups.
+5. Photoreal, warm or moody palette.
+His things we must NEVER use: plaque, picture frame, scroll, stone slab, hang tag; plants/flowers/leaves/branches in or out of
+vases, fruit bowls, quill, kiddush cup/cups; stone-and-wood daylight look; plum/navy/black-with-gold look; lake, mountains,
+balustrade, columns; marble; twine/string.
+
+## Where everything is
+- On Moshe's computer: Downloads\Tenoyim designs\
+  - "Tenoyim recipe - his concept.md": the rules and lessons log (always re-read before editing; add, never overwrite).
+  - "All 9 designs\": finished designs and side-by-sides. Next file number: 14.
+  - "Tools\": lay.py, add_to_studio.py, example_E1.py (corrected sample text = SPEC), example_F1.py, cfg_D1.py, his_thumbnails.json.
+  - "Designer Studio plan.md", "Designer Studio\" (local copy of the studio files).
+- The Designer Studio (website for Moshe's remote designer): https://moses699.github.io/tenoyim-studio/
+  Repository: https://github.com/moses699/tenoyim-studio (PUBLIC, Moshe's account moses699, logged in in his Chrome).
+  - designs/index.json (list), designs/<ID>/design.json (every text line: text, font, size, colour, x/y centre),
+    designs/<ID>/background.jpg, designs/<ID>/changes.md (change log: date, line, before -> after, reason in the person's words).
+  - fonts/ (all free fonts + catalog.json), RULES.md, AGENTS.md + CLAUDE.md + AI-INSTRUCTIONS.md (instructions for the
+    designer's AI), index.html (the page: DO NOT EDIT).
+  - Each design.json has "competitor_link" and "competitor_image" (his preview picture URL +
+    "?width=480&quality=72&resize=contain"); the page shows ours and his side by side, full and phone size.
+  - Uploading: Chrome, https://github.com/moses699/tenoyim-studio/upload/main/<folder>, file input, then click
+    "Commit changes" (only "Commit changes", nothing else). Pages updates in 1-2 minutes.
+  - The designer will connect his own AI (ChatGPT Codex or Claude Code, which can write to GitHub; the plain ChatGPT
+    GitHub app can only read) and fix 10-15 designs; every change is logged so we learn his taste. Goal after that: 5 a day.
+
+## Designs done so far
+| ID | Name | His design | Idea | Fonts (head / names / big / small / English) |
+|---|---|---|---|---|
+| D1 | Broken Plate | TCS-001 | white porcelain platter with gold rim on a stand, broken plate pieces in front, sage dining room | Romm Vilna Title (gold gradient) / Hadassah Bold / Drugulin CLM Bold / Hillel CLM Medium / David Libre Bold |
+| E1 | Shtar | TCS-001 | blank deckled paper clipped to walnut board, green leather desk, brass wax-seal stamp + red wax in front | Shlomo Semi Stam / Frank Sofer Bold / Shlomo Bold / Keter YG Medium / David Libre Bold |
+| F1 | Jerusalem Dawn | TCS-012 | painted dawn sky (text on the sky), Old City walls + Tower of David, almond blossoms front-left | Frank Ruhl Libre Black (terracotta) / David Libre Bold / Frank Ruhl Libre Bold / Romm Vilna Heading / David Libre Bold |
+| G0 | L'chaim Table (in progress, main chat) | TCS-023 | top-down flat lay: tall blank card on honey-oak table, silver tray of honey cake on the lower-left corner; RIGHT-ALIGNED text | Makabi YG / Keter YG Bold / Vilna Sofer Bold / Miriam Libre / David Libre Bold |
+Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
+
+## Every mistake so far, and the rule it became
+- L1: a gold frame + pomegranates on a mantel looked like his. -> Ideas must come from the tenoyim itself; never his objects/props.
+- L2: broken pieces came out small and far. -> Prompt: prop "LARGE, close to the camera, lower-left, clearly in front of the object".
+- L3: what works: "faces the camera straight on, not tilted"; "completely blank, no text, no letters, no Hebrew" at the START and END.
+- L4: oval/round object -> centred text inside an inner oval about 80% of the rim.
+- L5: on WhatsApp our text was too small (Moshe: "his is bigger"). -> On the 1080x1440 picture: small >= 22px, names >= 34px,
+  day/hall >= 42px, headline >= 160px; object fills about 85% of the width; always make a PHONE-SIZE side-by-side (390px).
+- L6: first-try success came from: prop wording (L2), size wording ("fills about 75% of the width and 70% of the height"), and
+  a "no" list of HIS things in every prompt.
+- L7: use lay.py: it checks that no line leaves the panel or touches the prop.
+- L8: the address was thin light-grey italic 20px; his reads bigger (upright, dark, bold). -> English/address lines upright,
+  David Libre Bold, main ink colour, >= 27px.
+- L9 (full text check): the sample dates contradicted each other (19 Kislev 5787 is a Sunday; Thursday Dec 10, 2026 is 30 Kislev,
+  week of Mikeitz). -> Sample text is now: ביום ה׳ פרשת וישב / כ״ג כסלו תשפ״ז / Thursday, December 3, 2026 (all agree).
+  English never in a Hebrew font. Small text contrast >= 4.5 (D1 was 3.2, E1 3.9: too faint). Same lines in every design
+  (D1 had an extra "שמחת התקשרות" line: removed). Small lines never under 22px after fitting: tighten spacing (gap_scale), not text.
+- L10: D1, E1, F1 all used the same centred stack and diamond divider. -> Vary the LAYOUT too (right-aligned, frame, split).
+- L11 (G0): asked for 70% height, got an almost square card; "edit the same image" then ADDED lavender, a purple napkin and jars and
+  changed the angle. -> Say "a TALL portrait-shaped card, clearly taller than it is wide"; to fix, generate FRESH with corrected
+  wording, don't edit.
+- L12 (Moshe): the prop must belong to a TENOYIM. Scissors are upsherin, not tenoyim. Ask: "would a Yid see this and think
+  tenoyim/engagement?" Tenoyim: broken plate, shtar, pen/ink for signing, l'chaim cake/schnapps, vort, chassan's watch/silver gift,
+  kallah's jewelry box, Yerushalayim. NOT: scissors/hair (upsherin), tefillin/talis (bar mitzvah), baby things, chuppah/rings/veil
+  (wedding), dreidel/menorah, havdalah cup, mezuzah.
+- L13 (Moshe): G0 looked empty (plain wood); his are full pictures. Object fills 80-90% height; things on TWO sides (front-left
+  AND back-right); a detailed room behind, softly blurred; mood light; no empty corners; every idea tells a STORY of the tenoyim
+  moment with 3-5 things. Add to prompts: "a full, rich, complete scene ... no empty plain areas".
+- L14 (Wedding + Bavarfen): the same rules apply to every simcha, with that simcha's own things only (L12 for each):
+  Wedding: the veil, the kallah's jewelry, the ring box and ring, the glass wrapped for breaking, the chuppah, the hall.
+  Bavarfen/aufruf: the candies thrown at the chassan, the bimah, a Torah pointer (yad), seforim. Not his: shtreimel, silver
+  candlesticks, whisky or schnapps bottles, wine glasses, violins, saxophones, pianos, lanterns, flowers.
+  Sample text: wedding = Tuesday, parshas Vayigash, 5 Teves 5787 = December 15, 2026 (reception 6:00, chuppah 7:00);
+  aufruf = Shabbos parshas Mikeitz, 2 Teves 5787 = December 12, 2026. Each design.json has "category" (tenoyim/wedding/bavarfen),
+  and the studio shows each in its own tab.
+- L15 (Moshe, Dec 3: "you're catering to a modern crowd... he's more catering to Hasidic crowd, shtreimel, wine, whiskey").
+  From all 32 of his bavarfen: the crowd is CHASSIDISH. Props he uses: shtreimel (on a stand, in its box, on a fur
+  background), whisky bottles and l'chaim glasses (about 8 of 32), a wine glass, silver candlesticks for Shabbos, a schnapps
+  bottle; gold baroque frames and filigree corners; black + gold, whisky amber, dark wood, cream parchment. About 10 of 32 are a
+  "סדר השבת" SCHEDULE card (each part of the Shabbos with its place and time, in two columns).
+  Rule: Chassidish things ARE allowed for bavarfen (shtreimel, l'chaim whisky, a silver kiddush becher, seforim, a tisch, a
+  gold frame), and this replaces the "Not his" list in L14 for bavarfen. To stay OURS: never his exact pairing or placement
+  (no shtreimel on a stand, no whisky bottle standing beside the card, no two glasses clinking, no candlesticks beside the
+  card). Use our own combination and story: e.g. the shtreimel resting on gilded seforim at the tisch; a crystal decanter on a
+  silver tray with l'chaim cups and lekach; a silver kiddush becher on the Shabbos table.
+- L16 Fonts (Moshe: "It's all the same and it's all square"; "a little bit more life into the fonts"):
+  his headlines are hand-lettered, Stam/sofer letters, or a flowing script word over a heavy word, in two sizes; names in
+  script; families like a signature. Ours: never two blocky sans fonts together. Headline = a sofer/Stam or calligraphic font
+  (Sofer Stam Ashkenaz, Shlomo Semi Stam, Vilna Sofer Bold, Romm Vilna Title, Lulav CLM, Ozrad CLM); Big lines = a sefer serif
+  (Frank Ruhl Libre, Keter YG, Drugulin); Small = David Libre / Frank Ruhl Medium. For a Chassidish card, prefer Stam/sefer
+  letters over modern sans (Horev, Aharoni, Tnua are modern: use them only for a modern card).
+- L17 Layout (Moshe on B1: "very square on the right side"): not every line in one block flush to one edge. Mix sizes, center
+  the headline, let the names breathe; at most one right-aligned design per batch.
+- L18 Whole object, never cut off (Moshe on J1 v4: "the right side goes all the way to the top, it gets hacked off").
+  ChatGPT makes 2:3 and we crop to 3:4, so a centred crop cuts the top of a tall object. Prompt: "the whole [object] is fully
+  in the picture with empty space above it (about 12% of the height) and below it; nothing is cut off at the top".
+  Our crop: never crop blindly in the middle; choose the crop so the top of the object is at least 40px below the top edge
+  (only the PROP may be cut by the edge). Look at bg_<ID>.jpg before laying text.
+- L19 Hand-lettered "life" (Moshe: "like the calligraphy, crooked, small, nice, the name in different sizes"; his TCS-024):
+  every design gets at least one HUMAN line: the families (or the names) in a handwritten Hebrew script (Dana Yad, Gveret Levin,
+  Solitreo), slightly tilted (-3 to -6 degrees), in mixed sizes (the family name bigger, "וב״ב" smaller), placed partly
+  OUTSIDE the panel on the scene, in the prop's colour (gold pen -> gold ink). Its style must match the prop (pen -> handwriting).
+  Not every line straight, centred and the same size.
+- L20 Not always "a box in a scene" (Moshe: "everything we have is a square, inside a small drop"). Every prompt names ONE
+  composition type, and two designs in a row never use the same one:
+  a) TILTED: "the card lies at an angle of about 8 degrees" (his TCS-024 tilt idea, our own object).
+  b) FLAT LAY: "top-down, camera directly above"; the object and props cut off by the picture edges.
+  c) TEXT ON THE SCENE (no card): "the upper 60% of the picture is an open, softly lit area (sky / glowing wall / silk),
+     completely empty, so text sits on the scene itself" (F1, his TCS-012).
+  d) CLOSE-UP BLEED: "the paper is so close it fills 85% of the picture and runs off the right edge".
+  e) LAYERED: "two or three papers overlap at different angles, the top one blank" (his wedding w-037 idea).
+  f) SILHOUETTE: torn edge, arched top, scalloped, round, tag, die-cut, never a plain rectangle.
+  g) SEE-THROUGH: "a frosted vellum / glass panel through which the scene shows softly".
+  h) OFF-CENTRE: "the card on the right two-thirds, the prop big on the left third".
+- L22 Never repeat a concept (Moshe, Dec 3: "not to reuse the same concept over and over ... if you used already shattered glass, as long
+  as it's not similar to the previous one, you can use it ... keep on adding new ideas and new concepts"). Read "CONCEPT LOG.md" before
+  every design; a theme already used is allowed only if clearly different (other object, other composition kind L20, other setting and
+  palette). Add a line to CONCEPT LOG.md after every design.
+- L23 Every lesson becomes a rule at once (Moshe, Dec 3: "Every time you learn, I want to create a rule ... eventually automate this
+  every day to create 5 or 10 pieces. But I don't want to talk."). Any correction, voice note or redo -> a new numbered rule here in
+  the same session, with Moshe's words. The goal is a daily run of 5-10 designs with no talking.
+- L24 Fonts, technical: Lulav CLM and Ozrad CLM have NO ״ (gershayim) - never put נ״י, ב״ב, בס״ד in them. A handwritten script word
+  (Dana Yad) is too thin on a phone: give it a 1-2px stroke in its own colour and at least ~120px for a headline word, ~70px for a
+  signature. The studio now loads fonts from fonts/more/ correctly (before Dec 3 those showed a stand-in font on the website).
+- L25 Two-font headline, how (B3 v2): the script word smaller, tilted about -8 degrees, overlapping the top of the big block word,
+  in the metal/accent colour; the block word one line, as wide as the card allows. The family = signature script, tilted -4, ink colour.
+- L26 Who posted what (Moshe, Dec 3: "I need to know who is posting what ... a code"). Every save starts with a WHO code: [MOSHE],
+  [DESIGNER], [DESIGNER-AI], [CLAUDE-MAIN] (main chat), [CLAUDE-2] (second chat). Commit message starts with it; note files end with
+  _CODE.md; every changes.md row says "By: [CODE]". The website asks "Who are you?" once and signs every voice note. See WHO.md.
+- L27 Push back on ChatGPT (Moshe, Dec 3: "if ChatGPT gives it back to you wrong based on your prompt, push back and make a rule next
+  time to give him the prompt clearer"). Check every picture against the prompt (blank panel? size? things where asked? nothing from
+  the no-list? whole object in frame?). If wrong: reply in the SAME ChatGPT chat with the exact fix ("the panel has letters - make it
+  completely blank, change nothing else"), and add the cause to "PROMPT FIXES" below as a new prompt sentence for next time.
+  PROMPT FIXES (add here): (1) say "completely blank: no text, no letters, no Hebrew, no logos" at the START and the END; (2) give
+  sizes as % of image height and width; (3) say "clearly overlaps only the lower-left corner" for props.
+- L28 Learn from the designer (Moshe, Dec 3: "whatever the designer gives you, you learn from him ... look at how he changed colors").
+  After each designer round run tools/learn_from_designer.py (lists every [DESIGNER]/[DESIGNER-AI] change: font, size, colour,
+  position, text) and read his voice notes; any change he makes 2+ times becomes a rule here; a colour change -> update
+  rulebooks/12 Font colours.md. His taste beats our rules when they disagree.
+- L29 The automated day (goal, Moshe: "I'm not involved with this anymore ... over and over until you have this down to a science"):
+  read RULES + rule books + CONCEPT LOG -> pick 5-10 NEW concepts (mix categories and card kinds) -> prompts -> ChatGPT (L27 push back)
+  -> layout with the rule-book fonts and colours (rulebooks/12) -> check_text + side by side with his, full and phone size -> self-score
+  vs his (headline size ratio, two-treatment headline, signature, colours from the picture, fullness) and redo anything weaker ->
+  upload with [CLAUDE-MAIN] -> add to CONCEPT LOG -> write every new lesson as a rule (L23).
+- L30 REJECTED by Moshe (second chat; never offer again, not even changed a little): papercut + scissors (upsherin); tallis bag
+  (bar mitzvah); handkerchief on a gold-edged board (looks like a frame); jewelry box with pearls (feminine, not chassidish, not his
+  style); writing box with the text on the open lid ("a jewelry box for Shabbos"; an open box lid always reads as a jewelry box);
+  a plain cream card on a windowsill ("a box in a scene"). Feminine ideas are out for a chassidish crowd.
+- L31 No cropping (Moshe: "I don't want cropping, I wanted to bring it down a little"): never cut into the object to make 2:3 into 3:4.
+  Ask ChatGPT to place the object lower with space above; take the 3:4 window only from empty sky/wall; otherwise generate again.
+- L32 Show Moshe the idea in words before generating when he is present; a rejected idea goes into L30 the same minute.
+- L33 ChatGPT app check (second chat, Dec 3): the new-chat page sometimes opens on the "Work" tab (an agent that reads files)
+  instead of "Chat". Before pasting a prompt, check that "Chat" is selected; if it asks "Local projects don't support Chat",
+  choose "Don't work in a project". After pasting, click inside the box again before Return and check "Creating image" appears.
+- L34 IDs of the second chat (with L26): every design from the second chat has an ID starting with "C2-" (C2-T tenoyim, C2-W wedding,
+  C2-B bavarfen, C2-S sheva brachos, C2-U upsherin, numbered); its design.json has "made_by": "[CLAUDE-2]"; every studio upload,
+  commit message and changes.md row from the second chat is signed [CLAUDE-2].
+- L35 Read every rule before every prompt (Moshe, Dec 3: "look every time before you go to create a prompt. You go back to the rules,
+  you look through every single rule, not skim through it"): before ANY ChatGPT prompt, re-read this whole file, the category's rule
+  book, "Rule books\12 Font colours.md", CONCEPT LOG.md and the ChatGPT mistakes logs - fully. Every fix (Moshe, the designer on
+  the website, a ChatGPT redo) becomes a new numbered rule the same day. (The second chat's "argue with ChatGPT" rule is the same as L27.)
+- L36 Don't hold Moshe's screen while ChatGPT works (Moshe, Dec 3: "I don't want you to wait at the computer ... put in the prompt,
+  make it ready, and then you come back"): paste and send the prompt(s), then release the screen (computer_release_lock) at once;
+  do other work (layouts, side-by-sides, logs) while the picture is made; come back only to check, push back (L27) or save.
+- L37 Never stretch a real object (Moshe on C2-B1: "the Torah ... it's too wide. It doesn't look real"): I asked ChatGPT to make
+  the Torah mantel WIDER for more text room, and it changed the real shape. Never ask to change an object's real proportions.
+  For more text room ask for the CAMERA CLOSER ("a close-up: the mantel at its real proportions fills 80% of the picture height")
+  or pick an object whose real shape is wide enough. Prompt fix: always add "at its real, natural proportions".
+- L38 Fonts must be elegant and few (Moshe on C2-T1: "the font is not right ... it's bad"): what was wrong: (1) six different fonts
+  on one card; (2) a casual marker handwriting (Gveret Levin) for "שמחת" and the families - it looks cheap and childish, not like his
+  elegant calligraphy; (3) a Stam font with crowns (tagin) and a gap inside "תנאים" that looks broken, and Stam letters don't match
+  a party scene (Stam belongs to the shtar/writing); (4) the headline only ~45% of the width (his: 55-75%). Rule: at most 3 font
+  families per card (headline, body, one script); the script must be a refined calligraphy, never a marker hand; the headline font
+  must match the scene's mood; look at every headline word at full size for broken spacing or odd marks before showing.
+- L39 Straight, not crooked, for now (Moshe on C2-S1 and C2-U1: "I don't like the word Sheva the way it is and the name in the bottom
+  is crooked"; "Menachem Mendel, you could make it aligned together"): until Moshe says otherwise, NO tilted lines - every line
+  straight and centred; the first word of a two-word headline in the same family of letters, smaller, straight (not a marker script).
+  This overrides the tilt parts of L19 and L25 for the second chat. Gold/honey text on cream must be dark enough: contrast >= 4.5
+  (C2-S1 gold #9a7228 = 3.3, too light -> #76561a; C2-U1 honey #b06d12 = 3.2 -> #8a4f06).
+- L40 Moshe's verdicts on the first five (Dec 3): C2-S1 (sheva brachos seudah) and C2-U1 (upsherin first yarmulka) = good, post them
+  and wait for the designer. C2-T1 (plate breaks), C2-W1 (wedding hall) and C2-B1 (Torah mantel) = redo.
+- Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
+- Score (tenoyim): first-try-right in a row = 2 of 3 (E1, F1). G0 needed a redo. When 3 in a row come out right first try, the 5-a-day run starts.
+
+## Checklist before calling any design done
+1. Scene: panel blank, straight on, prop LARGE in front, nothing like his (compare with his picture).
+2. Text: all lines of the sample SPEC, dates agree, sizes per L5/L8, small contrast >= 4.5, nothing outside the panel or on the prop.
+3. Layout varies from the previous designs; font pairing differs.
+4. Side-by-sides: full (700px each) and phone (390px each), his on the left, ours on the right.
+5. Saved in "All 9 designs" (numbered), added to the studio (design.json with competitor_image, background, changes.md),
+   index.json updated by ADDING (download the current one first), page checked.
+6. Recipe and RULES.md: re-download/re-copy first, then ADD the design notes and any new lesson.
+
+## How to look at the competitor's website (exactly how the main chat did it)
+- His site: https://ihopetoseeyou.com . All his tenoyim: https://ihopetoseeyou.com/category/tenoyim (scroll down: about 19 cards
+  load as you scroll). One card: https://ihopetoseeyou.com/card/tcs-XXX (e.g. tcs-004, tcs-024, tcs-002, tcs-006, tcs-020).
+- Use the BUILT-IN browser (mcp__remote-devices__Claude_Browser__ tools). The shell cannot download from his site (the proxy
+  blocks it), and a plain web fetch only returns a generic social image, not the card.
+- To SEE a card fast: open its preview picture directly. The addresses are in Tools\his_thumbnails.json; add
+  "?width=480&quality=72&resize=contain". Example:
+  https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-023-thumb-wm-1791827793813.jpg?width=480&quality=72&resize=contain
+  Take a screenshot; the picture is then visible to you.
+- To SAVE his card as a picture (for the side-by-sides): open the card page, set the window to 900x1400
+  (Claude_Browser__resize_window), scroll to the top, find the card image box with javascript
+  ([...document.images].find(i=>/cards\/tcs-XXX/.test(i.src)).getBoundingClientRect()), then use the computer tool's "zoom" on
+  that box (screenshot coordinates are scaled: frame 800 wide for a 900 viewport, so multiply by 0.889). The zoom result says
+  "Image source: /tmp/.../....png": copy that file into your folder as his_tcs-XXX.png. Reset the window to "desktop" after.
+- To list ALL his tenoyim and their picture addresses: on the category page, scroll to the bottom in steps, then run
+  [...document.images].map(i=>i.currentSrc).filter(s=>/previews\/tcs-/.test(s)).
+- For each of his designs, write ONE line about his concept (object? prop in front? text on the scene or on an object?
+  headline style? colours?) BEFORE inventing ours, then list what we must avoid from that card.
+- His cards are watermarked: never copy them into the public GitHub repository. In design.json only put the ADDRESS of his
+  preview picture ("competitor_image"); the studio page loads it from his site.
+- L41 "Read the voice notes" = the whole job, no prompt needed (Moshe, Dec 3 8:16pm: "In the future, I'm not going to send you a
+  prompt every time, but I'm going to tell you, read the voice notes. You are automatically going to read this prompt").
+  When Moshe says only "read the voice notes", do ALL of this:
+  1. Open github.com/moses699/tenoyim-studio (public, no login): list every file in designs/*/notes/ (API tree:
+     api.github.com/repos/moses699/tenoyim-studio/git/trees/main?recursive=1) and read "NOTES DONE.md".
+  2. Act ONLY on notes for designs whose IDs start with C2- (the main chat does all others, repo rule L35), and only notes newer
+     than the "Notes read up to" line.
+  3. For each new C2 note: (a) say who left it (the code at the end of the file name, e.g. _MOSHE, _DESIGNER); (b) say what it
+     says; (c) turn it into a numbered rule here with the speaker's own words; (d) fix the design (re-render, re-upload) or mark it
+     needs-work; (e) add a row to NOTES DONE.md and move the "Notes read up to" line forward.
+  4. Sign every upload and commit [CLAUDE-2]. If there are no new C2 notes, say so and change nothing.
+  5. If a C2 design isn't on the live site yet, say so: nobody can leave a note on it until the site rebuild finishes (each new
+     commit cancels the rebuild that is running).
+- L42 How the C2-T1, W1, B1 redo was done (Dec 3, v2, pictures kept, only the lettering redone): (1) our font set has NO refined Hebrew
+  calligraphy script (Gveret Levin = marker, banned by L38; Solitreo = hard-to-read Sephardic cursive; Dana Yad too thin), so until we
+  find a real calligraphy font, the "two treatments" come from ONE stately family in two sizes and two colours (small word in accent,
+  big word in ink), like the approved C2-S1. Headline families used so far, rotate them: Vilna Sofer Bold (S1), Shlomo Bold (T1),
+  Romm Vilna Title (W1), Frank Sofer Bold (B1), Yiddishkeit (U1). (2) The families/host line = the headline family or Keter YG Bold, in
+  the accent colour, straight. (3) The gold that passed on S1 (#76561a) FAILED on lighter panels (W1 glass 3.2, B1 satin 3.7):
+  measure every time; #5c4111 passes on light cream. (4) Text-on-scene over bokeh (T1): add a soft dark radial glow behind the
+  stack and keep every line above the flying pieces. (5) On a framed panel keep 30px+ inside the border, and the headline at most
+  about 80% of the panel width.
+- L43 No "שמחת" above the bavarfen word (Moshe on C2-B1, by voice: "I don't like the word simchas over there. Everything else looks
+  beautiful on that one"): on a bavarfen card the headline is "באווארפן" alone, big, in the headline family. Ask before adding a
+  "שמחת" small word on any other simcha too.
+- L44 Posting (Dec 3, Moshe: "put them up on the studio, and let's see what the designer says"): C2-S1, C2-U1, C2-T1 v2, C2-W1 v2,
+  C2-B1 v2 are all on the studio, signed [CLAUDE-2], each with changes.md quoting Moshe's words. Studio export for straight cards:
+  work/export_straight.py (no rotation; a soft glow behind the text is baked into background.jpg). The main chat adds to
+  designs/index.json at the same time: ALWAYS fetch the newest index.json right before uploading, add only our lines, and check
+  the newest index commit is still the one you merged with just before clicking "Commit changes".
