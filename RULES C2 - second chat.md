@@ -347,3 +347,11 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   (3) build the 3; (4) check each one: no banned font, no tilt, nothing over an edge, contrast 4.5+, fills the card, keeps every
   earlier fix by Moshe; (5) post the 3 and send Moshe one sheet with them next to his cards; then the next 3.
   This replaces the "whole category in one go" part of L59/L62.
+- L67 (Dec 4, 11:23am) DIFFERENT TYPES OF LETTERING, CHECKED AGAINST HIS CARDS EVERY TIME. Moshe: "I'm still looking at the Tenorium. The
+  fonts are all the same fonts. I needed to go through each one and check again every single time the competitions with fonts,
+  different types of fonts, and we need to adjust it." Found: on the studio ALL 14 tenoyim cards (ours and the main chat's) show the
+  same thing - a bold serif "שמחת / תנאים" on two lines. A different font NAME is not enough; the TYPE must differ. Types he uses:
+  thin tall modern (tbs-022), brush (tcs-024, tcs-0188), classic sefer (tks-013), heavy block (tbs-047, tbs-051), light modern
+  (tcs-003). Before each design: put his cards for the category next to it, pick a card with a TYPE none of our designs in that
+  category has, and match it. Within the font rules (L38/L39/L65: no casual handwriting, "שמחת" same family, smaller, ABOVE).
+  Done Dec 4: C2-T1 = thin tall Heebo Light (tbs-022); C2-T2 = brush Lulav CLM (tcs-024); C2-T3 = classic sefer Drugulin CLM (tks-013/tbs-037).
