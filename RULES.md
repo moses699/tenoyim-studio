@@ -83,6 +83,10 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   letters over modern sans (Horev, Aharoni, Tnua are modern: use them only for a modern card).
 - L17 Layout (Moshe on B1: "very square on the right side"): not every line in one block flush to one edge. Mix sizes, center
   the headline, let the names breathe; at most one right-aligned design per batch.
+- L18 (Moshe, Dec 3: "go into every category ... create a different rule book ... how he thinks"): read rulebooks/00 HOW HE THINKS
+  and the rule book of the category BEFORE every design. Key points: each simcha has a colour code + its own hero thing; 3 card kinds
+  (scene / frame / poster) mixed in every batch; headline:body size about 8:1; two-treatment headline (script + block, or two colours);
+  family name in a signature script; one layout re-used on many backgrounds is how he scales.
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
