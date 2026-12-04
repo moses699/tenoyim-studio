@@ -230,3 +230,11 @@ After every redo, write here what went wrong and the wording that fixes it, and 
 
 
 (Numbering: RULES.md here is the ONE master for both chats. New rules start at L51. Before writing a rule, re-read this file and take the next free number.)
+L51 (2026-12-03, Moshe): NEVER reuse an image. Every picture must be new: a different scene, object, angle and setting.
+  If ChatGPT gives back a picture it already gave (same scene or a near copy), reply in the same chat: "This is the same
+  picture you already gave me. Make a completely new one, with a different object, angle and setting." It wastes his usage.
+  (Also written into his ChatGPT custom instructions.) Check every new picture against earlier scenes before using it.
+L52 (2026-12-03): Make pictures in chatgpt.com inside the Claude built-in browser (Moshe is signed in there), never the
+  ChatGPT desktop app and never his screen. Send all prompts first, keep each chat URL, come back and pull each picture
+  with the canvas -> dataURL JS (no Download click: that opens a Save box on his screen).
+L53 (2026-12-03): Spelling of the aufruf word = his spelling: אויפרוף (and באווארפן). Check every Yiddish word against his site.
