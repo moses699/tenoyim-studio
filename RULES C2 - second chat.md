@@ -365,3 +365,9 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   C2-S4 heavy Suez One (same type as S3) -> light thin Heebo Light; C2-S5 brush Lulav (same type as S2) -> ornate Keter YG;
   C2-S1 Frank Ruhl -> Keter YG (4 families -> 3). Now S1 sefer Vilna Sofer, S2 brush Lulav, S3 heavy block Hadassah, S4 thin
   Heebo, S5 ornate Keter, S6 tall condensed Karantina.
+- L70 (Dec 4, 12:33pm) END EVERY ROUND WITH A "GO ON" BUTTON. Moshe: "next time when ur done give me option to click go on". After each
+  round of 3 is posted and the sheet is sent, ask with a clickable choice (first option "Go on - next 3", plus a way to stop or
+  change course), not only in plain text.
+- L71 (Dec 4) Round done: C2-SI1 = stately calligraphic Keter YG (his s-002/s-019), headline moved BELOW the gold laurel in the
+  picture; C2-SI2 = brush Lulav (his s-008/s-010); C2-H1 = thin Heebo Light + his 3-column schedule (hst-006/hst-004).
+  Pidyon / Kiddush round: C2-BO2 heavy one-line Hadassah (ph-029), C2-G1 thin one-line Heebo Light (k-164), C2-G2 brush Lulav (k-167).
