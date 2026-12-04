@@ -1,0 +1,139 @@
+{
+  "id": "C2-SI1",
+  "title": "C2-SI1 Siyum - The Laurel",
+  "status": "new",
+  "category": "siyum",
+  "made_by": "[CLAUDE-2]",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/C2-SI1/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/category/siyam",
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/s-009-thumb-wm-1780319927607.jpg?width=480&quality=72&resize=contain",
+  "idea": "Deep-green card with a gold foil laurel wreath (the crown of a finished masechta), antique seforim at the corner, walnut table. Gold \"סיום\" + masechta in cream.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "לרגל שמחת",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 28,
+      "color": "#d9b45f",
+      "x": 540,
+      "y": 271,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "headline-1",
+      "role": "headline",
+      "text": "סיום",
+      "font": "Vilna Sofer Bold",
+      "size": 192,
+      "color": "#d9b45f",
+      "x": 540,
+      "y": 536,
+      "align": "center",
+      "line_height": 1.0
+    },
+    {
+      "id": "headline-2",
+      "role": "headline",
+      "text": "מסכת בבא קמא",
+      "font": "Vilna Sofer Bold",
+      "size": 92,
+      "color": "#f1e6c8",
+      "x": 540,
+      "y": 681,
+      "align": "center",
+      "line_height": 1.05
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "שזכה לסיים בננו היקר יהושע נ״י",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#f1e6c8",
+      "x": 540,
+      "y": 774,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "יתקיים אי״ה ביום ה׳ פרשת ויחי  ·  י״ד טבת",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#f1e6c8",
+      "x": 540,
+      "y": 856,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "בביהמ״ד ישמח משה",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 50,
+      "color": "#f1e6c8",
+      "x": 540,
+      "y": 930,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1320 42nd St.  |  Brooklyn",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#f1e6c8",
+      "x": 540,
+      "y": 982,
+      "align": "center",
+      "line_height": 1.15,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "בשעה ⁦8:30⁩ בערב",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 40,
+      "color": "#d9b45f",
+      "x": 540,
+      "y": 1040,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-5",
+      "role": "big",
+      "text": "המזמינים בשמחה",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#f1e6c8",
+      "x": 540,
+      "y": 1125,
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "id": "big-6",
+      "role": "big",
+      "text": "ישראל דוב רובין",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 56,
+      "color": "#d9b45f",
+      "x": 540,
+      "y": 1180,
+      "align": "center",
+      "line_height": 1.15
+    }
+  ]
+}
