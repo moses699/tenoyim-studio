@@ -11,7 +11,7 @@
   "background": "designs/C2-B2/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/category/bavarfen",
   "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/preview-ss-002-1779683398081.png?width=480&quality=72&resize=contain",
-  "idea": "Black schedule card with notched corners and gold art-deco lines. Redone Dec 4 like HIS ss-005/ss-008: \"שבת באווארפן\" in Keter YG Bold gold, small gold labels and times in Heebo Light, places in Keter YG, candle-lighting and motzei Shabbos times, family handwritten at the bottom (Gveret Levin).",
+  "idea": "Black schedule card with notched corners and gold art-deco lines. Redone Dec 4 like HIS ss-005/ss-008: \"שבת באווארפן\" in Keter YG Bold gold, small gold labels and times in Heebo Light, places in Keter YG, candle-lighting and motzei Shabbos times, family in Keter YG Bold at the bottom (Keter YG Bold).",
   "ornaments": [],
   "lines": [
     {
@@ -318,13 +318,13 @@
       "id": "big-2",
       "role": "big",
       "text": "משה כהן ומשפחתו",
-      "font": "Gveret Levin",
-      "size": 62,
+      "font": "Keter YG Bold",
+      "size": 50,
       "color": "#e2bd6e",
       "x": 540,
-      "y": 1124,
+      "y": 1121,
       "align": "center",
-      "line_height": 1.05
+      "line_height": 1.1
     }
   ]
 }

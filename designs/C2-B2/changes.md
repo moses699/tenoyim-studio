@@ -6,3 +6,4 @@ Every change to this design, newest at the bottom. Sign every row with the WHO c
 |---|---|---|---|---|---|
 | 1 | 2026-12-03 | [CLAUDE-2] | all | first version (picture from ChatGPT in the browser, first try) | Moshe: "Yes, make them all" |
 | 2 | 2026-12-04 | [CLAUDE-2] | all | like his ss-005/ss-008: Keter YG headline + places, Heebo Light labels and times, candle-lighting / motzei Shabbos, handwritten family (Gveret Levin). Rule L57. | Moshe (Dec 4): "You gave me all the same fonts. He has different fonts, different layouts" / "You finish, you post them." |
+| 3 | 2026-12-04 | [CLAUDE-2] | all | Gveret Levin (casual/thin handwriting, banned by L38/L42) -> Keter YG Bold; nothing else changed. Rules L38, L65. | Moshe (voice note on C2-T1, 10:42): "this whole fonts doesn't make sense check it against your the competitor"; L38 (Dec 3): "the font is not right ... it's bad" |
