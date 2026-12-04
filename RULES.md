@@ -283,3 +283,8 @@ L69 (2026-12-04) Every design needs its category in designs/index.json too (not 
   under Tenoyim. add_to_studio.py now writes it.
 L70 (2026-12-04) Sending prompts: if the new-chat box holds text that is not ours, send the prompt as a follow-up in one of OUR older
   chats (its box is separate). Insert with execCommand('insertText'), check the box holds exactly the prompt, then press Enter.
+L71 (2026-12-04, Moshe: "You gave me all the same fonts. He has different fonts, different layouts. You have to review it and redo
+  some of them." + "Show me one design before you do all of them.") Fonts and layout come from HIS card that the design follows,
+  never one fixed set for everything. Per category: study his cards one by one (fonts on each line, layout, colours), write it in
+  the category rule book, make a sample sheet of studio fonts, then give each of our designs its own set-up from his range - no
+  two the same. Redo ONE, show it next to his card, wait for Moshe's OK, then the rest. Still at most 3 families per design.
