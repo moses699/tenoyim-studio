@@ -28,5 +28,6 @@ His tenoyim use different TYPES of lettering for "שמחת / תנאים" (always
 Never: Gveret Levin / Dana Yad / Nachlaot (marker). At most 3 families. Every design in a round gets a DIFFERENT type.
 Done so far: T1R = heavy block (tbs-051); T2R = brush (tbs-055); T3 = thin classic (tcs-001); T4 = thin modern dark (tbs-022);
 T6 = names as headline (tbs-037); T7 = one-line calligraphic (tbs-053); T8 = gold brush on a dark poster (tcs-0188);
-D1 = heavy classic sefer, Shlomo Bold (tks-013); E1 = one-line heavy black, Frank Ruhl Black (tbs-047). Next: F1, G0.
+D1 = heavy classic sefer, Shlomo Bold (tks-013); E1 = one-line heavy black, Frank Ruhl Black (tbs-047);
+F1 = light modern, Hillel CLM Medium (tcs-003); G0 = scribe pen, Frank Sofer Bold (tcs-024). ALL 11 of [CLAUDE-MAIN] redone Dec 4.
 - CLASSIC SEFER heavy (tks-013): Shlomo Bold 2 lines, dark brown. Trashim CLM Bold is slanted - not for headlines (L43 straight).
