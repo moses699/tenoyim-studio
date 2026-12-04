@@ -98,6 +98,7 @@
     <li>Click <a target="_blank" href="https://github.com/settings/tokens/new?scopes=public_repo&description=Tenoyim%20studio%20voice%20notes">Make my key</a>. Expiration: <b>No expiration</b>. Keep <b>public_repo</b> ticked. Click <b>Generate token</b> and copy the key (starts with ghp_).</li>
     <li>Paste it here and press Connect. (Your GitHub account must be a collaborator on moses699/tenoyim-studio.)</li>
   </ol>
+  <select id="whoIn" style="padding:8px;font-size:15px;margin-bottom:8px"></select>
   <input id="tokIn" type="password" placeholder="Paste the key here" style="width:100%;padding:8px;font-size:15px">
   <div class="row" style="margin-top:10px"><button class="primary" id="connBtn" onclick="connectSave()">Connect</button><button onclick="$('#connectModal').classList.remove('show')">Cancel</button></div>
   <p id="tokMsg" class="muted"></p>
@@ -243,6 +244,11 @@ async function home() {
 const REPO_API = 'https://api.github.com/repos/moses699/tenoyim-studio';
 const getTok = () => { try { return localStorage.getItem('ghToken') || ''; } catch (e) { return ''; } };
 const b64 = s => btoa(unescape(encodeURIComponent(s)));
+// WHO posted: a code on every save (Moshe: "I need to know who is posting what")
+const getWho = () => { try { return localStorage.getItem('whoCode') || ''; } catch (e) { return ''; } };
+const getLogin = () => { try { return localStorage.getItem('ghLogin') || ''; } catch (e) { return ''; } };
+async function rememberLogin(tok) { try { const u = await fetch('https://api.github.com/user', { headers: { Authorization: 'Bearer ' + tok } }).then(r => r.json()); if (u.login) localStorage.setItem('ghLogin', u.login); } catch (e) {} }
+const WHO_OPTS = `<option value="">Who are you?</option><option value="MOSHE">Moshe</option><option value="DESIGNER">The designer</option>`;
 async function saveToGitHub(path, text, message) {
   const tok = getTok(); if (!tok) throw new Error('not connected');
   const r = await fetch(`${REPO_API}/contents/${path.split('/').map(encodeURIComponent).join('/')}`, {
@@ -250,14 +256,16 @@ async function saveToGitHub(path, text, message) {
     body: JSON.stringify({ message, content: b64(text) }) });
   if (!r.ok) throw new Error('GitHub said ' + r.status);
 }
-function openConnect() { $('#connectModal').classList.add('show'); $('#tokIn').value = ''; $('#tokMsg').textContent = ''; }
+function openConnect() { $('#connectModal').classList.add('show'); $('#tokIn').value = getTok() ? '(already connected)' : ''; $('#tokMsg').textContent = ''; $('#whoIn').innerHTML = WHO_OPTS; $('#whoIn').value = getWho(); }
 async function connectSave() {
-  const tok = $('#tokIn').value.trim(); if (!tok) return;
+  const who = $('#whoIn').value; if (!who) { $('#tokMsg').textContent = 'Pick who you are first.'; return; }
+  localStorage.setItem('whoCode', who);
+  let tok = $('#tokIn').value.trim(); if (tok === '(already connected)') tok = getTok(); if (!tok) return;
   $('#tokMsg').textContent = 'Checking...';
   try {
     const r = await fetch(REPO_API, { headers: { Authorization: 'Bearer ' + tok } }); const j = await r.json();
     if (!r.ok || !(j.permissions && j.permissions.push)) throw new Error();
-    localStorage.setItem('ghToken', tok); $('#connectModal').classList.remove('show'); toast('Connected. Notes now save by themselves.');
+    localStorage.setItem('ghToken', tok); await rememberLogin(tok); $('#connectModal').classList.remove('show'); toast('Connected as ' + who + '. Notes now save by themselves.');
     if (window.afterConnect) window.afterConnect();
   } catch (e) { $('#tokMsg').textContent = 'That key did not work. Make sure it is for tenoyim-studio with Contents: Read and write.'; }
 }
@@ -268,18 +276,20 @@ function setupVoice(designId, getLine) {
   try { const saved = localStorage.getItem('voiceLang'); if (saved) lang.value = saved; } catch (e) {}
   lang.onchange = () => { try { localStorage.setItem('voiceLang', lang.value); } catch (e) {} };
   const setState = (t, cls) => { st.textContent = t; st.className = 'state ' + (cls || ''); };
-  const showConn = () => { $('#connBar').style.display = getTok() ? 'none' : 'block'; };
-  showConn(); window.afterConnect = () => { showConn(); if (out.value.trim()) save(); };
+  const showConn = () => { $('#connBar').style.display = (getTok() && getWho()) ? 'none' : 'block'; };
+  $('#whoLine').innerHTML = getWho() ? `Saving as <b>[${getWho()}]</b> · <a href="#" onclick="openConnect();return false">change</a>` : '';
+  showConn(); window.afterConnect = () => { showConn(); $('#whoLine').innerHTML = getWho() ? `Saving as <b>[${getWho()}]</b> · <a href="#" onclick="openConnect();return false">change</a>` : ''; if (out.value.trim()) save(); };
   async function save() {
     const text = out.value.trim(); if (!text) { setState(''); return; }
-    if (!getTok()) { setState('Not saved yet: connect once (yellow box above), then it saves by itself.', 'bad'); openConnect(); return; }
+    if (!getTok() || !getWho()) { setState('Not saved yet: connect once (yellow box above), then it saves by itself.', 'bad'); openConnect(); return; }
+    const who = getWho(), login = getLogin();
     const L = getLine(), now = new Date(), pad = n => String(n).padStart(2, '0');
     const stamp = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}_${pad(now.getHours())}-${pad(now.getMinutes())}-${pad(now.getSeconds())}`;
-    const body = `# Voice note, design ${designId}\n\nDate: ${now.toLocaleString()}\n` +
+    const body = `# Voice note, design ${designId}\n\nBy: [${who}]${login ? ' (GitHub: ' + login + ')' : ''}\nDate: ${now.toLocaleString()}\n` +
       (L ? `Line: ${L.id} ("${L.text.replace(/\n/g,' ')}"), font ${L.font}, ${L.size}px\n` : '') + `\n${text}\n`;
     setState('Saving...');
     try {
-      await saveToGitHub(`designs/${designId}/notes/${stamp}.md`, body, 'Voice note on ' + designId);
+      await saveToGitHub(`designs/${designId}/notes/${stamp}_${who}.md`, body, `[${who}] Voice note on ${designId}`);
       setState('Saved ✓', 'ok'); out.value = ''; if (window.onNoteSaved) window.onNoteSaved();
     } catch (e) { setState('Could not save (' + e.message + '). Your words are still in the box; press Stop again or Save.', 'bad'); }
   }
@@ -337,6 +347,7 @@ async function view(id) {
           </div>
           <textarea dir="auto" id="note" placeholder="Press Record and talk, or type, for example: make the names a little bigger, the date is too close to the hall"></textarea>
           <div id="saveState" class="state"></div>
+          <div class="muted" id="whoLine"></div>
           <div class="row" style="margin-top:8px"><button id="saveNote">Save typed note</button><button id="copyNote">Copy for my AI</button><button id="clearNote">Clear</button></div>
           <div id="connBar" class="connbar">One time only: <a href="#" onclick="openConnect();return false">connect this computer to GitHub</a> so notes save by themselves.</div>
           <p class="muted">Press <b>● Record</b>, talk, press <b>■ Stop</b>. It saves by itself (you see "Saved ✓"), then press Next. All notes: <a target="_blank" href="https://github.com/moses699/tenoyim-studio/tree/main/designs/${id}/notes">notes for this design</a>.</p>
@@ -399,18 +410,22 @@ function setupPage() {
   <div class="step"><span class="n">3</span><div><b>Make your key.</b> Click <a class="btn primary" target="_blank" href="https://github.com/settings/tokens/new?scopes=public_repo&description=Tenoyim%20studio%20voice%20notes">Make my key</a> (GitHub opens, already filled in).<br>
     Expiration: choose <b>No expiration</b>. Leave the box <b>public_repo</b> ticked. Scroll down, click the green <b>Generate token</b>. Click the copy icon next to the key (it starts with <code>ghp_</code>).</div></div>
   <div class="step"><span class="n">4</span><div><b>Paste the key here and press Connect.</b><br>
+    <select id="whoIn2" style="padding:9px;font-size:15px;margin-top:6px">${WHO_OPTS}</select><br>
     <input id="tokIn2" type="password" placeholder="Paste the key here (ghp_...)" style="width:min(460px,100%);padding:9px;font-size:15px;margin-top:6px">
     <button class="primary" id="connBtn2">Connect</button> <span id="tokMsg2" class="state ${done ? 'ok' : ''}">${done ? 'Connected ✓' : ''}</span></div></div>
   <div class="step"><span class="n">5</span><div><b>That's it.</b> Every day: open a design &rarr; press <b>● Record</b> &rarr; say what to change &rarr; press <b>■ Stop</b> (you see <b>Saved ✓</b>) &rarr; press <b>Next design &rarr;</b>. Nothing else. Claude reads your notes.</div></div>
   <p style="margin-top:18px"><button class="primary big" id="goDesigns">Go to the designs &rarr;</button></p>
   <p class="muted">The key stays only in this browser. Need to change it later? Click <b>Setup</b> at the top.</p>
   </div>`;
+  if (getWho()) $('#whoIn2').value = getWho();
   $('#connBtn2').onclick = async () => {
-    const tok = $('#tokIn2').value.trim(); if (!tok) return; const m = $('#tokMsg2'); m.className = 'state'; m.textContent = 'Checking...';
+    const m = $('#tokMsg2'); const who = $('#whoIn2').value; if (!who) { m.className = 'state bad'; m.textContent = 'Pick who you are first (Moshe or the designer).'; return; }
+    localStorage.setItem('whoCode', who);
+    const tok = $('#tokIn2').value.trim(); if (!tok) return; m.className = 'state'; m.textContent = 'Checking...';
     try {
       const r = await fetch(REPO_API, { headers: { Authorization: 'Bearer ' + tok } }); const j = await r.json();
       if (!r.ok || !(j.permissions && j.permissions.push)) throw new Error(r.ok ? 'no-push' : 'bad');
-      localStorage.setItem('ghToken', tok); m.className = 'state ok'; m.textContent = 'Connected ✓ You are ready.';
+      localStorage.setItem('ghToken', tok); await rememberLogin(tok); m.className = 'state ok'; m.textContent = 'Connected ✓ as ' + who + '. You are ready.';
     } catch (e) { m.className = 'state bad'; m.textContent = e.message === 'no-push' ? 'The key works, but your GitHub account is not on the project yet: do step 2 (accept the email invitation), then press Connect again.' : 'That key did not work. Copy it again from GitHub (starts with ghp_) and paste it.'; }
   };
   $('#goDesigns').onclick = () => { try { localStorage.setItem('setupSeen', '1'); } catch (e) {} location.hash = ''; route(); };

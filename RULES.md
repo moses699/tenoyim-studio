@@ -120,6 +120,9 @@ After every redo, write here what went wrong and the wording that fixes it, and 
   signature. The studio now loads fonts from fonts/more/ correctly (before Dec 3 those showed a stand-in font on the website).
 - L25 Two-font headline, how (B3 v2): the script word smaller, tilted about -8 degrees, overlapping the top of the big block word,
   in the metal/accent colour; the block word one line, as wide as the card allows. The family = signature script, tilted -4, ink colour.
+- L26 Who posted what (Moshe, Dec 3: "I need to know who is posting what ... a code"). Every save starts with a WHO code: [MOSHE],
+  [DESIGNER], [DESIGNER-AI], [CLAUDE-MAIN] (main chat), [CLAUDE-2] (second chat). Commit message starts with it; note files end with
+  _CODE.md; every changes.md row says "By: [CODE]". The website asks "Who are you?" once and signs every voice note. See WHO.md.
 - Score: W1, W2, W3, B1 all came out right on the FIRST ChatGPT try (with the L6 + L11 + L13 wording). The rules are ready.
 - Score so far: first-try-right in a row = 2 of 3 (E1, F1). One more and the rules are ready for 5 a day.
 
