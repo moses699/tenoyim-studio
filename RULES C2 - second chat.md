@@ -421,3 +421,8 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   + Karantina Bold name/day/home/time/parents + Frank Ruhl Bold small. C2-U1 and C2-S1 are TILTED cards with no script: change
   their fonts in design.json itself (keep x, y and colours) and check them with a render that tilts each line by
   card_rotation_deg (redo/u1f.py).
+- L82 (Dec 5) MISSED VOICE NOTE: Moshe left a note on C2-T1 (Dec 4, 1:47pm) "delete this one this is not going to work please",
+  and I redid its fonts later instead (L77 round 1). Moshe (Dec 5): "First check the notes of studio". So BEFORE EVERY ROUND,
+  list designs/*/notes/ in the repo (git tree API) and read every C2 note newer than the NOTES DONE.md C2 line; a note comes
+  before the round. "Delete" = take the design off designs/index.json (the studio list) and keep its folder, so it can come
+  back; then update NOTES DONE.md. C2-T1 is off the list now; do not redo or post it again unless Moshe asks.
