@@ -304,3 +304,9 @@ L75 (2026-12-04): English cards follow HIS English set-up: a script hero word (G
 face (Cinzel / Montserrat / Playfair Display), the day / place / hosts in the script. Script fonts are ONLY for English cards - English lines on Hebrew
 cards stay plain David / Frank Ruhl (L8). design.json gets "language": "en" (check_text then skips the Hebrew date check). Google fonts must be
 loaded as local files when measuring (the sandbox browser can't reach fonts.googleapis.com): fetch them through the built-in browser first.
+L76 (2026-12-05, from the outside review of the rulebook, Moshe: "one at a time"): tools/check_text.py is a QUALITY GATE, not a
+  hint. It now checks L5 sizes (names 34+, the day and hall lines 42+, small 22+, English 27+, 2-line headline 158+, one-line
+  110+), contrast 4.5+, every font a catalog key, no banned font (Gveret Levin, Dana Yad, Nachlaot, Nesher Katon, Refoyl), at most 3
+  families, no tilt, and the sample dates; it exits 1 on any failure. tools/hooks/pre-commit runs it on every staged design.json
+  and BLOCKS the commit. Turn it on once per clone: git config core.hooksPath tools/hooks (ON in the main chat's clone; the other
+  chat decides for its own clone - its designs use several headline-N lines, so check before turning it on there).

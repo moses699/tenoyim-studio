@@ -1,0 +1,9 @@
+#!/bin/sh
+# Quality gate (RULES L76): every staged design.json must pass tools/check_text.py, or the commit is blocked.
+# Turn it on once per clone:  git config core.hooksPath tools/hooks
+fail=0
+for f in $(git diff --cached --name-only --diff-filter=ACM | grep -E '^designs/[^/]+/design\.json$'); do
+  dir=$(dirname "$f")
+  out=$(python3 tools/check_text.py "$f" "$dir/background.jpg" 2>&1) || { echo "BLOCKED $dir:"; echo "$out"; fail=1; }
+done
+[ $fail -eq 0 ] || { echo "Commit blocked by the quality gate. Fix the lines above (or ask Moshe)."; exit 1; }
