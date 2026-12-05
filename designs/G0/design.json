@@ -19,7 +19,7 @@
       "size": 25,
       "color": "#3e2e22",
       "x": 568,
-      "y": 236,
+      "y": 232,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.25px"
@@ -32,7 +32,7 @@
       "size": 25,
       "color": "#3e2e22",
       "x": 568,
-      "y": 271,
+      "y": 268,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.25px"
@@ -45,7 +45,7 @@
       "size": 25,
       "color": "#3e2e22",
       "x": 568,
-      "y": 303,
+      "y": 299,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.25px"
@@ -58,7 +58,7 @@
       "size": 130,
       "color": "#2b1d12",
       "x": 568,
-      "y": 394,
+      "y": 390,
       "align": "center",
       "line_height": 1.0
     },
@@ -70,7 +70,7 @@
       "size": 36,
       "color": "#241810",
       "x": 568,
-      "y": 492,
+      "y": 488,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.36px"
@@ -83,7 +83,7 @@
       "size": 36,
       "color": "#241810",
       "x": 568,
-      "y": 538,
+      "y": 534,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.36px"
@@ -93,13 +93,13 @@
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
       "font": "David Libre Bold",
-      "size": 40,
+      "size": 43,
       "color": "#241810",
       "x": 568,
-      "y": 598,
+      "y": 596,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.4px"
+      "letter_spacing": "0.43px"
     },
     {
       "id": "small-4",
@@ -133,13 +133,13 @@
       "role": "big",
       "text": "באולם ארמון",
       "font": "David Libre Bold",
-      "size": 40,
+      "size": 43,
       "color": "#241810",
       "x": 568,
-      "y": 724,
+      "y": 725,
       "align": "center",
       "line_height": 1.2,
-      "letter_spacing": "0.4px"
+      "letter_spacing": "0.43px"
     },
     {
       "id": "english-2",
@@ -149,7 +149,7 @@
       "size": 27,
       "color": "#241810",
       "x": 568,
-      "y": 766,
+      "y": 770,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.27px",
@@ -163,7 +163,7 @@
       "size": 34,
       "color": "#241810",
       "x": 750,
-      "y": 841,
+      "y": 845,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.34px"
@@ -176,7 +176,7 @@
       "size": 46,
       "color": "#6a3a1a",
       "x": 750,
-      "y": 926,
+      "y": 930,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.46px"
@@ -189,7 +189,7 @@
       "size": 46,
       "color": "#6a3a1a",
       "x": 750,
-      "y": 986,
+      "y": 990,
       "align": "center",
       "line_height": 1.2,
       "letter_spacing": "0.46px"
