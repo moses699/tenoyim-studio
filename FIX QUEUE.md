@@ -11,7 +11,7 @@
 - [done] T4 | T4 Tenoyim - The Knot
 - [done] C2-T2 | C2-T2 Tenoyim - Olive Branches
 - [done] C2-T3 | C2-T3 Tenoyim - The Balance Scale
-- [todo] T7 | (new concept: pampas = decor, L82)  T7 Tenoyim - Pampas
+- [done] T7 | T7 Tenoyim - The Young Oak
 - [done] T8 | T8 Tenoyim - White Roses Gift Tag
 - [done] T16 | T16 Tenoyim - The Kinyan Handkerchief
 - [done] T17 | T17 Tenoyim - The Violin of the Vort

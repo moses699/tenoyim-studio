@@ -7,11 +7,11 @@ D1 | tenoyim | broken plate on a platter stand | the mothers break the plate
 E1 | tenoyim | shtar on a writing slope + wax seal stamp | the written conditions
 F1 | tenoyim | Jerusalem Old City at dawn through a stone window (almond twig) | remember Jerusalem
 G0 | tenoyim | TWO PORCELAIN DOVES facing each other on a marble mantel | the pair, 'yonasi' (Dec 6, new)
-T1R | tenoyim | calla lilies on green velvet | flowers  (flower-spray family: T1R, T8, T7 pampas)
+T1R | tenoyim | calla lilies on green velvet | the only flower design in tenoyim
 T2R | tenoyim | VINTAGE ROTARY TELEPHONE on a hall table | the mazel tov call (Dec 6, new)
 T3 | tenoyim | marble slab + vodka in an ice bucket | the l'chaim (the only l'chaim drink now)
 T4 | tenoyim | -> THE KNOT: two silk ribbons (navy + gold) tied in one knot | two families tied together (Dec 6, new)
-T7 | tenoyim | pampas in a black vase | decor  (flower-spray family)
+T7 | tenoyim | YOUNG OAK SAPLING in a terracotta pot | a new family tree planted (Dec 6, new)
 T8 | tenoyim | gift tag + white roses | the tenoyim as a gift
 T16 | tenoyim | kinyan handkerchief | the kinyan
 T17 | tenoyim | violin of the vort | music  (only music design in tenoyim; C2-S2 cello + W6 violin + W10 harp are music too)

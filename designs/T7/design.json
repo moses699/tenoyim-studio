@@ -1,14 +1,14 @@
 {
   "id": "T7",
-  "title": "T7 Tenoyim - Pampas",
+  "title": "T7 Tenoyim - The Young Oak",
   "status": "new",
   "size": [
     1080,
     1440
   ],
   "background": "designs/T7/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tcs-001",
-  "idea": "A hexagon ivory card with a gold edge standing on a pale-oak console against a warm beige limewash wall, a black vase of cream pampas grass beside it (his tenoyim object, our own set-up). Remade Dec 6 with the new rules.",
+  "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
+  "idea": "NEW concept (L82): a young oak sapling in an aged terracotta pot beside a hexagon ivory card on a pale-oak console - at the tenoyim a new family tree is planted, to grow strong. Replaces the pampas vase (decor, a third flower-type design).",
   "ornaments": [],
   "lines": [
     {
@@ -18,8 +18,8 @@
       "font": "Rubik Medium",
       "size": 22,
       "color": "#2f2a25",
-      "y": 262,
-      "x": 450,
+      "y": 268,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -30,8 +30,8 @@
       "font": "Rubik Medium",
       "size": 24,
       "color": "#2f2a25",
-      "y": 304,
-      "x": 450,
+      "y": 306,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -42,8 +42,8 @@
       "font": "Rubik Medium",
       "size": 24,
       "color": "#2f2a25",
-      "y": 336,
-      "x": 450,
+      "y": 338,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -55,7 +55,7 @@
       "size": 34,
       "color": "#2f2a25",
       "y": 390,
-      "x": 450,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -67,7 +67,7 @@
       "size": 34,
       "color": "#2f2a25",
       "y": 432,
-      "x": 450,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -75,12 +75,12 @@
       "id": "headline",
       "role": "headline",
       "text": "שמחת\nתנאים",
-      "font": "Tnua Libre",
-      "size": 158,
-      "color": "#1d1a17",
-      "y": 612,
-      "line_height": 1.02,
-      "x": 450,
+      "font": "Hillel CLM Medium",
+      "size": 184,
+      "color": "#3d4a24",
+      "y": 598,
+      "line_height": 0.92,
+      "x": 453,
       "align": "center"
     },
     {
@@ -90,8 +90,8 @@
       "font": "Rubik Medium",
       "size": 25,
       "color": "#2f2a25",
-      "y": 800,
-      "x": 450,
+      "y": 772,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -101,9 +101,9 @@
       "text": "ביום ה׳ פרשת וישב",
       "font": "Rubik Bold",
       "size": 42,
-      "color": "#6b5232",
-      "y": 848,
-      "x": 450,
+      "color": "#6b4a26",
+      "y": 818,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -114,8 +114,8 @@
       "font": "Rubik Medium",
       "size": 25,
       "color": "#2f2a25",
-      "y": 890,
-      "x": 450,
+      "y": 858,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -126,9 +126,9 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#2f2a25",
-      "y": 922,
+      "y": 890,
       "dir": "ltr",
-      "x": 450,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -138,9 +138,9 @@
       "text": "באולם ארמון",
       "font": "Rubik Bold",
       "size": 42,
-      "color": "#6b5232",
-      "y": 974,
-      "x": 450,
+      "color": "#6b4a26",
+      "y": 938,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -151,9 +151,9 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#2f2a25",
-      "y": 1014,
+      "y": 978,
       "dir": "ltr",
-      "x": 450,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -164,8 +164,8 @@
       "font": "Rubik Medium",
       "size": 24,
       "color": "#2f2a25",
-      "y": 1048,
-      "x": 450,
+      "y": 1010,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -176,8 +176,8 @@
       "font": "Rubik Medium",
       "size": 23,
       "color": "#2f2a25",
-      "y": 1088,
-      "x": 450,
+      "y": 1046,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     },
@@ -185,11 +185,11 @@
       "id": "script-1",
       "role": "script",
       "text": "כהן ושטערן",
-      "font": "Tnua Libre",
-      "size": 40,
-      "color": "#1d1a17",
-      "y": 1128,
-      "x": 450,
+      "font": "Hillel CLM Medium",
+      "size": 42,
+      "color": "#3d4a24",
+      "y": 1082,
+      "x": 453,
       "align": "center",
       "line_height": 1.2
     }
@@ -199,97 +199,89 @@
   "options": [
     {
       "id": "F1",
-      "label": "Tnua Libre",
-      "note": "Brush-like modern: soft and warm like the pampas. (Claude's pick)",
-      "swatch": "#1d1a17",
+      "label": "Hillel CLM Medium",
+      "note": "His thin-modern type in deep leaf green: calm and fresh like the young tree. (Claude's pick)",
+      "swatch": "#3d4a24",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "Ellinia CLM Bold",
-      "note": "Elegant thin-modern.",
-      "swatch": "#1d1a17",
+      "label": "Karantina Bold",
+      "note": "Tall condensed: strong and modern.",
+      "swatch": "#3d4a24",
       "set": {
         "headline": {
-          "font": "Ellinia CLM Bold",
-          "size": 178,
-          "line_height": 0.92
+          "font": "Karantina Bold",
+          "size": 190
         },
         "script-1": {
-          "font": "Ellinia CLM Bold",
-          "size": 46
+          "font": "Karantina Bold"
         }
       }
     },
     {
       "id": "F3",
-      "label": "Hillel CLM Medium",
-      "note": "His thin-modern type, lighter.",
-      "swatch": "#1d1a17",
+      "label": "Secular One",
+      "note": "Modern heavy: friendly.",
+      "swatch": "#3d4a24",
       "set": {
         "headline": {
-          "font": "Hillel CLM Medium",
-          "size": 200,
-          "line_height": 0.92
+          "font": "Secular One",
+          "size": 168
         },
         "script-1": {
-          "font": "Hillel CLM Medium",
-          "size": 46
+          "font": "Secular One"
         }
       }
     },
     {
       "id": "F4",
-      "label": "Pfennig Bold",
-      "note": "Clean and clear, a little stiff.",
-      "swatch": "#1d1a17",
+      "label": "Ellinia CLM Bold",
+      "note": "Elegant thin-modern.",
+      "swatch": "#3d4a24",
       "set": {
         "headline": {
-          "font": "Pfennig Bold",
-          "size": 182,
-          "line_height": 0.92
+          "font": "Ellinia CLM Bold",
+          "size": 159
         },
         "script-1": {
-          "font": "Pfennig Bold",
-          "size": 46
+          "font": "Ellinia CLM Bold"
         }
       }
     },
     {
       "id": "F5",
-      "label": "Secular One",
-      "note": "Modern heavy: strongest.",
-      "swatch": "#1d1a17",
+      "label": "Pfennig Bold",
+      "note": "Clean and clear.",
+      "swatch": "#3d4a24",
       "set": {
         "headline": {
-          "font": "Secular One",
-          "size": 187,
-          "line_height": 0.92
+          "font": "Pfennig Bold",
+          "size": 163
         },
         "script-1": {
-          "font": "Secular One",
-          "size": 46
+          "font": "Pfennig Bold"
         }
       }
     },
     {
       "id": "C1",
-      "label": "Tnua Libre - warm taupe",
-      "note": "Same font, warm taupe brown.",
-      "swatch": "#5a4228",
+      "label": "Hillel CLM - terracotta",
+      "note": "Same font, the colour of the clay pot.",
+      "swatch": "#8a4a2a",
       "set": {
         "headline": {
-          "color": "#5a4228"
+          "color": "#8a4a2a"
         },
         "script-1": {
-          "color": "#5a4228"
+          "color": "#8a4a2a"
         }
       }
     },
     {
       "id": "C2",
-      "label": "Tnua Libre - dark gold",
-      "note": "Same font, dark gold.",
+      "label": "Hillel CLM - dark gold",
+      "note": "Same font, dark gold like the edge.",
       "swatch": "#735521",
       "set": {
         "headline": {
