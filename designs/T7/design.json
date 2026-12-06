@@ -1,131 +1,123 @@
 {
   "id": "T7",
-  "title": "T7 Tenoyim - The Bentchers",
+  "title": "T7 Tenoyim - Pampas",
   "status": "new",
   "size": [
     1080,
     1440
   ],
   "background": "designs/T7/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tcs-006",
-  "idea": "The Bentchers",
+  "competitor_link": "https://ihopetoseeyou.com/card/tcs-001",
+  "idea": "A hexagon ivory card with a gold edge standing on a pale-oak console against a warm beige limewash wall, a black vase of cream pampas grass beside it (his tenoyim object, our own set-up). Remade Dec 6 with the new rules.",
   "ornaments": [],
   "lines": [
     {
       "id": "small-1",
       "role": "small",
       "text": "בס״ד",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45363f",
-      "x": 542,
-      "y": 318,
+      "font": "Rubik Medium",
+      "size": 22,
+      "color": "#2f2a25",
+      "y": 262,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
-      "text": "ברוב שבח והודיה להשי״ת",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45363f",
-      "x": 542,
-      "y": 360,
+      "text": "בשבח והודיה להשי״ת הננו מתכבדים להזמין",
+      "font": "Rubik Medium",
+      "size": 24,
+      "color": "#2f2a25",
+      "y": 304,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
-      "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45363f",
-      "x": 542,
-      "y": 391,
+      "text": "את קרובינו ומכירינו להשתתף בשמחתינו",
+      "font": "Rubik Medium",
+      "size": 24,
+      "color": "#2f2a25",
+      "y": 336,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
-      "font": "David Libre Bold",
+      "font": "Rubik Bold",
       "size": 34,
-      "color": "#2a1a24",
-      "x": 542,
-      "y": 448,
+      "color": "#2f2a25",
+      "y": 390,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.34px"
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
       "text": "עב״ג הכלה מרים תחי׳",
-      "font": "David Libre Bold",
+      "font": "Rubik Bold",
       "size": 34,
-      "color": "#2a1a24",
-      "x": 542,
-      "y": 494,
+      "color": "#2f2a25",
+      "y": 432,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.34px"
+      "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
-      "text": "שמחת תנאים",
-      "font": "Makabi YG",
-      "size": 110,
-      "color": "#4a2050",
-      "x": 542,
-      "y": 601,
-      "align": "center",
-      "line_height": 1.0
+      "text": "שמחת\nתנאים",
+      "font": "Tnua Libre",
+      "size": 158,
+      "color": "#1d1a17",
+      "y": 612,
+      "line_height": 1.02,
+      "x": 450,
+      "align": "center"
     },
     {
       "id": "small-4",
       "role": "small",
       "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "David Libre Medium",
+      "font": "Rubik Medium",
       "size": 25,
-      "color": "#45363f",
-      "x": 542,
-      "y": 695,
+      "color": "#2f2a25",
+      "y": 800,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
-      "font": "David Libre Bold",
-      "size": 44,
-      "color": "#2a1a24",
-      "x": 542,
-      "y": 745,
+      "font": "Rubik Bold",
+      "size": 42,
+      "color": "#6b5232",
+      "y": 848,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.44px"
+      "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
       "text": "כ״ג כסלו תשפ״ז",
-      "font": "David Libre Medium",
+      "font": "Rubik Medium",
       "size": 25,
-      "color": "#45363f",
-      "x": 542,
-      "y": 792,
+      "color": "#2f2a25",
+      "y": 890,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
@@ -133,82 +125,181 @@
       "text": "Thursday, December 3, 2026",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#2a1a24",
-      "x": 542,
-      "y": 827,
+      "color": "#2f2a25",
+      "y": 922,
+      "dir": "ltr",
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
-      "font": "David Libre Bold",
-      "size": 44,
-      "color": "#2a1a24",
-      "x": 542,
-      "y": 895,
+      "font": "Rubik Bold",
+      "size": 42,
+      "color": "#6b5232",
+      "y": 974,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.44px"
+      "line_height": 1.2
     },
     {
       "id": "english-2",
       "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
+      "text": "1250 Ocean Ave | Brooklyn, NY",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#2a1a24",
-      "x": 542,
-      "y": 942,
+      "color": "#2f2a25",
+      "y": 1014,
+      "dir": "ltr",
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "small-6",
       "role": "small",
       "text": "בשעה 8:30 בערב",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45363f",
-      "x": 542,
-      "y": 987,
+      "font": "Rubik Medium",
+      "size": 24,
+      "color": "#2f2a25",
+      "y": 1048,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "small-7",
       "role": "small",
-      "text": "ידידינו המצפים לבואכם",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45363f",
-      "x": 430,
-      "y": 1046,
+      "text": "משפחות",
+      "font": "Rubik Medium",
+      "size": 23,
+      "color": "#2f2a25",
+      "y": 1088,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "script-1",
       "role": "script",
-      "text": "כהן - שטרן",
-      "font": "Makabi YG",
-      "size": 58,
-      "color": "#4a2050",
-      "x": 430,
-      "y": 1101,
+      "text": "כהן ושטערן",
+      "font": "Tnua Libre",
+      "size": 40,
+      "color": "#1d1a17",
+      "y": 1128,
+      "x": 450,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.58px"
+      "line_height": 1.2
     }
   ],
   "category": "tenoyim",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-006-thumb-wm-1789762560496.jpg?width=480&quality=72&resize=contain"
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-006-thumb-wm-1789762560496.jpg?width=480&quality=72&resize=contain",
+  "options": [
+    {
+      "id": "F1",
+      "label": "Tnua Libre",
+      "note": "Brush-like modern: soft and warm like the pampas. (Claude's pick)",
+      "swatch": "#1d1a17",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Ellinia CLM Bold",
+      "note": "Elegant thin-modern.",
+      "swatch": "#1d1a17",
+      "set": {
+        "headline": {
+          "font": "Ellinia CLM Bold",
+          "size": 178,
+          "line_height": 0.92
+        },
+        "script-1": {
+          "font": "Ellinia CLM Bold",
+          "size": 46
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Hillel CLM Medium",
+      "note": "His thin-modern type, lighter.",
+      "swatch": "#1d1a17",
+      "set": {
+        "headline": {
+          "font": "Hillel CLM Medium",
+          "size": 200,
+          "line_height": 0.92
+        },
+        "script-1": {
+          "font": "Hillel CLM Medium",
+          "size": 46
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Pfennig Bold",
+      "note": "Clean and clear, a little stiff.",
+      "swatch": "#1d1a17",
+      "set": {
+        "headline": {
+          "font": "Pfennig Bold",
+          "size": 182,
+          "line_height": 0.92
+        },
+        "script-1": {
+          "font": "Pfennig Bold",
+          "size": 46
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Secular One",
+      "note": "Modern heavy: strongest.",
+      "swatch": "#1d1a17",
+      "set": {
+        "headline": {
+          "font": "Secular One",
+          "size": 187,
+          "line_height": 0.92
+        },
+        "script-1": {
+          "font": "Secular One",
+          "size": 46
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Tnua Libre - warm taupe",
+      "note": "Same font, warm taupe brown.",
+      "swatch": "#5a4228",
+      "set": {
+        "headline": {
+          "color": "#5a4228"
+        },
+        "script-1": {
+          "color": "#5a4228"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Tnua Libre - dark gold",
+      "note": "Same font, dark gold.",
+      "swatch": "#735521",
+      "set": {
+        "headline": {
+          "color": "#735521"
+        },
+        "script-1": {
+          "color": "#735521"
+        }
+      }
+    }
+  ]
 }
