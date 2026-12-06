@@ -115,5 +115,4 @@ Shapes used now also: ogee arch, top tab, swallowtail banner.
 ## Dec 5 (by [CLAUDE-MAIN]) - new flyer samples, NOT on the studio
 - Letterpress: burgundy printing press pulling a deckled sheet (handoff 5 blank) - Romm Vilna + Frank Ruhl. Moshe: lettering must follow HIS type.
 - Tsimbl #2 (klezmer dulcimer, split photo/paper) - REJECTED: repeated the tsimbl and copied his split layout. Never again.
-- T10 candidate: ivory rounded-corner card on a brass easel, the chassan family's lit silver candlesticks beside it, burgundy drape,
-  gold-spined books - Lulav CLM + Karantina Light + Frank Ruhl (his TBS-023 type: brush word over big thin word).
+- Candlesticks (card on easel + lit silver candlesticks) - REJECTED: candlesticks are not a tenoyim object (L78).

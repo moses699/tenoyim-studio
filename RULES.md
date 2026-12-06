@@ -321,3 +321,9 @@ L77 (Dec 5, Moshe: "Horrible you are not following the rules") - BEFORE every fl
   e) Test 3 pairings for EVERY flyer. Gallery check: if not every preview loaded, say so and keep the review open.
   f) Browser per MY_RULES is his own Chrome (Claude in Chrome); ask first with a Yes / No button.
   g) Reply short; one bold question last, with what each option means, time and cost.
+
+L78 (Dec 5, Moshe: "Candlesticks does not belong to a tnoim ... only use his tnoim as a reference") - the SCENE OBJECT of a
+  tenoyim must come from HIS tenoyim cards (rulebooks Tenoyim "His things": twine gift tag on olive branches or roses, calla lilies,
+  peonies, cherry blossom, violin / cello / guitar / African drum, vodka bottle, grapes + wine, garden columns and arches, quill + ink
+  on a scroll, pampas in a black vase, envelope with a wax seal). Never bring in a prop from another simcha (candlesticks = Shabbos /
+  wedding gift). Pick one of his objects, show it in our own composition, and check it is not already used by us.
