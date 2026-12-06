@@ -117,4 +117,4 @@ Shapes used now also: ogee arch, top tab, swallowtail banner.
 - Tsimbl #2 (klezmer dulcimer, split photo/paper) - REJECTED: repeated the tsimbl and copied his split layout. Never again.
 - Candlesticks (card on easel + lit silver candlesticks) - REJECTED: candlesticks are not a tenoyim object (L78).
 - Grapes l'chaim (study-based, L79): deckled ivory card, grapes + crystal goblet of wine lower right, soft cream wall with arched
-  window - Makabi YG + Assistant (his tks-008 type). Waiting for Moshe.
+  window - Makabi YG + Assistant (his tks-008 type). Moshe Dec 5: "This is nice" - LIKED. Method (L79 study first) works.
