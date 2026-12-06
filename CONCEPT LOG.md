@@ -126,3 +126,5 @@ Shapes used now also: ogee arch, top tab, swallowtail banner.
   Hebrew Black + Libertinus Serif in olive green (his tcs-005 type). Waiting for Moshe.
 - Sheva Brachos 3 (L79, his "hall" kind sb-021/-023): frosted acrylic sign with gold pins at the head table, white + blush roses
   and votives lower right, glowing simcha hall behind - Secular One + Noto Sans Hebrew, plum. Waiting for Moshe.
+- Tenoyim 3 peonies (L79, his flower cards tbs-040/tcs-002): gold-edged rounded ivory card, blush + white peonies and cream roses
+  lower left, blush plaster wall with window light - Bellefair + Cardo in deep rose. Waiting for Moshe.
