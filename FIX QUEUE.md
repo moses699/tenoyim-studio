@@ -21,7 +21,7 @@
 - [todo] W2 | W2 The Kallah's Chair
 - [todo] W3 | W3 Ring and Glass
 - [todo] C2-W1 | C2-W1 Wedding - The Hall
-- [todo] W6 | W6 The Violin
+- [done] W6 | W6 Wedding - The Chassan's Crown
 - [todo] W7 | W7 The Scroll
 - [todo] W8 | W8 The Staircase
 - [todo] C2-W2 | C2-W2 Wedding - Purple and Gold

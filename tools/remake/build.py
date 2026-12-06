@@ -24,7 +24,7 @@ def inside(x, y):
     _, cx, cy, a, b = s; return ((x - cx) / a) ** 2 + ((y - cy) / b) ** 2 <= 1
 def build(v, pg):
     hf = cfg['PAIR'][v][0]
-    open(f'{D}/_m.html', 'w').write(page([dict(id='m', text='תנאים', font=hf, size=100, color='#000', x=500, y=100)], bg=False))
+    open(f'{D}/_m.html', 'w').write(page([dict(id='m', text=cfg.get('MEASURE','תנאים'), font=hf, size=100, color='#000', x=500, y=100)], bg=False))
     pg.goto(f'file://{D}/_m.html'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(250)
     w = pg.evaluate("() => {const r=document.createRange(); r.selectNodeContents(document.querySelector('[data-id]')); return r.getBoundingClientRect().width}")
     hs = max(158, min(round(100 * cfg['HW'] / w), cfg['HMAX']))

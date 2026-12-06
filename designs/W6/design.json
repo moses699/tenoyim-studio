@@ -1,6 +1,6 @@
 {
   "id": "W6",
-  "title": "W6 The Violin",
+  "title": "W6 Wedding - The Chassan's Crown",
   "status": "new",
   "size": [
     1080,
@@ -8,260 +8,298 @@
   ],
   "background": "designs/W6/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/wc-021",
-  "idea": "The Violin",
+  "idea": "Chassan domeh l'melech - on his wedding day the chassan is like a king. A small antique gold crown with pearls on a burgundy velvet cushion at the lower-left corner of a stepped ivory card with a silver edge, on a walnut credenza in a navy panelled room. His wedding stack: tiny opening, \"שמחת\" smaller over a huge \"חתונה\" (same type), Yiddish weekday and hall bold, tiny date, English address, tiny החתן, groom name on 2 lines in the headline type. Replaces the violin (music = repeat of T17).",
   "ornaments": [],
   "lines": [
     {
       "id": "small-1",
       "role": "small",
-      "text": "בעזהשי״ת",
+      "text": "ברוב שבח והודיה להשי״ת",
       "font": "David Libre Medium",
-      "size": 24.7,
-      "color": "#efe1c2",
-      "x": 540,
-      "y": 60,
+      "size": 25,
+      "color": "#2b2a2e",
+      "y": 250,
+      "x": 620,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.247px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
-      "text": "איך האב דעם כבוד דיר איינצולאדענען צו מיין",
+      "text": "וויל איך דיר פערזענליך איינלאדענען צו מיין",
       "font": "David Libre Medium",
-      "size": 24.7,
-      "color": "#efe1c2",
-      "x": 540,
-      "y": 93,
+      "size": 25,
+      "color": "#2b2a2e",
+      "y": 286,
+      "x": 620,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.247px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
+    },
+    {
+      "id": "script-0",
+      "role": "script",
+      "text": "שמחת",
+      "font": "Hadassah Bold",
+      "size": 99,
+      "color": "#6b1f2a",
+      "y": 372,
+      "line_height": 0.95,
+      "x": 620,
+      "align": "center"
     },
     {
       "id": "headline",
       "role": "headline",
-      "text": "שמחת\nהחתונה",
+      "text": "חתונה",
       "font": "Hadassah Bold",
-      "size": 159.6,
-      "color": "#e3c278",
-      "x": 540,
-      "y": 269,
-      "align": "center",
-      "line_height": 0.95
-    },
-    {
-      "id": "big-1",
-      "role": "big",
-      "text": "דינסטאג פרשת ויגש",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 41.8,
-      "color": "#f6ead0",
-      "x": 540,
-      "y": 448,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.418px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "size": 198,
+      "color": "#6b1f2a",
+      "y": 520,
+      "line_height": 0.95,
+      "x": 620,
+      "align": "center"
     },
     {
       "id": "small-3",
       "role": "small",
-      "text": "ה׳ טבת תשפ״ז",
+      "text": "וואס וועט פארקומען בשעטו״מ",
       "font": "David Libre Medium",
-      "size": 24.7,
-      "color": "#efe1c2",
-      "x": 540,
-      "y": 490,
+      "size": 26,
+      "color": "#2b2a2e",
+      "y": 660,
+      "x": 620,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.247px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "דינסטאג נאכט",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 48,
+      "color": "#2b2a2e",
+      "y": 714,
+      "x": 620,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "ה׳ טבת תשפ״ז לפ״ק",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#2b2a2e",
+      "y": 764,
+      "x": 620,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
-      "text": "ארמון",
+      "text": "אולם ארמון",
       "font": "Frank Ruhl Libre Bold",
-      "size": 41.8,
-      "color": "#f6ead0",
-      "x": 540,
-      "y": 533,
+      "size": 48,
+      "color": "#735720",
+      "y": 830,
+      "x": 620,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.418px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "1250 Ocean Ave, Brooklyn NY",
       "font": "David Libre Medium",
-      "size": 27,
-      "color": "#f6ead0",
-      "x": 540,
-      "y": 577,
+      "size": 28,
+      "color": "#2b2a2e",
+      "y": 878,
+      "dir": "ltr",
+      "x": 620,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "small-4",
+      "id": "small-5",
       "role": "small",
       "text": "החתן",
       "font": "David Libre Medium",
-      "size": 24.7,
-      "color": "#efe1c2",
-      "x": 540,
-      "y": 620,
+      "size": 25,
+      "color": "#2b2a2e",
+      "y": 948,
+      "x": 620,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.247px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
-      "id": "name-1",
-      "role": "name",
+      "id": "script-1",
+      "role": "script",
       "text": "יוסף יצחק",
       "font": "Hadassah Bold",
-      "size": 49.4,
-      "color": "#e3c278",
-      "x": 540,
-      "y": 668,
+      "size": 60,
+      "color": "#6b1f2a",
+      "y": 1010,
+      "x": 620,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.494px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
-      "id": "name-2",
-      "role": "name",
+      "id": "script-2",
+      "role": "script",
       "text": "כהן",
       "font": "Hadassah Bold",
-      "size": 49.4,
-      "color": "#e3c278",
-      "x": 540,
-      "y": 730,
+      "size": 60,
+      "color": "#6b1f2a",
+      "y": 1080,
+      "x": 620,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.494px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     }
   ],
   "category": "wedding",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-021-thumb-wm-1784051100960.jpg?width=480&quality=72&resize=contain",
   "options": [
     {
       "id": "F1",
-      "label": "Hadassah Bold (now)",
-      "note": "The font it has now.",
-      "swatch": "#e3c278",
+      "label": "Hadassah",
+      "note": "Classic heavy Hebrew serif, like his wedding cards",
+      "swatch": "#6b1f2a",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "Horev CLM Heavy",
-      "note": "",
-      "swatch": "#e3c278",
+      "label": "Drugulin",
+      "note": "Old book serif, a little sharper",
+      "swatch": "#6b1f2a",
       "set": {
+        "script-0": {
+          "font": "Drugulin CLM Bold",
+          "size": 102
+        },
         "headline": {
-          "font": "Horev CLM Heavy",
-          "size": 178.8
+          "font": "Drugulin CLM Bold",
+          "size": 205
         },
-        "name-1": {
-          "font": "Horev CLM Heavy",
-          "size": 55.3
+        "script-1": {
+          "font": "Drugulin CLM Bold"
         },
-        "name-2": {
-          "font": "Horev CLM Heavy",
-          "size": 55.3
+        "script-2": {
+          "font": "Drugulin CLM Bold"
         }
       }
     },
     {
       "id": "F3",
-      "label": "Frank Ruhl Libre Black",
-      "note": "",
-      "swatch": "#e3c278",
+      "label": "Frank Ruhl Black",
+      "note": "Bold modern serif, very clean",
+      "swatch": "#6b1f2a",
       "set": {
+        "script-0": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 102
+        },
         "headline": {
           "font": "Frank Ruhl Libre Black",
-          "size": 178.8
+          "size": 205
         },
-        "name-1": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 55.3
+        "script-1": {
+          "font": "Frank Ruhl Libre Black"
         },
-        "name-2": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 55.3
+        "script-2": {
+          "font": "Frank Ruhl Libre Black"
         }
       }
     },
     {
       "id": "F4",
-      "label": "Keter YG Bold",
-      "note": "",
-      "swatch": "#e3c278",
+      "label": "Lulav brush",
+      "note": "Brush calligraphy, softer and festive",
+      "swatch": "#6b1f2a",
       "set": {
+        "script-0": {
+          "font": "Lulav CLM",
+          "size": 86,
+          "line_height": 1.05
+        },
         "headline": {
-          "font": "Keter YG Bold",
-          "size": 178.8
+          "font": "Lulav CLM",
+          "size": 172,
+          "line_height": 1.05
         },
-        "name-1": {
-          "font": "Keter YG Bold",
-          "size": 55.3
+        "script-1": {
+          "font": "Lulav CLM"
         },
-        "name-2": {
-          "font": "Keter YG Bold",
-          "size": 55.3
+        "script-2": {
+          "font": "Lulav CLM"
         }
       }
     },
     {
       "id": "F5",
-      "label": "Yehuda CLM Bold",
-      "note": "",
-      "swatch": "#e3c278",
+      "label": "Keter",
+      "note": "Square sefer-style letters",
+      "swatch": "#6b1f2a",
       "set": {
+        "script-0": {
+          "font": "Keter YG Bold",
+          "size": 102
+        },
         "headline": {
-          "font": "Yehuda CLM Bold",
-          "size": 162.8
+          "font": "Keter YG Bold",
+          "size": 205
         },
-        "name-1": {
-          "font": "Yehuda CLM Bold",
-          "size": 52.1
+        "script-1": {
+          "font": "Keter YG Bold"
         },
-        "name-2": {
-          "font": "Yehuda CLM Bold",
-          "size": 52.4
+        "script-2": {
+          "font": "Keter YG Bold"
         }
       }
     },
     {
-      "id": "C6",
-      "label": "Hadassah Bold - headline in the text colour",
-      "note": "Same font, other colour.",
-      "swatch": "#efe1c2",
+      "id": "C1",
+      "label": "Navy + silver",
+      "note": "matches the navy room",
+      "swatch": "#1f2d4d",
       "set": {
         "headline": {
-          "color": "#efe1c2",
-          "gradient": "",
-          "filter": ""
+          "color": "#1f2d4d"
         },
-        "name-1": {
-          "color": "#efe1c2",
-          "gradient": "",
-          "filter": ""
+        "script-1": {
+          "color": "#1f2d4d"
         },
-        "name-2": {
-          "color": "#efe1c2",
-          "gradient": "",
-          "filter": ""
+        "big-2": {
+          "color": "#5b6577"
+        },
+        "script-0": {
+          "color": "#1f2d4d"
+        },
+        "script-2": {
+          "color": "#1f2d4d"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Black + gold",
+      "note": "black type, gold hall line",
+      "swatch": "#1d1b1c",
+      "set": {
+        "headline": {
+          "color": "#1d1b1c"
+        },
+        "script-1": {
+          "color": "#1d1b1c"
+        },
+        "big-2": {
+          "color": "#735720"
+        },
+        "script-0": {
+          "color": "#1d1b1c"
+        },
+        "script-2": {
+          "color": "#1d1b1c"
         }
       }
     }

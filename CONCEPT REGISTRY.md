@@ -14,11 +14,14 @@ T4 | tenoyim | -> THE KNOT: two silk ribbons (navy + gold) tied in one knot | tw
 T7 | tenoyim | YOUNG OAK SAPLING in a terracotta pot | a new family tree planted (Dec 6, new)
 T8 | tenoyim | gift tag + white roses | the tenoyim as a gift
 T16 | tenoyim | kinyan handkerchief | the kinyan
-T17 | tenoyim | violin of the vort | music  (only music design in tenoyim; C2-S2 cello + W6 violin + W10 harp are music too)
+T17 | tenoyim | violin of the vort | music  (only music design in tenoyim; C2-S2 cello + W10 harp are music too)
 C2-T2 | tenoyim | olive branches (gold foil + sprig) | peace / blessing
 C2-T3 | tenoyim | -> THE BALANCE SCALE: brass scale, both pans level | the conditions agreed fairly by both sides (Dec 6, new)
+
+## Wedding
+W6 | wedding | -> THE CHASSAN'S CROWN: small gold crown with pearls on a burgundy velvet cushion | chassan domeh l'melech (Dec 6, new; violin was a T17 repeat; tallis bag skipped - other chat used it)
 
 ## Other categories - not checked yet (to do two at a time)
 Known repeats to fix: silver becher (B2, B4, BM2, B14, C2-S4, C2-G2) - whisky (B3, B8) - candles / candlesticks (SB1, C2-W3,
 C2-S5, EN2) - pocket watch (C2-BM2, T2R) - challah cover (B4, B12) - candies (B1, C2-B3) - Shabbos schedule cards (B4, C2-B2,
-C2-B4, C2-B5, C2-B6, C2-S5) - open sefer / gemara (C2-SI2, SI2, B15) - violin (W6, T17).
+C2-B4, C2-B5, C2-B6, C2-S5) - open sefer / gemara (C2-SI2, SI2, B15) - harp W10 (music, like T17 violin).

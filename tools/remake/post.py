@@ -26,7 +26,7 @@ for j, c in enumerate(sp['colours']):
     opts.append({'id': f'C{j+1}', 'label': c['label'], 'note': c['note'], 'swatch': c['head'], 'set': st})
 d = {}
 if os.path.exists(f'{R}/designs/{ID}/design.json'): d = json.load(open(f'{R}/designs/{ID}/design.json'))
-d.update({'id': ID, 'title': sp['title'], 'status': 'new', 'category': 'tenoyim', 'size': [1080, 1440], 'background': f'designs/{ID}/background.jpg',
+d.update({'id': ID, 'title': sp['title'], 'status': 'new', 'category': sp.get('category', 'tenoyim'), 'size': [1080, 1440], 'background': f'designs/{ID}/background.jpg',
           'competitor_link': sp['comp'], 'idea': sp['idea'], 'ornaments': [], 'lines': base, 'options': opts})
 d.pop('competitor_image', None) if sp.get('drop_comp_image') else None
 json.dump(d, open(f'{R}/designs/{ID}/design.json', 'w'), ensure_ascii=False, indent=2)
@@ -34,7 +34,7 @@ cl = f'{R}/designs/{ID}/changes.md'
 if not os.path.exists(cl): open(cl, 'w').write(f"# {ID} change log\n\n| n | date | line id | what changed | reason |\n|---|---|---|---|---|\n")
 open(cl, 'a').write(sp['change_row'] + '\n')
 idx = json.load(open(f'{R}/designs/index.json'))
-if not any(x['id'] == ID for x in idx['designs']): idx['designs'].append({'id': ID, 'title': sp['title'], 'category': 'tenoyim'})
+if not any(x['id'] == ID for x in idx['designs']): idx['designs'].append({'id': ID, 'title': sp['title'], 'category': sp.get('category', 'tenoyim')})
 else:
     for x in idx['designs']:
         if x['id'] == ID: x['title'] = sp['title']
