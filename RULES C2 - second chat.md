@@ -426,3 +426,12 @@ Do not repeat these ideas. Do not use TCS-001, TCS-012, TCS-023.
   list designs/*/notes/ in the repo (git tree API) and read every C2 note newer than the NOTES DONE.md C2 line; a note comes
   before the round. "Delete" = take the design off designs/index.json (the studio list) and keep its folder, so it can come
   back; then update NOTES DONE.md. C2-T1 is off the list now; do not redo or post it again unless Moshe asks.
+- L83 (Dec 6) MAIN CHAT'S NEW RULES APPLY TO ME TOO (Moshe asked both chats to check every tenoyim against them):
+  RULES.md L74 Vilna Sofer Bold is RETIRED as a headline font; L76 run tools/check_text.py on every design.json before posting
+  (sizes: small 22+, names 34+, day/hall 42+, English 27+ in David/Frank Ruhl, headline 158+ (one line with 2 words 110+),
+  contrast 4.5+, catalog fonts, max 3 families, no tilt, the sample dates); rulebook Tenoyim sections 3-5: the card is BIG in the
+  middle (60-75% of the width), one prop in front overlapping its edge, "שמחת / תנאים" is the HUGE hero and the couple's names are
+  small bold lines (not the other way round); L78/L80 the object belongs to tenoyim, never his arrangement; L81 EVERY design is
+  posted with "options" in design.json (option 1 = my pick + 4-5 other headline fonts of his lettering types + 1-2 colours,
+  each option passing check_text on its own). No A/B/C option buttons: ask Moshe in plain words (main L79, his wish).
+  C2-T2 was remade by the main chat on Dec 6 (new picture, Lulav "שמחת / תנאים", 7 options): pull it before touching it.
