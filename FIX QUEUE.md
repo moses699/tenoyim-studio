@@ -1,0 +1,125 @@
+# FIX QUEUE - every studio design through PIPELINE.md (Dec 6). Status: done / todo. Order: by category.
+
+## tenoyim
+- [done] D1 | D1 Broken Plate
+- [done] E1 | E1 Shtar
+- [done] F1 | F1 Jerusalem Dawn
+- [done] G0 | G0 Tenoyim - Two Doves
+- [done] T1R | T1R Calla Lilies on Green Velvet
+- [done] T2R | T2R Tenoyim - The Mazel Tov Call
+- [done] T3 | T3 Marble at Dusk
+- [done] T4 | T4 Tenoyim - The Knot
+- [done] C2-T2 | C2-T2 Tenoyim - Olive Branches
+- [done] C2-T3 | C2-T3 Tenoyim - The Balance Scale
+- [todo] T7 | (new concept: pampas = decor, L82)  T7 Tenoyim - Pampas
+- [done] T8 | T8 Tenoyim - White Roses Gift Tag
+- [done] T16 | T16 Tenoyim - The Kinyan Handkerchief
+- [done] T17 | T17 Tenoyim - The Violin of the Vort
+
+## wedding
+- [todo] W1 | W1 Getting Ready
+- [todo] W2 | W2 The Kallah's Chair
+- [todo] W3 | W3 Ring and Glass
+- [todo] C2-W1 | C2-W1 Wedding - The Hall
+- [todo] W6 | W6 The Violin
+- [todo] W7 | W7 The Scroll
+- [todo] W8 | W8 The Staircase
+- [todo] C2-W2 | C2-W2 Wedding - Purple and Gold
+- [todo] C2-W3 | C2-W3 Wedding - Chuppah Candles
+- [todo] W10 | W10 The Harp
+- [todo] W11 | W11 Twilight Garden
+
+## bavarfen
+- [todo] B1 | B1 Candies at the Aufruf
+- [todo] B2 | B2 At the Tisch
+- [todo] B3 | B3 L'chaim Decanter
+- [todo] B4 | B4 Seder HaShabbos
+- [todo] B5 | B5 The New Hat
+- [todo] C2-B1 | C2-B1 Bavarfen - The Torah Mantel
+- [todo] B7 | B7 The Gold Frame
+- [todo] B8 | B8 The Whisky Barrel
+- [todo] B9 | B9 The Slate
+- [todo] C2-B2 | C2-B2 Bavarfen - Shabbos Schedule, Black and Gold
+- [todo] C2-B3 | C2-B3 Bavarfen - The Candies
+- [todo] C2-B4 | C2-B4 Bavarfen - Shul Notice Board
+- [todo] C2-B5 | C2-B5 Bavarfen - Schedule with the Shabbos Clock
+- [todo] C2-B6 | C2-B6 Bavarfen - Schedule on the Shtender
+- [todo] B11 | B11 Bavarfen - The Wine Fountain
+- [todo] B12 | B12 Bavarfen - Challos under the Cover
+- [todo] B13 | B13 The Silver Siddur
+- [todo] B14 | B14 The Overflowing Becher
+- [todo] B15 | B15 The Open Chumash
+- [todo] EN3 | EN3 Aufruf (English) - The Ner Tamid
+
+## sheva-brachos
+- [todo] C2-S1 | C2-S1 Sheva Brachos - The Seudah
+- [todo] C2-S2 | C2-S2 Sheva Brachos - The Cello
+- [todo] C2-S3 | C2-S3 Sheva Brachos - Seven Arches
+- [todo] C2-S4 | C2-S4 Sheva Brachos - The Two Cups
+- [todo] C2-S5 | C2-S5 Sheva Brachos - Shabbos Schedule
+- [todo] C2-S6 | C2-S6 Sheva Brachos - The Whole Week
+- [todo] SB1 | SB1 Sheva Brachos - Seven Candles
+- [todo] SB2 | SB2 Sheva Brachos - Wine Pitcher
+- [todo] EN1 | EN1 Sheva Brachos (English) - Sugared Almonds
+
+## bar-mitzvah
+- [todo] C2-BM1 | C2-BM1 Bar Mitzvah - The Wax Seal
+- [todo] C2-BM2 | C2-BM2 Bar Mitzvah - The Pocket Watch
+- [todo] BM1 | BM1 Bar Mitzvah - The Shtender
+- [todo] BM2 | BM2 Bar Mitzvah - Seforim and Becher
+
+## its-a-boy
+- [todo] C2-BO1 | C2-BO1 Bris - Kisei Shel Eliyahu
+- [todo] C2-BO2 | C2-BO2 Pidyon Haben - The Tray
+- [todo] BO1 | BO1 Shalom Zachor - Arbes and Beer
+- [todo] BO2 | BO2 Vach Nacht - The Lantern
+- [todo] EN2 | EN2 Vach Nacht (English) - Hurricane Candle
+
+## its-a-girl
+- [todo] C2-G1 | C2-G1 Kiddush - Pressed Flowers
+- [todo] C2-G2 | C2-G2 Kiddush - The Pink Cake
+- [todo] G1 | G1 Kiddush - Paper Lace
+- [todo] G2 | G2 Kiddush - Ranunculus
+
+## upsherin
+- [todo] C2-U1 | C2-U1 Upsherin - First Yarmulka
+- [todo] U1 | U1 Upsherin - Tzitzis and Honey
+- [todo] U2 | U2 Upsherin - Little Chumash
+
+## siyum
+- [todo] C2-SI1 | C2-SI1 Siyum - The Laurel
+- [todo] C2-SI2 | C2-SI2 Siyum - The Last Daf
+- [todo] SI1 | SI1 Siyum - The Reading Lamp
+- [todo] SI2 | SI2 Siyum - The Open Gemara
+
+## mazel-tov
+- [todo] C2-M1 | C2-M1 Mazel Tov - Birth of a Son
+- [todo] C2-M2 | C2-M2 Mazel Tov - From the Shul
+
+## hachnosas-sefer-torah
+- [todo] C2-H2 | C2-H2 Hachnosas Sefer Torah - The Yad
+- [todo] C2-H1 | C2-H1 Hachnosas Sefer Torah - The Chuppah at Night
+
+## seudas-hoiduah
+- [todo] C2-SH1 | C2-SH1 Seudas Hoiduah - Fruit of Thanks
+- [todo] C2-SH2 | C2-SH2 Seudas Hoiduah - Wheat Border
+
+## chusen-bereishis
+- [todo] C2-CB2 | C2-CB2 Chusen Bereishis - The Rimonim
+- [todo] C2-CB1 | C2-CB1 Chusen Bereishis - Simchas Torah Flags
+
+## melava-malka
+- [todo] C2-MM2 | C2-MM2 Melava Malka - Three Stars
+- [todo] C2-MM1 | C2-MM1 Melava Malka - The Samovar
+
+## chanukas-habayis
+- [todo] C2-CH1 | C2-CH1 Chanukas Habayis - Key and Mezuzah
+- [todo] C2-CH2 | C2-CH2 Chanukas Habayis - The Blueprint
+
+## chanukah
+- [todo] CH1 | CH1 Chanukah - The Oil Menorah
+- [todo] CH2 | CH2 Chanukah - Sufganiyot
+
+## birthday
+- [todo] C2-BD1 | C2-BD1 Birthday - Gift Tower (boy)
+- [todo] C2-BD2 | C2-BD2 Birthday - Macaron Tower (girl)

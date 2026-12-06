@@ -358,3 +358,9 @@ L82 (Dec 6, Moshe: "make sure you don't reuse the same concept that you've used 
   or be a near cousin (e.g. a second music instrument, a second l'chaim drink, a second sweets table, a second flower spray,
   a second gift / gift tag, a second blossom branch). Background flowers are not a concept. If a remake's old concept already
   exists elsewhere, the remake gets a NEW concept. Write the concept in CONCEPT REGISTRY.md (one line per design).
+
+L83 (Dec 6, Moshe: "His style of layout, fonts, background - but our own designs and new concepts. I want to be able eventually
+  to automate this without checking. Let's finish fixing the studio, all of them") - every design = HIS STYLE + OUR CONCEPT:
+  his text stack / sizes / spacing / lettering type / how he uses front-middle-back for THAT simcha (from the category study),
+  with our own object and composition (L80, L82). The whole process is written as a repeatable pipeline in PIPELINE.md and the
+  work list is FIX QUEUE.md - follow them step by step so it can run with no one checking.
