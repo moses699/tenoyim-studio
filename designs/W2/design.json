@@ -1,6 +1,6 @@
 {
   "id": "W2",
-  "title": "W2 The Kallah's Chair",
+  "title": "W2 Wedding - The Kallah's Chair",
   "status": "new",
   "size": [
     1080,
@@ -8,7 +8,7 @@
   ],
   "background": "designs/W2/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/wc-027",
-  "idea": "Redo of W2 after Moshe's note: horseshoe-arch card on a velvet chair, kallah's bouquet",
+  "idea": "The kallah's chair: at the kabbalas panim the kallah sits like a queen on her chair. Horseshoe-arch ivory card leaning on a navy tufted velvet chair with a carved gilded frame, soft hall glow behind. Bouquet removed (flowers = repeat of T1R/T8/W7). His wedding stack, all text inside the arch.",
   "ornaments": [],
   "lines": [
     {
@@ -16,103 +16,96 @@
       "role": "small",
       "text": "ברוב שבח והודיה להשי״ת",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#4a3a2a",
-      "x": 542,
-      "y": 330,
+      "size": 23,
+      "color": "#2b2a2e",
+      "y": 318,
+      "x": 530,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
       "text": "וויל איך דיר פערזענליך איינלאדענען צו מיין",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#4a3a2a",
-      "x": 542,
-      "y": 366,
+      "size": 23,
+      "color": "#2b2a2e",
+      "y": 352,
+      "x": 530,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
-      "id": "script-1",
+      "id": "script-0",
       "role": "script",
       "text": "שמחת",
       "font": "Lulav CLM",
-      "size": 110,
-      "color": "#2a1d14",
-      "x": 542,
-      "y": 478,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "1.1px"
+      "size": 79,
+      "color": "#1f2d4d",
+      "y": 428,
+      "line_height": 1.05,
+      "x": 530,
+      "align": "center"
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "חתונה",
       "font": "Lulav CLM",
-      "size": 165,
-      "color": "#2a1d14",
-      "x": 542,
-      "y": 597,
-      "align": "center",
-      "line_height": 0.9
+      "size": 158,
+      "color": "#1f2d4d",
+      "y": 550,
+      "line_height": 1.05,
+      "x": 530,
+      "align": "center"
     },
     {
       "id": "small-3",
       "role": "small",
       "text": "וואס וועט פארקומען בשעטו״מ",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#4a3a2a",
-      "x": 542,
-      "y": 708,
+      "size": 25,
+      "color": "#2b2a2e",
+      "y": 662,
+      "x": 530,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "דינסטאג נאכט",
-      "font": "Hadassah Bold",
-      "size": 46,
-      "color": "#2a1d14",
-      "x": 542,
-      "y": 777,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 44,
+      "color": "#2b2a2e",
+      "y": 706,
+      "x": 530,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.46px"
+      "line_height": 1.2
     },
     {
       "id": "small-4",
       "role": "small",
       "text": "ה׳ טבת תשפ״ז לפ״ק",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#4a3a2a",
-      "x": 542,
-      "y": 825,
+      "size": 25,
+      "color": "#2b2a2e",
+      "y": 750,
+      "x": 530,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
       "text": "אולם ארמון",
-      "font": "Hadassah Bold",
-      "size": 46,
-      "color": "#2a1d14",
-      "x": 620,
-      "y": 897,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 44,
+      "color": "#735720",
+      "y": 806,
+      "x": 530,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.46px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
@@ -120,160 +113,207 @@
       "text": "1250 Ocean Ave, Brooklyn NY",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#2a1d14",
-      "x": 620,
-      "y": 946,
+      "color": "#2b2a2e",
+      "y": 850,
+      "dir": "ltr",
+      "x": 530,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
       "text": "החתן",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#4a3a2a",
-      "x": 620,
-      "y": 1017,
+      "size": 23,
+      "color": "#2b2a2e",
+      "y": 898,
+      "x": 530,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
-      "id": "name-1",
-      "role": "name",
+      "id": "script-1",
+      "role": "script",
       "text": "יוסף יצחק",
-      "font": "Hadassah Bold",
-      "size": 50,
-      "color": "#6a4a12",
-      "x": 620,
-      "y": 1068,
+      "font": "Lulav CLM",
+      "size": 48,
+      "color": "#1f2d4d",
+      "y": 948,
+      "x": 530,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.5px"
+      "line_height": 1.2
     },
     {
-      "id": "name-2",
-      "role": "name",
+      "id": "script-2",
+      "role": "script",
       "text": "כהן",
-      "font": "Hadassah Bold",
-      "size": 50,
-      "color": "#6a4a12",
-      "x": 620,
-      "y": 1130,
+      "font": "Lulav CLM",
+      "size": 48,
+      "color": "#1f2d4d",
+      "y": 1012,
+      "x": 530,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.5px"
+      "line_height": 1.2
     }
   ],
   "category": "wedding",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-027-thumb-wm-1789765513216.jpg?width=480&quality=72&resize=contain",
   "options": [
     {
       "id": "F1",
-      "label": "Lulav CLM (now)",
-      "note": "The font it has now.",
-      "swatch": "#2a1d14",
+      "label": "Lulav brush",
+      "note": "Brush calligraphy, festive",
+      "swatch": "#1f2d4d",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "Hadassah Bold",
-      "note": "",
-      "swatch": "#2a1d14",
+      "label": "Hadassah",
+      "note": "Classic heavy Hebrew, like his",
+      "swatch": "#1f2d4d",
       "set": {
-        "script-1": {
+        "script-0": {
           "font": "Hadassah Bold",
-          "size": 123.2
+          "size": 86,
+          "line_height": 0.95
         },
         "headline": {
           "font": "Hadassah Bold",
-          "size": 184.8
+          "size": 171,
+          "line_height": 0.95
+        },
+        "script-1": {
+          "font": "Hadassah Bold",
+          "size": 54
+        },
+        "script-2": {
+          "font": "Hadassah Bold",
+          "size": 54
         }
       }
     },
     {
       "id": "F3",
-      "label": "Horev CLM Heavy",
-      "note": "",
-      "swatch": "#2a1d14",
+      "label": "Frank Ruhl Black",
+      "note": "Bold modern serif",
+      "swatch": "#1f2d4d",
       "set": {
-        "script-1": {
-          "font": "Horev CLM Heavy",
-          "size": 123.2
+        "script-0": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 92,
+          "line_height": 0.95
         },
         "headline": {
-          "font": "Horev CLM Heavy",
-          "size": 184.8
+          "font": "Frank Ruhl Libre Black",
+          "size": 185,
+          "line_height": 0.95
+        },
+        "script-1": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 54
+        },
+        "script-2": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 54
         }
       }
     },
     {
       "id": "F4",
-      "label": "Frank Ruhl Libre Black",
-      "note": "",
-      "swatch": "#2a1d14",
+      "label": "Keter",
+      "note": "Square sefer-style letters",
+      "swatch": "#1f2d4d",
       "set": {
-        "script-1": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 123.2
+        "script-0": {
+          "font": "Keter YG Bold",
+          "size": 92,
+          "line_height": 0.95
         },
         "headline": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 184.8
+          "font": "Keter YG Bold",
+          "size": 185,
+          "line_height": 0.95
+        },
+        "script-1": {
+          "font": "Keter YG Bold",
+          "size": 54
+        },
+        "script-2": {
+          "font": "Keter YG Bold",
+          "size": 54
         }
       }
     },
     {
       "id": "F5",
-      "label": "Keter YG Bold",
-      "note": "",
-      "swatch": "#2a1d14",
+      "label": "Gladia",
+      "note": "Rounded festive letters",
+      "swatch": "#1f2d4d",
       "set": {
-        "script-1": {
-          "font": "Keter YG Bold",
-          "size": 123.2
+        "script-0": {
+          "font": "Gladia CLM Bold",
+          "size": 82,
+          "line_height": 0.95
         },
         "headline": {
-          "font": "Keter YG Bold",
-          "size": 184.8
+          "font": "Gladia CLM Bold",
+          "size": 163,
+          "line_height": 0.95
+        },
+        "script-1": {
+          "font": "Gladia CLM Bold",
+          "size": 54
+        },
+        "script-2": {
+          "font": "Gladia CLM Bold",
+          "size": 54
         }
       }
     },
     {
-      "id": "F6",
-      "label": "Yehuda CLM Bold",
-      "note": "",
-      "swatch": "#2a1d14",
+      "id": "C1",
+      "label": "Burgundy + gold",
+      "note": "warm",
+      "swatch": "#6b1f2a",
       "set": {
-        "script-1": {
-          "font": "Yehuda CLM Bold",
-          "size": 123.2
-        },
         "headline": {
-          "font": "Yehuda CLM Bold",
-          "size": 184.8
+          "color": "#6b1f2a"
+        },
+        "script-1": {
+          "color": "#6b1f2a"
+        },
+        "big-2": {
+          "color": "#735720"
+        },
+        "script-0": {
+          "color": "#6b1f2a"
+        },
+        "script-2": {
+          "color": "#6b1f2a"
         }
       }
     },
     {
-      "id": "C7",
-      "label": "Lulav CLM - headline in the text colour",
-      "note": "Same font, other colour.",
-      "swatch": "#4a3a2a",
+      "id": "C2",
+      "label": "Black + gold",
+      "note": "black type, gold hall line",
+      "swatch": "#1d1b1c",
       "set": {
-        "script-1": {
-          "color": "#4a3a2a",
-          "gradient": "",
-          "filter": ""
-        },
         "headline": {
-          "color": "#4a3a2a",
-          "gradient": "",
-          "filter": ""
+          "color": "#1d1b1c"
+        },
+        "script-1": {
+          "color": "#1d1b1c"
+        },
+        "big-2": {
+          "color": "#735720"
+        },
+        "script-0": {
+          "color": "#1d1b1c"
+        },
+        "script-2": {
+          "color": "#1d1b1c"
         }
       }
     }

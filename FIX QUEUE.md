@@ -17,8 +17,8 @@
 - [done] T17 | T17 Tenoyim - The Violin of the Vort
 
 ## wedding
-- [todo] W1 | W1 Getting Ready
-- [todo] W2 | W2 The Kallah's Chair
+- [done] W1 | W1 Wedding - The Badeken Veil
+- [done] W2 | W2 Wedding - The Kallah's Chair
 - [todo] W3 | W3 Ring and Glass
 - [todo] C2-W1 | C2-W1 Wedding - The Hall
 - [done] W6 | W6 Wedding - The Chassan's Crown

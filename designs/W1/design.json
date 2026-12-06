@@ -1,6 +1,6 @@
 {
   "id": "W1",
-  "title": "W1 Getting Ready",
+  "title": "W1 Wedding - The Badeken Veil",
   "status": "new",
   "size": [
     1080,
@@ -8,7 +8,7 @@
   ],
   "background": "designs/W1/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/wc-024",
-  "idea": "The card on the kallah's vanity: her lace veil and pearl hair comb in front, a lit mirror and a pearl necklace behind.",
+  "idea": "The badeken: like Rivka who covered herself with the veil when she saw Yitzchak (Bereishis 24:65). A small fold of sheer ivory lace veil at the lower-right corner of a notched ivory card with a champagne-gold edge, on a white marble table, blush silk curtains behind. His wedding stack: tiny opening, \"שמחת\" smaller over a huge \"חתונה\", Yiddish weekday and hall bold, tiny date, English address, tiny החתן, groom name on 2 lines. Old picture had the veil covering the card + pearls/jewelry (jewelry = other chat's concept); now the veil only.",
   "ornaments": [],
   "lines": [
     {
@@ -16,159 +16,290 @@
       "role": "small",
       "text": "ברוב שבח והודיה להשי״ת",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#4a3a40",
-      "x": 545,
-      "y": 161,
+      "size": 25,
+      "color": "#2e2a2a",
+      "y": 225,
+      "x": 506,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
       "text": "וויל איך דיר פערזענליך איינלאדענען צו מיין",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#4a3a40",
-      "x": 545,
-      "y": 201,
+      "size": 25,
+      "color": "#2e2a2a",
+      "y": 262,
+      "x": 506,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px"
+      "line_height": 1.2
     },
     {
-      "id": "script-1",
+      "id": "script-0",
       "role": "script",
       "text": "שמחת",
-      "font": "Hadassah Bold",
-      "size": 82.6,
-      "color": "#2a1d24",
-      "x": 545,
-      "y": 292,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.826px"
+      "font": "Ellinia CLM Bold",
+      "size": 96,
+      "color": "#7a2e3e",
+      "y": 355,
+      "line_height": 0.95,
+      "x": 506,
+      "align": "center"
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "חתונה",
-      "font": "Hadassah Bold",
-      "size": 230.1,
-      "color": "#2a1d24",
-      "x": 545,
-      "y": 439,
-      "align": "center",
-      "line_height": 0.95
+      "font": "Ellinia CLM Bold",
+      "size": 192,
+      "color": "#7a2e3e",
+      "y": 510,
+      "line_height": 0.95,
+      "x": 506,
+      "align": "center"
     },
     {
       "id": "small-3",
       "role": "small",
       "text": "וואס וועט פארקומען בשעטו״מ",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#4a3a40",
-      "x": 545,
-      "y": 582,
+      "size": 26,
+      "color": "#2e2a2a",
+      "y": 660,
+      "x": 506,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px"
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "דינסטאג נאכט",
-      "font": "Hadassah Bold",
-      "size": 66.1,
-      "color": "#2a1d24",
-      "x": 545,
-      "y": 658,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 48,
+      "color": "#2e2a2a",
+      "y": 716,
+      "x": 506,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.661px"
+      "line_height": 1.2
     },
     {
       "id": "small-4",
       "role": "small",
       "text": "ה׳ טבת תשפ״ז לפ״ק",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#4a3a40",
-      "x": 545,
-      "y": 720,
+      "size": 26,
+      "color": "#2e2a2a",
+      "y": 768,
+      "x": 506,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px"
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
       "text": "אולם ארמון",
-      "font": "Hadassah Bold",
-      "size": 66.1,
-      "color": "#2a1d24",
-      "x": 545,
-      "y": 799,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 48,
+      "color": "#735720",
+      "y": 838,
+      "x": 506,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.661px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "1250 Ocean Ave, Brooklyn NY",
       "font": "David Libre Medium",
-      "size": 31.9,
-      "color": "#2a1d24",
-      "x": 545,
-      "y": 862,
+      "size": 28,
+      "color": "#2e2a2a",
+      "y": 888,
+      "dir": "ltr",
+      "x": 506,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.319px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
       "text": "החתן",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#4a3a40",
-      "x": 545,
-      "y": 926,
+      "size": 25,
+      "color": "#2e2a2a",
+      "y": 970,
+      "x": 506,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px"
+      "line_height": 1.2
     },
     {
-      "id": "name-1",
-      "role": "name",
+      "id": "script-1",
+      "role": "script",
       "text": "יוסף יצחק",
-      "font": "Lulav CLM",
-      "size": 68.4,
-      "color": "#8a3a4a",
-      "x": 545,
-      "y": 990,
+      "font": "Ellinia CLM Bold",
+      "size": 62,
+      "color": "#7a2e3e",
+      "y": 1040,
+      "x": 506,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.684px"
+      "line_height": 1.2
     },
     {
-      "id": "name-2",
-      "role": "name",
+      "id": "script-2",
+      "role": "script",
       "text": "כהן",
-      "font": "Lulav CLM",
-      "size": 68.4,
-      "color": "#8a3a4a",
-      "x": 640,
-      "y": 1076,
+      "font": "Ellinia CLM Bold",
+      "size": 62,
+      "color": "#7a2e3e",
+      "y": 1116,
+      "x": 506,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.684px"
+      "line_height": 1.2
     }
   ],
   "category": "wedding",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-024-thumb-wm-1784051330689.jpg?width=480&quality=72&resize=contain"
+  "options": [
+    {
+      "id": "F1",
+      "label": "Ellinia",
+      "note": "Soft rounded serif, gentle",
+      "swatch": "#7a2e3e",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Frank Ruhl Black",
+      "note": "Bold classic serif",
+      "swatch": "#7a2e3e",
+      "set": {
+        "script-0": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 102
+        },
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 205
+        },
+        "script-1": {
+          "font": "Frank Ruhl Libre Black"
+        },
+        "script-2": {
+          "font": "Frank Ruhl Libre Black"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Yehuda",
+      "note": "Light elegant serif",
+      "swatch": "#7a2e3e",
+      "set": {
+        "script-0": {
+          "font": "Yehuda CLM Bold",
+          "size": 101
+        },
+        "headline": {
+          "font": "Yehuda CLM Bold",
+          "size": 202
+        },
+        "script-1": {
+          "font": "Yehuda CLM Bold"
+        },
+        "script-2": {
+          "font": "Yehuda CLM Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Drugulin",
+      "note": "Old book serif",
+      "swatch": "#7a2e3e",
+      "set": {
+        "script-0": {
+          "font": "Drugulin CLM Bold",
+          "size": 102
+        },
+        "headline": {
+          "font": "Drugulin CLM Bold",
+          "size": 205
+        },
+        "script-1": {
+          "font": "Drugulin CLM Bold"
+        },
+        "script-2": {
+          "font": "Drugulin CLM Bold"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Hadassah",
+      "note": "Classic heavy Hebrew, like his",
+      "swatch": "#7a2e3e",
+      "set": {
+        "script-0": {
+          "font": "Hadassah Bold",
+          "size": 99
+        },
+        "headline": {
+          "font": "Hadassah Bold",
+          "size": 198
+        },
+        "script-1": {
+          "font": "Hadassah Bold"
+        },
+        "script-2": {
+          "font": "Hadassah Bold"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Navy + gold",
+      "note": "cool and formal",
+      "swatch": "#1f2d4d",
+      "set": {
+        "headline": {
+          "color": "#1f2d4d"
+        },
+        "script-1": {
+          "color": "#1f2d4d"
+        },
+        "big-2": {
+          "color": "#735720"
+        },
+        "script-0": {
+          "color": "#1f2d4d"
+        },
+        "script-2": {
+          "color": "#1f2d4d"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Black + gold",
+      "note": "black type, gold hall line",
+      "swatch": "#1d1b1c",
+      "set": {
+        "headline": {
+          "color": "#1d1b1c"
+        },
+        "script-1": {
+          "color": "#1d1b1c"
+        },
+        "big-2": {
+          "color": "#735720"
+        },
+        "script-0": {
+          "color": "#1d1b1c"
+        },
+        "script-2": {
+          "color": "#1d1b1c"
+        }
+      }
+    }
+  ]
 }

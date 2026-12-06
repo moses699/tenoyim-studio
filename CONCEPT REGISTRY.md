@@ -20,6 +20,8 @@ C2-T3 | tenoyim | -> THE BALANCE SCALE: brass scale, both pans level | the condi
 
 ## Wedding
 W6 | wedding | -> THE CHASSAN'S CROWN: small gold crown with pearls on a burgundy velvet cushion | chassan domeh l'melech (Dec 6, new; violin was a T17 repeat; tallis bag skipped - other chat used it)
+W1 | wedding | -> THE BADEKEN VEIL: small fold of lace veil only (pearls/jewelry removed) | Rivka covering herself (Bereishis 24:65) (Dec 6)
+W2 | wedding | THE KALLAH'S CHAIR: navy velvet gilded chair (bouquet removed) | the kallah like a queen at kabbalas panim (Dec 6)
 W10 | wedding | -> GOLDEN APPLES in a silver filigree bowl | Shir HaShirim 2:3 כתפוח בעצי היער כן דודי - the chassan stands out (Dec 6, new; harp was music again)
 
 ## Other categories - not checked yet (to do two at a time)
