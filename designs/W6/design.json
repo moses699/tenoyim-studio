@@ -153,5 +153,117 @@
   ],
   "category": "wedding",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-021-thumb-wm-1784051100960.jpg?width=480&quality=72&resize=contain"
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-021-thumb-wm-1784051100960.jpg?width=480&quality=72&resize=contain",
+  "options": [
+    {
+      "id": "F1",
+      "label": "Hadassah Bold (now)",
+      "note": "The font it has now.",
+      "swatch": "#e3c278",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Horev CLM Heavy",
+      "note": "",
+      "swatch": "#e3c278",
+      "set": {
+        "headline": {
+          "font": "Horev CLM Heavy",
+          "size": 178.8
+        },
+        "name-1": {
+          "font": "Horev CLM Heavy",
+          "size": 55.3
+        },
+        "name-2": {
+          "font": "Horev CLM Heavy",
+          "size": 55.3
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Frank Ruhl Libre Black",
+      "note": "",
+      "swatch": "#e3c278",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 178.8
+        },
+        "name-1": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 55.3
+        },
+        "name-2": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 55.3
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Keter YG Bold",
+      "note": "",
+      "swatch": "#e3c278",
+      "set": {
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 178.8
+        },
+        "name-1": {
+          "font": "Keter YG Bold",
+          "size": 55.3
+        },
+        "name-2": {
+          "font": "Keter YG Bold",
+          "size": 55.3
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Yehuda CLM Bold",
+      "note": "",
+      "swatch": "#e3c278",
+      "set": {
+        "headline": {
+          "font": "Yehuda CLM Bold",
+          "size": 162.8
+        },
+        "name-1": {
+          "font": "Yehuda CLM Bold",
+          "size": 52.1
+        },
+        "name-2": {
+          "font": "Yehuda CLM Bold",
+          "size": 52.4
+        }
+      }
+    },
+    {
+      "id": "C6",
+      "label": "Hadassah Bold - headline in the text colour",
+      "note": "Same font, other colour.",
+      "swatch": "#efe1c2",
+      "set": {
+        "headline": {
+          "color": "#efe1c2",
+          "gradient": "",
+          "filter": ""
+        },
+        "name-1": {
+          "color": "#efe1c2",
+          "gradient": "",
+          "filter": ""
+        },
+        "name-2": {
+          "color": "#efe1c2",
+          "gradient": "",
+          "filter": ""
+        }
+      }
+    }
+  ]
 }

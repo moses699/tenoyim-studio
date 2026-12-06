@@ -170,5 +170,66 @@
   ],
   "category": "wedding",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-011-thumb-wm-1784049827821.jpg?width=480&quality=72&resize=contain"
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-011-thumb-wm-1784049827821.jpg?width=480&quality=72&resize=contain",
+  "options": [
+    {
+      "id": "F1",
+      "label": "Horev CLM Heavy (now)",
+      "note": "The font it has now.",
+      "swatch": "#141a2a",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Karantina Bold",
+      "note": "",
+      "swatch": "#141a2a",
+      "set": {
+        "script-1": {
+          "font": "Karantina Bold",
+          "size": 63.6
+        },
+        "headline": {
+          "font": "Karantina Bold",
+          "size": 197.3
+        },
+        "big-1": {
+          "font": "Karantina Bold",
+          "size": 50.4
+        },
+        "big-2": {
+          "font": "Karantina Bold",
+          "size": 50.2
+        }
+      }
+    },
+    {
+      "id": "C3",
+      "label": "Horev CLM Heavy - headline in the text colour",
+      "note": "Same font, other colour.",
+      "swatch": "#3a3a46",
+      "set": {
+        "script-1": {
+          "color": "#3a3a46",
+          "gradient": "",
+          "filter": ""
+        },
+        "headline": {
+          "color": "#3a3a46",
+          "gradient": "",
+          "filter": ""
+        },
+        "big-1": {
+          "color": "#3a3a46",
+          "gradient": "",
+          "filter": ""
+        },
+        "big-2": {
+          "color": "#3a3a46",
+          "gradient": "",
+          "filter": ""
+        }
+      }
+    }
+  ]
 }

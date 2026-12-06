@@ -343,3 +343,11 @@ L80 (Dec 5, Moshe on the cherry blossom poster: "Its a copy we cant do the same 
   arrangement: not his object placement, not his background kind, not his card-or-no-card set-up. Our pictures always follow
   OUR 5 rules (our card/paper object + one prop in front overlapping it) in one of OUR L20 composition kinds. Before the
   prompt, put the planned scene next to his reference: if it reads as the same picture recoloured, start again.
+
+L81 (Dec 6, Moshe: "add to studio font options with a clicker I can pick which one I like ... from now on do like this with a few
+  font options, colour, font etc, post on studio") - EVERY design posted to the studio carries "options" in its design.json:
+  option 1 = Claude's pick, then 4-5 other headline fonts from the finalists (his lettering types for that simcha) and 1-2 colour
+  options. Each option is a per-line override (font / size / colour / line_height) and MUST pass tools/check_text.py on its own.
+  The studio shows them as chips; "★ I like option N" saves a pick note in designs/<ID>/notes/ - read those like voice notes and
+  make the picked option the saved lines. Tool for older designs: /home/claude/opts/mkopts.py <ID> <fonts...> (sizes each font to
+  the width the headline has now; skips a font that would have to go under the minimum size).

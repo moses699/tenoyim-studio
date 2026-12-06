@@ -170,5 +170,112 @@
   ],
   "category": "wedding",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-027-thumb-wm-1789765513216.jpg?width=480&quality=72&resize=contain"
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-027-thumb-wm-1789765513216.jpg?width=480&quality=72&resize=contain",
+  "options": [
+    {
+      "id": "F1",
+      "label": "Lulav CLM (now)",
+      "note": "The font it has now.",
+      "swatch": "#2a1d14",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Hadassah Bold",
+      "note": "",
+      "swatch": "#2a1d14",
+      "set": {
+        "script-1": {
+          "font": "Hadassah Bold",
+          "size": 123.2
+        },
+        "headline": {
+          "font": "Hadassah Bold",
+          "size": 184.8
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Horev CLM Heavy",
+      "note": "",
+      "swatch": "#2a1d14",
+      "set": {
+        "script-1": {
+          "font": "Horev CLM Heavy",
+          "size": 123.2
+        },
+        "headline": {
+          "font": "Horev CLM Heavy",
+          "size": 184.8
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Frank Ruhl Libre Black",
+      "note": "",
+      "swatch": "#2a1d14",
+      "set": {
+        "script-1": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 123.2
+        },
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 184.8
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Keter YG Bold",
+      "note": "",
+      "swatch": "#2a1d14",
+      "set": {
+        "script-1": {
+          "font": "Keter YG Bold",
+          "size": 123.2
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 184.8
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "Yehuda CLM Bold",
+      "note": "",
+      "swatch": "#2a1d14",
+      "set": {
+        "script-1": {
+          "font": "Yehuda CLM Bold",
+          "size": 123.2
+        },
+        "headline": {
+          "font": "Yehuda CLM Bold",
+          "size": 184.8
+        }
+      }
+    },
+    {
+      "id": "C7",
+      "label": "Lulav CLM - headline in the text colour",
+      "note": "Same font, other colour.",
+      "swatch": "#4a3a2a",
+      "set": {
+        "script-1": {
+          "color": "#4a3a2a",
+          "gradient": "",
+          "filter": ""
+        },
+        "headline": {
+          "color": "#4a3a2a",
+          "gradient": "",
+          "filter": ""
+        }
+      }
+    }
+  ]
 }

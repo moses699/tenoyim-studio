@@ -199,5 +199,250 @@
   ],
   "category": "tenoyim",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-0188-thumb-wm-1783382071666.jpg?width=480&quality=72&resize=contain"
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-0188-thumb-wm-1783382071666.jpg?width=480&quality=72&resize=contain",
+  "options": [
+    {
+      "id": "F1",
+      "label": "Yehuda CLM Light (now)",
+      "note": "The font it has now.",
+      "swatch": "#000000",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Yehuda CLM Bold",
+      "note": "",
+      "swatch": "#000000",
+      "set": {
+        "name-1": {
+          "font": "Yehuda CLM Bold",
+          "size": 47.2
+        },
+        "name-2": {
+          "font": "Yehuda CLM Bold",
+          "size": 47.2
+        },
+        "script-1": {
+          "font": "Yehuda CLM Bold",
+          "size": 142.9
+        },
+        "headline": {
+          "font": "Yehuda CLM Bold",
+          "size": 199.3
+        },
+        "name-3": {
+          "font": "Yehuda CLM Bold",
+          "size": 51.9
+        },
+        "name-4": {
+          "font": "Yehuda CLM Bold",
+          "size": 51.9
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Frank Ruhl Libre Black",
+      "note": "",
+      "swatch": "#000000",
+      "set": {
+        "name-1": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 52.7
+        },
+        "name-2": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 52.9
+        },
+        "script-1": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 158.6
+        },
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 211.3
+        },
+        "name-3": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 58.1
+        },
+        "name-4": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 58.1
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Keter YG Bold",
+      "note": "",
+      "swatch": "#000000",
+      "set": {
+        "name-1": {
+          "font": "Keter YG Bold",
+          "size": 52.9
+        },
+        "name-2": {
+          "font": "Keter YG Bold",
+          "size": 52.9
+        },
+        "script-1": {
+          "font": "Keter YG Bold",
+          "size": 158.6
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 223.8
+        },
+        "name-3": {
+          "font": "Keter YG Bold",
+          "size": 58.1
+        },
+        "name-4": {
+          "font": "Keter YG Bold",
+          "size": 58.1
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Lulav CLM",
+      "note": "",
+      "swatch": "#000000",
+      "set": {
+        "name-1": {
+          "font": "Lulav CLM",
+          "size": 40.1
+        },
+        "name-2": {
+          "font": "Lulav CLM",
+          "size": 41.2
+        },
+        "script-1": {
+          "font": "Lulav CLM",
+          "size": 125.8
+        },
+        "headline": {
+          "font": "Lulav CLM",
+          "size": 166.6
+        },
+        "name-3": {
+          "font": "Lulav CLM",
+          "size": 45.6
+        },
+        "name-4": {
+          "font": "Lulav CLM",
+          "size": 45.1
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "Karantina Bold",
+      "note": "",
+      "swatch": "#000000",
+      "set": {
+        "name-1": {
+          "font": "Karantina Bold",
+          "size": 52.9
+        },
+        "name-2": {
+          "font": "Karantina Bold",
+          "size": 52.9
+        },
+        "script-1": {
+          "font": "Karantina Bold",
+          "size": 158.6
+        },
+        "headline": {
+          "font": "Karantina Bold",
+          "size": 224.7
+        },
+        "name-3": {
+          "font": "Karantina Bold",
+          "size": 58.1
+        },
+        "name-4": {
+          "font": "Karantina Bold",
+          "size": 58.1
+        }
+      }
+    },
+    {
+      "id": "C7",
+      "label": "Yehuda CLM Light - headline in the accent colour",
+      "note": "Same font, other colour.",
+      "swatch": "#f6ead0",
+      "set": {
+        "name-1": {
+          "color": "#f6ead0",
+          "gradient": "",
+          "filter": ""
+        },
+        "name-2": {
+          "color": "#f6ead0",
+          "gradient": "",
+          "filter": ""
+        },
+        "script-1": {
+          "color": "#f6ead0",
+          "gradient": "",
+          "filter": ""
+        },
+        "headline": {
+          "color": "#f6ead0",
+          "gradient": "",
+          "filter": ""
+        },
+        "name-3": {
+          "color": "#f6ead0",
+          "gradient": "",
+          "filter": ""
+        },
+        "name-4": {
+          "color": "#f6ead0",
+          "gradient": "",
+          "filter": ""
+        }
+      }
+    },
+    {
+      "id": "C8",
+      "label": "Yehuda CLM Light - headline in the text colour",
+      "note": "Same font, other colour.",
+      "swatch": "#efe1c2",
+      "set": {
+        "name-1": {
+          "color": "#efe1c2",
+          "gradient": "",
+          "filter": ""
+        },
+        "name-2": {
+          "color": "#efe1c2",
+          "gradient": "",
+          "filter": ""
+        },
+        "script-1": {
+          "color": "#efe1c2",
+          "gradient": "",
+          "filter": ""
+        },
+        "headline": {
+          "color": "#efe1c2",
+          "gradient": "",
+          "filter": ""
+        },
+        "name-3": {
+          "color": "#efe1c2",
+          "gradient": "",
+          "filter": ""
+        },
+        "name-4": {
+          "color": "#efe1c2",
+          "gradient": "",
+          "filter": ""
+        }
+      }
+    }
+  ]
 }
