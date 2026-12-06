@@ -336,3 +336,10 @@ L79 (Dec 5, Moshe: "Before you start creating, you always go through all his fon
      (what sits in front, what the card/text sits on, what is behind). Write the study down (rulebooks/Tenoyim study).
   3. Only then choose object, setup and fonts FROM that study, and make ONE flyer. Nothing made up on the go.
   Also: no A/B/C option buttons - talk to Moshe normally (replaces the old "Go on" button habit).
+
+L80 (Dec 5, Moshe on the cherry blossom poster: "Its a copy we cant do the same we said only concept") - his dark-poster
+  set-up (one flower stem down one side + text column on the plain ground, no card, tks-003) was copied with only the colours
+  changed. That is a copy. From his cards take ONLY: the simcha's object (L78) and the lettering TYPE (L74). Never his
+  arrangement: not his object placement, not his background kind, not his card-or-no-card set-up. Our pictures always follow
+  OUR 5 rules (our card/paper object + one prop in front overlapping it) in one of OUR L20 composition kinds. Before the
+  prompt, put the planned scene next to his reference: if it reads as the same picture recoloured, start again.
