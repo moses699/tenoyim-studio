@@ -332,6 +332,7 @@ L79 (Dec 5, Moshe: "Before you start creating, you always go through all his fon
   means tenoyim ... You can't just make up on the go") - THE SYSTEM, before EVERY new design, in this order:
   1. Learn the simcha itself (what tenoyim is: shtar tenoyim, the conditions, kinyan, breaking the plate, l'chaim, the vort, music).
   2. Look at ALL his cards in the category (every image): objects, backgrounds, colours, layout, lettering set-up, calligraphy,
-     which font for which line, and WHY he chose it. Write the study down (rulebooks/Tenoyim study).
+     which font for which line, and WHY he chose it, AND how he uses the front, the middle and the back of the picture
+     (what sits in front, what the card/text sits on, what is behind). Write the study down (rulebooks/Tenoyim study).
   3. Only then choose object, setup and fonts FROM that study, and make ONE flyer. Nothing made up on the go.
   Also: no A/B/C option buttons - talk to Moshe normally (replaces the old "Go on" button habit).
