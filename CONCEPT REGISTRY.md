@@ -1,0 +1,24 @@
+# CONCEPT REGISTRY (rule L82 - one concept = one design, all categories, both chats)
+Read before every new design or remake. One line per design: ID | category | MAIN OBJECT (the concept) | meaning.
+"REPEAT" = shares its main object / meaning with another design - fix it the next time that design is remade.
+
+## Tenoyim (checked Dec 6)
+D1 | tenoyim | broken plate on a platter stand | the mothers break the plate
+E1 | tenoyim | shtar on a writing slope + wax seal stamp | the written conditions
+F1 | tenoyim | Jerusalem Old City at dawn through a stone window (almond twig) | remember Jerusalem
+G0 | tenoyim | honey cake + one l'chaim glass on a silver tray | the l'chaim  (REPEAT with T3 = l'chaim drink)
+T1R | tenoyim | calla lilies on green velvet | flowers  (flower-spray family: T1R, T8, T7 pampas)
+T2R | tenoyim | Shas gift + pocket watch | the chassan's gift  (REPEAT: pocket watch = C2-BM2)
+T3 | tenoyim | marble slab + vodka in an ice bucket | l'chaim  (REPEAT with G0)
+T4 | tenoyim | -> THE KNOT: two silk ribbons (navy + gold) tied in one knot | two families tied together (Dec 6, new)
+T7 | tenoyim | pampas in a black vase | decor  (flower-spray family)
+T8 | tenoyim | gift tag + white roses | the tenoyim as a gift
+T16 | tenoyim | kinyan handkerchief | the kinyan
+T17 | tenoyim | violin of the vort | music  (only music design in tenoyim; C2-S2 cello + W6 violin + W10 harp are music too)
+C2-T2 | tenoyim | olive branches (gold foil + sprig) | peace / blessing
+C2-T3 | tenoyim | -> THE BALANCE SCALE: brass scale, both pans level | the conditions agreed fairly by both sides (Dec 6, new)
+
+## Other categories - not checked yet (to do two at a time)
+Known repeats to fix: silver becher (B2, B4, BM2, B14, C2-S4, C2-G2) - whisky (B3, B8) - candles / candlesticks (SB1, C2-W3,
+C2-S5, EN2) - pocket watch (C2-BM2, T2R) - challah cover (B4, B12) - candies (B1, C2-B3) - Shabbos schedule cards (B4, C2-B2,
+C2-B4, C2-B5, C2-B6, C2-S5) - open sefer / gemara (C2-SI2, SI2, B15) - violin (W6, T17).
