@@ -124,3 +124,5 @@ Shapes used now also: ogee arch, top tab, swallowtail banner.
   "באווארפן" - Suez One + IBM Plex Sans Hebrew (his bfc-007 type). Waiting for Moshe.
 - Tenoyim 2 (L79, FRAME kind): carved ivory oval frame with olive branches on sage linen, olive sprigs lower left - Noto Serif
   Hebrew Black + Libertinus Serif in olive green (his tcs-005 type). Waiting for Moshe.
+- Sheva Brachos 3 (L79, his "hall" kind sb-021/-023): frosted acrylic sign with gold pins at the head table, white + blush roses
+  and votives lower right, glowing simcha hall behind - Secular One + Noto Sans Hebrew, plum. Waiting for Moshe.
