@@ -53,3 +53,17 @@ Live category: https://ihopetoseeyou.com/category/tenoyim - 87 unique cards, 87 
 ## 6. How to use this
 Pick one of his objects that fits the meaning (section 1), place it his way (section 3) in our own combination, use his text stack
 (section 4) and one of his lettering types (section 5). Check our CONCEPT LOG so it is not a repeat.
+
+## 7. Second full pass (Dec 5, late) - who he writes for, and room for our own ideas
+Live category again: 87 unique cards, 87 of 87 previews loaded (scrolled to the footer, viewed 12 at a time).
+- WHO: frum Brooklyn / Monsey / upstate families (addresses: 16th Avenue, Ross Street, Rock Hill NY). The PARENTS send it, in
+  the formal parents' voice ("בשבח והודיה ... הננו מתכבדים להזמין"), mostly by WhatsApp - so it must read on a phone.
+  Three groups: (1) Hebrew chassidish/yeshivish - dignified, sefer lettering, gold, cream, dark wood, plum, navy, never playful;
+  (2) "הזמנה אישית / מסיבת תנאים / הזמנה פרטית" - a smaller personal party, a bit more decorative (tks-011, tbs-018, tbs-019,
+  tks-005/006); (3) English "Chaim Ber / Chaya Esther" set - more modern families, script names, lighter flowers.
+- WHAT he does: one real object that says "this simcha", a beautiful card SHAPE straight in the middle, a calm background.
+  He re-uses one text layout on many backgrounds; the picture carries the feeling.
+- Moshe (Dec 5): we may come up with OUR OWN ideas once they fit the meaning of tenoyim and this audience - not only his objects.
+  Our idea must still belong to tenoyim (not Shabbos / wedding / bar mitzvah), be dignified for a chassidish family, and follow L80.
+  Tenoyim things he never used: the kinyan handkerchief (sudar), the chassan's / kallah's tenoyim gift, the mothers' plate
+  (ours: D1), the shtar (ours: E1), the l'chaim at the tisch.
