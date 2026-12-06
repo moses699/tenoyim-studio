@@ -118,3 +118,5 @@ Shapes used now also: ogee arch, top tab, swallowtail banner.
 - Candlesticks (card on easel + lit silver candlesticks) - REJECTED: candlesticks are not a tenoyim object (L78).
 - Grapes l'chaim (study-based, L79): deckled ivory card, grapes + crystal goblet of wine lower right, soft cream wall with arched
   window - Makabi YG + Assistant (his tks-008 type). Moshe Dec 5: "This is nice" - LIKED. Method (L79 study first) works.
+- Bavarfen (study-based, L79): his LIGHT mechiten code - ivory notched-corner card with a fine gold edge, white hydrangeas + roses
+  + baby's breath in a small silver bowl lower left, cream silk - Nesher Gadol + Bona Nova (his calligraphic pen type, bfm-016). Waiting for Moshe.
