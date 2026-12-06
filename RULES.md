@@ -349,5 +349,5 @@ L81 (Dec 6, Moshe: "add to studio font options with a clicker I can pick which o
   option 1 = Claude's pick, then 4-5 other headline fonts from the finalists (his lettering types for that simcha) and 1-2 colour
   options. Each option is a per-line override (font / size / colour / line_height) and MUST pass tools/check_text.py on its own.
   The studio shows them as chips; "★ I like option N" saves a pick note in designs/<ID>/notes/ - read those like voice notes and
-  make the picked option the saved lines. Tool for older designs: /home/claude/opts/mkopts.py <ID> <fonts...> (sizes each font to
+  make the picked option the saved lines. Tool for older designs: tools/mkopts.py <ID> <fonts...> (sizes each font to
   the width the headline has now; skips a font that would have to go under the minimum size).
