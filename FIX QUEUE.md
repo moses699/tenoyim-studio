@@ -26,7 +26,7 @@
 - [todo] W8 | W8 The Staircase
 - [todo] C2-W2 | C2-W2 Wedding - Purple and Gold
 - [todo] C2-W3 | C2-W3 Wedding - Chuppah Candles
-- [todo] W10 | W10 The Harp
+- [done] W10 | W10 Wedding - Golden Apples
 - [todo] W11 | W11 Twilight Garden
 
 ## bavarfen

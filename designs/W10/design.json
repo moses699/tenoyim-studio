@@ -1,6 +1,6 @@
 {
   "id": "W10",
-  "title": "W10 The Harp",
+  "title": "W10 Wedding - Golden Apples",
   "status": "new",
   "size": [
     1080,
@@ -8,7 +8,7 @@
   ],
   "background": "designs/W10/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/w-034",
-  "idea": "The Harp",
+  "idea": "Shir HaShirim 2:3 - כתפוח בעצי היער כן דודי: the kallah says her chassan stands out like an apple tree among the trees of the forest. A silver filigree bowl of three golden apples at the lower-right corner of a rounded cream card with a double gold rule, on a stone mantel against a sage-green panelled wall. His wedding stack: tiny opening, \"שמחת\" smaller over a huge \"חתונה\", Yiddish weekday and hall bold, tiny date, English address, tiny החתן, groom name on 2 lines. Replaces the harp (music = repeat of T17).",
   "ornaments": [],
   "lines": [
     {
@@ -16,170 +16,290 @@
       "role": "small",
       "text": "ברוב שבח והודיה להשי״ת",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#efe1c2",
-      "x": 745,
-      "y": 224,
+      "size": 25,
+      "color": "#2b2a26",
+      "y": 205,
+      "x": 465,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
       "text": "וויל איך דיר פערזענליך איינלאדענען צו מיין",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#efe1c2",
-      "x": 745,
-      "y": 266,
+      "size": 25,
+      "color": "#2b2a26",
+      "y": 242,
+      "x": 465,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
-      "id": "script-1",
+      "id": "script-0",
       "role": "script",
       "text": "שמחת",
-      "font": "Lulav CLM",
-      "size": 129.8,
-      "color": "#f3e3bd",
-      "x": 745,
-      "y": 399,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "1.298px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "font": "Noto Serif Hebrew Black",
+      "size": 96,
+      "color": "#34482a",
+      "y": 335,
+      "line_height": 0.95,
+      "x": 465,
+      "align": "center"
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "חתונה",
-      "font": "Lulav CLM",
-      "size": 194.7,
-      "color": "#f3e3bd",
-      "x": 745,
-      "y": 540,
-      "align": "center",
-      "line_height": 0.9
+      "font": "Noto Serif Hebrew Black",
+      "size": 193,
+      "color": "#34482a",
+      "y": 490,
+      "line_height": 0.95,
+      "x": 465,
+      "align": "center"
     },
     {
       "id": "small-3",
       "role": "small",
       "text": "וואס וועט פארקומען בשעטו״מ",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#efe1c2",
-      "x": 745,
-      "y": 670,
+      "size": 26,
+      "color": "#2b2a26",
+      "y": 640,
+      "x": 465,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "דינסטאג נאכט",
-      "font": "Hadassah Bold",
-      "size": 54.3,
-      "color": "#f6ead0",
-      "x": 745,
-      "y": 751,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 48,
+      "color": "#2b2a26",
+      "y": 696,
+      "x": 465,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.543px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
       "id": "small-4",
       "role": "small",
       "text": "ה׳ טבת תשפ״ז לפ״ק",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#efe1c2",
-      "x": 745,
-      "y": 808,
+      "size": 26,
+      "color": "#2b2a26",
+      "y": 748,
+      "x": 465,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
       "text": "אולם ארמון",
-      "font": "Hadassah Bold",
-      "size": 54.3,
-      "color": "#f6ead0",
-      "x": 745,
-      "y": 894,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 48,
+      "color": "#735720",
+      "y": 818,
+      "x": 465,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.543px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "1250 Ocean Ave, Brooklyn NY",
       "font": "David Libre Medium",
-      "size": 31.9,
-      "color": "#f6ead0",
-      "x": 745,
-      "y": 951,
+      "size": 28,
+      "color": "#2b2a26",
+      "y": 868,
+      "dir": "ltr",
+      "x": 465,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.319px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
       "text": "החתן",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#efe1c2",
-      "x": 745,
-      "y": 1035,
+      "size": 25,
+      "color": "#2b2a26",
+      "y": 950,
+      "x": 465,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
-      "id": "name-1",
-      "role": "name",
+      "id": "script-1",
+      "role": "script",
       "text": "יוסף יצחק",
-      "font": "Hadassah Bold",
-      "size": 59,
-      "color": "#e3c278",
-      "x": 745,
-      "y": 1095,
+      "font": "Noto Serif Hebrew Black",
+      "size": 62,
+      "color": "#34482a",
+      "y": 1020,
+      "x": 465,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.59px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     },
     {
-      "id": "name-2",
-      "role": "name",
+      "id": "script-2",
+      "role": "script",
       "text": "כהן",
-      "font": "Hadassah Bold",
-      "size": 59,
-      "color": "#e3c278",
-      "x": 745,
-      "y": 1168,
+      "font": "Noto Serif Hebrew Black",
+      "size": 62,
+      "color": "#34482a",
+      "y": 1096,
+      "x": 465,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.59px",
-      "shadow": "rgba(0, 0, 0, 0.7) 0px 2px 8px"
+      "line_height": 1.2
     }
   ],
   "category": "wedding",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/w-034-thumb-wm-1789765457987.jpg?width=480&quality=72&resize=contain"
+  "options": [
+    {
+      "id": "F1",
+      "label": "Noto Serif Black",
+      "note": "Strong classic serif",
+      "swatch": "#34482a",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Gladia",
+      "note": "Rounded festive letters",
+      "swatch": "#34482a",
+      "set": {
+        "script-0": {
+          "font": "Gladia CLM Bold",
+          "size": 90
+        },
+        "headline": {
+          "font": "Gladia CLM Bold",
+          "size": 181
+        },
+        "script-1": {
+          "font": "Gladia CLM Bold"
+        },
+        "script-2": {
+          "font": "Gladia CLM Bold"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Ozrad",
+      "note": "Hand-drawn modern",
+      "swatch": "#34482a",
+      "set": {
+        "script-0": {
+          "font": "Ozrad CLM Bold",
+          "size": 87
+        },
+        "headline": {
+          "font": "Ozrad CLM Bold",
+          "size": 174
+        },
+        "script-1": {
+          "font": "Ozrad CLM Bold"
+        },
+        "script-2": {
+          "font": "Ozrad CLM Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Yehuda",
+      "note": "Light elegant serif",
+      "swatch": "#34482a",
+      "set": {
+        "script-0": {
+          "font": "Yehuda CLM Bold",
+          "size": 98
+        },
+        "headline": {
+          "font": "Yehuda CLM Bold",
+          "size": 195
+        },
+        "script-1": {
+          "font": "Yehuda CLM Bold"
+        },
+        "script-2": {
+          "font": "Yehuda CLM Bold"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Frank Sofer",
+      "note": "Scribe-style letters",
+      "swatch": "#34482a",
+      "set": {
+        "script-0": {
+          "font": "Frank Sofer Bold",
+          "size": 102
+        },
+        "headline": {
+          "font": "Frank Sofer Bold",
+          "size": 205
+        },
+        "script-1": {
+          "font": "Frank Sofer Bold"
+        },
+        "script-2": {
+          "font": "Frank Sofer Bold"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Burgundy + gold",
+      "note": "warm, picks up the apple red",
+      "swatch": "#6b1f2a",
+      "set": {
+        "headline": {
+          "color": "#6b1f2a"
+        },
+        "script-1": {
+          "color": "#6b1f2a"
+        },
+        "big-2": {
+          "color": "#735720"
+        },
+        "script-0": {
+          "color": "#6b1f2a"
+        },
+        "script-2": {
+          "color": "#6b1f2a"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Black + gold",
+      "note": "black type, gold hall line",
+      "swatch": "#1d1b1c",
+      "set": {
+        "headline": {
+          "color": "#1d1b1c"
+        },
+        "script-1": {
+          "color": "#1d1b1c"
+        },
+        "big-2": {
+          "color": "#735720"
+        },
+        "script-0": {
+          "color": "#1d1b1c"
+        },
+        "script-2": {
+          "color": "#1d1b1c"
+        }
+      }
+    }
+  ]
 }
