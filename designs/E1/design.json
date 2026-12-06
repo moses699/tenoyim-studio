@@ -7,8 +7,8 @@
     1440
   ],
   "background": "designs/E1/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tcs-001",
-  "idea": "Blank handmade paper (the shtar) clipped to a walnut board on a green leather desk; brass wax-seal stamp and red wax in front.",
+  "competitor_link": "https://ihopetoseeyou.com/card/tcs-024",
+  "idea": "The shtar tenoyim: blank deckled cotton paper held by a brass bar on an antique walnut writing slope, a brass wax-seal stamp and red wax at the corner - remade Dec 6 with the new rules (no office clipboard, nothing cut, 3+ pairings, options).",
   "ornaments": [],
   "lines": [
     {
@@ -16,225 +16,293 @@
       "role": "small",
       "text": "בס״ד",
       "font": "David Libre Medium",
-      "size": 29.5,
-      "color": "#3a332c",
-      "x": 545,
-      "y": 143,
+      "size": 26,
+      "color": "#2a2520",
+      "y": 205,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.295px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
       "text": "ברוב שבח והודיה להשי״ת הננו מתכבדים להזמין",
       "font": "David Libre Medium",
-      "size": 29.5,
-      "color": "#3a332c",
-      "x": 545,
-      "y": 190,
+      "size": 27,
+      "color": "#2a2520",
+      "y": 250,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.295px"
+      "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
       "text": "את קרובינו ומכירינו להשתתף בשמחתינו",
       "font": "David Libre Medium",
-      "size": 29.5,
-      "color": "#3a332c",
-      "x": 545,
-      "y": 227,
+      "size": 27,
+      "color": "#2a2520",
+      "y": 286,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.295px"
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
       "font": "David Libre Bold",
-      "size": 40.1,
-      "color": "#1e1a16",
-      "x": 545,
-      "y": 294,
+      "size": 38,
+      "color": "#2a2520",
+      "y": 344,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.401px"
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
       "text": "עב״ג הכלה מרים תחי׳",
       "font": "David Libre Bold",
-      "size": 40.1,
-      "color": "#1e1a16",
-      "x": 545,
-      "y": 347,
+      "size": 38,
+      "color": "#2a2520",
+      "y": 390,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.401px"
+      "line_height": 1.2
     },
     {
       "id": "small-4",
       "role": "small",
       "text": "בת מחותננו מו״ה יעקב שטרן הי״ו",
       "font": "David Libre Medium",
-      "size": 29.5,
-      "color": "#3a332c",
-      "x": 545,
-      "y": 394,
+      "size": 27,
+      "color": "#2a2520",
+      "y": 426,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.295px"
+      "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
-      "text": "שמחת תנאים",
-      "font": "Frank Ruhl Libre Black",
-      "size": 129.8,
-      "color": "#141414",
-      "x": 545,
-      "y": 510,
-      "align": "center",
-      "line_height": 1.0
+      "text": "שמחת\nתנאים",
+      "font": "Frank Sofer Bold",
+      "size": 200,
+      "color": "#1e1a16",
+      "y": 618,
+      "line_height": 0.92,
+      "x": 535,
+      "align": "center"
     },
     {
       "id": "small-5",
       "role": "small",
       "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
       "font": "David Libre Medium",
-      "size": 29.5,
-      "color": "#3a332c",
-      "x": 545,
-      "y": 620,
+      "size": 27,
+      "color": "#2a2520",
+      "y": 800,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.295px"
+      "line_height": 1.2
     },
     {
       "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
       "font": "David Libre Bold",
-      "size": 47.2,
-      "color": "#1e1a16",
-      "x": 545,
-      "y": 674,
+      "size": 44,
+      "color": "#2f4a35",
+      "y": 852,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.472px"
+      "line_height": 1.2
     },
     {
       "id": "small-6",
       "role": "small",
       "text": "כ״ג כסלו תשפ״ז",
       "font": "David Libre Medium",
-      "size": 29.5,
-      "color": "#3a332c",
-      "x": 545,
-      "y": 726,
+      "size": 27,
+      "color": "#2a2520",
+      "y": 896,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.295px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "Thursday, December 3, 2026",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#1e1a16",
-      "x": 545,
-      "y": 767,
+      "size": 28,
+      "color": "#2a2520",
+      "y": 932,
+      "dir": "ltr",
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
       "font": "David Libre Bold",
-      "size": 47.2,
-      "color": "#1e1a16",
-      "x": 545,
-      "y": 838,
+      "size": 44,
+      "color": "#2f4a35",
+      "y": 994,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.472px"
+      "line_height": 1.2
     },
     {
       "id": "english-2",
       "role": "english",
       "text": "1250 Ocean Ave  |  Brooklyn, NY",
       "font": "David Libre Medium",
-      "size": 30.7,
-      "color": "#1e1a16",
-      "x": 545,
-      "y": 890,
+      "size": 28,
+      "color": "#2a2520",
+      "y": 1038,
+      "dir": "ltr",
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.307px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "small-7",
       "role": "small",
       "text": "בשעה 8:00 בערב",
       "font": "David Libre Medium",
-      "size": 29.5,
-      "color": "#3a332c",
-      "x": 545,
-      "y": 941,
+      "size": 27,
+      "color": "#2a2520",
+      "y": 1076,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.295px"
+      "line_height": 1.2
     },
     {
       "id": "small-8",
       "role": "small",
       "text": "ידידינו המצפים לבואכם",
       "font": "David Libre Medium",
-      "size": 29.5,
-      "color": "#3a332c",
-      "x": 620,
-      "y": 1005,
+      "size": 25,
+      "color": "#2a2520",
+      "y": 1114,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.295px"
+      "line_height": 1.2
     },
     {
-      "id": "name-1",
-      "role": "name",
-      "text": "משה כהן וב״ב",
-      "font": "Frank Ruhl Libre Black",
-      "size": 49.6,
-      "color": "#141414",
-      "x": 620,
-      "y": 1057,
+      "id": "script-1",
+      "role": "script",
+      "text": "כהן ושטערן",
+      "font": "Frank Sofer Bold",
+      "size": 52,
+      "color": "#1e1a16",
+      "y": 1156,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.496px"
-    },
-    {
-      "id": "name-2",
-      "role": "name",
-      "text": "יעקב שטרן וב״ב",
-      "font": "Frank Ruhl Libre Black",
-      "size": 49.6,
-      "color": "#141414",
-      "x": 620,
-      "y": 1119,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.496px"
+      "line_height": 1.2
     }
   ],
   "category": "tenoyim",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-001-thumb-wm-1789762506571.jpg?width=480&quality=72&resize=contain"
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-001-thumb-wm-1789762506571.jpg?width=480&quality=72&resize=contain",
+  "options": [
+    {
+      "id": "F1",
+      "label": "Frank Sofer Bold",
+      "note": "His scribe-pen type (tcs-024, the quill card): looks written by a sofer - right for a shtar. (Claude's pick)",
+      "swatch": "#1e1a16",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Shlomo Bold",
+      "note": "His heavy classic sefer type (tks-013): strongest.",
+      "swatch": "#1e1a16",
+      "set": {
+        "headline": {
+          "font": "Shlomo Bold",
+          "size": 192
+        },
+        "script-1": {
+          "font": "Shlomo Bold"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Keter YG Bold",
+      "note": "His thin-classic stone type (tcs-001): lighter, elegant.",
+      "swatch": "#1e1a16",
+      "set": {
+        "headline": {
+          "font": "Keter YG Bold"
+        },
+        "script-1": {
+          "font": "Keter YG Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Frank Ruhl Libre Black",
+      "note": "His heavy black type (tbs-047): plain and strong.",
+      "swatch": "#1e1a16",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Black"
+        },
+        "script-1": {
+          "font": "Frank Ruhl Libre Black"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Lulav CLM",
+      "note": "His brush thick-thin type (tbs-055): softer, more festive.",
+      "swatch": "#1e1a16",
+      "set": {
+        "headline": {
+          "font": "Lulav CLM",
+          "size": 167
+        },
+        "script-1": {
+          "font": "Lulav CLM",
+          "size": 46
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Frank Sofer Bold - deep green",
+      "note": "Same font, the green of the leather.",
+      "swatch": "#2f4a35",
+      "set": {
+        "headline": {
+          "color": "#2f4a35"
+        },
+        "script-1": {
+          "color": "#2f4a35"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Frank Sofer Bold - dark brown",
+      "note": "Same font, walnut brown ink.",
+      "swatch": "#3a2414",
+      "set": {
+        "headline": {
+          "color": "#3a2414"
+        },
+        "script-1": {
+          "color": "#3a2414"
+        }
+      }
+    }
+  ]
 }

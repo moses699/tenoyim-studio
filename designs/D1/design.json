@@ -8,207 +8,289 @@
   ],
   "background": "designs/D1/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/tcs-001",
-  "idea": "White porcelain platter with a gold rim on a stand; pieces of the broken tenoyim plate in front.",
+  "idea": "The tenoyim plate: a white gold-rimmed platter on a stand, and the pieces of the plate the two mothers break, lying in front - remade Dec 6 with the new rules (nothing cut, 3+ pairings, options).",
   "ornaments": [],
   "lines": [
     {
       "id": "small-1",
       "role": "small",
       "text": "בס״ד",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45372a",
-      "x": 560,
-      "y": 190,
+      "font": "Frank Ruhl Libre Medium",
+      "size": 24,
+      "color": "#2b2a2e",
+      "y": 250,
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
       "text": "בשבח והודיה להשי״ת הננו מתכבדים",
-      "font": "David Libre Medium",
+      "font": "Frank Ruhl Libre Medium",
       "size": 26,
-      "color": "#45372a",
-      "x": 560,
-      "y": 227,
+      "color": "#2b2a2e",
+      "y": 294,
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
       "text": "להזמין את קרובינו ומכירינו להשתתף",
-      "font": "David Libre Medium",
+      "font": "Frank Ruhl Libre Medium",
       "size": 26,
-      "color": "#45372a",
-      "x": 560,
-      "y": 259,
+      "color": "#2b2a2e",
+      "y": 328,
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
-      "id": "name-1",
-      "role": "name",
+      "id": "big-1",
+      "role": "big",
       "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
-      "font": "Shlomo Bold",
-      "size": 37.4,
-      "color": "#3a2414",
-      "x": 560,
-      "y": 308,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 35,
+      "color": "#2b2a2e",
+      "y": 386,
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.374px"
+      "line_height": 1.2
     },
     {
-      "id": "name-2",
-      "role": "name",
+      "id": "big-2",
+      "role": "big",
       "text": "עב״ג הכלה מרים תחי׳",
-      "font": "Shlomo Bold",
-      "size": 37.4,
-      "color": "#3a2414",
-      "x": 560,
-      "y": 357,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 35,
+      "color": "#2b2a2e",
+      "y": 430,
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.374px"
+      "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "שמחת\nתנאים",
-      "font": "Shlomo Bold",
-      "size": 171.6,
-      "color": "#3a2414",
-      "x": 560,
-      "y": 556,
-      "align": "center",
-      "line_height": 0.95
+      "font": "Keter YG Bold",
+      "size": 190,
+      "color": "#1f2a44",
+      "y": 612,
+      "line_height": 0.95,
+      "x": 529,
+      "align": "center"
     },
     {
       "id": "small-4",
       "role": "small",
       "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "David Libre Medium",
+      "font": "Frank Ruhl Libre Medium",
       "size": 26,
-      "color": "#45372a",
-      "x": 560,
-      "y": 744,
+      "color": "#2b2a2e",
+      "y": 800,
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
-      "id": "big-1",
+      "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
       "font": "Frank Ruhl Libre Bold",
-      "size": 41.6,
-      "color": "#2a1d14",
-      "x": 560,
-      "y": 790,
+      "size": 42,
+      "color": "#735521",
+      "y": 848,
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.416px"
+      "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
       "text": "כ״ג כסלו תשפ״ז",
-      "font": "David Libre Medium",
+      "font": "Frank Ruhl Libre Medium",
       "size": 26,
-      "color": "#45372a",
-      "x": 560,
-      "y": 833,
+      "color": "#2b2a2e",
+      "y": 890,
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "Thursday, December 3, 2026",
-      "font": "David Libre Medium",
+      "font": "Frank Ruhl Libre Medium",
       "size": 27,
-      "color": "#2a1d14",
-      "x": 560,
-      "y": 868,
+      "color": "#2b2a2e",
+      "y": 924,
+      "dir": "ltr",
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "big-2",
+      "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
       "font": "Frank Ruhl Libre Bold",
-      "size": 41.6,
-      "color": "#2a1d14",
-      "x": 560,
-      "y": 920,
+      "size": 42,
+      "color": "#735521",
+      "y": 978,
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.416px"
+      "line_height": 1.2
     },
     {
       "id": "english-2",
       "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
-      "font": "David Libre Medium",
+      "text": "1250 Ocean Ave | Brooklyn, NY",
+      "font": "Frank Ruhl Libre Medium",
       "size": 27,
-      "color": "#2a1d14",
-      "x": 560,
-      "y": 965,
+      "color": "#2b2a2e",
+      "y": 1018,
+      "dir": "ltr",
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "small-6",
       "role": "small",
       "text": "בשעה 8:30 בערב",
-      "font": "David Libre Medium",
+      "font": "Frank Ruhl Libre Medium",
       "size": 26,
-      "color": "#45372a",
-      "x": 560,
-      "y": 1004,
+      "color": "#2b2a2e",
+      "y": 1052,
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
+    },
+    {
+      "id": "small-8",
+      "role": "small",
+      "text": "משפחות",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 24,
+      "color": "#2b2a2e",
+      "y": 1088,
+      "x": 529,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "script-1",
       "role": "script",
-      "text": "משה כהן וב״ב",
-      "font": "Shlomo Bold",
-      "size": 41.6,
-      "color": "#6a4a12",
-      "x": 560,
-      "y": 1057,
+      "text": "כהן ושטערן",
+      "font": "Keter YG Bold",
+      "size": 46,
+      "color": "#1f2a44",
+      "y": 1128,
+      "x": 529,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.416px"
-    },
-    {
-      "id": "script-2",
-      "role": "script",
-      "text": "יעקב שטרן וב״ב",
-      "font": "Shlomo Bold",
-      "size": 41.6,
-      "color": "#6a4a12",
-      "x": 560,
-      "y": 1109,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.416px"
+      "line_height": 1.2
     }
   ],
   "category": "tenoyim",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-001-thumb-wm-1789762506571.jpg?width=480&quality=72&resize=contain"
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-001-thumb-wm-1789762506571.jpg?width=480&quality=72&resize=contain",
+  "options": [
+    {
+      "id": "F1",
+      "label": "Keter YG Bold",
+      "note": "His thin-classic stone type (tcs-001): elegant like fine china, navy like classic porcelain. (Claude's pick)",
+      "swatch": "#1f2a44",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Frank Ruhl Libre Black",
+      "note": "His heavy black type (tbs-047): strongest, a bit heavy for porcelain.",
+      "swatch": "#1f2a44",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Black"
+        },
+        "script-1": {
+          "font": "Frank Ruhl Libre Black"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Hadassah Bold",
+      "note": "Heavy block (tbs-051): rounder and more modern.",
+      "swatch": "#1f2a44",
+      "set": {
+        "headline": {
+          "font": "Hadassah Bold",
+          "size": 176
+        },
+        "script-1": {
+          "font": "Hadassah Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Lulav CLM",
+      "note": "His brush thick-thin type (tbs-055): softer, more festive.",
+      "swatch": "#1f2a44",
+      "set": {
+        "headline": {
+          "font": "Lulav CLM",
+          "size": 158
+        },
+        "script-1": {
+          "font": "Lulav CLM",
+          "size": 40
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Romm Vilna Title",
+      "note": "Old sefer title letters: very classic.",
+      "swatch": "#1f2a44",
+      "set": {
+        "headline": {
+          "font": "Romm Vilna Title"
+        },
+        "script-1": {
+          "font": "Romm Vilna Title"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Keter YG Bold - deep wine",
+      "note": "Same font, deep wine red.",
+      "swatch": "#5a1f2a",
+      "set": {
+        "headline": {
+          "color": "#5a1f2a"
+        },
+        "script-1": {
+          "color": "#5a1f2a"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Keter YG Bold - black",
+      "note": "Same font, near-black.",
+      "swatch": "#1c1714",
+      "set": {
+        "headline": {
+          "color": "#1c1714"
+        },
+        "script-1": {
+          "color": "#1c1714"
+        }
+      }
+    }
+  ]
 }
