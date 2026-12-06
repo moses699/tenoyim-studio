@@ -7,195 +7,298 @@
     1440
   ],
   "background": "designs/G0/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tcs-023",
-  "idea": "Top-down flat lay: tall blank cotton card on a honey-oak table, silver tray of honey cake (the l'chaim) on its lower-left corner; text right-aligned beside the tray.",
+  "competitor_link": "https://ihopetoseeyou.com/card/tks-008",
+  "idea": "The l'chaim of the tenoyim: a deckled cream card on a honey-oak table, a small silver tray with honey cake (lekach) and a crystal l'chaim glass at its corner - remade Dec 6 with the new rules.",
   "ornaments": [],
   "lines": [
     {
       "id": "small-1",
       "role": "small",
       "text": "בס״ד",
-      "font": "David Libre Medium",
+      "font": "Frank Ruhl Libre Medium",
       "size": 25,
-      "color": "#3e2e22",
-      "x": 568,
-      "y": 232,
+      "color": "#33261c",
+      "y": 200,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
       "text": "בשבח והודיה להשי״ת הננו מתכבדים להזמין",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#3e2e22",
-      "x": 568,
-      "y": 268,
+      "font": "Frank Ruhl Libre Medium",
+      "size": 28,
+      "color": "#33261c",
+      "y": 244,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
       "text": "את קרובינו ומכירינו להשתתף בשמחתינו",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#3e2e22",
-      "x": 568,
-      "y": 299,
+      "font": "Frank Ruhl Libre Medium",
+      "size": 28,
+      "color": "#33261c",
+      "y": 280,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
-    },
-    {
-      "id": "headline",
-      "role": "headline",
-      "text": "שמחת תנאים",
-      "font": "Frank Sofer Bold",
-      "size": 130,
-      "color": "#2b1d12",
-      "x": 568,
-      "y": 390,
-      "align": "center",
-      "line_height": 1.0
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
-      "font": "David Libre Bold",
-      "size": 36,
-      "color": "#241810",
-      "x": 568,
-      "y": 488,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 38,
+      "color": "#33261c",
+      "y": 338,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.36px"
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
       "text": "עב״ג הכלה מרים תחי׳",
-      "font": "David Libre Bold",
-      "size": 36,
-      "color": "#241810",
-      "x": 568,
-      "y": 534,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 38,
+      "color": "#33261c",
+      "y": 384,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.36px"
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "שמחת\nתנאים",
+      "font": "Makabi YG",
+      "size": 179,
+      "color": "#4a2410",
+      "y": 566,
+      "line_height": 0.86,
+      "x": 535,
+      "align": "center"
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 28,
+      "color": "#33261c",
+      "y": 770,
+      "x": 535,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
-      "font": "David Libre Bold",
-      "size": 43,
-      "color": "#241810",
-      "x": 568,
-      "y": 596,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 44,
+      "color": "#7a4410",
+      "y": 812,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.43px"
+      "line_height": 1.2
     },
     {
-      "id": "small-4",
+      "id": "small-5",
       "role": "small",
       "text": "כ״ג כסלו תשפ״ז",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#3e2e22",
-      "x": 568,
-      "y": 640,
+      "font": "Frank Ruhl Libre Medium",
+      "size": 28,
+      "color": "#33261c",
+      "y": 852,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "Thursday, December 3, 2026",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#241810",
-      "x": 568,
-      "y": 673,
+      "font": "Frank Ruhl Libre Medium",
+      "size": 28,
+      "color": "#33261c",
+      "y": 886,
+      "dir": "ltr",
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
-      "font": "David Libre Bold",
-      "size": 43,
-      "color": "#241810",
-      "x": 568,
-      "y": 725,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 44,
+      "color": "#7a4410",
+      "y": 938,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.43px"
+      "line_height": 1.2
     },
     {
       "id": "english-2",
       "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#241810",
-      "x": 568,
-      "y": 770,
+      "text": "1250 Ocean Ave | Brooklyn, NY",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 28,
+      "color": "#33261c",
+      "y": 978,
+      "dir": "ltr",
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "big-5",
-      "role": "big",
+      "id": "small-6",
+      "role": "small",
       "text": "בשעה 8:30 בערב",
-      "font": "David Libre Bold",
-      "size": 34,
-      "color": "#241810",
-      "x": 750,
-      "y": 845,
+      "font": "Frank Ruhl Libre Medium",
+      "size": 28,
+      "color": "#33261c",
+      "y": 1014,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.34px"
+      "line_height": 1.2
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "ידידינו המצפים לבואכם",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 26,
+      "color": "#33261c",
+      "y": 1052,
+      "x": 535,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "script-1",
       "role": "script",
-      "text": "משה כהן וב״ב",
-      "font": "Frank Sofer Bold",
-      "size": 46,
-      "color": "#6a3a1a",
-      "x": 750,
-      "y": 930,
+      "text": "כהן ושטערן",
+      "font": "Makabi YG",
+      "size": 50,
+      "color": "#4a2410",
+      "y": 1098,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.46px"
-    },
-    {
-      "id": "script-2",
-      "role": "script",
-      "text": "יעקב שטרן וב״ב",
-      "font": "Frank Sofer Bold",
-      "size": 46,
-      "color": "#6a3a1a",
-      "x": 750,
-      "y": 990,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.46px"
+      "line_height": 1.2
     }
   ],
   "category": "tenoyim",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-023-thumb-wm-1791827793813.jpg?width=480&quality=72&resize=contain"
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-023-thumb-wm-1791827793813.jpg?width=480&quality=72&resize=contain",
+  "options": [
+    {
+      "id": "F1",
+      "label": "Makabi YG",
+      "note": "His l'chaim card type (tks-008, grapes + wine): lively calligraphy for a l'chaim. (Claude's pick)",
+      "swatch": "#4a2410",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Lulav CLM",
+      "note": "His brush thick-thin type (tbs-055).",
+      "swatch": "#4a2410",
+      "set": {
+        "headline": {
+          "font": "Lulav CLM",
+          "size": 180,
+          "line_height": 0.92
+        },
+        "script-1": {
+          "font": "Lulav CLM"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Frank Ruhl Libre Black",
+      "note": "His heavy black type (tbs-047).",
+      "swatch": "#4a2410",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 195,
+          "line_height": 0.92
+        },
+        "script-1": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 56
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Hadassah Bold",
+      "note": "Heavy block (tbs-051).",
+      "swatch": "#4a2410",
+      "set": {
+        "headline": {
+          "font": "Hadassah Bold",
+          "size": 195,
+          "line_height": 0.92
+        },
+        "script-1": {
+          "font": "Hadassah Bold",
+          "size": 56
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Shlomo Bold",
+      "note": "His heavy classic sefer type (tks-013).",
+      "swatch": "#4a2410",
+      "set": {
+        "headline": {
+          "font": "Shlomo Bold",
+          "size": 195,
+          "line_height": 0.92
+        },
+        "script-1": {
+          "font": "Shlomo Bold",
+          "size": 56
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Makabi YG - wine red",
+      "note": "Same font, l'chaim wine red.",
+      "swatch": "#5a1f2a",
+      "set": {
+        "headline": {
+          "color": "#5a1f2a"
+        },
+        "script-1": {
+          "color": "#5a1f2a"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Makabi YG - black",
+      "note": "Same font, near-black.",
+      "swatch": "#1c1714",
+      "set": {
+        "headline": {
+          "color": "#1c1714"
+        },
+        "script-1": {
+          "color": "#1c1714"
+        }
+      }
+    }
+  ]
 }

@@ -7,8 +7,8 @@
     1440
   ],
   "background": "designs/F1/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tcs-012",
-  "idea": "Painted dawn sky over the Old City walls and Tower of David; almond blossoms in front; text sits on the sky.",
+  "competitor_link": "https://ihopetoseeyou.com/card/tbs-055",
+  "idea": "Jerusalem at dawn (the plate is broken to remember Jerusalem): a scalloped ivory card with a gold line on the sill of an arched Jerusalem-stone window, the Old City and the Tower of David behind, an almond branch in front - remade Dec 6 with the new rules.",
   "ornaments": [],
   "lines": [
     {
@@ -16,129 +16,108 @@
       "role": "small",
       "text": "בס״ד",
       "font": "David Libre Medium",
-      "size": 23.8,
-      "color": "#3e2630",
-      "x": 540,
-      "y": 65,
+      "size": 24,
+      "color": "#3a2f28",
+      "y": 282,
+      "x": 536,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.238px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
       "text": "ברוב שבח והודיה להשי״ת הננו מתכבדים",
       "font": "David Libre Medium",
-      "size": 23.8,
-      "color": "#3e2630",
-      "x": 540,
-      "y": 99,
+      "size": 26,
+      "color": "#3a2f28",
+      "y": 322,
+      "x": 536,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.238px"
+      "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
       "text": "להזמין את קרובינו ומכירינו להשתתף בשמחתינו",
       "font": "David Libre Medium",
-      "size": 23.8,
-      "color": "#3e2630",
-      "x": 540,
-      "y": 129,
+      "size": 24,
+      "color": "#3a2f28",
+      "y": 356,
+      "x": 536,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.238px"
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
+      "font": "David Libre Bold",
+      "size": 35,
+      "color": "#3a2f28",
+      "y": 410,
+      "x": 536,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "עב״ג הכלה מרים תחי׳",
+      "font": "David Libre Bold",
+      "size": 35,
+      "color": "#3a2f28",
+      "y": 452,
+      "x": 536,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "שמחת\nתנאים",
-      "font": "Hillel CLM Medium",
-      "size": 171,
-      "color": "#3a1626",
-      "x": 540,
-      "y": 314,
-      "align": "center",
-      "line_height": 0.95
-    },
-    {
-      "id": "name-1",
-      "role": "name",
-      "text": "של בננו החתן יוסף נ״י",
-      "font": "Frank Ruhl Libre Black",
-      "size": 38,
-      "color": "#3a1626",
-      "x": 540,
-      "y": 509,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.38px"
+      "font": "Lulav CLM",
+      "size": 158,
+      "color": "#4a2a1a",
+      "y": 628,
+      "line_height": 0.92,
+      "x": 536,
+      "align": "center"
     },
     {
       "id": "small-4",
       "role": "small",
-      "text": "עב״ג הכלה מרים תחי׳",
+      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
       "font": "David Libre Medium",
-      "size": 23.8,
-      "color": "#3e2630",
-      "x": 540,
-      "y": 549,
+      "size": 26,
+      "color": "#3a2f28",
+      "y": 794,
+      "x": 536,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.238px"
+      "line_height": 1.2
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "David Libre Bold",
+      "size": 42,
+      "color": "#7a4e14",
+      "y": 840,
+      "x": 536,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
-      "text": "בת מחותננו מו״ה יעקב שטרן הי״ו",
-      "font": "David Libre Medium",
-      "size": 23.8,
-      "color": "#3e2630",
-      "x": 540,
-      "y": 580,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.238px"
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "David Libre Medium",
-      "size": 23.8,
-      "color": "#3e2630",
-      "x": 540,
-      "y": 620,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.238px"
-    },
-    {
-      "id": "big-1",
-      "role": "big",
-      "text": "ביום ה׳ פרשת וישב",
-      "font": "Frank Ruhl Libre Black",
-      "size": 43.7,
-      "color": "#2a1420",
-      "x": 540,
-      "y": 665,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.437px"
-    },
-    {
-      "id": "small-7",
-      "role": "small",
       "text": "כ״ג כסלו תשפ״ז",
       "font": "David Libre Medium",
-      "size": 23.8,
-      "color": "#3e2630",
-      "x": 540,
-      "y": 708,
+      "size": 26,
+      "color": "#3a2f28",
+      "y": 880,
+      "x": 536,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.238px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
@@ -146,82 +125,165 @@
       "text": "Thursday, December 3, 2026",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#2a1420",
-      "x": 545,
-      "y": 740,
+      "color": "#3a2f28",
+      "y": 912,
+      "dir": "ltr",
+      "x": 536,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "big-2",
+      "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
-      "font": "Frank Ruhl Libre Black",
-      "size": 43.7,
-      "color": "#2a1420",
-      "x": 545,
-      "y": 791,
+      "font": "David Libre Bold",
+      "size": 42,
+      "color": "#7a4e14",
+      "y": 962,
+      "x": 536,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.437px"
+      "line_height": 1.2
     },
     {
       "id": "english-2",
       "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
+      "text": "1250 Ocean Ave | Brooklyn, NY",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#2a1420",
-      "x": 545,
-      "y": 836,
+      "color": "#3a2f28",
+      "y": 1006,
+      "dir": "ltr",
+      "x": 536,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "big-3",
-      "role": "big",
+      "id": "small-6",
+      "role": "small",
       "text": "בשעה 8:00 בערב",
-      "font": "Frank Ruhl Libre Black",
-      "size": 32.3,
-      "color": "#2a1420",
-      "x": 545,
-      "y": 878,
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3a2f28",
+      "y": 1040,
+      "x": 536,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.323px"
+      "line_height": 1.2
     },
     {
-      "id": "name-2",
-      "role": "name",
-      "text": "משה כהן וב״ב",
-      "font": "Frank Ruhl Libre Black",
+      "id": "script-1",
+      "role": "script",
+      "text": "כהן ושטערן",
+      "font": "Lulav CLM",
       "size": 38,
-      "color": "#3a1626",
-      "x": 545,
-      "y": 934,
+      "color": "#4a2a1a",
+      "y": 1080,
+      "x": 536,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.38px"
-    },
-    {
-      "id": "name-3",
-      "role": "name",
-      "text": "יעקב שטרן וב״ב",
-      "font": "Frank Ruhl Libre Black",
-      "size": 38,
-      "color": "#3a1626",
-      "x": 545,
-      "y": 981,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.38px"
+      "line_height": 1.2
     }
   ],
   "category": "tenoyim",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-012-thumb-wm-1783347062036.jpg?width=480&quality=72&resize=contain"
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-012-thumb-wm-1783347062036.jpg?width=480&quality=72&resize=contain",
+  "options": [
+    {
+      "id": "F1",
+      "label": "Lulav CLM",
+      "note": "His brush thick-thin type (tbs-055, his most common): warm, festive, Jerusalem gold-brown. (Claude's pick)",
+      "swatch": "#4a2a1a",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Frank Ruhl Libre Black",
+      "note": "His heavy black type (tbs-047): strong and plain.",
+      "swatch": "#4a2a1a",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 185
+        },
+        "script-1": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 44
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Hadassah Bold",
+      "note": "Heavy block (tbs-051): rounder, modern.",
+      "swatch": "#4a2a1a",
+      "set": {
+        "headline": {
+          "font": "Hadassah Bold",
+          "size": 164
+        },
+        "script-1": {
+          "font": "Hadassah Bold",
+          "size": 44
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Romm Vilna Title",
+      "note": "Old sefer title letters: very classic.",
+      "swatch": "#4a2a1a",
+      "set": {
+        "headline": {
+          "font": "Romm Vilna Title",
+          "size": 185
+        },
+        "script-1": {
+          "font": "Romm Vilna Title",
+          "size": 44
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Hillel CLM Medium",
+      "note": "Thin modern (the old F1 font): light, calm.",
+      "swatch": "#4a2a1a",
+      "set": {
+        "headline": {
+          "font": "Hillel CLM Medium",
+          "size": 185
+        },
+        "script-1": {
+          "font": "Hillel CLM Medium",
+          "size": 44
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Lulav CLM - deep olive",
+      "note": "Same font, deep olive green like the trees.",
+      "swatch": "#3f4a2a",
+      "set": {
+        "headline": {
+          "color": "#3f4a2a"
+        },
+        "script-1": {
+          "color": "#3f4a2a"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Lulav CLM - deep blue",
+      "note": "Same font, deep dawn blue.",
+      "swatch": "#22324f",
+      "set": {
+        "headline": {
+          "color": "#22324f"
+        },
+        "script-1": {
+          "color": "#22324f"
+        }
+      }
+    }
+  ]
 }
