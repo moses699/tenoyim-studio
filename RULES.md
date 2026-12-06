@@ -327,3 +327,11 @@ L78 (Dec 5, Moshe: "Candlesticks does not belong to a tnoim ... only use his tno
   peonies, cherry blossom, violin / cello / guitar / African drum, vodka bottle, grapes + wine, garden columns and arches, quill + ink
   on a scroll, pampas in a black vase, envelope with a wax seal). Never bring in a prop from another simcha (candlesticks = Shabbos /
   wedding gift). Pick one of his objects, show it in our own composition, and check it is not already used by us.
+
+L79 (Dec 5, Moshe: "Before you start creating, you always go through all his fonts, style, how he thinks, why he picked, learn what
+  means tenoyim ... You can't just make up on the go") - THE SYSTEM, before EVERY new design, in this order:
+  1. Learn the simcha itself (what tenoyim is: shtar tenoyim, the conditions, kinyan, breaking the plate, l'chaim, the vort, music).
+  2. Look at ALL his cards in the category (every image): objects, backgrounds, colours, layout, lettering set-up, calligraphy,
+     which font for which line, and WHY he chose it. Write the study down (rulebooks/Tenoyim study).
+  3. Only then choose object, setup and fonts FROM that study, and make ONE flyer. Nothing made up on the go.
+  Also: no A/B/C option buttons - talk to Moshe normally (replaces the old "Go on" button habit).
