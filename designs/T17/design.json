@@ -1,0 +1,311 @@
+{
+  "id": "T17",
+  "title": "T17 Tenoyim - The Violin of the Vort",
+  "status": "new",
+  "category": "tenoyim",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/T17/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/tcs-020",
+  "idea": "The music of the vort: an antique violin and bow standing in front of an arched ivory card on sage plaster",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בס״ד",
+      "font": "Heebo Medium",
+      "size": 24,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 172,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "בשבח והודיה להשי״ת הננו מתכבדים להזמין",
+      "font": "Heebo Medium",
+      "size": 26,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 232,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "את קרובינו ומכירינו להשתתף בשמחתינו",
+      "font": "Heebo Medium",
+      "size": 26,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 266,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
+      "font": "Heebo ExtraBold",
+      "size": 36,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 322,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "עב״ג הכלה מרים תחי׳",
+      "font": "Heebo ExtraBold",
+      "size": 36,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 366,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "שמחת\nתנאים",
+      "font": "Yehuda CLM Bold",
+      "size": 195,
+      "color": "#4a2a12",
+      "x": 668,
+      "y": 552,
+      "line_height": 0.8,
+      "align": "center"
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+      "font": "Heebo Medium",
+      "size": 27,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 734,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "Heebo ExtraBold",
+      "size": 44,
+      "color": "#735521",
+      "x": 668,
+      "y": 786,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז",
+      "font": "Heebo Medium",
+      "size": 27,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 826,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3, 2026",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 862,
+      "dir": "ltr",
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "באולם ארמון",
+      "font": "Heebo ExtraBold",
+      "size": 44,
+      "color": "#735521",
+      "x": 668,
+      "y": 928,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1250 Ocean Ave  |  Brooklyn, NY",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 974,
+      "dir": "ltr",
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בשעה 8:30 בערב",
+      "font": "Heebo Medium",
+      "size": 27,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 1012,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "ידידינו המצפים לבואכם",
+      "font": "Heebo Medium",
+      "size": 25,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 1076,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "small-8",
+      "role": "small",
+      "text": "משפחות",
+      "font": "Heebo Medium",
+      "size": 25,
+      "color": "#2f2a24",
+      "x": 668,
+      "y": 1114,
+      "line_height": 1.2,
+      "align": "center"
+    },
+    {
+      "id": "script-1",
+      "role": "script",
+      "text": "כהן ושטערן",
+      "font": "Yehuda CLM Bold",
+      "size": 66,
+      "color": "#4a2a12",
+      "x": 668,
+      "y": 1178,
+      "line_height": 1.2,
+      "align": "center"
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Yehuda CLM Bold",
+      "note": "His thin-modern music-poster type (tbs-023): calm, round, clear on a phone. (Claude's pick)",
+      "swatch": "#4a2a12",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Karantina Bold",
+      "note": "Tall and condensed, strong but crowded.",
+      "swatch": "#4a2a12",
+      "set": {
+        "headline": {
+          "font": "Karantina Bold",
+          "size": 210,
+          "line_height": 0.84
+        },
+        "script-1": {
+          "font": "Karantina Bold"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Ellinia CLM Bold",
+      "note": "Elegant but comes out smaller.",
+      "swatch": "#4a2a12",
+      "set": {
+        "headline": {
+          "font": "Ellinia CLM Bold",
+          "size": 171,
+          "line_height": 0.95
+        },
+        "script-1": {
+          "font": "Ellinia CLM Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Hillel CLM Medium",
+      "note": "Like option 1 but thinner.",
+      "swatch": "#4a2a12",
+      "set": {
+        "headline": {
+          "font": "Hillel CLM Medium",
+          "size": 210,
+          "line_height": 0.95
+        },
+        "script-1": {
+          "font": "Hillel CLM Medium"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Pfennig Bold",
+      "note": "Clear but stiffer, like a newspaper title.",
+      "swatch": "#4a2a12",
+      "set": {
+        "headline": {
+          "font": "Pfennig Bold",
+          "size": 194,
+          "line_height": 0.85
+        },
+        "script-1": {
+          "font": "Pfennig Bold"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Yehuda CLM Bold - deep sage",
+      "note": "Same font, deep sage green to match the wall.",
+      "swatch": "#2f3f2c",
+      "set": {
+        "headline": {
+          "color": "#2f3f2c"
+        },
+        "script-1": {
+          "color": "#2f3f2c"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Yehuda CLM Bold - wine",
+      "note": "Same font, deep wine red.",
+      "swatch": "#5a1f2a",
+      "set": {
+        "headline": {
+          "color": "#5a1f2a"
+        },
+        "script-1": {
+          "color": "#5a1f2a"
+        }
+      }
+    }
+  ]
+}
