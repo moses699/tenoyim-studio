@@ -120,3 +120,7 @@ Shapes used now also: ogee arch, top tab, swallowtail banner.
   window - Makabi YG + Assistant (his tks-008 type). Moshe Dec 5: "This is nice" - LIKED. Method (L79 study first) works.
 - Bavarfen (study-based, L79): his LIGHT mechiten code - ivory notched-corner card with a fine gold edge, white hydrangeas + roses
   + baby's breath in a small silver bowl lower left, cream silk - Nesher Gadol + Bona Nova (his calligraphic pen type, bfm-016). Waiting for Moshe.
+- Bavarfen 2 (L79, CHUSEN poster): new shtreimel + crystal whisky glass on dark walnut, warm amber glow, one gold word
+  "באווארפן" - Suez One + IBM Plex Sans Hebrew (his bfc-007 type). Waiting for Moshe.
+- Tenoyim 2 (L79, FRAME kind): carved ivory oval frame with olive branches on sage linen, olive sprigs lower left - Noto Serif
+  Hebrew Black + Libertinus Serif in olive green (his tcs-005 type). Waiting for Moshe.
