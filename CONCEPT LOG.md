@@ -111,3 +111,9 @@ EN1 Sheva Brachos (English): ogee-arch ivory card, crystal bowl of sugared almon
 EN2 Vach Nacht (English): white card with a top tab, glass hurricane candle + white siddur, powder-blue night room - Pinyon Script + Montserrat (his vn-115)
 EN3 Aufruf (English): banner card with a swallowtail bottom on a walnut stand, brass ner tamid, aron kodesh behind - Alex Brush + Playfair Display (his bfm-015)
 Shapes used now also: ogee arch, top tab, swallowtail banner.
+
+## Dec 5 (by [CLAUDE-MAIN]) - new flyer samples, NOT on the studio
+- Letterpress: burgundy printing press pulling a deckled sheet (handoff 5 blank) - Romm Vilna + Frank Ruhl. Moshe: lettering must follow HIS type.
+- Tsimbl #2 (klezmer dulcimer, split photo/paper) - REJECTED: repeated the tsimbl and copied his split layout. Never again.
+- T10 candidate: ivory rounded-corner card on a brass easel, the chassan family's lit silver candlesticks beside it, burgundy drape,
+  gold-spined books - Lulav CLM + Karantina Light + Frank Ruhl (his TBS-023 type: brush word over big thin word).
