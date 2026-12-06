@@ -9,9 +9,8 @@
     1440
   ],
   "background": "designs/C2-T2/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-023-thumb-wm-1791827793813.jpg?width=480&quality=72&resize=contain",
-  "idea": "Flat lay: scalloped cream card with pressed gold olive branches in the corners on sage silk moire. Dec 4 (Moshe 11:23 \"all the same fonts\"): BRUSH lettering like HIS tcs-024 / tcs-0188 - \"שמחת תנאים\" on one line and the chosson / kallah names in Lulav CLM brush, day / hall / parents in heavy Suez One, small text in Keter YG Medium (fuller than the thin Miriam). His tbs-047 layout (one-line headline, names below).",
+  "competitor_link": "https://ihopetoseeyou.com/card/tcs-024",
+  "idea": "Flat lay: a scalloped cream card with pressed gold olive branches in the corners on sage silk moire, a fresh olive sprig at its corner (second chat's design, remade Dec 6 by the main chat with the new rules; the second chat's wording kept).",
   "ornaments": [],
   "lines": [
     {
@@ -21,240 +20,321 @@
       "font": "Keter YG Medium",
       "size": 24,
       "color": "#5c4111",
-      "x": 545,
-      "y": 209,
+      "y": 206,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
       "text": "ברוב שבח והודיה להשי״ת",
       "font": "Keter YG Medium",
-      "size": 28,
+      "size": 25,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 258,
+      "y": 242,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
       "text": "מתכבדים להזמין את כל ידידינו",
       "font": "Keter YG Medium",
-      "size": 28,
+      "size": 25,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 292,
+      "y": 276,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "small-4",
       "role": "small",
       "text": "לבוא ולקחת חבל בשמחתינו",
       "font": "Keter YG Medium",
-      "size": 28,
+      "size": 25,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 326,
+      "y": 310,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
-      "id": "headline-1",
+      "id": "headline",
       "role": "headline",
-      "text": "שמחת תנאים",
+      "text": "שמחת\nתנאים",
       "font": "Lulav CLM",
-      "size": 112,
+      "size": 160,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 436,
-      "align": "center",
-      "line_height": 1.15
+      "y": 482,
+      "line_height": 0.92,
+      "x": 542,
+      "align": "center"
     },
     {
       "id": "small-5",
       "role": "small",
       "text": "של בננו החתן הבחור המופלג",
       "font": "Keter YG Medium",
-      "size": 28,
+      "size": 26,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 535,
+      "y": 636,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "יוסף נ״י",
-      "font": "Lulav CLM",
-      "size": 50,
+      "font": "Keter YG Bold",
+      "size": 42,
       "color": "#5c4111",
-      "x": 545,
-      "y": 578,
+      "y": 676,
+      "x": 542,
       "align": "center",
-      "line_height": 1.1
+      "line_height": 1.2
     },
     {
       "id": "small-6",
       "role": "small",
       "text": "עב״ג הכלה המהוללת",
       "font": "Keter YG Medium",
-      "size": 28,
+      "size": 26,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 628,
+      "y": 716,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
       "text": "מרים תחי׳",
-      "font": "Lulav CLM",
-      "size": 50,
+      "font": "Keter YG Bold",
+      "size": 42,
       "color": "#5c4111",
-      "x": 545,
-      "y": 672,
+      "y": 756,
+      "x": 542,
       "align": "center",
-      "line_height": 1.1
+      "line_height": 1.2
     },
     {
       "id": "small-7",
       "role": "small",
       "text": "בת מחותנינו מו״ה דוד לוי הי״ו",
       "font": "Keter YG Medium",
-      "size": 28,
+      "size": 26,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 721,
+      "y": 794,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "small-8",
       "role": "small",
       "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
       "font": "Keter YG Medium",
-      "size": 28,
+      "size": 26,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 784,
+      "y": 834,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
       "font": "Keter YG Bold",
-      "size": 44,
+      "size": 42,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 826,
+      "y": 874,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "small-9",
       "role": "small",
       "text": "כ״ג כסלו תשפ״ז לפ״ק",
       "font": "Keter YG Medium",
-      "size": 26,
+      "size": 25,
       "color": "#5c4111",
-      "x": 545,
-      "y": 868,
+      "y": 912,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
-      "id": "small-10",
-      "role": "small",
-      "text": "Thursday, December 3",
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3, 2026",
       "font": "Frank Ruhl Libre Bold",
-      "size": 24,
+      "size": 27,
       "color": "#5c4111",
-      "x": 545,
-      "y": 898,
+      "y": 942,
+      "dir": "ltr",
+      "x": 542,
       "align": "center",
-      "line_height": 1.15,
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
       "font": "Keter YG Bold",
-      "size": 44,
+      "size": 42,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 958,
+      "y": 988,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1250 Ocean Ave, Brooklyn NY",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 27,
+      "color": "#5c4111",
+      "y": 1028,
+      "dir": "ltr",
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-10",
+      "role": "small",
+      "text": "בשעה 8:00 בערב",
+      "font": "Keter YG Medium",
+      "size": 26,
+      "color": "#2f3b26",
+      "y": 1062,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "small-11",
       "role": "small",
-      "text": "1250 Ocean Ave, Brooklyn NY",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 24,
-      "color": "#5c4111",
-      "x": 545,
-      "y": 1000,
-      "align": "center",
-      "line_height": 1.15,
-      "dir": "ltr"
-    },
-    {
-      "id": "small-12",
-      "role": "small",
-      "text": "בשעה ⁦8:00⁩ בערב",
-      "font": "Keter YG Medium",
-      "size": 29,
-      "color": "#2f3b26",
-      "x": 545,
-      "y": 1044,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "small-13",
-      "role": "small",
       "text": "המצפים לקבל פניכם",
       "font": "Keter YG Medium",
-      "size": 26,
+      "size": 24,
       "color": "#5c4111",
-      "x": 545,
-      "y": 1106,
+      "y": 1094,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
-      "id": "small-14",
-      "role": "small",
+      "id": "big-5",
+      "role": "big",
       "text": "משה כהן וב״ב",
       "font": "Keter YG Bold",
-      "size": 36,
+      "size": 32,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 1145,
+      "y": 1128,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
-      "id": "small-15",
-      "role": "small",
+      "id": "big-6",
+      "role": "big",
       "text": "יעקב שטרן וב״ב",
       "font": "Keter YG Bold",
-      "size": 36,
+      "size": 32,
       "color": "#2f3b26",
-      "x": 545,
-      "y": 1187,
+      "y": 1162,
+      "x": 542,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Lulav CLM",
+      "note": "His brush thick-thin type (tcs-024 / tbs-055) - the font this design had. (pick)",
+      "swatch": "#2f3b26",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Bona Nova Bold",
+      "note": "Elegant classic serif.",
+      "swatch": "#2f3b26",
+      "set": {
+        "headline": {
+          "font": "Bona Nova Bold"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Cardo Bold",
+      "note": "Book serif: classic.",
+      "swatch": "#2f3b26",
+      "set": {
+        "headline": {
+          "font": "Cardo Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Noto Serif Hebrew Bold",
+      "note": "Classic serif, a little stronger.",
+      "swatch": "#2f3b26",
+      "set": {
+        "headline": {
+          "font": "Noto Serif Hebrew Bold"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Ellinia CLM Bold",
+      "note": "Elegant thin-modern.",
+      "swatch": "#2f3b26",
+      "set": {
+        "headline": {
+          "font": "Ellinia CLM Bold"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Lulav CLM - dark gold",
+      "note": "Same font, dark gold.",
+      "swatch": "#5c4111",
+      "set": {
+        "headline": {
+          "color": "#5c4111"
+        },
+        "script-1": {
+          "color": "#5c4111"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Lulav CLM - black",
+      "note": "Same font, near-black.",
+      "swatch": "#1c1714",
+      "set": {
+        "headline": {
+          "color": "#1c1714"
+        },
+        "script-1": {
+          "color": "#1c1714"
+        }
+      }
     }
   ]
 }

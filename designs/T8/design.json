@@ -1,189 +1,280 @@
 {
   "id": "T8",
-  "title": "T8 Tenoyim - White Roses",
+  "title": "T8 Tenoyim - White Roses Gift Tag",
   "status": "new",
   "size": [
     1080,
     1440
   ],
   "background": "designs/T8/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tcs-0188",
-  "idea": "White Roses",
+  "competitor_link": "https://ihopetoseeyou.com/card/tcs-023",
+  "idea": "The tenoyim as a gift: a large ivory gift tag with a brass eyelet and a white silk ribbon on dark green marble, three white garden roses at its corner. Remade Dec 6 with the new rules.",
   "ornaments": [],
   "lines": [
     {
-      "id": "name-1",
-      "role": "name",
-      "text": "החתן יוסף נ״י",
-      "font": "David Libre Bold",
-      "size": 41.6,
-      "color": "#e3c278",
-      "x": 742,
-      "y": 186,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.832px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
-    },
-    {
       "id": "small-1",
       "role": "small",
-      "text": "עב״ג",
+      "text": "בס״ד",
       "font": "David Libre Medium",
-      "size": 27,
-      "color": "#efe1c2",
-      "x": 742,
-      "y": 233,
+      "size": 22,
+      "color": "#2b2a26",
+      "y": 470,
+      "x": 542,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.54px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
-      "id": "name-2",
-      "role": "name",
-      "text": "הכלה מרים תחי׳",
-      "font": "David Libre Bold",
-      "size": 41.6,
-      "color": "#e3c278",
-      "x": 742,
-      "y": 279,
+      "id": "small-2",
+      "role": "small",
+      "text": "בשבח והודיה להשי״ת הננו מתכבדים להזמין",
+      "font": "David Libre Medium",
+      "size": 24,
+      "color": "#2b2a26",
+      "y": 556,
+      "x": 542,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.832px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "את קרובינו ומכירינו להשתתף בשמחתינו",
+      "font": "David Libre Medium",
+      "size": 24,
+      "color": "#2b2a26",
+      "y": 588,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
+      "font": "David Libre Bold",
+      "size": 34,
+      "color": "#2b2a26",
+      "y": 638,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "עב״ג הכלה מרים תחי׳",
+      "font": "David Libre Bold",
+      "size": 34,
+      "color": "#2b2a26",
+      "y": 680,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "שמחת\nתנאים",
-      "font": "Lulav CLM",
-      "size": 192.4,
-      "color": "#000000",
-      "x": 742,
-      "y": 532,
-      "align": "center",
+      "font": "Bona Nova Bold",
+      "size": 160,
+      "color": "#1f3a2c",
+      "y": 840,
       "line_height": 0.92,
-      "letter_spacing": "3.848px",
-      "gradient": "linear-gradient(rgb(251, 233, 181), rgb(201, 154, 69))",
-      "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 2px 6px)"
+      "x": 542,
+      "align": "center"
     },
     {
-      "id": "big-1",
+      "id": "small-4",
+      "role": "small",
+      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+      "font": "David Libre Medium",
+      "size": 24,
+      "color": "#2b2a26",
+      "y": 1008,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
       "font": "David Libre Bold",
-      "size": 45.8,
-      "color": "#f6ead0",
-      "x": 742,
-      "y": 783,
+      "size": 42,
+      "color": "#735521",
+      "y": 1048,
+      "x": 542,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.916px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
-      "id": "small-2",
+      "id": "small-5",
       "role": "small",
       "text": "כ״ג כסלו תשפ״ז",
       "font": "David Libre Medium",
-      "size": 27,
-      "color": "#efe1c2",
-      "x": 742,
-      "y": 836,
+      "size": 24,
+      "color": "#2b2a26",
+      "y": 1084,
+      "x": 542,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.54px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "Thursday, December 3, 2026",
       "font": "David Libre Medium",
-      "size": 28.1,
-      "color": "#f6ead0",
-      "x": 742,
-      "y": 877,
+      "size": 27,
+      "color": "#2b2a26",
+      "y": 1114,
+      "dir": "ltr",
+      "x": 542,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.562px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "big-2",
+      "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
       "font": "David Libre Bold",
-      "size": 45.8,
-      "color": "#f6ead0",
-      "x": 742,
-      "y": 970,
+      "size": 42,
+      "color": "#735521",
+      "y": 1152,
+      "x": 542,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.916px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
       "id": "english-2",
       "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
+      "text": "1250 Ocean Ave | Brooklyn, NY",
       "font": "David Libre Medium",
-      "size": 28.1,
-      "color": "#f6ead0",
-      "x": 742,
-      "y": 1023,
+      "size": 27,
+      "color": "#2b2a26",
+      "y": 1196,
+      "dir": "ltr",
+      "x": 542,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.562px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "big-3",
-      "role": "big",
+      "id": "small-6",
+      "role": "small",
       "text": "בשעה 8:00 בערב",
-      "font": "David Libre Bold",
-      "size": 33.3,
-      "color": "#f6ead0",
-      "x": 742,
-      "y": 1089,
+      "font": "David Libre Medium",
+      "size": 24,
+      "color": "#2b2a26",
+      "y": 1228,
+      "x": 542,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.666px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
       "id": "script-1",
       "role": "script",
-      "text": "משה כהן וב״ב",
-      "font": "David Libre Bold",
-      "size": 45.8,
-      "color": "#e3c278",
-      "x": 742,
-      "y": 1192,
+      "text": "כהן ושטערן",
+      "font": "Bona Nova Bold",
+      "size": 42,
+      "color": "#1f3a2c",
+      "y": 1270,
+      "x": 542,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.916px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
-    },
-    {
-      "id": "script-2",
-      "role": "script",
-      "text": "יעקב שטרן וב״ב",
-      "font": "David Libre Bold",
-      "size": 45.8,
-      "color": "#e3c278",
-      "x": 742,
-      "y": 1256,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.916px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     }
   ],
   "category": "tenoyim",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-0188-thumb-wm-1783382071666.jpg?width=480&quality=72&resize=contain"
+  "options": [
+    {
+      "id": "F1",
+      "label": "Bona Nova Bold",
+      "note": "Elegant classic serif, deep green: calm and refined. (Claude's pick)",
+      "swatch": "#1f3a2c",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Cardo Bold",
+      "note": "Book serif: classic.",
+      "swatch": "#1f3a2c",
+      "set": {
+        "headline": {
+          "font": "Cardo Bold"
+        },
+        "script-1": {
+          "font": "Cardo Bold"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Ellinia CLM Bold",
+      "note": "Elegant thin-modern.",
+      "swatch": "#1f3a2c",
+      "set": {
+        "headline": {
+          "font": "Ellinia CLM Bold"
+        },
+        "script-1": {
+          "font": "Ellinia CLM Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Noto Serif Hebrew Bold",
+      "note": "Classic serif, a little stronger.",
+      "swatch": "#1f3a2c",
+      "set": {
+        "headline": {
+          "font": "Noto Serif Hebrew Bold"
+        },
+        "script-1": {
+          "font": "Noto Serif Hebrew Bold"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Keter YG Bold",
+      "note": "His thin-classic stone type (tcs-001).",
+      "swatch": "#1f3a2c",
+      "set": {
+        "headline": {
+          "font": "Keter YG Bold"
+        },
+        "script-1": {
+          "font": "Keter YG Bold"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Bona Nova Bold - dark gold",
+      "note": "Same font, dark gold.",
+      "swatch": "#735521",
+      "set": {
+        "headline": {
+          "color": "#735521"
+        },
+        "script-1": {
+          "color": "#735521"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Bona Nova Bold - black",
+      "note": "Same font, near-black.",
+      "swatch": "#1c1714",
+      "set": {
+        "headline": {
+          "color": "#1c1714"
+        },
+        "script-1": {
+          "color": "#1c1714"
+        }
+      }
+    }
+  ]
 }
