@@ -310,3 +310,14 @@ L76 (2026-12-05, from the outside review of the rulebook, Moshe: "one at a time"
   families, no tilt, and the sample dates; it exits 1 on any failure. tools/hooks/pre-commit runs it on every staged design.json
   and BLOCKS the commit. Turn it on once per clone: git config core.hooksPath tools/hooks (ON in the main chat's clone; the other
   chat decides for its own clone - its designs use several headline-N lines, so check before turning it on there).
+
+L77 (Dec 5, Moshe: "Horrible you are not following the rules") - BEFORE every flyer, read MY_RULES.md (Handoff 5) in full, not only RULES.md:
+  a) Never repeat a scene Moshe already gave lukewarm/negative feedback on - the tsimbl was already rejected ("His has more life into it").
+     Check MY_RULES, MASTER_RULES and Earlier-Concepts, not only CONCEPT LOG.md.
+  b) "Interpret his fonts" = match his LETTERING TYPE with our approved catalog fonts (TBS-023 brush -> Lulav CLM, per the
+     Tenoyim book). Never his composition, layout, colours or split-photo set-up - our scene and arrangement stay our own.
+  c) Fonts: catalog keys only; no handwriting/marker faces and no slanted faces (Ktav Yad was both - wrong).
+  d) Background: a rich complete scene, the hero object never cut off at the edges.
+  e) Test 3 pairings for EVERY flyer. Gallery check: if not every preview loaded, say so and keep the review open.
+  f) Browser per MY_RULES is his own Chrome (Claude in Chrome); ask first with a Yes / No button.
+  g) Reply short; one bold question last, with what each option means, time and cost.
