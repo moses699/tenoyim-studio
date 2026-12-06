@@ -1,14 +1,14 @@
 {
   "id": "T1R",
-  "title": "T1R Gold Rings",
+  "title": "T1R Calla Lilies on Green Velvet",
   "status": "new",
   "size": [
     1080,
     1440
   ],
   "background": "designs/T1R/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tcs-003",
-  "idea": "Gold Rings",
+  "competitor_link": "https://ihopetoseeyou.com/card/tbs-051",
+  "idea": "A die-cut ivory card with a double gold line on forest-green velvet, three white calla lilies (his tenoyim flower) at the corner - remade Dec 6 with the new rules.",
   "ornaments": [],
   "lines": [
     {
@@ -16,212 +16,283 @@
       "role": "small",
       "text": "בס״ד",
       "font": "David Libre Medium",
-      "size": 21.8,
-      "color": "#3a3d36",
-      "x": 540,
-      "y": 236,
+      "size": 25,
+      "color": "#2e2a24",
+      "y": 228,
+      "x": 545,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.218px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
       "text": "בשבח והודיה להשי״ת הננו מתכבדים להזמין",
       "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#3a3d36",
-      "x": 540,
-      "y": 269,
+      "size": 27,
+      "color": "#2e2a24",
+      "y": 270,
+      "x": 545,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
       "text": "את קרובינו ומכירינו להשתתף בשמחת אירוסי",
       "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#3a3d36",
-      "x": 540,
-      "y": 298,
+      "size": 27,
+      "color": "#2e2a24",
+      "y": 305,
+      "x": 545,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
-      "text": "החתן יוסף נ״י",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 32.8,
-      "color": "#22261f",
-      "x": 540,
-      "y": 342,
+      "text": "בננו החתן יוסף נ״י",
+      "font": "David Libre Bold",
+      "size": 38,
+      "color": "#2e2a24",
+      "y": 360,
+      "x": 545,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.328px"
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "עב״ג",
-      "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#3a3d36",
-      "x": 540,
-      "y": 377,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
-      "text": "הכלה מרים תחי׳",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 32.8,
-      "color": "#22261f",
-      "x": 540,
-      "y": 411,
+      "text": "עב״ג הכלה מרים תחי׳",
+      "font": "David Libre Bold",
+      "size": 38,
+      "color": "#2e2a24",
+      "y": 406,
+      "x": 545,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.328px"
+      "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "שמחת\nתנאים",
       "font": "Hadassah Bold",
-      "size": 177.5,
-      "color": "#1d4a40",
-      "x": 540,
-      "y": 621,
+      "size": 202,
+      "color": "#1f4a35",
+      "y": 600,
+      "line_height": 0.92,
+      "x": 545,
+      "align": "center"
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#2e2a24",
+      "y": 782,
+      "x": 545,
       "align": "center",
-      "line_height": 0.98
+      "line_height": 1.2
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#735521",
+      "y": 832,
+      "x": 545,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
-      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#3a3d36",
-      "x": 540,
-      "y": 819,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
-    },
-    {
-      "id": "name-1",
-      "role": "name",
-      "text": "ביום ה׳ פרשת וישב",
-      "font": "Frank Ruhl Libre Black",
-      "size": 36.4,
-      "color": "#1d4a40",
-      "x": 540,
-      "y": 858,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.364px"
-    },
-    {
-      "id": "small-6",
-      "role": "small",
       "text": "כ״ג כסלו תשפ״ז",
       "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#3a3d36",
-      "x": 540,
-      "y": 897,
+      "size": 27,
+      "color": "#2e2a24",
+      "y": 874,
+      "x": 545,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "Thursday, December 3, 2026",
       "font": "David Libre Medium",
-      "size": 27,
-      "color": "#22261f",
-      "x": 540,
-      "y": 927,
+      "size": 28,
+      "color": "#2e2a24",
+      "y": 908,
+      "dir": "ltr",
+      "x": 545,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "name-2",
-      "role": "name",
+      "id": "big-4",
+      "role": "big",
       "text": "באולם ארמון",
-      "font": "Frank Ruhl Libre Black",
-      "size": 36.4,
-      "color": "#1d4a40",
-      "x": 540,
-      "y": 975,
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#735521",
+      "y": 964,
+      "x": 545,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.364px"
+      "line_height": 1.2
     },
     {
       "id": "english-2",
       "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
+      "text": "1250 Ocean Ave | Brooklyn, NY",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2e2a24",
+      "y": 1006,
+      "dir": "ltr",
+      "x": 545,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בשעה 8:00 בערב",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#22261f",
-      "x": 540,
-      "y": 1014,
+      "color": "#2e2a24",
+      "y": 1042,
+      "x": 545,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "small-7",
       "role": "small",
-      "text": "בשעה 8:00 בערב",
+      "text": "ידידינו המצפים לבואכם",
       "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#3a3d36",
-      "x": 540,
-      "y": 1050,
+      "size": 25,
+      "color": "#2e2a24",
+      "y": 1084,
+      "x": 545,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "script-1",
       "role": "script",
-      "text": "משה כהן וב״ב",
+      "text": "כהן ושטערן",
       "font": "Hadassah Bold",
-      "size": 36.4,
-      "color": "#1d4a40",
-      "x": 540,
-      "y": 1099,
+      "size": 54,
+      "color": "#1f4a35",
+      "y": 1130,
+      "x": 545,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.364px"
-    },
-    {
-      "id": "script-2",
-      "role": "script",
-      "text": "יעקב שטרן וב״ב",
-      "font": "Hadassah Bold",
-      "size": 36.4,
-      "color": "#1d4a40",
-      "x": 540,
-      "y": 1145,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.364px"
+      "line_height": 1.2
     }
   ],
   "category": "tenoyim",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-003-thumb-wm-1792599186596.jpg?width=480&quality=72&resize=contain"
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-003-thumb-wm-1792599186596.jpg?width=480&quality=72&resize=contain",
+  "options": [
+    {
+      "id": "F1",
+      "label": "Hadassah Bold",
+      "note": "His one-colour heavy block (tbs-051): bold, clear, one strong green. (Claude's pick)",
+      "swatch": "#1f4a35",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Noto Serif Hebrew Black",
+      "note": "Heavy classic serif: dignified.",
+      "swatch": "#1f4a35",
+      "set": {
+        "headline": {
+          "font": "Noto Serif Hebrew Black",
+          "size": 205
+        },
+        "script-1": {
+          "font": "Noto Serif Hebrew Black"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Horev CLM Heavy",
+      "note": "Tall narrow block: modern.",
+      "swatch": "#1f4a35",
+      "set": {
+        "headline": {
+          "font": "Horev CLM Heavy",
+          "size": 205
+        },
+        "script-1": {
+          "font": "Horev CLM Heavy"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Suez One",
+      "note": "Round heavy display: friendly.",
+      "swatch": "#1f4a35",
+      "set": {
+        "headline": {
+          "font": "Suez One",
+          "size": 205
+        },
+        "script-1": {
+          "font": "Suez One"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Lulav CLM",
+      "note": "His brush thick-thin type (tbs-055): softer.",
+      "swatch": "#1f4a35",
+      "set": {
+        "headline": {
+          "font": "Lulav CLM",
+          "size": 180
+        },
+        "script-1": {
+          "font": "Lulav CLM",
+          "size": 44
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Hadassah Bold - gold",
+      "note": "Same font, the headline in dark gold.",
+      "swatch": "#735521",
+      "set": {
+        "headline": {
+          "color": "#735521"
+        },
+        "script-1": {
+          "color": "#735521"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Hadassah Bold - black",
+      "note": "Same font, near-black.",
+      "swatch": "#1c1714",
+      "set": {
+        "headline": {
+          "color": "#1c1714"
+        },
+        "script-1": {
+          "color": "#1c1714"
+        }
+      }
+    }
+  ]
 }

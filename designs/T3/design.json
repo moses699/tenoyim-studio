@@ -7,8 +7,8 @@
     1440
   ],
   "background": "designs/T3/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tcs-001",
-  "idea": "Marble at Dusk",
+  "competitor_link": "https://ihopetoseeyou.com/card/tks-001",
+  "idea": "The l'chaim of the tenoyim: a chipped white marble slab on an old stone wall in an olive grove at dusk, a silver ice bucket with chilled vodka and two shot glasses in front - remade Dec 6 with the new rules.",
   "ornaments": [],
   "lines": [
     {
@@ -17,224 +17,278 @@
       "text": "בס״ד",
       "font": "David Libre Medium",
       "size": 25,
-      "color": "#45403a",
-      "x": 692,
-      "y": 186,
+      "color": "#34312d",
+      "y": 240,
+      "x": 648,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
-      "text": "ברוב שבח והודיה להשי״ת",
+      "text": "ברוב שבח והודיה להשי״ת הננו מתכבדים",
       "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45403a",
-      "x": 692,
-      "y": 221,
+      "size": 27,
+      "color": "#34312d",
+      "y": 282,
+      "x": 648,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
-      "text": "הננו מתכבדים להזמין את כל קרובינו",
+      "text": "להזמין את קרובינו ומכירינו להשתתף בשמחתינו",
       "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45403a",
-      "x": 692,
-      "y": 252,
+      "size": 26,
+      "color": "#34312d",
+      "y": 316,
+      "x": 648,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
-      "id": "small-4",
-      "role": "small",
-      "text": "ומכירינו להשתתף בשמחתינו",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45403a",
-      "x": 692,
-      "y": 284,
+      "id": "big-1",
+      "role": "big",
+      "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
+      "font": "David Libre Bold",
+      "size": 37,
+      "color": "#34312d",
+      "y": 372,
+      "x": 648,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "עב״ג הכלה מרים תחי׳",
+      "font": "David Libre Bold",
+      "size": 37,
+      "color": "#34312d",
+      "y": 416,
+      "x": 648,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "שמחת\nתנאים",
-      "font": "Keter YG Medium",
-      "size": 165,
-      "color": "#33302c",
-      "x": 692,
-      "y": 467,
-      "align": "center",
-      "line_height": 0.95
+      "font": "Frank Ruhl Libre Black",
+      "size": 200,
+      "color": "#2b2b30",
+      "y": 600,
+      "line_height": 0.92,
+      "x": 648,
+      "align": "center"
     },
     {
-      "id": "name-1",
-      "role": "name",
-      "text": "של בננו החתן יוסף נ״י",
-      "font": "Frank Ruhl Libre Black",
-      "size": 38,
-      "color": "#24211e",
-      "x": 692,
-      "y": 658,
+      "id": "small-4",
+      "role": "small",
+      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#34312d",
+      "y": 788,
+      "x": 648,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.38px"
+      "line_height": 1.2
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#4a5326",
+      "y": 838,
+      "x": 648,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
-      "text": "עב״ג הכלה מרים תחי׳",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45403a",
-      "x": 692,
-      "y": 698,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "בת מחותננו מו״ה יעקב שטרן הי״ו",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45403a",
-      "x": 692,
-      "y": 731,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
-    },
-    {
-      "id": "small-7",
-      "role": "small",
-      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45403a",
-      "x": 692,
-      "y": 773,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
-    },
-    {
-      "id": "big-1",
-      "role": "big",
-      "text": "ביום ה׳ פרשת וישב",
-      "font": "Frank Ruhl Libre Black",
-      "size": 42,
-      "color": "#24211e",
-      "x": 692,
-      "y": 818,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.42px"
-    },
-    {
-      "id": "small-8",
-      "role": "small",
       "text": "כ״ג כסלו תשפ״ז",
       "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45403a",
-      "x": 692,
-      "y": 861,
+      "size": 27,
+      "color": "#34312d",
+      "y": 880,
+      "x": 648,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "Thursday, December 3, 2026",
       "font": "David Libre Medium",
-      "size": 27,
-      "color": "#24211e",
-      "x": 692,
-      "y": 895,
+      "size": 28,
+      "color": "#34312d",
+      "y": 914,
+      "dir": "ltr",
+      "x": 648,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "big-2",
+      "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
-      "font": "Frank Ruhl Libre Black",
-      "size": 42,
-      "color": "#24211e",
-      "x": 692,
-      "y": 948,
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#4a5326",
+      "y": 968,
+      "x": 648,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.42px"
+      "line_height": 1.2
     },
     {
       "id": "english-2",
       "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
+      "text": "1250 Ocean Ave | Brooklyn, NY",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#34312d",
+      "y": 1010,
+      "dir": "ltr",
+      "x": 648,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בשעה 8:00 בערב",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#24211e",
-      "x": 692,
-      "y": 992,
+      "color": "#34312d",
+      "y": 1046,
+      "x": 648,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "big-3",
-      "role": "big",
-      "text": "בשעה 8:00 בערב",
-      "font": "Frank Ruhl Libre Black",
-      "size": 34,
-      "color": "#24211e",
-      "x": 692,
-      "y": 1037,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.34px"
-    },
-    {
-      "id": "small-9",
+      "id": "small-7",
       "role": "small",
       "text": "ידידינו המצפים לבואכם",
       "font": "David Libre Medium",
       "size": 25,
-      "color": "#45403a",
-      "x": 692,
-      "y": 1086,
+      "color": "#34312d",
+      "y": 1090,
+      "x": 648,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
-      "id": "name-2",
-      "role": "name",
-      "text": "משה כהן וב״ב",
+      "id": "script-1",
+      "role": "script",
+      "text": "כהן ושטערן",
       "font": "Frank Ruhl Libre Black",
-      "size": 38,
-      "color": "#24211e",
-      "x": 692,
-      "y": 1126,
+      "size": 50,
+      "color": "#2b2b30",
+      "y": 1140,
+      "x": 648,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.38px"
+      "line_height": 1.2
     }
   ],
   "category": "tenoyim",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-001-thumb-wm-1789762506571.jpg?width=480&quality=72&resize=contain"
+  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-001-thumb-wm-1789762506571.jpg?width=480&quality=72&resize=contain",
+  "options": [
+    {
+      "id": "F1",
+      "label": "Frank Ruhl Libre Black",
+      "note": "His heavy black type (tbs-047): looks carved into the stone. (Claude's pick)",
+      "swatch": "#2b2b30",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Romm Vilna Title",
+      "note": "Old sefer title letters: very classic.",
+      "swatch": "#2b2b30",
+      "set": {
+        "headline": {
+          "font": "Romm Vilna Title"
+        },
+        "script-1": {
+          "font": "Romm Vilna Title"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Noto Serif Hebrew Bold",
+      "note": "Classic serif, lighter.",
+      "swatch": "#2b2b30",
+      "set": {
+        "headline": {
+          "font": "Noto Serif Hebrew Bold"
+        },
+        "script-1": {
+          "font": "Noto Serif Hebrew Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Miriam Libre Bold",
+      "note": "Clean modern: easy on a phone.",
+      "swatch": "#2b2b30",
+      "set": {
+        "headline": {
+          "font": "Miriam Libre Bold",
+          "size": 198
+        },
+        "script-1": {
+          "font": "Miriam Libre Bold"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Keter YG Medium",
+      "note": "His thin classic type (the old T3 font).",
+      "swatch": "#2b2b30",
+      "set": {
+        "headline": {
+          "font": "Keter YG Medium"
+        },
+        "script-1": {
+          "font": "Keter YG Medium"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Frank Ruhl Libre Black - olive",
+      "note": "Same font, deep olive green.",
+      "swatch": "#3f4a26",
+      "set": {
+        "headline": {
+          "color": "#3f4a26"
+        },
+        "script-1": {
+          "color": "#3f4a26"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Frank Ruhl Libre Black - warm brown",
+      "note": "Same font, warm brown.",
+      "swatch": "#4a2a14",
+      "set": {
+        "headline": {
+          "color": "#4a2a14"
+        },
+        "script-1": {
+          "color": "#4a2a14"
+        }
+      }
+    }
+  ]
 }
