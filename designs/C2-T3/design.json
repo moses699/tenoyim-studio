@@ -1,6 +1,6 @@
 {
   "id": "C2-T3",
-  "title": "C2-T3 Tenoyim - The Vort Table",
+  "title": "C2-T3 Tenoyim - The Balance Scale",
   "status": "new",
   "category": "tenoyim",
   "made_by": "[CLAUDE-2]",
@@ -9,264 +9,300 @@
     1440
   ],
   "background": "designs/C2-T3/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tks-001-thumb-wm-1789762570987.jpg?width=480&quality=72&resize=contain",
-  "idea": "A vort in a chassidish dining room: silver stand of rugelach, babka and truffles, arched-top card. Dec 4 (Moshe 15:06 \"very blah fonts\"): like HIS tks-001 a decorative chassidish headline - \"לשמחת תנאים\", the chosson and kallah names, day and hall in Makabi YG; small text in Keter YG Medium; English lines in Frank Ruhl Libre Bold.",
+  "competitor_link": "https://ihopetoseeyou.com/card/tks-013",
+  "idea": "NEW concept (L82): an antique brass balance scale, both pans level, beside a rounded ivory card on a green leather desk - at the tenoyim both sides agree on the conditions, fair and in balance. Replaces the vort-table sweets (too close to G0's honey cake).",
   "ornaments": [],
   "lines": [
     {
       "id": "small-1",
       "role": "small",
       "text": "בעזהשי״ת",
-      "font": "Keter YG Medium",
-      "size": 22,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 308,
+      "font": "Frank Ruhl Libre Medium",
+      "size": 23,
+      "color": "#735521",
+      "y": 212,
+      "x": 463,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
-      "text": "ברוב שבח והודיה להשי״ת",
-      "font": "Keter YG Medium",
+      "text": "ברוב שבח והודיה להשי״ת הננו מתכבדים",
+      "font": "Frank Ruhl Libre Medium",
       "size": 25,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 341,
+      "color": "#2b2620",
+      "y": 252,
+      "x": 463,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
-      "text": "מתכבדים להזמין את מע״כ וב״ב",
-      "font": "Keter YG Medium",
+      "text": "להזמין את כל ידידינו ומכירינו להשתתף",
+      "font": "Frank Ruhl Libre Medium",
       "size": 25,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 370,
+      "color": "#2b2620",
+      "y": 284,
+      "x": 463,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
-      "text": "לשמחת תנאים",
-      "font": "Makabi YG",
-      "size": 56,
-      "color": "#6a2a1c",
-      "x": 307,
-      "y": 432,
+      "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 34,
+      "color": "#2b2620",
+      "y": 338,
+      "x": 463,
       "align": "center",
-      "line_height": 1.1
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "של בננו החתן",
-      "font": "Keter YG Medium",
-      "size": 25,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 482,
-      "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
-      "text": "יוסף",
-      "font": "Makabi YG",
-      "size": 72,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 537,
+      "text": "עב״ג הכלה מרים תחי׳",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 34,
+      "color": "#2b2620",
+      "y": 380,
+      "x": 463,
       "align": "center",
-      "line_height": 1.0
+      "line_height": 1.2
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "בת מחותנינו מו״ה דוד לוי הי״ו",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 25,
+      "color": "#2b2620",
+      "y": 418,
+      "x": 463,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "שמחת\nתנאים",
+      "font": "Shlomo Bold",
+      "size": 181,
+      "color": "#1f3a2c",
+      "y": 592,
+      "line_height": 0.92,
+      "x": 463,
+      "align": "center"
     },
     {
       "id": "small-5",
       "role": "small",
-      "text": "נ״י",
-      "font": "Keter YG Medium",
-      "size": 24,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 586,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "עב״ג הכלה המהוללת",
-      "font": "Keter YG Medium",
+      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+      "font": "Frank Ruhl Libre Medium",
       "size": 25,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 617,
+      "color": "#2b2620",
+      "y": 772,
+      "x": 463,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "big-3",
       "role": "big",
-      "text": "מרים",
-      "font": "Makabi YG",
-      "size": 72,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 672,
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 42,
+      "color": "#735521",
+      "y": 818,
+      "x": 463,
       "align": "center",
-      "line_height": 1.0
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז לפ״ק",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 25,
+      "color": "#2b2620",
+      "y": 858,
+      "x": 463,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3, 2026",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 27,
+      "color": "#2b2620",
+      "y": 890,
+      "dir": "ltr",
+      "x": 463,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "באולם ארמון",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 42,
+      "color": "#735521",
+      "y": 940,
+      "x": 463,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1250 Ocean Ave | Brooklyn, NY",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 27,
+      "color": "#2b2620",
+      "y": 980,
+      "dir": "ltr",
+      "x": 463,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "small-7",
       "role": "small",
-      "text": "תחי׳",
-      "font": "Keter YG Medium",
-      "size": 24,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 721,
+      "text": "בשעה 8:00 בערב",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 25,
+      "color": "#2b2620",
+      "y": 1014,
+      "x": 463,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "small-8",
       "role": "small",
-      "text": "בת מחותנינו מו״ה דוד לוי הי״ו",
-      "font": "Keter YG Medium",
-      "size": 25,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 751,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "small-9",
-      "role": "small",
-      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "Keter YG Medium",
-      "size": 24,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 781,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "small-10",
-      "role": "small",
-      "text": "ביום ה׳ פרשת וישב",
-      "font": "Makabi YG",
-      "size": 34,
-      "color": "#6a2a1c",
-      "x": 307,
-      "y": 816,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "small-11",
-      "role": "small",
-      "text": "כ״ג כסלו תשפ״ז",
-      "font": "Keter YG Medium",
-      "size": 26,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 852,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "small-12",
-      "role": "small",
-      "text": "Thursday, Dec. 3, 2026",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 23,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 879,
-      "align": "center",
-      "line_height": 1.15,
-      "dir": "ltr"
-    },
-    {
-      "id": "small-13",
-      "role": "small",
-      "text": "באולם ארמון",
-      "font": "Makabi YG",
-      "size": 34,
-      "color": "#6a2a1c",
-      "x": 307,
-      "y": 916,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "small-14",
-      "role": "small",
-      "text": "1250 Ocean Ave, Brooklyn",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 24,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 950,
-      "align": "center",
-      "line_height": 1.15,
-      "dir": "ltr"
-    },
-    {
-      "id": "small-15",
-      "role": "small",
-      "text": "בשעה ⁦8:00⁩ בערב",
-      "font": "Keter YG Medium",
-      "size": 25,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 978,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "small-16",
-      "role": "small",
       "text": "המצפים לקבל פניכם",
-      "font": "Keter YG Medium",
-      "size": 22,
-      "color": "#2b1a0e",
-      "x": 307,
-      "y": 1008,
+      "font": "Frank Ruhl Libre Medium",
+      "size": 23,
+      "color": "#735521",
+      "y": 1058,
+      "x": 463,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
-      "id": "small-17",
-      "role": "small",
+      "id": "big-5",
+      "role": "big",
       "text": "משה כהן וב״ב",
-      "font": "Makabi YG",
-      "size": 30,
-      "color": "#6a2a1c",
-      "x": 307,
-      "y": 1040,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 34,
+      "color": "#1f3a2c",
+      "y": 1100,
+      "x": 463,
       "align": "center",
-      "line_height": 1.1
+      "line_height": 1.2
     },
     {
-      "id": "small-18",
-      "role": "small",
+      "id": "big-6",
+      "role": "big",
       "text": "יעקב שטרן וב״ב",
-      "font": "Makabi YG",
-      "size": 30,
-      "color": "#6a2a1c",
-      "x": 307,
-      "y": 1073,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 34,
+      "color": "#1f3a2c",
+      "y": 1142,
+      "x": 463,
       "align": "center",
-      "line_height": 1.1
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Shlomo Bold",
+      "note": "His heavy classic sefer type (tks-013), deep green: dignified, like a signed agreement. (Claude's pick)",
+      "swatch": "#1f3a2c",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Romm Vilna Title",
+      "note": "Old sefer title letters: very classic.",
+      "swatch": "#1f3a2c",
+      "set": {
+        "headline": {
+          "font": "Romm Vilna Title",
+          "size": 185
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Noto Serif Hebrew Black",
+      "note": "Heavy classic serif.",
+      "swatch": "#1f3a2c",
+      "set": {
+        "headline": {
+          "font": "Noto Serif Hebrew Black",
+          "size": 184
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Keter YG Bold",
+      "note": "His thin-classic stone type (tcs-001): lighter.",
+      "swatch": "#1f3a2c",
+      "set": {
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 185
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Frank Ruhl Libre Black",
+      "note": "His heavy black type (tbs-047): plain and strong.",
+      "swatch": "#1f3a2c",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 185
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Shlomo Bold - dark gold",
+      "note": "Same font, dark gold like the brass.",
+      "swatch": "#735521",
+      "set": {
+        "headline": {
+          "color": "#735521"
+        },
+        "script-1": {
+          "color": "#735521"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Shlomo Bold - walnut",
+      "note": "Same font, walnut brown.",
+      "swatch": "#3a2414",
+      "set": {
+        "headline": {
+          "color": "#3a2414"
+        },
+        "script-1": {
+          "color": "#3a2414"
+        }
+      }
     }
   ]
 }
