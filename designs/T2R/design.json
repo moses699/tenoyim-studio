@@ -1,14 +1,14 @@
 {
   "id": "T2R",
-  "title": "T2R The Shas Gift",
+  "title": "T2R Tenoyim - The Mazel Tov Call",
   "status": "new",
   "size": [
     1080,
     1440
   ],
   "background": "designs/T2R/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tks-013",
-  "idea": "Arch card with the Shas gift and pocket watch",
+  "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
+  "idea": "NEW concept (L82): the mazel tov phone call - a vintage cream-and-brass rotary telephone beside an onion-dome (ogee) ivory card on a walnut hall table, deep teal damask behind. The moment the news goes out to the family. Replaces the Shas gift + pocket watch (seforim and the watch repeat other designs).",
   "ornaments": [],
   "lines": [
     {
@@ -16,116 +16,108 @@
       "role": "small",
       "text": "בס״ד",
       "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#4a3426",
-      "x": 612,
-      "y": 153,
+      "size": 22,
+      "color": "#2b2724",
+      "y": 240,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
-      "text": "בשבח והודיה להשי״ת הננו מתכבדים להזמין",
+      "text": "בשבח והודיה להשי״ת הננו מתכבדים",
       "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#4a3426",
-      "x": 612,
-      "y": 187,
+      "size": 24,
+      "color": "#2b2724",
+      "y": 290,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
-      "text": "את קרובינו ומכירינו להשתתף בשמחתינו",
+      "text": "להזמין את קרובינו ומכירינו להשתתף",
       "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#4a3426",
-      "x": 612,
-      "y": 215,
+      "size": 24,
+      "color": "#2b2724",
+      "y": 322,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
-      "font": "Frank Ruhl Libre Black",
-      "size": 32.8,
-      "color": "#2a1a12",
-      "x": 612,
-      "y": 260,
+      "font": "David Libre Bold",
+      "size": 33,
+      "color": "#2b2724",
+      "y": 370,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.328px"
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
       "text": "עב״ג הכלה מרים תחי׳",
-      "font": "Frank Ruhl Libre Black",
-      "size": 32.8,
-      "color": "#2a1a12",
-      "x": 612,
-      "y": 302,
+      "font": "David Libre Bold",
+      "size": 33,
+      "color": "#2b2724",
+      "y": 410,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.328px"
+      "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "שמחת\nתנאים",
-      "font": "Lulav CLM",
-      "size": 163.8,
-      "color": "#3e1a14",
-      "x": 612,
-      "y": 482,
-      "align": "center",
-      "line_height": 0.9
+      "font": "Suez One",
+      "size": 179,
+      "color": "#12403f",
+      "y": 584,
+      "line_height": 0.92,
+      "x": 468,
+      "align": "center"
     },
     {
       "id": "small-4",
       "role": "small",
       "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
       "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#4a3426",
-      "x": 612,
-      "y": 666,
+      "size": 24,
+      "color": "#2b2724",
+      "y": 764,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
-      "font": "Frank Ruhl Libre Black",
-      "size": 43.7,
-      "color": "#2a1a12",
-      "x": 705,
-      "y": 711,
+      "font": "David Libre Bold",
+      "size": 42,
+      "color": "#735521",
+      "y": 810,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.437px"
+      "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
       "text": "כ״ג כסלו תשפ״ז",
       "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#4a3426",
-      "x": 705,
-      "y": 754,
+      "size": 24,
+      "color": "#2b2724",
+      "y": 850,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
@@ -133,205 +125,170 @@
       "text": "Thursday, December 3, 2026",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#2a1a12",
-      "x": 705,
-      "y": 784,
+      "color": "#2b2724",
+      "y": 882,
+      "dir": "ltr",
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
-      "font": "Frank Ruhl Libre Black",
-      "size": 43.7,
-      "color": "#2a1a12",
-      "x": 705,
-      "y": 853,
+      "font": "David Libre Bold",
+      "size": 42,
+      "color": "#735521",
+      "y": 932,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.437px"
+      "line_height": 1.2
     },
     {
       "id": "english-2",
       "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
+      "text": "1250 Ocean Ave | Brooklyn, NY",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#2a1a12",
-      "x": 705,
-      "y": 897,
+      "color": "#2b2724",
+      "y": 974,
+      "dir": "ltr",
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "small-6",
       "role": "small",
-      "text": "בשעה 8:30 בערב",
+      "text": "בשעה 8:00 בערב",
       "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#4a3426",
-      "x": 705,
-      "y": 945,
+      "size": 24,
+      "color": "#2b2724",
+      "y": 1008,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "small-7",
       "role": "small",
       "text": "ידידינו המצפים לבואכם",
       "font": "David Libre Medium",
-      "size": 22.8,
-      "color": "#4a3426",
-      "x": 705,
-      "y": 1003,
+      "size": 23,
+      "color": "#2b2724",
+      "y": 1052,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.228px"
+      "line_height": 1.2
     },
     {
       "id": "script-1",
       "role": "script",
-      "text": "כהן - שטרן",
-      "font": "Lulav CLM",
-      "size": 61.9,
-      "color": "#3e1a14",
-      "x": 705,
-      "y": 1057,
+      "text": "כהן ושטערן",
+      "font": "Suez One",
+      "size": 50,
+      "color": "#12403f",
+      "y": 1100,
+      "x": 468,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.619px"
+      "line_height": 1.2
     }
   ],
   "category": "tenoyim",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tks-013-thumb-wm-1789762583182.jpg?width=480&quality=72&resize=contain",
   "options": [
     {
       "id": "F1",
-      "label": "Lulav CLM (now)",
-      "note": "The font it has now.",
-      "swatch": "#3e1a14",
+      "label": "Suez One",
+      "note": "Round, friendly heavy display, deep teal: warm like a happy phone call. (Claude's pick)",
+      "swatch": "#12403f",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "Shlomo Bold",
-      "note": "",
-      "swatch": "#3e1a14",
+      "label": "Frank Ruhl Libre Black",
+      "note": "His heavy black type (tbs-047).",
+      "swatch": "#12403f",
       "set": {
         "headline": {
-          "font": "Shlomo Bold",
-          "size": 183.5
+          "font": "Hadassah Bold",
+          "size": 172
         },
         "script-1": {
-          "font": "Shlomo Bold",
-          "size": 64.7
+          "font": "Hadassah Bold"
         }
       }
     },
     {
       "id": "F3",
-      "label": "Frank Ruhl Libre Black",
-      "note": "",
-      "swatch": "#3e1a14",
+      "label": "Hadassah Bold",
+      "note": "His one-colour heavy block (tbs-051).",
+      "swatch": "#12403f",
       "set": {
         "headline": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 183.5
+          "font": "Noto Serif Hebrew Black",
+          "size": 180
         },
         "script-1": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 69.3
+          "font": "Noto Serif Hebrew Black"
         }
       }
     },
     {
       "id": "F4",
-      "label": "Keter YG Bold",
-      "note": "",
-      "swatch": "#3e1a14",
+      "label": "Noto Serif Hebrew Black",
+      "note": "Heavy classic serif.",
+      "swatch": "#12403f",
       "set": {
         "headline": {
-          "font": "Keter YG Bold",
-          "size": 183.5
+          "font": "Karantina Bold",
+          "size": 185
         },
         "script-1": {
-          "font": "Keter YG Bold",
-          "size": 69.3
+          "font": "Karantina Bold"
         }
       }
     },
     {
       "id": "F5",
-      "label": "Yehuda CLM Bold",
-      "note": "",
-      "swatch": "#3e1a14",
+      "label": "Karantina Bold",
+      "note": "Tall condensed: modern.",
+      "swatch": "#12403f",
       "set": {
         "headline": {
-          "font": "Yehuda CLM Bold",
-          "size": 183.5
+          "font": "Frank Ruhl Libre Black",
+          "size": 185
         },
         "script-1": {
-          "font": "Yehuda CLM Bold",
-          "size": 69.3
+          "font": "Frank Ruhl Libre Black"
         }
       }
     },
     {
-      "id": "F6",
-      "label": "Makabi YG",
-      "note": "",
-      "swatch": "#3e1a14",
+      "id": "C1",
+      "label": "Suez One - dark gold",
+      "note": "Same font, dark gold like the brass.",
+      "swatch": "#735521",
       "set": {
         "headline": {
-          "font": "Makabi YG",
-          "size": 164.0
+          "color": "#735521"
         },
         "script-1": {
-          "font": "Makabi YG",
-          "size": 62.4
+          "color": "#735521"
         }
       }
     },
     {
-      "id": "C7",
-      "label": "Lulav CLM - headline in the accent colour",
-      "note": "Same font, other colour.",
-      "swatch": "#2a1a12",
+      "id": "C2",
+      "label": "Suez One - walnut",
+      "note": "Same font, walnut brown.",
+      "swatch": "#3a2414",
       "set": {
         "headline": {
-          "color": "#2a1a12",
-          "gradient": "",
-          "filter": ""
+          "color": "#3a2414"
         },
         "script-1": {
-          "color": "#2a1a12",
-          "gradient": "",
-          "filter": ""
-        }
-      }
-    },
-    {
-      "id": "C8",
-      "label": "Lulav CLM - headline in the text colour",
-      "note": "Same font, other colour.",
-      "swatch": "#4a3426",
-      "set": {
-        "headline": {
-          "color": "#4a3426",
-          "gradient": "",
-          "filter": ""
-        },
-        "script-1": {
-          "color": "#4a3426",
-          "gradient": "",
-          "filter": ""
+          "color": "#3a2414"
         }
       }
     }

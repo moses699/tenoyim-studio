@@ -6,10 +6,10 @@ Read before every new design or remake. One line per design: ID | category | MAI
 D1 | tenoyim | broken plate on a platter stand | the mothers break the plate
 E1 | tenoyim | shtar on a writing slope + wax seal stamp | the written conditions
 F1 | tenoyim | Jerusalem Old City at dawn through a stone window (almond twig) | remember Jerusalem
-G0 | tenoyim | honey cake + one l'chaim glass on a silver tray | the l'chaim  (REPEAT with T3 = l'chaim drink)
+G0 | tenoyim | TWO PORCELAIN DOVES facing each other on a marble mantel | the pair, 'yonasi' (Dec 6, new)
 T1R | tenoyim | calla lilies on green velvet | flowers  (flower-spray family: T1R, T8, T7 pampas)
-T2R | tenoyim | Shas gift + pocket watch | the chassan's gift  (REPEAT: pocket watch = C2-BM2)
-T3 | tenoyim | marble slab + vodka in an ice bucket | l'chaim  (REPEAT with G0)
+T2R | tenoyim | VINTAGE ROTARY TELEPHONE on a hall table | the mazel tov call (Dec 6, new)
+T3 | tenoyim | marble slab + vodka in an ice bucket | the l'chaim (the only l'chaim drink now)
 T4 | tenoyim | -> THE KNOT: two silk ribbons (navy + gold) tied in one knot | two families tied together (Dec 6, new)
 T7 | tenoyim | pampas in a black vase | decor  (flower-spray family)
 T8 | tenoyim | gift tag + white roses | the tenoyim as a gift
