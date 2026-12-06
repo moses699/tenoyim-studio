@@ -351,3 +351,10 @@ L81 (Dec 6, Moshe: "add to studio font options with a clicker I can pick which o
   The studio shows them as chips; "★ I like option N" saves a pick note in designs/<ID>/notes/ - read those like voice notes and
   make the picked option the saved lines. Tool for older designs: tools/mkopts.py <ID> <fonts...> (sizes each font to
   the width the headline has now; skips a font that would have to go under the minimum size).
+
+L82 (Dec 6, Moshe: "make sure you don't reuse the same concept that you've used before on any of my designs or similar concepts.
+  I want every one the single original one") - ONE CONCEPT = ONE DESIGN, across ALL categories and both chats. Before any new
+  design or remake: read CONCEPT LOG.md + every designs/*/design.json "idea"; the main object AND its meaning must not repeat
+  or be a near cousin (e.g. a second music instrument, a second l'chaim drink, a second sweets table, a second flower spray,
+  a second gift / gift tag, a second blossom branch). Background flowers are not a concept. If a remake's old concept already
+  exists elsewhere, the remake gets a NEW concept. Write the concept in CONCEPT REGISTRY.md (one line per design).
