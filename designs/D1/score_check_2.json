@@ -1,0 +1,60 @@
+{
+ "id": "D1",
+ "machine": 40,
+ "eye": 55,
+ "total": 95,
+ "pass": true,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Platter (rim x156-927, y121-1190), stand, all 5 shards and every text line whole inside the picture; only the hydrangeas and window run off the left edge (allowed, P9)."
+  ],
+  "V2": [
+   5,
+   "Better than check 1: the echo is now two medium shards lower-right, so the plate reads as a pair at both bottom corners, with soft shadows and real thickness. Still short of L96.3/P2: the right pair is about 10% of the height and about a third of the left group's mass (target about half), level with the left pieces rather than on the opposite diagonal; the left group is still on the floor of P3 (about 31% of the height), and with the window and hydrangeas also on the left the picture stays left-heavy, with plain wall upper-right."
+  ],
+  "V3": [
+   6,
+   "The card IS the platter: 71% of the width, 74% of the height, a real gold-rimmed oval (left/right symmetric, measured), standing in a clear acrylic stand (P1, P6)."
+  ],
+  "V4": [
+   6,
+   "Fixed. At 1:1 and contrast-stretched, the linen is now smooth and even, with no crackle and no retouch seams or boxes. The stand is a straight clear acrylic bar with end blocks and the rim sits in it. Soft contact shadows under the stand and every shard, consistent with the window light. Whole-picture median saturation 0.06 (wall 0.15), light overall, one ivory/white + gold family (P4, P5, L93)."
+  ],
+  "V5": [
+   10,
+   "Unchanged and still full: the mothers' plate is the core tenoyim minhag; D1 owns it in the registry (C2-T1 retired). Contact sheet: still the only plate/porcelain set-up of our 14 tenoyim. ORIGINAL (the plate itself is the card) is clearly seen; none of his cards shows a plate."
+  ],
+  "V6": [
+   8,
+   "Phone 390px: 'שמחת / תנאים' reads at once. Couple block, headline, day+date+English, hall+address, family = 5 clear blocks (inside gaps about 10px, between about 25-40px, S5). Smallest line 25px still reads (S9). Text spans y248-1111 inside the rim (y121-1190)."
+  ],
+  "V7": [
+   6,
+   "Ochre accent #6a4c18 from the rim (contrast 6.4:1) on the headline, both names and the family name only; body one ink #3d2e18 (10.7:1). No stripes any more (L96.5). Warm on warm (C1-C3, C5, C7); reads as printed on the porcelain."
+  ],
+  "V8": [
+   6,
+   "Keter YG Bold = heavy square sefer (T2), one of his tenoyim types, not the lead of W12/B9/B8 (preflight T13 clean). T9: one family in two sizes, 'שמחת' 0.58 of 'תנאים' (0.55-0.65). Names and family in Ozrad CLM Bold (different style class); kallah name now the same tier as the chassan's (L96.4). 3 families (T11); no T7 signature font in the catalog."
+  ]
+ },
+ "fixes": [
+  "Options (L89.6, L90.4, T1): removing Karantina left the option set without a thin-tall T4 face. F6 Frank Ruhl Libre Light is a light classic serif, not condensed/tall, so 5 of the 6 font options are sefer faces. Change F6 to Yehuda CLM Light (or Karantina Light, sized to the headline width), and add a BRUSH option in Lulav CLM (fonts/more/LulavCLM.otf, T1, his main tenoyim headline type). This was asked for in check 1 and is still open.",
+  "Option F3 Drugulin (S2, L93.3): 'תנאים' is 383px = 50% of the plate width (other options 56-58%). Raise F3's headline to about 225-230px with 'שמחת' about 0.58 of it, and re-run mkopts so the lines below move down.",
+  "Colour options C1/C2 (C2, L96.5): they recolour the hall line 'באולם ארמון' (big-4) but not the day line (big-3). In C2 Wine the hall is wine and the day is brown: the same tier in two colours, i.e. a stripe. Also, the notes say 'all text black/wine' when the body lines stay brown. Recolour only the headline + names + family (drop big-4 from the set), or colour big-3 too, and fix the notes.",
+  "V2 (P2, P3, L96.3) - for 100, optional: make the lower-right pair about half the left group's mass and rising to about 15-20% of the height, keeping every piece whole and clear of the text; keep the platter, room and linen as they are now (say so in the fix prompt).",
+  "[general] Ozrad still leaves a gap in 'נ״י' (renders 'נ ״י'), and the same in 'תחי׳'. Tighten the gershayim with a negative letter_spacing on that span, or set 'נ״י' / 'תחי׳' in David Libre. This was asked for in check 1 and is still open.",
+  "[general] The text block sits about 25px low in the oval: 127px of rim above the first line (12% of the plate) against 79px (7%) below the family line. Move the whole stack up about 20px, or spread the top group about 20px higher (S4).",
+  "[general] After the headline, the bold dark day/hall lines (54px David Bold, ink 10.7:1) weigh about as much as the gold names (58px Ozrad, 6.4:1). For a clearer second read (L89.4), bring the names to about 64px (0.31 H) or the day/hall to about 52px. This is optional, because his stack keeps names small-bold."
+ ],
+ "rubric_gaps": [
+  "M2 still counts options without their spread: D1 passed 3/3 with no thin-tall (T4) and no brush (T1) option, against L89.6. M2 should check that the option set has at least one T4 face and the simcha's main type (tenoyim = brush T1).",
+  "M8/S2 headline width is not checked per option. F3 is at 50% of the card and still scored full. Add a 55-75% check for every option.",
+  "M7 checks the base colour discipline but not colour options that recolour only part of a tier (C2 Wine: hall wine, day brown). Add the stripe check to every option.",
+  "tools/cardsize.py cannot find a white card on a white/ivory picture: it returns [1.0, 1.0], and preflight reports 'card_size missing'. For light pictures, measure the card by its rim/edge (gold or shadow contour), or let the spec store a hand-measured size."
+ ],
+ "notes": "Re-check after the maker's redo (check 1 = 92). Machine 40/40. preflight D1 W12 B9 B8: clean except 'card_size missing'. cardsize.py fails on this white-on-ivory picture, so I measured by hand from the rim: 0.714 x 0.742, well inside P1. The render loaded the catalog fonts (Keter YG Bold, Ozrad CLM Bold, David Libre, all option fonts); no stand-in. I looked at 1:1 crops of the linen (left, middle, right, plus a contrast-stretched strip), the wall at upper-right and right, the platter face, both shard groups, the stand and the window: no AI texture, seams or melted shapes. Shard break edges are finely serrated (a little 'cake-edge'), but they read as broken china at card and phone size, so not counted. Option renders: no overlaps, every option inside the plate. Headline widths: base 446px (58%), F2 444, F3 383 (50%), F4 450, F5 449, F6 430. Wording and dates are unchanged from check 1 (verified there: 23 Kislev 5787 = Thu Dec 3 2026, Vayeishev). Compared with his tenoyim cards (tbs-022, tcs-001, tks-013, tcs-003, tbs-040, tks-001, tbs-030, tcs-023) and our 14 tenoyim backgrounds (contact.py): same language (scene, centred card, heavy sefer two-line headline, his stack), and the picture is clearly ours. Second opinion (design:design-critique on the base): the eye goes to the headline first; the gold names and the bold day/hall lines are near-equal after it; the text block sits slightly low in the oval; contrast passes everywhere. The pass is at the threshold: V2 is the one remaining half. Option fixes 1-3 are quick and should be done before Moshe sees the option clicker; they do not change the base score.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

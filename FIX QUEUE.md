@@ -1,7 +1,7 @@
 # FIX QUEUE - every studio design through PIPELINE.md (Dec 6). Status: done / todo. Order: by category.
 
 ## tenoyim
-- [todo] D1 | D1 Broken Plate (checker 92: linen texture, stand, echo, headline width)
+- [done] D1 | D1 Tenoyim - The Broken Plate (checker 92 -> fixed -> 95 PASS)
 - [done] E1 | E1 Shtar
 - [done] F1 | F1 Jerusalem Dawn
 - [done] G0 | G0 Tenoyim - Two Doves

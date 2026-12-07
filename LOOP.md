@@ -31,3 +31,4 @@ Position is kept in STATE.md (next design, round, last score). Every round is lo
    score of each and one line each.
 7. LEARN: when Moshe changes or rejects something, add the rule to the master brain + RUBRIC the same day, re-score the
    design, and note in SCORES.md whether the scorecard had caught it (calibration, RUBRIC D).
+- 2026-12-07 tip: attach a studio picture to ChatGPT: new Image() crossOrigin='anonymous' from moses699.github.io -> canvas -> File -> paste ClipboardEvent into .ProseMirror (fetch is blocked by CSP, img is not)

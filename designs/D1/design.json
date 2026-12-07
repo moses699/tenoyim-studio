@@ -349,16 +349,13 @@
     {
       "id": "C1",
       "label": "Black",
-      "note": "all text black",
+      "note": "headline and names black",
       "swatch": "#1d1b1c",
       "set": {
         "headline": {
           "color": "#1d1b1c"
         },
         "script-1": {
-          "color": "#1d1b1c"
-        },
-        "big-4": {
           "color": "#1d1b1c"
         },
         "script-0": {
@@ -375,16 +372,13 @@
     {
       "id": "C2",
       "label": "Wine",
-      "note": "all text deep wine",
+      "note": "headline and names deep wine",
       "swatch": "#5a1a22",
       "set": {
         "headline": {
           "color": "#5a1a22"
         },
         "script-1": {
-          "color": "#5a1a22"
-        },
-        "big-4": {
           "color": "#5a1a22"
         },
         "script-0": {
