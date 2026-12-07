@@ -75,8 +75,8 @@
    "id": "headline",
    "role": "headline",
    "text": "שמחת\nתנאים",
-   "font": "Lulav CLM",
-   "size": 158,
+   "font": "Frank Ruhl Libre Black",
+   "size": 185,
    "color": "#4a2a1a",
    "y": 628,
    "line_height": 0.92,
@@ -173,8 +173,8 @@
    "id": "script-1",
    "role": "script",
    "text": "כהן ושטערן",
-   "font": "Lulav CLM",
-   "size": 38,
+   "font": "Frank Ruhl Libre Black",
+   "size": 44,
    "color": "#4a2a1a",
    "y": 1080,
    "x": 536,
@@ -185,6 +185,12 @@
  "category": "tenoyim",
  "made_by": "[CLAUDE-MAIN]",
  "options": [
+  {
+   "id": "E1",
+   "label": "As edited by YAAKOV",
+   "note": "Saved by hand in the studio editor, 2026-12-07",
+   "set": {}
+  },
   {
    "id": "M1",
    "label": "MZ Mix 051 (tall sefer)",
