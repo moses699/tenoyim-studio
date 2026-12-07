@@ -33,6 +33,9 @@ later rejects is worse than a fail. Never change the design yourself - report.
 5. Reply with: total, pass or fail, the 3 most important fixes. Nothing else.
 
 ## Strictness notes (learned)
+- L88 (Moshe): his common set-ups may be used and mixed - do NOT mark a design down only for that. Mark it down when it has
+  no clearly original visual idea of its own (the idea's ORIGINAL: line, and you must see it in the picture), or when it is one
+  specific card of his recoloured, or when it repeats one of OUR designs (compare the pictures).
 - One text colour + at most one accent (C1/C2). Three colours = lose points.
 - The object is BIG (30-60% of the height) and balanced (pair / diagonal / poster side), beside the card, never covering it.
 - Nothing important cut by the picture edge; no text over the object; no tilted text.

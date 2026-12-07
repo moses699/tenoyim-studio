@@ -21,7 +21,7 @@ Score each: full / half / zero. Write the reason in one line.
 | V2 | balance: symmetric pair, diagonal pair, or poster object on one side; the object is big (30-60% of the height) and real | 10 | P2 P3 P10 |
 | V3 | the card is big (60-80% width) and has a real shape (not a plain small rectangle) | 6 | P1 P6 |
 | V4 | the back is calm, muted, same colour family; light unless it is a poster | 6 | P4 P5 |
-| V5 | the concept belongs to THIS simcha, has a one-line meaning, is new (registry), dignified, not his picture recoloured | 10 | O1 O2 X4 X5 |
+| V5 | concept (5): belongs to THIS simcha, one-line meaning, new in the registry (words AND picture), dignified. ORIGINALITY (5): his set-ups may be mixed, but there is at least one clearly original visual idea none of his cards has (named in the idea as ORIGINAL:) | 10 | O1 O2 X4 X5 L88 |
 | V6 | at phone size (390px): headline reads at a glance, then names, then day/place; groups are clear blocks | 8 | S1 S5 S9 |
 | V7 | the text colour comes from the picture and agrees with its warmth; nothing looks pasted on | 6 | C3 C4 C7 |
 | V8 | the lettering type fits the simcha (his slot for it) and is not the same as the last 3 designs; a signature name if a T7 font exists | 6 | T1-T13 |

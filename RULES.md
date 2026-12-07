@@ -390,3 +390,10 @@ L87 (Dec 7, first independent check - Moshe: "we should have a design skill ... 
   when it is calm in shape (his median saturation 0.07-0.15); (3) objects must reach 30%+ of the height AND have a real echo on the
   other side; (4) the schedule card type is used 7 times - the next schedule needs a clearly new picture idea; (5) score.py --render
   drew no background (quote bug) - fixed.
+
+L88 (Dec 7 00:44, Moshe on how strict "his set-up" is: "We can mix but I want originality as well") - his common set-ups
+  (card standing on a table with an object beside it, a frame filling the picture, a poster with the object on one side) MAY be
+  used and mixed. But every design must ALSO carry at least ONE clearly original visual idea of its own, that none of his cards
+  in that category has: an unusual camera angle (flat lay from above, close-up, low angle), the object doing something (pointing
+  at, holding, framing the text), an unusual card shape or material, a setting or light he never uses. Write that idea in the
+  design's "idea" as "ORIGINAL: ...". Never one specific card of his recoloured (L80).
