@@ -14,7 +14,7 @@ T4 | tenoyim | -> THE KNOT: two silk ribbons (navy + gold) tied in one knot | tw
 T7 | tenoyim | YOUNG OAK SAPLING in a terracotta pot | a new family tree planted (Dec 6, new)
 T8 | tenoyim | gift tag + white roses | the tenoyim as a gift
 T16 | tenoyim | kinyan handkerchief | the kinyan
-T17 | tenoyim | violin of the vort | music  (only music design in tenoyim; C2-S2 cello is music too)
+T17 | tenoyim | GRAPES OF THE VINE: a living vine with a matching pair of deep purple clusters beside a deckled paper card in an easel | ענבי הגפן בענבי הגפן (Pesachim 49a) - a fitting match (Dec 7; violin = wedding code, dropped)
 C2-T2 | tenoyim | olive branches (gold foil + sprig) | peace / blessing
 C2-T1 | tenoyim | RETIRED (not on the studio) - 'The Plate Breaks', same concept as D1 (D1 keeps the plate)
 C2-T3 | tenoyim | -> THE BALANCE SCALE: brass scale, both pans level | the conditions agreed fairly by both sides (Dec 6, new)
