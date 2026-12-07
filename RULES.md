@@ -381,3 +381,12 @@ L86 (Dec 7 00:10, Moshe: "certain people use, we can keep, but so you know we we
   black velvet crown inside the top - not the low, wide, flat fur ring of B2 (some people wear that one; B2 stays). Prompt
   wording: "a tall Chassidic shtreimel - a high round fur hat with long upright brown fur tails with lighter tips, black velvet
   top" . The Shabbos hat of B5 is also worn by some people: it stays a separate concept (not a forced remake).
+
+L87 (Dec 7, first independent check - Moshe: "we should have a design skill ... be our checker until we perfect it"): the
+  INDEPENDENT checker (design-checker skill) scored W7 87 and B4 80 where the maker had scored 96 and 95. The maker's own score is
+  only a pre-check; only the checker's score counts (LOOP.md step 4). Eye points are full / half / zero only. Lessons: (1) B4
+  repeated OUR B7 (carved frame filling the picture on green fabric) - every design is now in CONCEPT REGISTRY.md (61 were missing,
+  added automatically) and the checker compares the PICTURE, not only the words; (2) a loud, saturated background loses points even
+  when it is calm in shape (his median saturation 0.07-0.15); (3) objects must reach 30%+ of the height AND have a real echo on the
+  other side; (4) the schedule card type is used 7 times - the next schedule needs a clearly new picture idea; (5) score.py --render
+  drew no background (quote bug) - fixed.

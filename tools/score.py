@@ -30,7 +30,7 @@ def page(d, only=None):
               f"font-size:{L['size']}px;color:{L['color']};white-space:pre;line-height:{L.get('line_height', 1.2)};direction:{L.get('dir', 'rtl')};"
               f"letter-spacing:{L.get('letter_spacing', 0)}px;visibility:{vis}")
         h += f"<div data-id='{L['id']}' style=\"{st}\">{html.escape(L['text'])}</div>"
-    bg = f"background:url('file://{R}/{d['background']}') 0 0/1080px 1440px" if only is None else ''
+    bg = f'background:url("file://{R}/{d["background"]}") 0 0/1080px 1440px' if only is None else ''
     return f"<meta charset=utf-8><style>{css}body{{margin:0}}</style><div id=c style='position:relative;width:1080px;height:1440px;{bg}'>{h}</div>"
 def boxes(pg, d, tmp):
     res = {}
