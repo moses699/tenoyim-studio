@@ -242,7 +242,16 @@
 
     // font list: every name written IN its own font, with the line's words, so he can see what each font looks like
     function fontPicker(box, sample, current, onPick) {
-      box.innerHTML = `<div class="row" style="margin:8px 0 4px"><input class="fq" placeholder="Search fonts (e.g. MZ Narrow, Tall, Ktav)..." style="flex:1;padding:6px">
+      // fonts already on this design + the ones he picked lately: one tap to use them on another line (like the poster maker)
+      let recent = []; try { recent = JSON.parse(localStorage.getItem('edRecentFonts') || '[]'); } catch (e) {}
+      const used = [...new Set(lines.map(l => l.font))], quick = [...used, ...recent.filter(f => !used.includes(f) && catalog[f])].slice(0, 12);
+      quick.forEach(fontFace);
+      const chips = quick.length ? `<div class="muted" style="margin:8px 0 4px">Fonts on this design${recent.length ? ' + picked lately' : ''} - tap to use:</div>
+        <div class="row" style="gap:6px">${quick.map(f => `<button class="fu" data-f="${esc(f)}" title="${esc(f)}" style="padding:4px 10px;${f === current ? 'background:#e8f0fe;border-color:#1a73e8;' : ''}">
+          <span style="font-family:${familyOf(f).replace(/"/g, '&quot;')};font-weight:${weightOf(f, 400)};font-size:19px" dir="auto">${esc((sample || 'שמחת').replace(/\n/g, ' ').slice(0, 10))}</span>
+          <span style="font-size:10px;color:#6c716b;margin-left:4px">${esc(f)}${used.includes(f) ? '' : ' (lately)'}</span></button>`).join('')}</div>` : '';
+      const pickF = f => { try { const r = [f, ...recent.filter(x => x !== f)].slice(0, 8); localStorage.setItem('edRecentFonts', JSON.stringify(r)); } catch (e) {} onPick(f); };
+      box.innerHTML = chips + `<div class="row" style="margin:8px 0 4px"><input class="fq" placeholder="Search fonts (e.g. MZ Narrow, Tall, Ktav)..." style="flex:1;padding:6px">
         <button class="fp" title="Previous font">◀</button><button class="fn" title="Next font">▶</button></div>
         <div class="fl" style="height:230px;overflow:auto;border:1px solid var(--line);border-radius:8px"></div>`;
       const list = box.querySelector('.fl'), txt = (sample || 'שמחת תנאים').replace(/\n/g, ' ').slice(0, 28);
@@ -251,10 +260,11 @@
           <div class="fs" dir="auto" style="font-size:24px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(txt)}</div></div>`).join('');
       const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const f = e.target.dataset.f; fontFace(f);
         const t = e.target.querySelector('.fs'); t.style.fontFamily = familyOf(f); t.style.fontWeight = weightOf(f, 400); io.unobserve(e.target); }), { root: list, rootMargin: '120px' });
-      list.querySelectorAll('.fi').forEach(el => { io.observe(el); el.onclick = () => onPick(el.dataset.f); });
+      list.querySelectorAll('.fi').forEach(el => { io.observe(el); el.onclick = () => pickF(el.dataset.f); });
+      box.querySelectorAll('.fu').forEach(b => b.onclick = () => pickF(b.dataset.f));
       const on = list.querySelector(`.fi[data-f="${CSS.escape(current || '')}"]`); if (on) setTimeout(() => { list.scrollTop = on.offsetTop - 60; }, 0);
       box.querySelector('.fq').oninput = e => { const q = e.target.value.toLowerCase(); list.querySelectorAll('.fi').forEach(el => el.style.display = !q || el.dataset.f.toLowerCase().includes(q) ? '' : 'none'); };
-      const step = k => { const vis = [...list.querySelectorAll('.fi')].filter(el => el.style.display !== 'none').map(el => el.dataset.f); const i = vis.indexOf(current); onPick(vis[(i + k + vis.length) % vis.length]); };
+      const step = k => { const vis = [...list.querySelectorAll('.fi')].filter(el => el.style.display !== 'none').map(el => el.dataset.f); const i = vis.indexOf(current); pickF(vis[(i + k + vis.length) % vis.length]); };
       box.querySelector('.fp').onclick = () => step(-1); box.querySelector('.fn').onclick = () => step(1);
     }
     const multiBar = () => `<div class="row" style="margin-bottom:8px"><button id="eMulti" style="${multi ? 'background:#34a853;color:#fff;border-color:#34a853' : ''}">${multi ? '☑ Picking several: ON' : '☐ Pick several lines'}</button>
@@ -297,7 +307,7 @@
           <span id="lMin" class="muted"></span></div>
         <input id="lSizeR" type="range" min="14" max="320" value="${L.size}" style="width:100%">
         <div class="row" style="margin-top:6px">Colour <input id="lCol" type="color" value="${/^#[0-9a-f]{6}$/i.test(L.color) ? L.color : '#000000'}">
-          <span class="muted">${esc(L.color)}</span>
+          <span class="muted">${esc(L.color)}</span> ${[...new Set(lines.map(l => l.color).filter(c => /^#[0-9a-f]{6}$/i.test(c)))].slice(0, 6).map(c => `<button class="cu" data-c="${c}" title="${c} (on this design)" style="width:22px;height:22px;padding:0;border-radius:50%;background:${c}"></button>`).join('')}
           Spacing <input id="lLs" type="number" step="0.5" value="${pxOf(L.letter_spacing)}" style="width:62px;padding:5px">px</div>
         <div class="row" style="margin-top:6px">Effect <select id="lEff">${EFFECTS.map(([k, n]) => `<option value="${k}" ${k === eff ? 'selected' : ''}>${n}</option>`).join('')}</select>
           <span id="lC2w" style="display:${['gradient', 'glow', 'outline'].includes(eff) ? 'inline' : 'none'}">2nd colour <input id="lC2" type="color" value="${/^#[0-9a-f]{6}$/i.test(L.color2 || '') ? L.color2 : '#b08a3c'}"></span></div>` +
@@ -316,6 +326,7 @@
       $('#lSizeR').onchange = () => { rFirst = true; };
       $('#lCol').oninput = e => { set(l => { l.color = e.target.value; if (l.effect) applyEffect(l, l.effect); }); };
       $('#lCol').onchange = () => panel();
+      box.querySelectorAll('.cu').forEach(b => b.onclick = () => { set(l => { l.color = b.dataset.c; if (l.effect) applyEffect(l, l.effect); }); panel(); });
       $('#lLs').onchange = e => set(l => { l.letter_spacing = (+e.target.value || 0) + 'px'; if (!+e.target.value) delete l.letter_spacing; });
       $('#lEff').onchange = e => { set(l => applyEffect(l, e.target.value, l.color2)); panel(); };
       if ($('#lC2')) $('#lC2').onchange = e => { set(l => applyEffect(l, effectOf(l), e.target.value)); };
