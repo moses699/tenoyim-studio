@@ -158,7 +158,7 @@
           </span>
         </div>
         <div id="eState" class="state"></div>
-        <p class="muted" style="margin:4px 0 0">Tap a line to pick it (or several: "Pick several lines" / Shift+click). Drag to move (it snaps to the centre line). Change it on the right. <b>Save</b> keeps it and writes down what you changed.</p>
+        <p class="muted" style="margin:4px 0 0">Tap a line to pick it. To pick a whole section: drag a box over those lines, starting on an empty spot (or press "All lines"). Drag to move (it snaps to the centre line). Change it on the right. <b>Save</b> keeps it and writes down what you changed.</p>
       </div>
       <div class="pair" style="align-items:flex-start">
         <div id="eStage" style="position:relative;touch-action:none"></div>
@@ -228,6 +228,27 @@
           const up = () => { el.removeEventListener('pointermove', mv); el.removeEventListener('pointerup', up); $('#eGuide').style.display = 'none'; $('#eGuideH').style.display = 'none'; draw(); panel(); words(); };
           el.addEventListener('pointermove', mv); el.addEventListener('pointerup', up);
         });
+      });
+    }
+    // drag on an empty spot of the design = draw a box; every line inside it gets picked (a whole section at once)
+    function bandSelect() {
+      const st = $('#eStage'); if (!st || st.dataset.band) return; st.dataset.band = '1';
+      st.addEventListener('pointerdown', ev => {
+        if (ev.target.closest('.ln')) return;
+        const r0 = st.getBoundingClientRect(), s = scaleOf(), x0 = ev.clientX - r0.left, y0 = ev.clientY - r0.top;
+        const band = document.createElement('div'); band.style.cssText = `position:absolute;border:1px dashed #1a73e8;background:rgba(26,115,232,.10);left:${x0}px;top:${y0}px;width:0;height:0;pointer-events:none;z-index:3`;
+        st.appendChild(band); st.setPointerCapture(ev.pointerId); ev.preventDefault();
+        const mv = e => { const x = e.clientX - r0.left, y = e.clientY - r0.top; band.style.left = Math.min(x, x0) + 'px'; band.style.top = Math.min(y, y0) + 'px'; band.style.width = Math.abs(x - x0) + 'px'; band.style.height = Math.abs(y - y0) + 'px'; };
+        const up = e => {
+          st.removeEventListener('pointermove', mv); st.removeEventListener('pointerup', up); band.remove();
+          const x = e.clientX - r0.left, y = e.clientY - r0.top, X0 = Math.min(x, x0) / s, X1 = Math.max(x, x0) / s, Y0 = Math.min(y, y0) / s, Y1 = Math.max(y, y0) / s;
+          if (X1 - X0 < 6 && Y1 - Y0 < 6) { if (!multi && !e.shiftKey) { sels = new Set(); sel = null; draw(); panel(); } return; }
+          const inside = lines.filter(l => l.y >= Y0 && l.y <= Y1 && (l.align === 'right' ? l.x - 200 : l.x) >= X0 - 400 && (l.align === 'right' ? l.x - 200 : l.x) <= X1 + 400).map(l => l.id);
+          if (!inside.length) return;
+          if (!(multi || e.shiftKey)) sels = new Set();
+          inside.forEach(id => sels.add(id)); sel = inside[inside.length - 1]; draw(); panel(); toast(`${sels.size} lines picked - drag one of them or use the arrows`);
+        };
+        st.addEventListener('pointermove', mv); st.addEventListener('pointerup', up);
       });
     }
     function boxes() {          // each picked line's height on the canvas (from the page), for equal spacing
@@ -421,7 +442,7 @@
       } catch (e) { console.error(e); setState('Could not save (' + e.message + '). Your changes are still here; try Save again.', 'bad'); }
     };
     window.addEventListener('beforeunload', ev => { if (dirty && $('#eStage')) { ev.preventDefault(); ev.returnValue = ''; } });
-    draw(); panel(); words();
+    draw(); bandSelect(); panel(); words();
   };
   window.studioDownload = download;
 })();
