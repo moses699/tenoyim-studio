@@ -1,0 +1,62 @@
+{
+ "id": "W12",
+ "machine": 40,
+ "eye": 45,
+ "total": 85,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Card, brass base, pedestal top and every text line are whole. The pole stands whole on the ground (octagonal base fully in the picture) and runs up into the canopy; the canopy runs off the top. That is the planned close-up seen from under the chuppah (like a branch running off, P9), and nothing that carries meaning is cut."
+  ],
+  "V2": [
+   10,
+   "Poster object on one side (P2c) plus a roof: the carved gilded pole fills the right side top to bottom, and the ivory canopy with its gold bullion fringe runs across the top. Together they make an L that frames the card. The pole is BESIDE the card (gap about 120px) and never touches the text. It is real and at real scale now: it stands on the stone ground behind the card's pedestal and rises above the card (L95.7 fixed)."
+  ],
+  "V3": [
+   3,
+   "Real shape: bowed top, thin gold rim, slim brass base and a marble pedestal with a contact edge (P6, L93.1). But the card is small for P1. Measured on the picture, it is x 88-714 = 626px = 58% of the width (P1 60-80%; the first check's fix 'at least 60%' was not done). It is y 304-1210 = 63% of the height (66% with the base; P1 70-88%). Both sizes are under the range: half."
+  ],
+  "V4": [
+   6,
+   "Pearl evening sky, a blurred limestone arcade with white flowers, and a pale stone floor. The whole picture has median saturation 0.09 (left back strip 0.11; his wedding median 0.07), light overall, evenly muted, with no boxes or seams. I looked at 1:1 crops of the canopy damask, the fringe, the pole carving, the pole base, the marble pedestal, the card face and both back strips. The damask is an even woven pattern, and there is no AI scaly or crackled texture anywhere."
+  ],
+  "V5": [
+   5,
+   "The wedding concept is right and dignified: the chuppah, בית נאמן בישראל, outdoors under the open sky (L94). The ORIGINAL idea, 'the chuppah at real size, seen at its corner from underneath its canopy', is now SEEN: the fringed underside, the far fringe row and the corner pole (L92.2). It is in none of his 36 wedding cards and none of our 11 other wedding pictures. It still loses half because it is not new in the registry: CONCEPT REGISTRY.md itself marks C2-H1 (the burgundy velvet Torah-procession chuppah with gold fringe on carved poles) as a cousin, 'ask Moshe which keeps it', and C2-H1 is still [todo] in FIX QUEUE. The main OBJECT repeats (L82), although the setting and the meaning differ."
+  ],
+  "V6": [
+   4,
+   "At phone size (390px), 'חתונה' reads first, and the groups are clear blocks (S5). But the fix for 'the name is wider than the headline' went too far. The name is now 56px Gladia in the lighter gold-brown, under the 58px near-black bold 'דינסטאג נאכט', so the eye goes headline > day > hall > name. L89.4 says the name is the 2nd thing you read, and L90.3 says the name is about 76px and bigger than the day line. The top is also crowded: 'ברוב שבח' starts about 36px (4%) under the arch peak, and the long 'וויל איך דיר...' line nearly meets the arch shoulders, while 'שמחת' has about 70px above it (S4 6-8%). Half."
+  ],
+  "V7": [
+   6,
+   "One warm gold-brown family taken from the gilded pole: #5a4214 on שמחת, חתונה, the hall and the name, and #3b2f1a on the body. Warm ink on a warm picture (C1-C3, C5, C7), contrast well over 7:1, nothing looks pasted on. The colour options are now Black and Wine (warm, so the C7 fix is done). Polish: the hall in the accent between two dark lines makes a light dark/gold/dark/gold stripe down the lower card (L96.5), see fixes."
+  ],
+  "V8": [
+   3,
+   "What is right: T9 is right ('שמחת' Yehuda Light 95 over 'חתונה' Yehuda Bold 158 = 0.60, L95.4). T13 is clean (the last 3 leads are Keter YG Bold, Karantina Bold, Frank Ruhl Libre Black). The body has moved to David Libre, there are 3 families (T11), and there is no T7 font yet, so that is not docked. What is wrong: Yehuda CLM Bold is a soft, rounded, monoline modern face (our books use it for a one-line modern boy card). It is lighter and plainer than every 'חתונה' on his 36 wedding cards, which are thick-thin brush, heavy sefer or heavy block (05b; wc-0055 is the only modern block, and it is far heavier). The name face Gladia CLM Bold (a heavy rounded sans; our books use it for seasonal shalom zachor) is the same monoline-sans STYLE as the headline, so it is not the clearly different second face that L95.2/L90.3 ask for. His wedding name is almost always a signature hand. There is still no T1 brush option among F1-F5, although the first check asked for one. In F5, Ellinia reads as a sefer face, not a brush. Half."
+  ]
+ },
+ "fixes": [
+  "V5 (L82, registry): settle the open chuppah cousin before anything else. Either give C2-H1 (Hachnosas Sefer Torah, [todo] in FIX QUEUE) a new concept so that the chuppah belongs only to W12, or get Moshe's ruling on which design keeps it. Then update the registry line (remove 'ask Moshe'). With that settled and nothing else changed, V5 becomes full (+5).",
+  "V8 (05b, T1/T2, L95.2, L90.3): give 'חתונה' one of HIS wedding headline types: a thick-thin T1 brush or a heavy T2 sefer that is not a recent lead (e.g. Hadassah Bold or Drugulin CLM Bold, with a thin 'שמחת' at 0.6), instead of the soft rounded monoline Yehuda. Set the name in a face of a clearly different style from the headline (a calligraphic or scribe-pen face, e.g. Makabi YG or Lulav CLM, closest to his signature-hand names), not a second monoline sans. Add at least one real T1 brush headline option to F1-F5.",
+  "V6 (L89.4, L90.3, S4): make the name the 2nd thing you read. Set it at about 70-76px (still narrower than the headline, L95.5; split it on 2 lines, 'יוסף יצחק' / 'כהן', if needed) so that it is bigger than the 58px day line. Move the two opening lines down about 25px so they clear the bowed top by 6-8% of the card height, and take that room from the gap above 'שמחת'.",
+  "V3 (P1): make the card bigger, at least 60% of the width (about 650px+) and about 70% of the height. For example, widen it toward the left (it can come nearer the left edge, the pole stays clear on the right), or bring the card's top up toward the fringe line. Then re-centre the text on the new card centre (S6).",
+  "[general] Colour stripe (L96.5): put the accent on the headline + the name only. Set 'אולם ארמון' in the body ink #3b2f1a, so the lower card is not dark/gold/dark/gold. This also lets the name stand out as the second read.",
+  "[general] Picture polish (small): the dark bronze cap of the far chuppah pole peeks out just above the card's arch, left of the centre. It is a tangent, and it is a darker metal than the gilded front pole. Retouch it to match the gilded pole, or hide it behind the card (L90.1: even retouch, no seams).",
+  "[general] The very saturated gold pole is the first thing the eye hits on the phone, before the headline. A heavier headline face (fix 2) wins this back. Muting the pole's saturation about 10% would also help."
+ ],
+ "rubric_gaps": [
+  "V5: still no rule for a concept that the registry marks as an unresolved cousin ('ask Moshe'). This is the 2nd check of W12 that has to judge it alone. Either the registry must not let an open cousin reach the checker, or the rubric must say what such a cousin costs (here: half).",
+  "V6/M8: preflight checks that the name is not WIDER than the headline (L95.5), but nothing checks that the name is BIGGER than the day line (L90.3) or the 2nd read (L89.4). W12's fix of one rule broke the other. Add to preflight or score.py: name size >= the day line size, and name about 0.4-0.5 H.",
+  "V8/L95.2: preflight only stops 'two heavy sefer faces'. It does not stop two monoline sans faces (Yehuda + Gladia) as headline + name. Tag every font in the catalog with a style (sefer / sans-rounded / brush / pen / script) and require headline style != name style.",
+  "V8: 'the type fits the simcha' needs a per-simcha list of allowed headline fonts. Yehuda Bold passes every machine check, yet it is lighter and softer than any of his wedding headlines (05b). A fonts/types.json (master brain T-slots) still does not exist.",
+  "V3/P1: score.py does not measure the card's real size on the picture. layout.shape says the card is 135-797 (61%), but the picture's card is 88-714 (58%). Add a check that measures the card on the background against 60-80% width and 70-88% height.",
+  "M6/S4: 'text fills the card' does not check the top margin under an arched or bowed top. The first line can sit 4% under the peak and pass."
+ ],
+ "notes": "Re-check (2nd) after the maker's redo (changes.md row 2: new picture with a real chuppah, Yehuda headline, Gladia name, David Libre body, Wine option). Machine 40/40, and preflight 'W12 D1 B9 B8' is clean. Fonts: every face is rendered (Yehuda CLM Bold/Light, Gladia CLM Bold, David Libre Medium/Bold); I saw no stand-in font. All 7 options looked at (F1 Yehuda, F2 Keter, F3 Karantina, F4 Frank Ruhl, F5 Ellinia, C1 Black, C2 Wine): no overlaps, all inside the card. (/tmp/check_W12_F6.png is a stale file from the old version, not an option now.) Compared with his 36 wedding cards (/home/claude/study/wed): none shows a chuppah, and his 'חתונה' is thick-thin brush or heavy sefer/block, with the name in a signature hand. Compared with our 12 wedding pictures (/tmp/ours_wedding.jpg): W12 repeats none of them, and it is the only outdoor-daylight one. Compared with C2-H1's picture: the same object (a fringed velvet chuppah on carved poles), but a different scene (a night street, the whole chuppah, burgundy). Second opinion (design:design-critique): the eye goes 1st to the very saturated gold pole, 2nd to 'חתונה' (its rounded medium-weight letters are weaker than the pole and only a little heavier than the body), then to the near-black 'דינסטאג נאכט'. The name comes 4th. The type is not consistent: the headline is rounded sans, the name is another sans, the body is serif. The accent/body colour alternates in the lower card. The top lines are tight under the arch, while the gaps between groups are generous. Contrast and phone legibility pass. Previous total 92: V3 and V6 drop here because the new picture made the card shorter (63% of the height) and the name was shrunk below the day line. V2 (scale) and V7 (navy option) were fixed.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

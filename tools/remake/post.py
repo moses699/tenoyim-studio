@@ -29,6 +29,7 @@ if os.path.exists(f'{R}/designs/{ID}/design.json'): d = json.load(open(f'{R}/des
 d.update({'id': ID, 'title': sp['title'], 'status': 'new', 'category': sp.get('category', 'tenoyim'), 'size': [1080, 1440], 'background': f'designs/{ID}/background.jpg',
           'competitor_link': sp['comp'], 'idea': sp['idea'], 'ornaments': [], 'lines': base, 'options': opts})
 d.pop('competitor_image', None)
+if sp.get('card_size'): d['card_size'] = sp['card_size']
 if os.path.exists(f'{src}/cfg.py'):
     import runpy; c = runpy.run_path(f'{src}/cfg.py')
     d['layout'] = {'shape': list(c['SHAPE']), 'block': [list(b) for b in c.get('BLOCK', [])], 'cx': c['CX']}

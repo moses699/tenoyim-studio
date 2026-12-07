@@ -456,3 +456,9 @@ L96 (Dec 7 04:40, checker on D1 92 - the 3rd 92-94 in a row, all lost on things 
   wider than the headline - no WARN on the base pairing before posting; (3) the echo object is about HALF the hero group, on the
   opposite diagonal; (4) the kallah's name gets the same weight as the chassan's on tenoyim; (5) one hue means no visible
   stripes - the head colour on the headline + names only, body lines one ink.
+
+L97 (Dec 7 05:20, W12 re-check 85 - my fixes broke other rules): preflight.py now also checks (1) the chassan's name is BIGGER
+  than the day/hall lines and still narrower than the headline - use 2 lines for a long name; (2) the name face is a different
+  STYLE CLASS from the headline (sefer / condensed / round-sans / pen / light-serif - Yehuda CLM is round-sans); (3) no stripes
+  (L96.5); (4) the real card size measured on the picture (tools/cardsize.py -> spec 'card_size'): >= 58% wide and 70% tall.
+  Wedding headline 'חתונה' in one of HIS wedding types (heavy sefer / heavy block; brush when the font chat delivers it).

@@ -5,6 +5,14 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ID, recent = sys.argv[1], sys.argv[2:]
 d = json.load(open(f'{R}/designs/{ID}/design.json')); L = {l['id']: l for l in d['lines']}
 fam = lambda f: ' '.join(w for w in f.split() if w not in ('Bold', 'Black', 'Light', 'Medium', 'Regular', 'Heavy', 'SemiBold', 'ExtraBold'))
+STYLE = {  # font style classes (L97) - the name face must be a different class from the headline face
+    'sefer': ('Frank Ruhl Libre Black', 'Frank Ruhl Libre Bold', 'Keter YG', 'Drugulin CLM', 'Frank Sofer', 'Shlomo', 'Hadassah', 'Vilna Sofer', 'Romm Vilna'),
+    'condensed': ('Karantina', 'Horev'),
+    'round-sans': ('Yehuda CLM', 'Gladia CLM', 'Ellinia CLM', 'Tnua Libre', 'Varela', 'Rubik', 'Heebo', 'Assistant', 'Miriam Libre', 'Secular One', 'Suez One'),
+    'pen': ('Ozrad CLM', 'Lulav CLM', 'Makabi YG', 'Stam', 'Shlomo Stam', 'Shlomo Semi Stam'),
+    'light-serif': ('Frank Ruhl Libre Light', 'Frank Ruhl Libre Medium', 'David Libre', 'Bellefair', 'Bona Nova'),
+}
+style = lambda f: next((k for k, v in STYLE.items() if any(f.startswith(x) for x in v)), '?')
 SEFER = ('Frank Ruhl Libre', 'Keter YG', 'Drugulin CLM', 'Frank Sofer', 'Shlomo', 'Yehuda CLM', 'Hadassah', 'Vilna Sofer', 'Romm Vilna')
 heavy = lambda f: any(f.startswith(s) for s in SEFER) and any(w in f for w in ('Bold', 'Black', 'Heavy'))
 bad = []
@@ -19,6 +27,18 @@ names = [l for l in d['lines'] if l['id'].startswith(('name', 'script-1', 'scrip
 for n in names:
     if fam(n['font']) == fam(H): bad.append(f"L90.3: {n['id']} is in the headline family {n['font']}")
     elif heavy(n['font']) and heavy(H): bad.append(f"L95.2: {n['id']} {n['font']} and headline {H} are both heavy sefer faces - pick a different style")
+for n in names:
+    if style(n['font']) == style(H) and style(H) != '?': bad.append(f"L97.2: {n['id']} {n['font']} is the same style ({style(H)}) as the headline {H}")
+mids = [l for l in d['lines'] if l['role'] == 'big' and l['id'].startswith('big-') and l['id'] != 'big-0']
+for n in names[:1]:
+    if mids and n['size'] <= max(m['size'] for m in mids): bad.append(f"L97.1: the name {n['id']} {n['size']}px is not bigger than the day/hall lines ({max(m['size'] for m in mids)}px) - it must read 2nd")
+for m in mids:
+    ink = next((l['color'] for l in d['lines'] if l['role'] == 'small'), m['color'])
+    dist = sum(abs(int(m['color'][i:i+2], 16) - int(ink[i:i+2], 16)) for i in (1, 3, 5))
+    if m['color'] == L['headline']['color'] and dist > 45: bad.append(f"L96.5: {m['id']} is in the headline colour - stripes; body lines in the ink")
+cs = d.get('card_size')
+if cs and (cs[0] < 0.58 or cs[1] < 0.7): bad.append(f'V3/P1: the card is {cs[0]:.0%} wide x {cs[1]:.0%} tall in the picture (want >= 60% x 70%)')
+if not cs: bad.append('card_size missing - measure the real card in the picture (P1)')
 heb = {fam(l['font']) for l in d['lines'] if l.get('dir') != 'ltr'}
 if len(heb) == 1: bad.append(f'L95.3: every Hebrew line is {heb}')
 small = next((l for l in d['lines'] if l['id'] in ('big-0', 'script-0')), None)
