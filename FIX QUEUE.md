@@ -25,12 +25,12 @@
 - [done] W7 | W7 Wedding - A Good Name
 - [done] W8 | W8 Wedding - The Mitzvah Tantz
 - [done] C2-W2 | C2-W2 Wedding - Di Goldene Yoich
-- [todo] C2-W3 | C2-W3 Wedding - Chuppah Candles
+- [done] C2-W3 | C2-W3 Wedding - The First Mitzvah
 - [done] W10 | W10 Wedding - Golden Apples
 - [done] W11 | W11 Wedding - The Garden Gate
 
 ## bavarfen
-- [todo] B1 | B1 Candies at the Aufruf
+- [done] B1 | B1 Bavarfen - Candies at the Aufruf
 - [todo] B2 | B2 At the Tisch
 - [todo] B3 | B3 L'chaim Decanter
 - [todo] B4 | B4 Seder HaShabbos

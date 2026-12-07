@@ -1,6 +1,6 @@
 {
   "id": "C2-W3",
-  "title": "C2-W3 Wedding - Chuppah Candles",
+  "title": "C2-W3 Wedding - The First Mitzvah",
   "status": "new",
   "category": "wedding",
   "made_by": "[CLAUDE-2]",
@@ -9,203 +9,301 @@
     1440
   ],
   "background": "designs/C2-W3/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/wedding",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/wc-014-thumb-wm-1784050671057.jpg?width=480&quality=72&resize=contain",
-  "idea": "Deckled cream card leaning on an ivy stone wall at night, two silver candlesticks with lit twisted candles. Dec 4 (Moshe 11:23 \"different types of fonts\"): HEAVY ONE-COLOUR BLOCK lettering like HIS wc-002 - \"שמחת / החתונה\", weekday, hall, groom and the \"פערזענליכע איינלאדענונג\" outside the card all in Gan CLM Bold, tiny lines in David Libre. Different type from W1 (thin modern) and W2 (brush).",
+  "competitor_link": "https://ihopetoseeyou.com/card/wc-002",
+  "idea": "Their first mitzvah together: on the wedding day the chassan and kallah give tzedakah (the day is like their Yom Kippur). A small antique silver tzedakah box with two gold coins at the lower-left corner of a slim ivory card with a copper edge on an oak table, terracotta wall behind. Replaces the chuppah candles (candles = repeat of SB1/C2-S5/EN2) and the text outside the card. His wedding stack.",
   "ornaments": [],
   "lines": [
     {
       "id": "small-1",
       "role": "small",
-      "text": "בעזהשי״ת",
+      "text": "ברוב שבח והודיה להשי״ת",
       "font": "David Libre Medium",
-      "size": 24,
-      "color": "#173a3a",
-      "x": 378,
-      "y": 343,
+      "size": 25,
+      "color": "#2b2a26",
+      "y": 191,
+      "x": 587,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
-      "text": "איך האב דעם כבוד",
+      "text": "וויל איך דיר פערזענליך איינלאדענען צו מיין",
       "font": "David Libre Medium",
-      "size": 27,
-      "color": "#173a3a",
-      "x": 378,
-      "y": 388,
+      "size": 25,
+      "color": "#2b2a26",
+      "y": 228,
+      "x": 587,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
+    },
+    {
+      "id": "script-0",
+      "role": "script",
+      "text": "שמחת",
+      "font": "Frank Sofer Bold",
+      "size": 102,
+      "color": "#5a2e1a",
+      "y": 338,
+      "line_height": 0.95,
+      "x": 587,
+      "align": "center"
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "חתונה",
+      "font": "Frank Sofer Bold",
+      "size": 205,
+      "color": "#5a2e1a",
+      "y": 497,
+      "line_height": 0.95,
+      "x": 587,
+      "align": "center"
     },
     {
       "id": "small-3",
       "role": "small",
-      "text": "דיר איינלאדענען צו מיין חתונה",
+      "text": "וואס וועט פארקומען בשעטו״מ",
       "font": "David Libre Medium",
-      "size": 27,
-      "color": "#173a3a",
-      "x": 378,
-      "y": 420,
+      "size": 26,
+      "color": "#2b2a26",
+      "y": 650,
+      "x": 587,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
-      "text": "שמחת",
-      "font": "Gan CLM Bold",
-      "size": 72,
-      "color": "#173a3a",
-      "x": 378,
-      "y": 492,
+      "text": "דינסטאג נאכט",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 48,
+      "color": "#2b2a26",
+      "y": 705,
+      "x": 587,
       "align": "center",
-      "line_height": 1.05
-    },
-    {
-      "id": "headline-1",
-      "role": "headline",
-      "text": "החתונה",
-      "font": "Gan CLM Bold",
-      "size": 100,
-      "color": "#173a3a",
-      "x": 378,
-      "y": 575,
-      "align": "center",
-      "line_height": 1.05
+      "line_height": 1.2
     },
     {
       "id": "small-4",
       "role": "small",
-      "text": "אי״ה",
+      "text": "ה׳ טבת תשפ״ז לפ״ק",
       "font": "David Libre Medium",
-      "size": 24,
-      "color": "#553e0e",
-      "x": 378,
-      "y": 673,
+      "size": 26,
+      "color": "#2b2a26",
+      "y": 756,
+      "x": 587,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
-      "text": "דינסטאג פרשת ויגש",
-      "font": "Gan CLM Bold",
-      "size": 40,
-      "color": "#173a3a",
-      "x": 378,
-      "y": 710,
+      "text": "אולם ארמון",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 48,
+      "color": "#735720",
+      "y": 833,
+      "x": 587,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1250 Ocean Ave, Brooklyn NY",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2b2a26",
+      "y": 883,
+      "dir": "ltr",
+      "x": 587,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
-      "text": "ה׳ טבת תשפ״ז",
-      "font": "David Libre Medium",
-      "size": 24,
-      "color": "#553e0e",
-      "x": 378,
-      "y": 747,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "באולם",
-      "font": "David Libre Medium",
-      "size": 24,
-      "color": "#553e0e",
-      "x": 378,
-      "y": 805,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "big-3",
-      "role": "big",
-      "text": "ארמון",
-      "font": "Gan CLM Bold",
-      "size": 48,
-      "color": "#173a3a",
-      "x": 378,
-      "y": 846,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "small-7",
-      "role": "small",
-      "text": "1250 Ocean Ave. Brooklyn NY",
-      "font": "David Libre Medium",
-      "size": 24,
-      "color": "#173a3a",
-      "x": 378,
-      "y": 887,
-      "align": "center",
-      "line_height": 1.15,
-      "dir": "ltr"
-    },
-    {
-      "id": "small-8",
-      "role": "small",
-      "text": "שמחת חתן וכלה בשעה ⁦10:00⁩",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#553e0e",
-      "x": 378,
-      "y": 952,
-      "align": "center",
-      "line_height": 1.15
-    },
-    {
-      "id": "small-9",
-      "role": "small",
       "text": "החתן",
       "font": "David Libre Medium",
-      "size": 24,
-      "color": "#173a3a",
-      "x": 378,
-      "y": 1014,
+      "size": 25,
+      "color": "#2b2a26",
+      "y": 976,
+      "x": 587,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
-      "id": "big-4",
-      "role": "big",
-      "text": "יוסף מאיר כהן",
-      "font": "Gan CLM Bold",
-      "size": 50,
-      "color": "#553e0e",
-      "x": 378,
-      "y": 1061,
+      "id": "script-1",
+      "role": "script",
+      "text": "יוסף יצחק",
+      "font": "Frank Sofer Bold",
+      "size": 62,
+      "color": "#5a2e1a",
+      "y": 1042,
+      "x": 587,
       "align": "center",
-      "line_height": 1.15
+      "line_height": 1.2
     },
     {
-      "id": "big-5",
-      "role": "big",
-      "text": "פערזענליכע",
-      "font": "Gan CLM Bold",
-      "size": 52,
-      "color": "#fdf0c8",
-      "x": 850,
-      "y": 68,
+      "id": "script-2",
+      "role": "script",
+      "text": "כהן",
+      "font": "Frank Sofer Bold",
+      "size": 62,
+      "color": "#5a2e1a",
+      "y": 1118,
+      "x": 587,
       "align": "center",
-      "line_height": 1.1
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Frank Sofer",
+      "note": "Scribe-style letters",
+      "swatch": "#5a2e1a",
+      "set": {}
     },
     {
-      "id": "big-6",
-      "role": "big",
-      "text": "איינלאדענונג",
-      "font": "Gan CLM Bold",
-      "size": 52,
-      "color": "#fdf0c8",
-      "x": 850,
-      "y": 126,
-      "align": "center",
-      "line_height": 1.1
+      "id": "F2",
+      "label": "Hadassah",
+      "note": "Classic heavy Hebrew, like his",
+      "swatch": "#5a2e1a",
+      "set": {
+        "script-0": {
+          "font": "Hadassah Bold",
+          "size": 95
+        },
+        "headline": {
+          "font": "Hadassah Bold",
+          "size": 190
+        },
+        "script-1": {
+          "font": "Hadassah Bold"
+        },
+        "script-2": {
+          "font": "Hadassah Bold"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Yehuda",
+      "note": "Light elegant serif",
+      "swatch": "#5a2e1a",
+      "set": {
+        "script-0": {
+          "font": "Yehuda CLM Bold",
+          "size": 98
+        },
+        "headline": {
+          "font": "Yehuda CLM Bold",
+          "size": 195
+        },
+        "script-1": {
+          "font": "Yehuda CLM Bold"
+        },
+        "script-2": {
+          "font": "Yehuda CLM Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Ozrad",
+      "note": "Hand-drawn modern",
+      "swatch": "#5a2e1a",
+      "set": {
+        "script-0": {
+          "font": "Ozrad CLM Bold",
+          "size": 87
+        },
+        "headline": {
+          "font": "Ozrad CLM Bold",
+          "size": 174
+        },
+        "script-1": {
+          "font": "Ozrad CLM Bold"
+        },
+        "script-2": {
+          "font": "Ozrad CLM Bold"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Lulav brush",
+      "note": "Brush calligraphy, festive",
+      "swatch": "#5a2e1a",
+      "set": {
+        "script-0": {
+          "font": "Lulav CLM",
+          "size": 82,
+          "line_height": 1.05
+        },
+        "headline": {
+          "font": "Lulav CLM",
+          "size": 165,
+          "line_height": 1.05
+        },
+        "script-1": {
+          "font": "Lulav CLM",
+          "size": 54
+        },
+        "script-2": {
+          "font": "Lulav CLM",
+          "size": 54
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Black + gold",
+      "note": "black type, gold hall line",
+      "swatch": "#1d1b1c",
+      "set": {
+        "headline": {
+          "color": "#1d1b1c"
+        },
+        "script-1": {
+          "color": "#1d1b1c"
+        },
+        "big-2": {
+          "color": "#735720"
+        },
+        "script-0": {
+          "color": "#1d1b1c"
+        },
+        "script-2": {
+          "color": "#1d1b1c"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Navy + gold",
+      "note": "cool and formal",
+      "swatch": "#1f2d4d",
+      "set": {
+        "headline": {
+          "color": "#1f2d4d"
+        },
+        "script-1": {
+          "color": "#1f2d4d"
+        },
+        "big-2": {
+          "color": "#735720"
+        },
+        "script-0": {
+          "color": "#1f2d4d"
+        },
+        "script-2": {
+          "color": "#1f2d4d"
+        }
+      }
     }
   ]
 }

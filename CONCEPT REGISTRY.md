@@ -28,7 +28,11 @@ W8 | wedding | -> THE MITZVAH TANTZ: black silk gartel with tassels | the kallah
 W11 | wedding | -> THE GARDEN GATE: small wrought-iron gate | גן נעול אחותי כלה (Dec 6; luchos card + lantern + hydrangeas removed)
 C2-W1 | wedding | THE HALL: frosted gold-framed panel in the lit hall, his classic text card (giant ח) | the venue itself (Dec 6; plates removed, text centred)
 C2-W2 | wedding | -> DI GOLDENE YOICH: gold-rimmed porcelain soup cup | the couple's first meal - a golden life (Dec 6; grapes = wine repeat)
+C2-W3 | wedding | -> THE FIRST MITZVAH: silver tzedakah box + two coins | their first mitzvah together, the wedding day like Yom Kippur (Dec 6; candles = repeat)
 W10 | wedding | -> GOLDEN APPLES in a silver filigree bowl | Shir HaShirim 2:3 כתפוח בעצי היער כן דודי - the chassan stands out (Dec 6, new; harp was music again)
+
+## Bavarfen
+B1 | bavarfen | CANDIES AT THE AUFRUF: silver bowl of wrapped candies on the bimah cover | the sweet life thrown at the chassan (Dec 6; KEEPS candies - C2-B3 must get a new concept)
 
 ## Other categories - not checked yet (to do two at a time)
 Known repeats to fix: silver becher (B2, B4, BM2, B14, C2-S4, C2-G2) - whisky (B3, B8) - candles / candlesticks (SB1, C2-W3,
