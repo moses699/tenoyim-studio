@@ -1,0 +1,60 @@
+{
+ "id": "T20",
+ "machine": 40,
+ "eye": 53,
+ "total": 93,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Nothing that matters is cut. The card (x 348-990, y 130-1173), the whole silver tray with both handles (y ~215-1215), the plate and the napkin are inside the picture. The right-hand eucalyptus leaf has 26px (2.4%) of air. Flora may run near the edge (P9)."
+  ],
+  "V2": [
+   10,
+   "Poster-side balance with a right-hand pair. The hero is the silver tray with the broken gold-rimmed plate in its sage napkin. It fills the left side (tray ~69% of the height, plate ~28%) and lies partly UNDER the card's left edge. Two gypsophila and eucalyptus sprays cross the card's top-right and bottom-right corners as the echo. Front and back are one composition (L117). At 1:1 the shards sit like fitted inlaid tiles with even grey gaps, more graphic than photographic. On the phone it reads at once as a broken plate, and Moshe saw this picture and said 'its good' / 'Yes', so no points are taken."
+  ],
+  "V3": [
+   6,
+   "The arched ivory card has a gold inner rule, a contact shadow at the bottom and a real shape (P6). It is 59.4% wide x 72.4% tall. That is just under P1's 60% but above the L97.4 floor (58% x 70%). The edge thickness does not show (the gate noted it)."
+  ],
+  "V4": [
+   6,
+   "Plain stone-grey linen. Open cloth S 0.086-0.098, fine high-pass 1.25-1.33, no seams. It is in the same grey/sage/ivory family as the card and napkin. Light, calm and muted, and clean at 1:1 in 600px crops of all four quarters."
+  ],
+  "V5": [
+   10,
+   "CONCEPT 5: the plate is the core tenoyim minhag, and the pieces kept for the girls (segulah) is a one-line meaning. It is dignified and passes the 'picture without words' test (L107.1): a broken plate in a napkin says tenoyim. It is a SECOND plate concept after D1 (L82 near-cousin). I take no points only because the registry and the change log record that Moshe saw this picture and said yes (15:42 'I have to see it', 16:25 'its good', 17:36 'Yes'). ORIGINALITY 5: a flat lay of the plate AFTER mazel tov, in its napkin on a tray. None of his 87 tenoyim shows a plate (04b section 7). Side by side with D1 (upright oval platter that IS the card, shards on a white table, panelled room) the picture is clearly different in object, layout and palette."
+  ],
+  "V6": [
+   4,
+   "HALF. The headline 'שמחת / תנאים' reads first (470px of ink = 73% of the card, the widest line). By ink (render diffed with background.jpg), the NAMES DO NOT clearly read second (L116). The chassan 'שמעון נ״י' is 47px tall with 3569 ink against 'ביום ה׳ פרשת וישב' at 27px / 3292 ink and the hall at 39px / 3135. That is only 1.08x the day ink. The kallah 'חנה תחי׳' is 38px tall with 2974 ink: 0.97x the hall height and 0.90x the day ink. That fails both L116 tests. Groups are weak (S5): inside gaps 13-14px, between groups 22-23px = 1.6x (target 2-3x), so on the phone it is one even column of 15 lines, not 5-6 blocks. The couple block runs into 'שמחת' with a 22px gap. The stack also sits low: first ink at y 344 is 214px (20.5% of the card) under the card top, while the family ends 68px (6.5%) above the bottom (S4). The text axis is x 652 against the card/rule centre x 668, 16px left (S6), which shows against the symmetric gold rule."
+  ],
+  "V7": [
+   6,
+   "Deep sage-grey #4a5146 (headline, names, family) and #3e443b (body) are one hue taken from the napkin, with no stripes. They fit a cool-neutral picture (grey linen, sage, silver) and the contrast on the ivory card is well over 7:1. C1 warm taupe and C2 warm black each recolour every line in one hue."
+  ],
+  "V8": [
+   3,
+   "HALF. MZ Mix 060 (heavy modern, round block) is one of his tenoyim types (heavy block, tbs-051 / tbs-047). T9 holds: 'שמחת' 92 / 'תנאים' 158 = 0.58, and 'שמחת' (291px) is wider than both names (218 / 199). There are 3 families. But T13 / L105 are about the TYPE, and the previous design T19 leads with MZ Mix 063, which its checker scored as 'his HEAVY BLOCK tenoyim type'. Cropped side by side, the two 'שמחת / תנאים' are the same heavy rounded block. T20 also repeats T19's name face (Frank Ruhl Libre Black, L106.5) and its David Libre body. So the two tenoyim in a row have the same typographic set. preflight.py passed only because the MZ catalog files them under different kinds (heavy-modern vs high-contrast-display). The F2 Lulav brush (T1, his main tenoyim type, not on T18 / B16 / T19) is the better main under L115."
+  ]
+ },
+ "fixes": [
+  "V8, 3 pts (T13 / L105 / L106.5 / L115): the main repeats T19's typographic set: heavy rounded block 'שמחת / תנאים' + Frank Ruhl Libre Black names + David body. Promote F2 Lulav CLM (brush, T1, his main tenoyim type, not on the last 3 designs T18 / B16 / T19) with tools/promote.py T20 F2 'T13: T19 led with the same heavy block'. Then rotate the name face away from Frank Ruhl Libre Black (T19 has it), keeping a heavy face of a different style class with the L116 ink (for example MZ Narrow 03 / 07 at a size where the ink beats the day line, or a heavy face not used on T19). Re-run preflight with T19 as the previous design, and add a type-class check so 'heavy-modern' and 'high-contrast-display' MZ faces count as the same heavy-block slot.",
+  "V6, 4 pts (L116, S5, S4, S6): (a) names by ink: the kallah 'חנה תחי׳' 2974 ink / 38px is under the day line (3292 / 27px) and the hall (3135 / 39px). Take the names 62 -> ~68px, or the day/hall 44 -> 40-42px (keeping 0.26 H and the 42px X8 floor), until each name's ink is at least the day/hall ink and its height at least 1.15x. (b) groups: inside gaps 13-14px, between groups 22-23px (1.6x). Use the room at the top of the arch: start the blessing lines about 60-70px higher (they must stay under the y 339 spray keep-out for wide lines, so move only narrow lines or begin the stack at the keep-out edge), and spread the group gaps to about 32-40px (2.3-3x), with more air under 'חנה תחי׳' before 'שמחת'. (c) move the text axis 652 -> 668 (the card and rule centre). The family line 'גרינפעלד ושטיין' then needs y about 1050 or a slightly smaller size to stay clear of the bottom-right spray (keep-out x >= 800 for y >= 1036).",
+  "Options, 0 pts on the main but needed before Moshe picks (L116 / L106.3 / S2): (a) L116 fails in F3-F6. The narrow names have 2656-3587 ink against 3290-3842 for the 48px day line (F3 3587/3270 vs 3842, F4 2788/2656 vs 3290, F5 and F6 3414/3282 vs 3842). Raise the names or lower the 48px day/hall back to 44. (b) In F3 / F5 / F6 'תנאים' is only 353-356px (55% of the card), the same width as the 48px day line (353px), so the headline does not win by width. Size them with mkopts to ~0.65 of the card. (c) F4 MZ Mix 066 is a near-twin of the main (same heavy rounded block, 456 vs 470px). Replace it with a real different type (thin-tall or scribe pen).",
+  "[general] Hierarchy and whitespace (design-critique): the empty arch top (about 200px) over a stack that ends 54px from the bottom gold rule makes the text look like it slid down. The 16px left shift is visible against the symmetric rule. Both are fixed by fix 2 (b, c).",
+  "[general] Optional, 0 pts (picture, needs a new gate per L99): at 1:1 the shards are perfectly fitted with even grey gaps (inlaid-tile look) and the card lies dead flat over a tray rim. A few loose shards on the napkin would read more real. Moshe has already approved the picture, so only do this if it is remade anyway."
+ ],
+ "rubric_gaps": [
+  "T13 / L105 type class: preflight.py takes the class from the MZ catalog 'kind', so MZ Mix 060 (heavy-modern) and MZ Mix 063 (high-contrast-display) pass as different types although both are his HEAVY BLOCK slot and look the same at phone size. Map MZ kinds to the 4 rotation slots (brush / thin-tall / heavy block / heavy sefer) and compare by slot.",
+  "L116 (name ink >= day/hall ink and 1.15x height) is not in score.py or preflight.py. T20 base (kallah) and 4 of 6 options fail it while machine = 40/40. Add it to M8 or preflight, for the base and every option.",
+  "S5 group-gap ratio (2-3x) is not measured by the machine: M6 passed at 1.6x. Add an ink-gap ratio check.",
+  "S6 'centred on the CARD's centre' is not checked: M3 only checks that the lines share one axis. Compare cx with the measured card or rule centre from the gate (card_px / rule_px).",
+  "M6 measures fill against layout.shape (y 290-1115), not the real card (y 130-1173), so an empty arch top passes. Use the gate's card_px.",
+  "A name face repeated on two designs in a row (L106.5) is not checked by preflight."
+ ],
+ "notes": "Rendered with tools/score.py T20 --render after deleting old /tmp/check_T20_* (machine 40/40, unchanged). All fonts are real (MZ Mix 060, Frank Ruhl Libre Black, David Libre, and every option font); no stand-in seen. preflight.py T20 T19 T18 T3: clean. Looked at the main, the phone view, F1-F6, C1-C2, and the background at 1:1 in four 600px crops (tray/plate, napkin/handle, top spray, bottom spray). Compared side by side with T19 (typography) and D1 (plate concept). Dates are the same as D1, which its checker verified: 23 Kislev 5787 = Thursday Dec 3 2026, parshas Vayeishev. Wording is his tenoyim stack. X8 sizes: small 25-27, English 27, names 62, day/hall 44, headline 158 (exactly at the minimum). 3 families, no tilt, contrast > 7:1, no hard fail. V5 is full only because of the recorded approval from Moshe for a second plate design. If his 'Yes' was not meant to cover repeating D1's plate, V5 concept drops to 0 and the total to 88.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}
