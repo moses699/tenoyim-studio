@@ -16,8 +16,9 @@ Position is kept in STATE.md (next design, round, last score). Every round is lo
    again. Two failed fixes -> a FRESH prompt with the wording fixed (do not keep fixing). At most 5 pictures per design.
 3. TEXT: tools/remake/build.py with the category stack (wed.py / bav.py ...): sizes in three tiers (S1), ONE text hue taken
    from the picture (C3) + at most one accent, the slot's fonts. Run until every pairing prints "clean".
-4. POST locally (tools/remake/post.py) and SCORE: `python3 tools/score.py <ID>` (machine 40) + look at the full and the phone
-   picture and score V1-V8 (eye 60). Write the round in SCORES.md: total, every point lost, the fix chosen.
+4. POST locally (tools/remake/post.py) and SCORE with the INDEPENDENT CHECKER (.claude/skills/design-checker/SKILL.md) - a
+   separate agent / session that did not make the design (machine 40 + eye 60). The maker may pre-check, but the checker's
+   score is the one that counts. Write the round in SCORES.md: total, every point lost, the fix chosen.
 5. FIX the biggest loss first:
    - picture problem (V1-V4, V5) -> back to step 1/2
    - layout / size / colour (M4-M8, V6, V7) -> change the config, back to step 3

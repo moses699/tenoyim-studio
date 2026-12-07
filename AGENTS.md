@@ -58,3 +58,8 @@ request really can't be understood.
 - Never delete a design, a background or a font. Never touch `index.html`.
 - Never copy the competitor's designs (`competitor_link` is for the concept only: a real object, one thing in front,
   a big two-line headline, text in tiers).
+
+
+## Checker
+Every new or remade design is checked by an INDEPENDENT checker before Moshe sees it: follow .claude/skills/design-checker/SKILL.md
+(in Claude Code it is the design-checker skill; in Codex read that file and follow it). The session that made the design does not check it.

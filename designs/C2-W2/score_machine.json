@@ -1,0 +1,18 @@
+{
+ "id": "C2-W2",
+ "machine": 36,
+ "of": 40,
+ "points": {
+  "M1 gate": 8,
+  "M2 options": 3,
+  "M3 centred": 3,
+  "M4 inside + clear of prop": 8,
+  "M5 no overlaps": 6,
+  "M6 fills the card": 4,
+  "M7 colour discipline": 0,
+  "M8 size tiers": 4
+ },
+ "lost": [
+  "text colours: {'neutral': 7, 9: 4, 1: 1} - want one hue + at most one accent on <= 4 lines (C1/C2)"
+ ]
+}
