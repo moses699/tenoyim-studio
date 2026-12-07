@@ -516,3 +516,16 @@ L110 (Dec 7, CH1 checker 92): (1) our own SET-UPS count as taken, like concepts:
   design: heavy-sans (Gladia, Aharoni, Secular...) after heavy-sans is a repeat - preflight checks it; (3) in every colour option both
   headline words take the same colour - post.py now does it; (4) options include one brush/pen face and at most two heavy sans;
   (5) an ORIGINAL claim is checked against the category book's list of HIS objects before it is written.
+L111 (Dec 7, Moshe 07:50 "you analyze his and you answer for me" - answers taken from HIS cards, 87 tenoyim + 33 bavarfen + 28
+  sheva brachos looked at again):
+  (1) LAYOUTS MAY REPEAT. He reuses the same layout all the time (card + flowers in a corner on dozens of tenoyim, the ornate
+  frame tbs-049..053) and even the same background with new text (tbs-041/041e, tbs-045/045e, sb-001/003/004 kraft envelope,
+  ss-006 = sss-001, ss-008 = sss-002, bfm-014 = bfc-010). So L110.1 is relaxed: our own layout may be used again when the OBJECT,
+  the card shape and the palette are clearly different. Only 'looks the same as one of ours side by side at phone size' (same
+  object kind + same layout + same palette) is a repeat. The SET-UPS list stays as information, not a ban.
+  (2) NO FOOD as the sheva brachos picture: none of his sheva brachos cards shows food or cake; his sheva brachos look is
+  elegance - satin, kraft envelopes with a card, a violin under an arch, silver candlesticks with the schedule, black + gold.
+  A tiered fondant wedding cake is not a chassidish sheva brachos picture - do not use it.
+  (3) His pictures rarely carry a 'meaning' at all (card + flowers, frames, textures). The concept half of V5 stays (it is OUR
+  plus), but a picture that is beautiful in HIS language with one clear original touch is the target - do not chase far-out
+  objects that need explaining.

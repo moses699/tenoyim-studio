@@ -109,7 +109,7 @@ EN1 | sheva-brachos | EN1 Sheva Brachos (English) - Sugared Almonds | English sh
 EN3 | bavarfen | EN3 Aufruf (English) - The Ner Tamid | English aufruf (his bfm-015 set-up): banner card with a swallowtail bottom on a walnut stand, brass ner tamid, aron kodesh behind [auto - check]
 EN2 | its-a-boy | EN2 Vach Nacht (English) - Hurricane Candle | English vach nacht (his vn-115 set-up): white card with a top tab, glass hurricane candle + white siddur, powder-blue night room [auto - check]
 
-## SET-UPS used (L110 - pick one that is NOT here)
+## SET-UPS used (information only since L111: a layout may repeat when the object, card shape and palette are clearly different)
 - card on a low easel/stand on a table + tall hero LEFT + small echo lower-RIGHT: T3, CH1; mirrored (hero right, echo lower-left): T7
 - card on a floor easel + furniture hero beside it: W2 (parked, = C2-BO1 chair), T4 (parked)
 - symmetric pair either side of a card in a block: E1, C2-CB2
