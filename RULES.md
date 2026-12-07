@@ -480,3 +480,8 @@ L100 (Dec 7 07:00, W1 badeken: 4 pictures, gate 27 / 24 / 35 / 32): an object th
 L101 (Dec 7 07:50, picture gate on W6): check the HALACHA / MINHAG behind an object before using it - the 'chassan's crown' clashes
   with the post-Churban ban on bridegrooms' crowns (Mishnah Sotah 9:14). Same family as L94 (indoor chuppah, covered mirror).
   W6's crown concept waits for Moshe.
+
+L102 (Dec 7 08:10, E1 passed 96 - lost V6 only because the estimated line heights made uneven real gaps): build.py now REFLOWS on the
+  real ink boxes: lines tagged with a group (tng/wedg/bavg) get exactly GIN_VIS px between lines inside a group and the rest of
+  the room shared evenly between groups (it prints 'group gap'); aim for group gap 2-3x GIN_VIS (set GIN_VIS ~16). Also size the
+  headline to ~65% of the card's inner width (HW = 0.65 x inner width, HMAX high enough) so it is the widest line.

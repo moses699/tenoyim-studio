@@ -2,7 +2,7 @@
 
 ## tenoyim
 - [done] D1 | D1 Tenoyim - The Broken Plate (checker 92 -> fixed -> 95 PASS)
-- [done] E1 | E1 Shtar
+- [done] E1 | E1 Tenoyim - The Shtar and the Witnesses (FIRST-CHECK 96 PASS)
 - [done] F1 | F1 Jerusalem Dawn
 - [done] G0 | G0 Tenoyim - Two Doves
 - [done] T1R | T1R Calla Lilies on Green Velvet

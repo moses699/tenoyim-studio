@@ -1,0 +1,56 @@
+{
+ "id": "E1",
+ "machine": 40,
+ "eye": 56,
+ "total": 96,
+ "pass": true,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Parchment, walnut block, both inkwells and both quills whole inside the picture; the quill tips come within about 15px of the left and right edges but are not cut."
+  ],
+  "V2": [
+   10,
+   "SYMMETRIC pair (P2a): a quill in a crystal inkwell on each side of the shtar, each group about 49% of the picture height (y 505-1210), real proportions, beside the card and clear of the text."
+  ],
+  "V3": [
+   6,
+   "Card measured 60% wide x 70.5% tall (at the bottom of P1, but in it); a real shape - deckled parchment standing in a slotted walnut block with a contact shadow on the table (P6, L93.1)."
+  ],
+  "V4": [
+   6,
+   "Calm, evenly muted plum-grey wall (median saturation 0.15, whole picture 0.14 vs his tenoyim 0.12), soft light, light card; no texture or seams in 1:1 crops of wall, paper, block and table. Walnut table is richer (0.43) but sits below the card, not behind text."
+  ],
+  "V5": [
+   10,
+   "Concept belongs to tenoyim (the shtar tenoyim, signed before two witnesses; quill + paper is one of his tenoyim objects, L78), one-line meaning, new in the registry (only quill/shtar design); the ORIGINAL - two witnesses' quills as a symmetric pair framing the shtar - is clearly seen and is not his tcs-024 (one quill on torn tilted paper in autumn bokeh). Set-up (card on a stand on a wood table) is shared with our T2R/T7/T17/C2-T3, but the symmetric pair and the plum-grey palette make it read as its own picture. Dignified."
+  ],
+  "V6": [
+   4,
+   "Phone: 'תנאים' and the couple read at once, then the day. But the lower half is an even stack, not blocks (S5): ink gaps day 22 / 12 | 26 | hall 9 | 27 | families 22 - the families group sits as close to the address as lines inside a group, and the day group barely separates from the hall. Also the headline is only 364px = 56% of the paper (S2, L93.3: 0.65) and NARROWER than the day line 'ביום ה׳ פרשת וישב' (396px), so the bold day line competes with it."
+  ],
+  "V7": [
+   6,
+   "Deep walnut brown taken from the block and table (#4e3a2a head/names, #33281e body - one hue, no stripes), warm ink on warm cream paper; text sits flat and straight on a straight-on sheet, nothing looks pasted on."
+  ],
+  "V8": [
+   6,
+   "Drugulin CLM Bold = heavy old-sefer type (T2), his tenoyim look (tbs-047 brown heavy 'תנאים'), not a lead font of D1/W12/B9 (T13); T9 'שמחת' 0.58 of 'תנאים'; couple and family in Ozrad CLM Bold, a pen face of a different style class (L95.2, L97.2); 3 families; no T7 signature font exists yet. (Option spread is weak - see fixes - but the base lettering is right.)"
+  ]
+ },
+ "fixes": [
+  "V6 / S5 (L89.3): open the lower half into 3 clear blocks - day + Hebrew date + English date | hall + address | משפחות + כהן ושטערן. Inside a group about 8-12px of ink gap (now day->date 22, משפחות->names 22), BETWEEN groups 2-3x that (now 26 and 27, the families gap equals the inside gaps). Take the room from the inside gaps; keep the last line >= 6% above the block (paper bottom about y 1153).",
+  "S2 / L93.3: 'תנאים' is 364px = 56% of the paper's inner width (655px) and narrower than the bold day line (396px). Raise it toward 0.65 x the inner width (about 420px, size about 225) with 'שמחת' kept at about 0.58, and keep the mid lines at the low end of 0.26-0.30 H so the headline is clearly the widest line on the card (as in his tbs-047 / tcs-012); find the vertical room by tightening the inside-group gaps (fix 1).",
+  "Options (L89.6, L90.4, L81): there is no brush option (T1 - his most common tenoyim headline type; Lulav CLM is in the catalog) and no thin-TALL option (F6 Frank Ruhl Light is thin but not condensed - use Karantina Light or Yehuda CLM Light); F4 Keter YG Bold and F5 Frank Sofer Bold look almost the same - replace one of them. In C1 'Black' 'שמחת' stays brown under a black 'תנאים': set both black. [general] smaller: 'עב״ג הכלה' sits 9px under 'יוסף נ״י' and 24px over 'מרים תחי׳' - it belongs to the kallah, move it about 6-8px down; the crystal inkwells look empty (no ink) - a dark ink line inside would make the witnesses' pens real (L93.1 realism)."
+ ],
+ "rubric_gaps": [
+  "No machine or eye item measures the headline's width against the card and against the widest body line (S2, L93.3): E1's 56% headline, narrower than the day line, passed the machine half. Add to M8 or preflight: headline 0.60-0.75 of the inner card width AND wider than every other line.",
+  "M6 checks fill and the biggest gap, not the S5 ratio: add 'between-group INK gap >= 2x the largest inside-group ink gap' (E1 passed M6 with the families gap equal to the inside gaps; the builder measured centre spacing, the eye sees ink gaps).",
+  "Option spread still has no points (also raised on B5): require a brush (T1) option on tenoyim/wedding when Lulav CLM is available, a real thin-TALL (condensed) option, and no two options in near-identical faces (Keter YG Bold vs Frank Sofer Bold).",
+  "L89.1 'the picture says WHICH simcha' is not in V5's wording: a parchment + two witnesses' quills also fits a kesubah signing (wedding); it passes here because quill + paper is his tenoyim object (tcs-024) and the headline carries it, but V5 should ask the question explicitly."
+ ],
+ "notes": "Render loaded the background and the catalog fonts (Drugulin CLM, Ozrad CLM, David Libre rendered with their own letter forms - no stand-in seen); preflight clean (E1 vs D1 W12 B9); machine 40/40 on base and all 8 options. Measured: card 60% x 70.5%, quill+inkwell groups 49% of the height, saturation wall 0.15 / whole 0.14 / table 0.43; min ink gap between lines 9px (>= 6). Dates checked: 5787 is a leap complete year (RH Shabbos Sep 12 2026 -> RH 5788 Shabbos Oct 2 2027 = 385 days), Kislev 1 = Nov 11, so 23 Kislev = Thursday Dec 3 2026; Bereishis Shabbos Oct 10 -> Vayeishev Shabbos Dec 5 (25 Kislev, Chanukah), so 'ביום ה׳ פרשת וישב' is right. Spelling checked: בשמחת אירוסי בננו החתן / יוסף נ״י / עב״ג הכלה / מרים תחי׳ / שמחת תנאים / כ״ג כסלו תשפ״ז / באולם ארמון / משפחות כהן ושטערן - all correct; English date and address correct. Compared with his tcs-024, tbs-018, tbs-047, tcs-012, tbs-020, tcs-005, tbs-033, tcs-021 and our tenoyim contact sheet (contact.py): same language (deckled paper, heavy sefer brown headline, his stack order), clearly not his picture; his cards carry the longer formal parents' text (בשבח והודיה ... שתתקיים אי״ה ...) - ours is the short set by choice. Second opinion (design:design-critique framework): first look goes to 'תנאים' then the couple - correct; calm and dignified; weaknesses = the bold day line competing with a narrow headline, an even-spaced lower stack, 'עב״ג הכלה' closer to the chassan's name; contrast of the brown inks on the cream paper well above 7:1.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

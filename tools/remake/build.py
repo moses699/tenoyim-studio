@@ -28,13 +28,13 @@ def inside(x, y):
     s = cfg['SHAPE']
     if s[0] == 'rect': return s[1] <= x <= s[3] and s[2] <= y <= s[4]
     _, cx, cy, a, b = s; return ((x - cx) / a) ** 2 + ((y - cy) / b) ** 2 <= 1
-def build(v, pg):
+def build(v, pg, pre=None):
     hf = cfg['PAIR'][v][0]
     open(f'{D}/_m.html', 'w').write(page([dict(id='m', text=cfg.get('MEASURE','תנאים'), font=hf, size=100, color='#000', x=500, y=100)], bg=False))
     pg.goto(f'file://{D}/_m.html'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(250)
     w = pg.evaluate("() => {const r=document.createRange(); r.selectNodeContents(document.querySelector('[data-id]')); return r.getBoundingClientRect().width}")
     hs = max(cfg.get('HMIN', 158), min(round(100 * cfg['HW'] / w), cfg['HMAX']))
-    lines = cfg['LINES'](cfg['PAIR'][v], hs, cfg['COLORS'])
+    lines = pre if pre is not None else cfg['LINES'](cfg['PAIR'][v], hs, cfg['COLORS'])
     for l in lines: l.setdefault('x', cfg['CX']); l.setdefault('align', 'center'); l.setdefault('line_height', 1.2)
     open(f'{D}/p_{v}.html', 'w').write(page(lines))
     pg.goto(f'file://{D}/p_{v}.html'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(700)
@@ -46,6 +46,25 @@ def build(v, pg):
         pg.screenshot(path=f'{D}/_one.png', omit_background=True)
         bb = Image.open(f'{D}/_one.png').getchannel('A').point(lambda a: 255 if a > 90 else 0).getbbox()
         boxes.append(dict(id=l['id'], l=bb[0], t=bb[1], r=bb[2], b=bb[3]))
+    if any('grp' in l for l in lines) and not getattr(build, '_reflowed', False):
+        # S5 reflow on the REAL ink boxes: visible gap inside a group = GIN_VIS, the rest shared evenly between groups
+        bx = {x['id']: x for x in boxes}; gv = cfg.get('GIN_VIS', 10)
+        order = [l for l in lines if l['id'] in bx]
+        top = min(bx[l['id']]['t'] for l in order); bot = max(bx[l['id']]['b'] for l in order)
+        grps = []
+        for l in order:
+            if not grps or grps[-1][0]['grp'] != l['grp']: grps.append([l])
+            else: grps[-1].append(l)
+        ink = sum(bx[l['id']]['b'] - bx[l['id']]['t'] for l in order) + gv * sum(len(g) - 1 for g in grps)
+        gap = (bot - top - ink) / max(1, len(grps) - 1)
+        cur = top
+        for g in grps:
+            for i, l in enumerate(g):
+                b = bx[l['id']]; l['y'] += round(cur - b['t']); cur += (b['b'] - b['t']) + (gv if i < len(g) - 1 else 0)
+            cur += gap
+        build._reflowed = True; build._gap = round(gap)
+        r = build(v, pg, lines); build._reflowed = False
+        return r
     probs = [f'{i} font not loaded' for i, ok in okf if not ok]
     for x in boxes:
         if not all(inside(px, py) for px in (x['l'], x['r']) for py in (x['t'], x['b'])): probs.append(f"{x['id']} outside {x}")
@@ -61,8 +80,8 @@ def build(v, pg):
     if hw and not 0.55 <= hw <= 0.78: warn.append(f'headline {hw:.0%} of the card (S2 55-75%)')
     for nid in ('script-1', 'name-1'):
         if nid in bx and 'headline' in bx and (bx[nid]['r'] - bx[nid]['l']) > (bx['headline']['r'] - bx['headline']['l']) * 1.02: warn.append(f'{nid} wider than the headline')
-    json.dump(dict(lines=lines, hs=hs, boxes=boxes, headline_w=round(hw, 3)), open(f'{D}/design_{v}.json', 'w'), ensure_ascii=False, indent=1)
-    print(v, hf, hs, 'clean' if not probs else probs, ('| WARN ' + '; '.join(warn)) if warn else '')
+    json.dump(dict(lines=[{k: x for k, x in l.items() if k != 'grp'} for l in lines], hs=hs, boxes=boxes, headline_w=round(hw, 3)), open(f'{D}/design_{v}.json', 'w'), ensure_ascii=False, indent=1)
+    print(v, hf, hs, 'clean' if not probs else probs, ('| WARN ' + '; '.join(warn)) if warn else '', f'| group gap {getattr(build, "_gap", "-")}')
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1440})
     for v in cfg['PAIR']: build(v, pg)

@@ -29,9 +29,10 @@ def stack(p, hs, C, top, bottom, mid=48, name=62, fam=54, nf=None, gin=10, small
     gh = [sum(h(l) for l in g) + gin * (len(g) - 1) for g in groups]
     gap = ((bottom - top) - sum(gh)) / (len(groups) - 1)
     y = top; out = []
-    for g, H in zip(groups, gh):
+    for gi, (g, H) in enumerate(zip(groups, gh)):
         yy = y
         for l in g:
+            l['grp'] = gi
             l['y'] = round(yy + h(l) / 2); yy += h(l) + gin; out.append(l)
         y += H + gap
     stack.gap = round(gap)
