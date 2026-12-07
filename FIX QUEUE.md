@@ -28,7 +28,7 @@
 - [done] C2-W3 | C2-W3 Wedding - The First Mitzvah
 - [done] W10 | W10 Wedding - Golden Apples
 - [todo] W11 | W11 Wedding - The Garden Gate (checker 68: new picture, real-size closed gate, one hue, groups)
-- [done] W12 | W12 Wedding - Under the Chuppah (new; waiting for the checker)
+- [todo] W12 | W12 Wedding - Under the Chuppah (checker 92: real-size chuppah on the ground, lettering T13/brush/name face)
 
 ## bavarfen
 - [done] B1 | B1 Bavarfen - Candies at the Aufruf

@@ -1,0 +1,57 @@
+{
+ "id": "W12",
+ "machine": 40,
+ "eye": 52,
+ "total": 92,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Card, brass base and every text line whole. The canopy corner runs off the top edge, but that is the planned close-up (like a branch running off, P9), and the pole capital and the fringe are whole. The plinth runs off the bottom and left, which is fine."
+  ],
+  "V2": [
+   10,
+   "Object on one side (P2c): the gilded chuppah pole with its fringed canopy fills the right side top to bottom (pole about 67% of the height), BESIDE the card. Only the fringe tips come near the card's top-right corner, never the text. Photographic and real-looking (P3, P10 look)."
+  ],
+  "V3": [
+   6,
+   "Bowed canopy-like top, thin gold edge with visible thickness, slim brass base with a reflection on the marble: a real object with a real shape (P6, L93.1). 74% of the height. Width 57% (62-677px) is just under P1's 60%. Borderline, not docked, but see fixes."
+  ],
+  "V4": [
+   6,
+   "Pale pearl sky, blurred limestone courtyard, white flowers. Background saturation median 0.08 (his wedding median 0.07), light overall, evenly muted with no seams or boxes. Full-size crops of the canopy, pole carving, marble and card show no AI scaly or crackled texture."
+  ],
+  "V5": [
+   5,
+   "Concept fits a wedding perfectly (the chuppah, בית נאמן בישראל) and is dignified, and the chuppah is in none of his 36 wedding cards and none of our 11 wedding pictures. Two faults: (1) the ORIGINAL claim 'the chuppah itself at real size' is not what the picture shows. The pole stands ON the card's marble plinth, level with the card's base, so it reads as a table-high gilded column with a tasselled curtain swag (palace drapery), not a 2.5m chuppah (L92.2 'the idea must be SEEN', P10 proportions). The flat canopy overhead, the thing that says chuppah, is not seen. (2) The registry itself leaves C2-H1 open as a cousin ('ask Moshe which keeps it'): same object, and the Torah's chuppah carries the same wedding meaning (L82 near cousin). Also note that the chuppah was used and replaced twice before in our wedding set (old W2 'chuppah under the stars, silk tassels'; C2-W3 'chuppah candles', logged as a repeat)."
+  ],
+  "V6": [
+   8,
+   "Phone (390px): 'חתונה' reads first, then the chassan's name, then 'דינסטאג נאכט' and 'אולם ארמון'. Five clear blocks with gaps between groups about 3x the gaps inside them (S5). The smallest lines (27-28px) still read."
+  ],
+  "V7": [
+   6,
+   "One warm gold-brown family taken from the gilded pole (#5a4214 accent on headline, שמחת, hall and name; #3b2f1a body). Warm ink on a warm picture (C1-C3, C5, C7); contrast well over 7:1. Nothing looks pasted on. (Option C2 navy is cool ink on this warm picture: see fixes.)"
+  ],
+  "V8": [
+   3,
+   "Heavy sefer T2 over a thin שמחת (T9) fits his chassidish wedding cards. But T13 is broken: the headline font Frank Ruhl Libre Black is B8's lead font (B8 is 2 designs back), and the same font leads our W11 and C2-W1 weddings too. L90.5 is broken: every Hebrew line except the name is Frank Ruhl (headline, שמחת, day, hall, body), just as B2/B8 were. The 'second face' for the name (Frank Sofer Bold) is another heavy square sefer that is hard to tell from the headline. T9 small word is 0.50 of the big one (L90.2 says about 0.6). No T1 brush option, although brush is his favourite wedding headline type. No T7 signature font exists yet (not docked)."
+  ]
+ },
+ "fixes": [
+  "V5 (L92.2, P10, O2, L82): make the picture SAY 'a real chuppah'. The pole must stand on the ground (it may run off the bottom edge) behind or beside the plinth, NOT on the card's plinth, and it must rise well above the card. Show more of the canopy as a flat velvet roof overhead with its fringed valance, not a curtain swag hanging down the pole. Keep the card off-centre left and the pole beside it (L85), and keep the open sky (L94). Before or with this, get Moshe's ruling on the registry's open C2-H1 cousin (or give C2-H1 its new concept: it is [todo] in FIX QUEUE).",
+  "V8 (T13, L90.5, L90.2): change the lead headline font. Frank Ruhl Libre Black is B8's lead font (within the last 3) and W11/C2-W1's. Use a different heavy face (e.g. Keter YG Bold, Drugulin CLM Bold, Hadassah Bold, Yehuda CLM Bold) or a T1 brush, his favourite for 'שמחת / חתונה'. Set the body and small lines in a different family from Frank Ruhl (e.g. David Libre). Make the name's face clearly different from the headline. Bring the small word to about 0.6 of 'חתונה'. Add one T1 brush headline option.",
+  "[general] Hierarchy and colour polish: the name 'יוסף יצחק כהן' (about 425px wide) is WIDER than 'חתונה' (about 365px, 59% of the card). Make the headline about 0.65 of the inner width (L93.3, about 400px) and/or the name about 70px so the headline wins clearly. Replace the C2 navy colour option, which is cool ink on a warm gold picture (C7), with a warm one (deep wine #5a1e24 or espresso #2e2414). Widen the card to at least 60% of the width (P1, now 57%). The stack sits a little low (about 10% band at the top, 5% at the bottom, S4): raise it about 20px."
+ ],
+ "rubric_gaps": [
+  "V2/P10: there is no check that the object's SCALE is believable against the card and the surface it stands on. W12's chuppah pole stands on a tabletop plinth beside the card, so a 'real size' object reads as a table ornament.",
+  "T13 / L90.5 can be checked by machine: add to score.py a check that the lead font is not used by the last 3 designs and that the body family is not the same as the last design's. Today M1-M8 give 40/40 while V8 loses for it.",
+  "M1 checks the contrast of colour options but not their temperature (C7): a navy option on a warm gold picture passes the machine.",
+  "[general] Add 'the headline is the widest/heaviest line; the name may not be wider than the headline' to V6 or M8.",
+  "V5: say how to score a concept that the registry itself marks as an unresolved cousin ('ask Moshe'). Today the checker must judge it alone."
+ ],
+ "notes": "Render loaded the background and every font (the Google fonts Frank Ruhl Libre Light/Medium and Karantina from local copies; Frank Sofer Bold checked against a PIL specimen). There was no stand-in font. Dates checked: 5 Teves 5787 = Tuesday Dec 15, 2026 (Rosh Hashana 5787 = Sept 12, 2026). Wording matches his wedding stack. All 8 options looked at (F1-F6, C1, C2): no overlaps, all inside the card. Compared with his 36 wedding cards (none shows a chuppah; his wc-014/wc-024 use the same 'tall object beside a card on a stone plinth' set-up, which is allowed under L88) and our 11 wedding pictures (none repeats this picture). Second opinion (design:design-critique): reading order is good and the contrast is high. The eye goes first to the very saturated gold pole, then the headline. The name competes with the headline in width and weight, and the vertical margins are a little bottom-heavy.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

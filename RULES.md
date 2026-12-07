@@ -443,3 +443,9 @@ L93 (Dec 7 02:50, checker on B9 94 / B3 89 / W11 68): designs made before L89-L9
 L94 (Dec 7 03:20, picture gate on W12): know the minhag behind the picture - a chassidish chuppah is under the OPEN SKY (Rema EH
   61:1), never in a ballroom. Before a picture, ask: would a chassidish family see anything 'not ours' (indoor chuppah, Gothic
   church, Moorish mihrab, women shown, modern-orthodox style)? Wedding backs are very light: his median saturation 0.07.
+
+L95 (Dec 7 03:50, checker on W12 92): PREFLIGHT before the first check (tools/preflight.py): (1) T13 - the base headline font
+  must not be the lead font of the last 3 designs; (2) the name face is a different STYLE from the headline (not two heavy square
+  sefer faces); (3) at most one design in three has every Hebrew line in one family; (4) small headline word 0.55-0.65 of the big
+  one; (5) the name is not wider than the headline; (6) colour options keep the picture's warmth (no cool navy on a warm gold
+  picture, C7); (7) objects at REAL scale - a chuppah pole stands on the ground and rises above the card, never on its plinth.
