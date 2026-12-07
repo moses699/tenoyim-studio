@@ -1,12 +1,13 @@
 """CHANUKAH stack with real GROUPS (S5): his ch-030 order - בס"ד + invite, 'מסיבת' small over a big 'חנוכה' (T9),
 the night + date + lighting time, the place, the hosts. Hosts in a second face nf (L90.3). One hue (C1)."""
-def stack(p, hs, C, top, bottom, mid=50, name=56, nf=None, gin=10, small_ratio=0.55, drop=()):
+def stack(p, hs, C, top, bottom, mid=50, name=56, nf=None, gin=10, small_ratio=0.55, drop=(), split_invite=False):
     hf, reg, bold = p
     nf = nf or bold
     L = lambda i, t, f, sz, col, role='small', **k: dict(id=i, role=role, text=t, font=f, size=sz, color=col, **k)
     groups = [
         [L('small-1', 'בס״ד', reg, 30, C['ink']),
-         L('small-2', 'הננו מתכבדים להזמין את כל המשפחה והידידים', reg, 31, C['ink'])],
+         *([L('small-2', 'הננו מתכבדים להזמין', reg, 31, C['ink']), L('small-2b', 'את כל המשפחה והידידים', reg, 31, C['ink'])] if split_invite else
+           [L('small-2', 'הננו מתכבדים להזמין את כל המשפחה והידידים', reg, 31, C['ink'])])],
         [L('script-0', 'מסיבת', hf, round(small_ratio * hs), C['head'], 'script'),
          L('headline', 'חנוכה', hf, hs, C['head'], 'headline', line_height=0.95)],
         [L('small-0', 'שתתקיים אי״ה', reg, 30, C['ink']),
