@@ -5423,5 +5423,155 @@
    "אויפרוף": 2.329,
    "תנאים": 1.888
   }
+ },
+ {
+  "name": "MZ Mix 055",
+  "file": "MZ-Mix-055.ttf",
+  "kind": "heavy-modern",
+  "letters": "round",
+  "like_his_family": "FbKazefet",
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "judge_score": 99.2,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 4.304,
+   "תנאים": 3.222
+  },
+  "batch": "batch5"
+ },
+ {
+  "name": "MZ Mix 056",
+  "file": "MZ-Mix-056.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "flourish",
+  "like_his_family": "LiaMizrahy",
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "judge_score": 92.3,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.73,
+   "תנאים": 2.963
+  },
+  "batch": "batch5"
+ },
+ {
+  "name": "MZ Mix 057",
+  "file": "MZ-Mix-057.ttf",
+  "kind": "condensed",
+  "letters": "block",
+  "like_his_family": "FbJabutinskiHebEng-Con",
+  "jobs": [
+   "tall headline",
+   "date/time line"
+  ],
+  "judge_score": 93.6,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.083,
+   "תנאים": 1.795
+  },
+  "batch": "batch5"
+ },
+ {
+  "name": "MZ Mix 059",
+  "file": "MZ-Mix-059.ttf",
+  "kind": "light-modern",
+  "letters": "block",
+  "like_his_family": "FbEgoSans",
+  "jobs": [
+   "body",
+   "small lines"
+  ],
+  "judge_score": 90.4,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.479,
+   "תנאים": 2.992
+  },
+  "batch": "batch5"
+ },
+ {
+  "name": "MZ Mix 060",
+  "file": "MZ-Mix-060.ttf",
+  "kind": "heavy-modern",
+  "letters": "round",
+  "like_his_family": "FbSamur",
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "judge_score": 92.0,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.965,
+   "תנאים": 3.054
+  },
+  "batch": "batch5"
+ },
+ {
+  "name": "MZ Mix 061",
+  "file": "MZ-Mix-061.ttf",
+  "kind": "light-modern",
+  "letters": "block",
+  "like_his_family": "FbSingulari",
+  "jobs": [
+   "body",
+   "small lines"
+  ],
+  "judge_score": 91.7,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.428,
+   "תנאים": 2.797
+  },
+  "batch": "batch5"
+ },
+ {
+  "name": "MZ Mix 063",
+  "file": "MZ-Mix-063.ttf",
+  "kind": "high-contrast-display",
+  "letters": "block",
+  "like_his_family": "FbOriya",
+  "jobs": [
+   "headline"
+  ],
+  "judge_score": 94.0,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.277,
+   "תנאים": 2.724
+  },
+  "batch": "batch5"
+ },
+ {
+  "name": "MZ Narrow 08",
+  "file": "MZ-Narrow-08.ttf",
+  "kind": "narrow-heavy",
+  "letters": "block",
+  "like_his_family": "STUDIO narrow heavy (his heavy weight, condensed width)",
+  "jobs": [
+   "headline"
+  ],
+  "judge_score": 97.6,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.16,
+   "תנאים": 1.761
+  },
+  "batch": "batch5"
  }
 ]

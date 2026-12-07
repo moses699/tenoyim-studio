@@ -539,3 +539,6 @@ L112 (Dec 7, B12 checker 85): (1) preflight now also compares with the latest ch
 L113 (Dec 7, B2 picture gate - hard fail): NOTHING may rest on seforim - no hat, shtreimel, becher, cup, card or cloth on a
   sefer or a stack of seforim (bizayon seforim; Kitzur SA 28:9 - only another sefer may go on a sefer). promptlint checks it.
   Seforim in a picture stand or lie on their own, spines to the right, with nothing on top.
+L114 (Dec 7, B16 tas): the image model put a CROSS finial on the Torah crown (Christian crown shape). Any crown, Torah crown or
+  breastplate: write 'a small crown topped by a plain round silver ball, NO cross, no fleur-de-lis' - and check every crown at 1:1
+  before the gate. A cross anywhere is a hard fail (retouch it out or redo).
