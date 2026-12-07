@@ -9,7 +9,7 @@ F1 | tenoyim | Jerusalem Old City at dawn through a stone window (almond twig) |
 G0 | tenoyim | TWO PORCELAIN DOVES facing each other on a marble mantel | the pair, 'yonasi' (Dec 6, new)
 T1R | tenoyim | calla lilies on green velvet | the only flower design in tenoyim
 T2R | tenoyim | VINTAGE ROTARY TELEPHONE on a hall table | the mazel tov call (Dec 6, new)
-T3 | tenoyim | marble slab + vodka in an ice bucket | the l'chaim (the only l'chaim drink now)
+T3 | tenoyim | L'CHAIM - LEKACH UN BRONFEN: schnapps bottle frozen into a block of ice on a pewter tray + honey cake on a walnut board, clipped-corner ivory card on a brass easel, greige wall | the l'chaim over bronfen and lekach (the only l'chaim drink now; Dec 7 remake, was marble slab + vodka bucket)
 T4 | tenoyim | -> THE KNOT: two silk ribbons (navy + gold) tied in one knot | two families tied together (Dec 6, new)
 T7 | tenoyim | YOUNG OAK SAPLING in a terracotta pot | a new family tree planted (Dec 6, new)
 T8 | tenoyim | gift tag + white roses | the tenoyim as a gift

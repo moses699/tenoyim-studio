@@ -1,36 +1,24 @@
 {
   "id": "T3",
-  "title": "T3 Marble at Dusk",
+  "title": "T3 Tenoyim - L'chaim: Lekach un Bronfen",
   "status": "new",
   "size": [
     1080,
     1440
   ],
   "background": "designs/T3/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tks-001",
-  "idea": "The l'chaim of the tenoyim: a chipped white marble slab on an old stone wall in an olive grove at dusk, a silver ice bucket with chilled vodka and two shot glasses in front - remade Dec 6 with the new rules.",
+  "competitor_link": "https://ihopetoseeyou.com/card/tca-004",
+  "idea": "The l'chaim of the tenoyim evening: when the tenoyim are read and the plate is broken, everyone says l'chaim over bronfen and lekach. A frosted schnapps bottle stands frozen into a block of real ice on a low pewter tray on the left; a glossy honey cake with two cut slices lies on a walnut board at the bottom right, in front of the brass easel foot of a tall clipped-corner ivory card; pale greige wall, white linen, muted evenly. ORIGINAL: the bottle frozen into a block of ice - the bronfen made ready for the l'chaim - paired with the lekach, and no glasses at all; his l'chaim cards show bottles with cups. His tenoyim card: opening, the couple (both names in a second face, Ellinia), 'שמחת' small over a big 'תנאים' (T9), day + date + time, hall, the families; groups reflowed on the real ink (S5). All text one honey brown taken from the cake.",
   "ornaments": [],
   "lines": [
     {
-      "id": "small-1",
-      "role": "small",
-      "text": "בס״ד",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#34312d",
-      "y": 240,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
       "id": "small-2",
       "role": "small",
-      "text": "ברוב שבח והודיה להשי״ת הננו מתכבדים",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#34312d",
-      "y": 282,
+      "text": "בשבח והודיה להשי״ת הננו מתכבדים",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 26,
+      "color": "#3a2414",
+      "y": 178,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -38,35 +26,73 @@
     {
       "id": "small-3",
       "role": "small",
-      "text": "להזמין את קרובינו ומכירינו להשתתף בשמחתינו",
-      "font": "David Libre Medium",
+      "text": "להזמין את קרובינו ומכירינו להשתתף",
+      "font": "Frank Ruhl Libre Medium",
       "size": 26,
-      "color": "#34312d",
-      "y": 316,
+      "color": "#3a2414",
+      "y": 215,
       "x": 648,
       "align": "center",
       "line_height": 1.2
     },
     {
-      "id": "big-1",
-      "role": "big",
-      "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
-      "font": "David Libre Bold",
-      "size": 37,
-      "color": "#34312d",
-      "y": 372,
+      "id": "small-a",
+      "role": "small",
+      "text": "בשמחת אירוסי בננו החתן",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 27,
+      "color": "#3a2414",
+      "y": 274,
       "x": 648,
       "align": "center",
       "line_height": 1.2
     },
     {
-      "id": "big-2",
+      "id": "name-1",
       "role": "big",
-      "text": "עב״ג הכלה מרים תחי׳",
-      "font": "David Libre Bold",
-      "size": 37,
-      "color": "#34312d",
-      "y": 416,
+      "text": "יוסף נ״י",
+      "font": "Ellinia CLM Bold",
+      "size": 62,
+      "color": "#5a3416",
+      "letter_spacing": 0,
+      "y": 325,
+      "x": 648,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-b",
+      "role": "small",
+      "text": "עב״ג הכלה",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 27,
+      "color": "#3a2414",
+      "y": 383,
+      "x": 648,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "big",
+      "text": "מרים תחי׳",
+      "font": "Ellinia CLM Bold",
+      "size": 62,
+      "color": "#5a3416",
+      "letter_spacing": 0,
+      "y": 433,
+      "x": 648,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-0",
+      "role": "script",
+      "text": "שמחת",
+      "font": "Lulav CLM",
+      "size": 92,
+      "color": "#5a3416",
+      "y": 526,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -74,35 +100,23 @@
     {
       "id": "headline",
       "role": "headline",
-      "text": "שמחת\nתנאים",
-      "font": "Frank Ruhl Libre Black",
-      "size": 200,
-      "color": "#2b2b30",
-      "y": 600,
-      "line_height": 0.92,
+      "text": "תנאים",
+      "font": "Lulav CLM",
+      "size": 158,
+      "color": "#5a3416",
+      "line_height": 0.95,
+      "y": 633,
       "x": 648,
       "align": "center"
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#34312d",
-      "y": 788,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
     },
     {
       "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
-      "font": "David Libre Bold",
-      "size": 44,
-      "color": "#4a5326",
-      "y": 838,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 52,
+      "color": "#3a2414",
+      "y": 743,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -110,11 +124,11 @@
     {
       "id": "small-5",
       "role": "small",
-      "text": "כ״ג כסלו תשפ״ז",
-      "font": "David Libre Medium",
+      "text": "כ״ג כסלו תשפ״ז  ·  בשעה 8:30 בערב",
+      "font": "Frank Ruhl Libre Medium",
       "size": 27,
-      "color": "#34312d",
-      "y": 880,
+      "color": "#3a2414",
+      "y": 788,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -123,11 +137,11 @@
       "id": "english-1",
       "role": "english",
       "text": "Thursday, December 3, 2026",
-      "font": "David Libre Medium",
-      "size": 28,
-      "color": "#34312d",
-      "y": 914,
+      "font": "Frank Ruhl Libre Medium",
+      "size": 27,
+      "color": "#3a2414",
       "dir": "ltr",
+      "y": 826,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -136,10 +150,10 @@
       "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
-      "font": "David Libre Bold",
-      "size": 44,
-      "color": "#4a5326",
-      "y": 968,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 52,
+      "color": "#3a2414",
+      "y": 905,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -148,35 +162,23 @@
       "id": "english-2",
       "role": "english",
       "text": "1250 Ocean Ave | Brooklyn, NY",
-      "font": "David Libre Medium",
-      "size": 28,
-      "color": "#34312d",
-      "y": 1010,
-      "dir": "ltr",
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "בשעה 8:00 בערב",
-      "font": "David Libre Medium",
+      "font": "Frank Ruhl Libre Medium",
       "size": 27,
-      "color": "#34312d",
-      "y": 1046,
+      "color": "#3a2414",
+      "dir": "ltr",
+      "y": 957,
       "x": 648,
       "align": "center",
       "line_height": 1.2
     },
     {
-      "id": "small-7",
+      "id": "small-8",
       "role": "small",
-      "text": "ידידינו המצפים לבואכם",
-      "font": "David Libre Medium",
+      "text": "משפחות",
+      "font": "Frank Ruhl Libre Medium",
       "size": 25,
-      "color": "#34312d",
-      "y": 1090,
+      "color": "#3a2414",
+      "y": 1018,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -185,10 +187,11 @@
       "id": "script-1",
       "role": "script",
       "text": "כהן ושטערן",
-      "font": "Frank Ruhl Libre Black",
+      "font": "Ellinia CLM Bold",
       "size": 50,
-      "color": "#2b2b30",
-      "y": 1140,
+      "color": "#5a3416",
+      "letter_spacing": 0,
+      "y": 1057,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -199,95 +202,308 @@
   "options": [
     {
       "id": "F1",
-      "label": "Frank Ruhl Libre Black",
-      "note": "His heavy black type (tbs-047): looks carved into the stone. (Claude's pick)",
-      "swatch": "#2b2b30",
+      "label": "Lulav (round heavy)",
+      "note": "Round heavy letters",
+      "swatch": "#5a3416",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "Romm Vilna Title",
-      "note": "Old sefer title letters: very classic.",
-      "swatch": "#2b2b30",
+      "label": "Karantina Bold (tall)",
+      "note": "Tall condensed bold",
+      "swatch": "#5a3416",
       "set": {
-        "headline": {
-          "font": "Romm Vilna Title"
+        "small-a": {
+          "y": 267
         },
-        "script-1": {
-          "font": "Romm Vilna Title"
+        "name-1": {
+          "y": 318
+        },
+        "small-b": {
+          "y": 376
+        },
+        "name-2": {
+          "y": 426
+        },
+        "script-0": {
+          "font": "Karantina Bold",
+          "size": 133,
+          "y": 509
+        },
+        "headline": {
+          "font": "Karantina Bold",
+          "size": 230,
+          "y": 628
+        },
+        "big-3": {
+          "y": 757
+        },
+        "small-5": {
+          "y": 802
+        },
+        "english-1": {
+          "y": 840
+        },
+        "big-4": {
+          "y": 912
+        },
+        "english-2": {
+          "y": 964
         }
       }
     },
     {
       "id": "F3",
-      "label": "Noto Serif Hebrew Bold",
-      "note": "Classic serif, lighter.",
-      "swatch": "#2b2b30",
+      "label": "Yehuda (round sans)",
+      "note": "Round sans letters",
+      "swatch": "#5a3416",
       "set": {
-        "headline": {
-          "font": "Noto Serif Hebrew Bold"
+        "small-a": {
+          "y": 279
         },
-        "script-1": {
-          "font": "Noto Serif Hebrew Bold"
+        "name-1": {
+          "y": 330
+        },
+        "small-b": {
+          "y": 388
+        },
+        "name-2": {
+          "y": 438
+        },
+        "script-0": {
+          "font": "Yehuda CLM Bold",
+          "size": 100,
+          "y": 535
+        },
+        "headline": {
+          "font": "Yehuda CLM Bold",
+          "size": 172
+        },
+        "big-3": {
+          "y": 731
+        },
+        "small-5": {
+          "y": 776
+        },
+        "english-1": {
+          "y": 814
+        },
+        "big-4": {
+          "y": 900
+        },
+        "english-2": {
+          "y": 952
         }
       }
     },
     {
       "id": "F4",
-      "label": "Miriam Libre Bold",
-      "note": "Clean modern: easy on a phone.",
-      "swatch": "#2b2b30",
+      "label": "Hadassah (classic heavy)",
+      "note": "Classic heavy Hebrew",
+      "swatch": "#5a3416",
       "set": {
-        "headline": {
-          "font": "Miriam Libre Bold",
-          "size": 198
+        "small-a": {
+          "y": 280
         },
-        "script-1": {
-          "font": "Miriam Libre Bold"
+        "name-1": {
+          "y": 331
+        },
+        "small-b": {
+          "y": 389
+        },
+        "name-2": {
+          "y": 439
+        },
+        "script-0": {
+          "font": "Hadassah Bold",
+          "size": 93,
+          "y": 539
+        },
+        "headline": {
+          "font": "Hadassah Bold",
+          "size": 161,
+          "y": 637
+        },
+        "big-3": {
+          "y": 730
+        },
+        "small-5": {
+          "y": 775
+        },
+        "english-1": {
+          "y": 813
+        },
+        "big-4": {
+          "y": 899
+        },
+        "english-2": {
+          "y": 951
         }
       }
     },
     {
       "id": "F5",
-      "label": "Keter YG Medium",
-      "note": "His thin classic type (the old T3 font).",
-      "swatch": "#2b2b30",
+      "label": "Keter (square sefer)",
+      "note": "Square sefer letters",
+      "swatch": "#5a3416",
       "set": {
-        "headline": {
-          "font": "Keter YG Medium"
+        "small-a": {
+          "y": 272
         },
-        "script-1": {
-          "font": "Keter YG Medium"
+        "name-1": {
+          "y": 323
+        },
+        "small-b": {
+          "y": 381
+        },
+        "name-2": {
+          "y": 431
+        },
+        "script-0": {
+          "font": "Keter YG Bold",
+          "size": 112,
+          "y": 524
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 193,
+          "y": 636
+        },
+        "big-3": {
+          "y": 746
+        },
+        "small-5": {
+          "y": 791
+        },
+        "english-1": {
+          "y": 829
+        },
+        "big-4": {
+          "y": 907
+        },
+        "english-2": {
+          "y": 959
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "Frank Ruhl Black (sefer)",
+      "note": "Heavy sefer letters",
+      "swatch": "#5a3416",
+      "set": {
+        "small-a": {
+          "y": 275
+        },
+        "name-1": {
+          "y": 326
+        },
+        "small-b": {
+          "y": 384
+        },
+        "name-2": {
+          "y": 434
+        },
+        "script-0": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 106,
+          "y": 523
+        },
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 182,
+          "y": 625
+        },
+        "big-3": {
+          "y": 740
+        },
+        "small-5": {
+          "y": 785
+        },
+        "english-1": {
+          "y": 823
+        },
+        "big-4": {
+          "y": 904
+        },
+        "english-2": {
+          "y": 956
         }
       }
     },
     {
       "id": "C1",
-      "label": "Frank Ruhl Libre Black - olive",
-      "note": "Same font, deep olive green.",
-      "swatch": "#3f4a26",
+      "label": "Black",
+      "note": "headline and names black",
+      "swatch": "#1d1b1c",
       "set": {
         "headline": {
-          "color": "#3f4a26"
+          "color": "#1d1b1c"
         },
         "script-1": {
-          "color": "#3f4a26"
+          "color": "#1d1b1c"
+        },
+        "script-0": {
+          "color": "#2a2220"
+        },
+        "name-1": {
+          "color": "#1d1b1c"
+        },
+        "name-2": {
+          "color": "#1d1b1c"
         }
       }
     },
     {
       "id": "C2",
-      "label": "Frank Ruhl Libre Black - warm brown",
-      "note": "Same font, warm brown.",
-      "swatch": "#4a2a14",
+      "label": "Dark honey",
+      "note": "headline and names dark honey",
+      "swatch": "#4a2a10",
       "set": {
         "headline": {
-          "color": "#4a2a14"
+          "color": "#4a2a10"
         },
         "script-1": {
-          "color": "#4a2a14"
+          "color": "#4a2a10"
+        },
+        "script-0": {
+          "color": "#3a2414"
+        },
+        "name-1": {
+          "color": "#4a2a10"
+        },
+        "name-2": {
+          "color": "#4a2a10"
         }
       }
     }
-  ]
+  ],
+  "card_size": [
+    0.61,
+    0.71
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      372,
+      150,
+      923,
+      1095
+    ],
+    "block": [
+      [
+        0,
+        560,
+        316,
+        1250
+      ],
+      [
+        560,
+        1150,
+        1080,
+        1440
+      ]
+    ],
+    "cx": 648
+  }
 }
