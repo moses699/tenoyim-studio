@@ -109,6 +109,8 @@ EN1 | sheva-brachos | EN1 Sheva Brachos (English) - Sugared Almonds | English sh
 EN3 | bavarfen | EN3 Aufruf (English) - The Ner Tamid | English aufruf (his bfm-015 set-up): banner card with a swallowtail bottom on a walnut stand, brass ner tamid, aron kodesh behind [auto - check]
 EN2 | its-a-boy | EN2 Vach Nacht (English) - Hurricane Candle | English vach nacht (his vn-115 set-up): white card with a top tab, glass hurricane candle + white siddur, powder-blue night room [auto - check]
 
+T18 | tenoyim | THE SAND BEGINS TO RUN: tall brass-and-walnut hourglass, sand running, scallop-topped ivory card hung from a brass wall knob above a bleached-ash console, three blush roses as echo, cream wall | the tenoyim set the time of the chuppah - the count to the chuppah begins (Dec 7, new)
+
 ## SET-UPS used (information only since L111: a layout may repeat when the object, card shape and palette are clearly different)
 - card on a low easel/stand on a table + tall hero LEFT + small echo lower-RIGHT: T3, CH1; mirrored (hero right, echo lower-left): T7
 - card on a floor easel + furniture hero beside it: W2 (parked, = C2-BO1 chair), T4 (parked)
@@ -116,3 +118,4 @@ EN2 | its-a-boy | EN2 Vach Nacht (English) - Hurricane Candle | English vach nac
 - card in a walnut/wood easel + plant growing over it: T17
 - the object IS the card (platter): D1
 - card standing ON the hero object: T4 set-up 2 (parked)
+- card HUNG on the wall from one knob by a cord, foot just above a console + tall hero standing on the console RIGHT (not covering the card) + low lying echo lower-LEFT: T18

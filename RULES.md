@@ -510,6 +510,8 @@ L108 (Dec 7, W2 picture gate): never put a sefer (Tehillim, siddur, bentcher, ch
 L109 (Dec 7, W2 gate): compare a new picture with EVERY category's backgrounds, not only its own: `python3 tools/contact.py all new.jpg`
   (the kallah's chair repeated the other chat's C2-BO1 Kisei shel Eliyahu). Also: when a concept fails the gate twice on the same
   picture KIND, drop the concept - do not spend a 3rd picture on it.
+  L109 note (Dec 7, B2 bimah steps): this counts when the CONCEPT/picture kind fails (V5 concept half, or the same object fault twice).
+  When V5 is full and each gate names DIFFERENT, fixable build faults (stair construction, a wall stain), one 3rd picture is allowed - written here so it is not a silent exception.
 L110 (Dec 7, CH1 checker 92): (1) our own SET-UPS count as taken, like concepts: 'card on a low brass/wood easel + tall object
   left + small echo lower-right on a table' is now used by T3, T7 (mirrored) and CH1 - do NOT use it again; CONCEPT REGISTRY.md has a
   SET-UPS list - add every new design's set-up there and pick one that is not on it; (2) T13 is by TYPE CLASS against the previous
