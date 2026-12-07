@@ -529,3 +529,8 @@ L111 (Dec 7, Moshe 07:50 "you analyze his and you answer for me" - answers taken
   (3) His pictures rarely carry a 'meaning' at all (card + flowers, frames, textures). The concept half of V5 stays (it is OUR
   plus), but a picture that is beautiful in HIS language with one clear original touch is the target - do not chase far-out
   objects that need explaining.
+L112 (Dec 7, B12 checker 85): (1) preflight now also compares with the latest checked designs of the SAME category (B12 had
+  B9's Karantina headline); (2) the chassan/couple name >= 0.34 of the headline size, and no wider than the small headline word;
+  (3) at most 5 bold lines under the headline - small lines like 'קידושא רבא' stay regular; (4) every design gets its OWN sample
+  names/shul/family (bavg.py chassan= shul= family=) so two designs of a category are never twins; (5) a picture whose card is
+  under 70% tall is not sent to the first check - fix the picture first (it costs 3 eye points for sure).

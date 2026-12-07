@@ -3,6 +3,18 @@ Prints problems the checker took points for (V8 / C7 / S2) that score.py does no
 import json, sys, os, colorsys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ID, recent = sys.argv[1], sys.argv[2:]
+try:   # L112.1: always compare with the latest designs of the SAME category too (B12 repeated B9's headline)
+    _cat = json.load(open(f'{R}/designs/{ID}/design.json')).get('category')
+    _same = []
+    for _e in json.load(open(f'{R}/designs/index.json'))['designs']:
+        _i = _e['id'] if isinstance(_e, dict) else _e
+        if _i == ID or _i in recent or _i.startswith('C2-'): continue
+        try:
+            _d = json.load(open(f'{R}/designs/{_i}/design.json'))
+            if _d.get('category') == _cat and os.path.exists(f'{R}/designs/{_i}/score_check.json'): _same.append(_i)
+        except Exception: pass
+    recent = recent + _same[-3:]
+except Exception: pass
 d = json.load(open(f'{R}/designs/{ID}/design.json')); L = {l['id']: l for l in d['lines']}
 fam = lambda f: ' '.join(w for w in f.split() if w not in ('Bold', 'Black', 'Light', 'Medium', 'Regular', 'Heavy', 'SemiBold', 'ExtraBold'))
 STYLE = {  # font style classes (L97) - the name face must be a different class from the headline face
@@ -93,6 +105,12 @@ for o in d.get('options', []):
     if o['id'].startswith('C'):
         cc = {k: o['set'].get(k, {}).get('color', L[k]['color']) for k in ('headline', 'script-0', 'big-0') if k in L}
         if len(set(cc.values())) > 1: bad.append(f"L110.3: colour option {o['label']} makes the headline two-tone {cc}")
+# L112.2: the chassan/couple name must read SECOND: at least 0.34 of the headline size and bolder than the body bold lines
+for n in [l for l in d['lines'] if l['id'].startswith('name')]:
+    if n['size'] < 0.34 * L['headline']['size']: bad.append(f"L112.2: {n['id']} {n['size']}px is {n['size']/L['headline']['size']:.2f} of the headline - must be >= 0.34 so the name reads second")
+# L112.3: at most 4 bold lines under the headline (bold everywhere flattens the hierarchy)
+nb = sum(1 for l in d['lines'] if l['id'] not in ('headline', 'big-0', 'script-0') and any(w in l['font'] for w in ('Bold', 'Black')))
+if nb > 5: bad.append(f'L112.3: {nb} bold lines under the headline - keep it to 5 or fewer (name, day, hall, family)')
 # L106.3: option spread - at most two heavy-sefer headline options, and one non-heavy (thin / light) option
 fo = [o['set'].get('headline', {}).get('font') for o in d.get('options', []) if o['id'].startswith('F')]
 fo = [f for f in fo if f] + [H]

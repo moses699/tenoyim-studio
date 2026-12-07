@@ -1,0 +1,60 @@
+{
+ "id": "B12",
+ "machine": 40,
+ "eye": 45,
+ "total": 85,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Nothing that matters is cut. The arch apex is at y 70 (4.9%). The cover and board are whole from y 946 to y 1376, with 64px below. The cover's ends sit at x 42 and x 1030, 3.9% and 4.6% from the edges (L107.4)."
+  ],
+  "V2": [
+   10,
+   "The hero is real and symmetric: two braided challos, a mirrored left/right pair under one navy velvet cover with a gold vine border, on a walnut board. It is centred in front of the card's lower edge, like his bfc-008 shtreimel set-up. It is 430px tall (y 946-1376), 29.9% of the picture, at the very bottom of the P3 range, and about 90% wide. It covers only the card's bottom 7%, with 41px of air to the family line. It keeps real proportions."
+  ],
+  "V3": [
+   3,
+   "The shape is real: a round-arch ivory card with a fine gold edge that casts a soft shadow on the wall (wall 142 next to the card, 178 further out). Its width is in range at 66% (x 178-888). But it is only 66% tall (y 70 to about 1005 behind the cover; the free text area ends at y 946), under P1's 70-88% and L97.4's 70%. Preflight flagged this before the check and it was not fixed."
+  ],
+  "V4": [
+   6,
+   "Calm and light: a smooth warm-greige wall (saturation 0.12) and a white damask tablecloth with a faint, even pattern. The whole picture is 0.11, under his bavarfen median of 0.15. Soft side light. 1:1 crops of the wall, cloth, velvet and bread show no seams or AI crackle."
+  ],
+  "V5": [
+   5,
+   "ORIGINALITY full (5): none of his 32 bavarfen cards shows bread or the Shabbos table (whisky, shtreimel, frames, candlesticks, flowers). Two covered challos at table height are clearly seen, and the picture does not look like any of ours side by side (B4's challah cover was removed). Lechem mishneh under a cover on a white cloth is halachically and minhag correct, with no letters on the cover. CONCEPT half lost (L89.1, L91, L107.1, the bare-picture test): covered challos say 'Shabbos', not 'aufruf'. The same picture fits a Shabbos sheva brachos, a shalom zachar or any Shabbos seudah, and the one-line meaning ('the chassan's aufruf Shabbos table') has no link to the aliyah or the chassan. It is also our 4th food or table meaning in bavarfen (B1 candies, B6 kugel kiddush, B11 kiddush fountain; L106.1)."
+  ],
+  "V6": [
+   4,
+   "Phone (390px): 'שבת / אויפרוף' reads first. The second read is NOT clearly the chassan. 'יוסף נ״י' is only 58px (0.31 H; L90.3 says about 76, L106.4 about 0.35 H = 66) and its ink is 150px wide. The bold hall line 'בביהמ״ד בית יוסף' is 354px wide and 'פרשת מקץ' is 204px, and both compete with it. Six of the 12 lines are bold. Measured ink gaps are 15-19px inside the groups and only 30-33px between them (1.9-2.1x, the bottom of S5), so the lower half reads as an even stack of 9 lines more than as 4 blocks. The headline is 412px, 58% of the card and the widest line (S2 OK). The smallest line (26px) reads."
+  ],
+  "V7": [
+   6,
+   "One hue: deep navy #22304d (headline, name, hall, family) and #2a3346 (body), taken from the velvet cover, which fills the lower third, so the ink belongs to the picture (C3). There are no visible stripes. Contrast is 10.2-10.6:1 on the ivory card #ede6e0. Both colour options are one hue: C1 near-black 12.6-13.9:1, C2 antique gold 5.4 headline / 7.0 body. Straight text on a straight-on card, nothing pasted."
+  ],
+  "V8": [
+   3,
+   "The type fits: tall condensed 'שבת / אויפרוף' is his mechiten set-up (bfm-001/005/009). T9 'שבת' 122 = 0.64 of 'אויפרוף' 190. The name and family are in Keter YG Bold (sefer), a different class from the headline; the body is David Libre. 3 families. HALF lost on rotation and variety (T13, O3, L105). (1) The base headline is the SAME font (Karantina Bold), the same words, nearly the same navy (#22304d vs #1f2c45) and the same stack and text as B9, the previous bavarfen design. Side by side on the bavarfen page at phone size the two text cards are twins. preflight.py B12 B9 flags 'T13: headline font Karantina Bold is also the lead of B9'. This is exactly Moshe's Dec 4 complaint on this same design ('The fonts are all the same fonts'). (2) Karantina BOLD is not his thin-tall type: his bfm-001/005/009 are light or medium weight. At phone size the Bold reads as a heavy block sans, a third heavy-sans-looking headline after T7 Aharoni and CH1 Gladia (L110.2 spirit; preflight classes it as 'condensed', so this is not scored alone). No T7 signature font exists yet, so the family line in Keter is not marked down."
+  ]
+ },
+ "fixes": [
+  "V8 / T13 / O3 (Moshe's own Dec 4 words on B12: 'The fonts are all the same fonts'): change the BASE headline away from B9's Karantina Bold. Make the base his real thin-tall mechiten look or a pen face. Use F3 Yehuda CLM Light (already built and checked), F2 Makabi YG (pen, rotates after the heavy-sans T7 and CH1), or add Karantina Light / Hillel CLM Medium as the thin-tall pick. Keep Karantina Bold only as an option. Then run preflight.py B12 B9 CH1 T7 until it is clean.",
+  "V6 / S1 / S5 / L90.3 / L106.4: make the chassan read second. Raise 'יוסף נ״י' from 58 to about 68-72px (0.36-0.38 H, still narrower than the 412px headline). Set 'קידושא רבא אחר התפילה' in David Libre Medium about 30px (not bold), so only the name, the parsha and the hall are bold. Reflow with GIN_VIS about 15 and the group gap about 40px (2.5x). There is room: the first ink is 112px under the arch apex, so lift 'שבת' about 20px.",
+  "S1 [small]: 'פרשת מקץ' and the hall line are 50px = 0.26 H, under the 0.28-0.33 target. Raise them to 54-56px but keep them under the new name size (L97.1).",
+  "V3 / P1 / L97.4: the card is 66% tall (needs 70%). Only a picture change fixes it: a taller arch card whose top is near 3-4% and whose base meets the table behind the cover, or the table line lower. That needs a new picture gate (L99). Otherwise accept the 3 points.",
+  "V5 concept (L89.1 / L107.1): the bare picture says 'Shabbos', not 'aufruf'. Don't add a second object (candies, shtreimel, becher and kiddush are all taken). Ask Moshe in one line whether the covered challos at the chassan's Shabbos table read as bavarfen to him (L111.3 says his pictures rarely carry a meaning). If not, B12 needs an aufruf-specific object.",
+  "[general] Typography: 6 of 12 lines are bold (name, parsha, hall, kiddush, family plus the headline), which flattens the hierarchy. Fewer bold lines, plus one clearly bigger name line, give the 'headline, name, when/where' order at a glance.",
+  "[general] Consistency: B9 and B12 use identical sample text (יוסף נ״י, מקץ, בביהמ״ד בית יוסף, 1250 Ocean Ave, משה כהן). With the same font and colour, the bavarfen page shows twins. Vary the sample name and shul per design."
+ ],
+ "rubric_gaps": [
+  "T13 / preflight only compares with the last 3 designs overall. It does not include the previous design of the SAME category, whose card sits next to this one on the category page. B12 = B9 lettering passed preflight's default run. Always add the last same-category design to the preflight list.",
+  "preflight's V3 card-height warning (66% < 70%) did not stop the design from going to the first check. Make P1 height a blocking error, like the glyph check.",
+  "Style classes: Karantina Bold and Karantina Light are both 'condensed'. But Bold reads as heavy block (master-brain T3) and only Light is the thin-tall T4. Split them so T13/L110.2 rotation sees Karantina Bold as heavy.",
+  "V6 has no number for 'the name reads second': add name ink width >= 40% of the hall line, or name size >= 0.35 H, as a machine check (M8 only checks 0.26-0.40)."
+ ],
+ "notes": "Machine 40/40 on the base and all 8 options (score.py --render). Preflight with CH1/T7/T3: only the V3 card-height warning. With B9/CH1/T7 it also gives the T13 font repeat with B9. Renders loaded the real fonts, no stand-ins: Karantina Bold (local copy of the Google font), Keter YG Bold, David Libre Medium/Bold, and in the options Makabi YG, Yehuda CLM Light, Frank Sofer Bold, Aharoni CLM Bold and Keter YG Bold. L104 glyph check with fontTools on each line's own font file, base and every option: every character exists. Keter YG Bold draws נ״י and וב״ב, and David Libre draws ב׳, תשפ״ז and בביהמ״ד with their own ״ ׳ (seen in the render, no fallback shapes). Option lines only change 'שבת' and 'אויפרוף', which have no marks. Date verified with the standard Hebrew-calendar computation (molad/dechiyos): 1 Tishrei 5787 = Sat Sep 12 2026, a 385-day leap year, so 2 Teves 5787 = Saturday December 12, 2026. That is the 8th day of Chanukah, and counting from Bereishis (Oct 10, diaspora) the parsha is Mikeitz. Correct. Spelling: אויפרוף and קידושא רבא as his. Measured: card 66% x 66%, object 29.9% of the height, saturation wall 0.12 and whole 0.11, text ink y 182-897, headline 412px = 58% of the card, gaps 15-19 inside / 30-33 between. Looked at the base, the phone picture and all options (F2 Makabi, F3 Yehuda Light, F4 Frank Sofer, F5 Aharoni, F6 Keter, C1 black, C2 gold); the options spread well (pen, thin, two sefer, one heavy sans; L106.3). The F2 Makabi headline is about 80% of the card width, at the S7 limit. Compared with his 32 bavarfen cards (study/bav, bfm-001/005/009/012 side by side) and with our B9 side by side at phone size. Second opinion (design:design-critique framework): the eye goes to the headline, then the golden challos. It is warm and readable. Its weak points are a flat middle hierarchy (too many bold lines, a small name) and twin typography with B9.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}
