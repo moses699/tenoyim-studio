@@ -1,0 +1,56 @@
+{
+ "id": "B7",
+ "machine": 40,
+ "eye": 48,
+ "total": 88,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Frame, its crests and the brass picture light all whole inside the picture."
+  ],
+  "V2": [
+   10,
+   "FRAME kind: symmetric carved gold frame with the picture light centred above - the frame is the decoration (P7, P2a)."
+  ],
+  "V3": [
+   6,
+   "Framed card 70% wide x 75% tall, cream panel 53% x 61%; a real ornate framed shape (P1, P6)."
+  ],
+  "V4": [
+   6,
+   "Calm black damask (saturation 0.05) in the bavarfen black+gold code; the card itself is light, like his dark-ground frame bfm-005."
+  ],
+  "V5": [
+   5,
+   "ORIGINAL picture light and its glow is visible and in none of his cards. But the concept is a card KIND, not a bavarfen object: a gold baroque frame 'hung with honour' fits any simcha (O2, same objection as B4's check), and the frame itself is his bfm-001 frame (gold baroque, shell crests, filling the picture) - the lamp is the only new thing and it sits in the top 15%."
+  ],
+  "V6": [
+   4,
+   "Phone: 'באווארפן' reads at once and the day/shul lines read, but (1) the chassan's name 'יוסף / כהן' - the WHOSE - is two tiny short words at the very bottom with loose leading (74px step at 64px), the weakest thing on the card; (2) date group, shul group and times run together (gaps between groups only ~1.5x the gaps inside, S5 wants 2-3x) so the middle reads as one mass of 7 lines."
+  ],
+  "V7": [
+   6,
+   "Text one deep gold-brown from the frame (#5c4010 headline/shul/name, #2b2118 body); warm on warm."
+  ],
+  "V8": [
+   3,
+   "Heavy narrow block (T3) does match his CHUSEN 'באווארפן' (bfc-006/-007), but Horev is the font Moshe's L16 names as modern ('use only for a modern card'; 'it's all square'), and the chassan's name is set in the same square Horev - two square voices, no lighter or more lively treatment for the name; the 4 font options are only Horev + three Karantina weights (2 families)."
+  ]
+ },
+ "fixes": [
+  "V5 (O2, L82, L80): give the frame a bavarfen meaning inside the picture, or swap the concept - e.g. keep the lit-painting idea but make what the light falls on belong to the aufruf (the frame hung on the dark wood wall of the shul's chassan corner beside the aron, or the light shining on a tall shtreimel (L86) set on the frame's lower ledge as the object of the card), and make the frame clearly NOT his bfm-001 (a different frame style - e.g. dark carved wood with gold inlay, or a slimmer deco gold frame) so the picture light is not the only new thing.",
+  "V6 (S1, S5, T10): make the chassan's name the second read - one 2-line block 'יוסף / כהן' at about 80-90px with tight leading (0.95) or 'יוסף כהן' on one line at ~70px, and open the gaps between the date group, the shul group and the times line to 2-3x the gap inside each group (take the room from the top small lines and the headline gap).",
+  "V8 (L16, T3, L81): use a heavy block with more life than Horev for 'באווארפן' (a heavy brush T1 or heavy sefer like his bfc-008/bfc-005, or Shlomo Bold / Frank Ruhl Black) and set the name in the body sefer bold or a refined lighter face, not the same square face; widen the options to 4-5 different families/slots (not three Karantina weights). Also W2: 'קידושא רבא', not 'רבה'. [general] the picture light glows above but the cream panel is evenly lit - add a soft light fall-off from the top of the panel so the text sits in the lamp's light and the original idea carries into the card."
+ ],
+ "rubric_gaps": [
+  "V5: say explicitly that a card KIND (frame, schedule) is not a concept object - B4 and B7 both leaned on 'the frame' as the concept.",
+  "V8: L16 (Moshe: Horev/Aharoni/Tnua are modern - only for a modern card) conflicts with master brain T3 (heavy block for bavarfen); the rubric should say which heavy-block fonts count as HIS T3 for a chassidish card.",
+  "V6/M6: the machine passes S5 grouping; add a machine check that the gap between groups is >= 2x the gap inside a group.",
+  "[general] Light logic: a lamp or window in the picture should light the card consistently - no rubric line checks this."
+ ],
+ "notes": "Render loaded the background picture and the catalog fonts. Second opinion (design:design-critique): strong first impression (lamp + frame + big headline), but the middle block is dense, the name pair is weak, and the headline gold-brown is a little muddy against the bright gold frame. Dates checked: 2 Teves 5787 = Shabbos Dec 12, 2026.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

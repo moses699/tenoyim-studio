@@ -34,10 +34,10 @@
 - [done] B2 | B2 Bavarfen - The Shtreimel at the Tisch (loop 93, needs Moshe)
 - [done] B3 | B3 Bavarfen - L'chaim in the Morning Light (loop 96)
 - [todo] B4 | B4 Bavarfen - Seder HaShabbos (checker 80: repeats B7 frame - new picture idea)
-- [todo] B5 | B5 The New Hat
+- [todo] B5 | B5 The New Hat (checker 89: new set-up, not our B3; fill the object side; mute the wall)
 - [todo] C2-B1 | C2-B1 Bavarfen - The Torah Mantel
-- [todo] B7 | B7 The Gold Frame
-- [todo] B8 | B8 The Whisky Barrel
+- [todo] B7 | B7 The Gold Frame (checker 88: needs a bavarfen meaning; name bigger, group gaps; no Horev)
+- [done] B8 | B8 Bavarfen - The Brass Plaque on the Shul Wall (waiting for the checker)
 - [todo] B9 | B9 The Slate
 - [todo] C2-B2 | C2-B2 Bavarfen - Shabbos Schedule, Black and Gold
 - [todo] C2-B3 | C2-B3 Bavarfen - The Candies

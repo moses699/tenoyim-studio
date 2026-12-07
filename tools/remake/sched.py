@@ -1,7 +1,7 @@
 """bavarfen SCHEDULE card (his ss- cards): 'שבת באווארפן' one line, chassan (mid size), parsha, candle time, TWO columns of
 events (label, place bold, time), motzei Shabbos, family. Column lines carry col=True (centred in their column, L43 ok)."""
 EV_R = [('קבלת שבת', 'בביהמ״ד בית יוסף', '4:15'), ('סעודת ליל שבת', 'בבית ההורים', '8:00'), ('טיש', 'בביהמ״ד בית יוסף', '10:30')]
-EV_L = [('שחרית', 'בביהמ״ד בית יוסף', '9:00'), ('קידושא רבה', 'אולם בית יוסף', '12:00'), ('סעודה שלישית', 'בבית ההורים', '3:30')]
+EV_L = [('שחרית', 'בביהמ״ד בית יוסף', '9:00'), ('קידושא רבא', 'אולם בית יוסף', '12:00'), ('סעודה שלישית', 'בבית ההורים', '3:30')]
 def stack(p, hs, C, top, bottom, cx, colw, place=32, lab=25, nf=None):
     hf, reg, bold = p; nf = nf or bold
     H = bottom - top; f = lambda r: round(top + r * H)

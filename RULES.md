@@ -397,3 +397,16 @@ L88 (Dec 7 00:44, Moshe on how strict "his set-up" is: "We can mix but I want or
   in that category has: an unusual camera angle (flat lay from above, close-up, low angle), the object doing something (pointing
   at, holding, framing the text), an unusual card shape or material, a setting or light he never uses. Write that idea in the
   design's "idea" as "ORIGINAL: ...". Never one specific card of his recoloured (L80).
+
+L89 (Dec 7 01:10, independent checker on B5 89 + B7 88 - both failed their first check): build these in BEFORE the first check.
+  1. A card KIND (frame, schedule, plaque) is not a concept by itself: the picture must also say WHICH simcha (for bavarfen:
+     shul, aufruf, chassan) - a frame alone fits any simcha.
+  2. Compare the picture's SET-UP (wall, light, poster/card kind, which side the object is) with OUR OWN designs of the same
+     category too, not only his: B5 was our B3 mirrored (cream wall, window streaks, light poster).
+  3. Groups (S5): lines inside a group close (about 12px), the room BETWEEN groups 2-3x that. Use stacks that share the free room
+     between groups (rb/bavg.py, bavc.py), never fixed offsets that let groups run together.
+  4. The chassan's name is the second thing you read and in a second face (not the headline font); letter_spacing 0 on names.
+  5. Wording: "קידושא רבא" (his spelling), not "רבה".
+  6. Font options: 5-6 different families, at least one thin-tall (T4); no Horev on a chassidish card (L16 - "only for a modern card").
+  7. A poster's object side is filled top to bottom (P8, object 40-55% wide); a light/warm wall is muted (his bavarfen median
+     saturation 0.15) - a dark wall may be stronger in hue but must be near-black (his bfc-007/bfc-010).

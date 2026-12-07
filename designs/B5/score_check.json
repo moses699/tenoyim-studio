@@ -1,0 +1,56 @@
+{
+ "id": "B5",
+ "machine": 40,
+ "eye": 49,
+ "total": 89,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Hat, brass hook and all text whole inside the picture; only the background wainscot runs off the edges."
+  ],
+  "V2": [
+   10,
+   "POSTER balance: one real black hat on the left (about 42% of the height), text column on the free right side (P2c, P3, P10)."
+  ],
+  "V3": [
+   3,
+   "Poster kind with no card: the text column is a good 53% of the width, but the object side is only filled in its upper two-thirds - the hat is 31% wide (P8 asks 40-55% and full height) and the lower-left quarter (x 0-460, y 940-1320) is empty wall, so the picture is not 'full' like his bfm-006/-008/-014."
+  ],
+  "V4": [
+   3,
+   "Calm in shape and light, but the wall is a loud apricot-peach (median saturation 0.33, his bavarfen median 0.15 - L87 lesson 2), with diagonal sun streaks top-left."
+  ],
+  "V5": [
+   5,
+   "Concept OK: the chassan's new Shabbos hat (allowed as its own concept, L86), dignified, and the ORIGINAL hat-on-a-brass-hook is clearly visible and in none of his cards. But the rest of the picture is OUR B3 mirrored: same warm cream plaster wall, same diagonal window-light streaks top-left, same LIGHT poster with one object on one side - side by side in the studio they read as a pair. Also 'in shul' is not readable: a plain wall + wainscot reads as a home hallway."
+  ],
+  "V6": [
+   8,
+   "Phone: 'שבת / אויפרוף' reads at once, then 'יוסף נ״י', then the day and the brass shul line; 5 clear blocks with 2.5-3x gaps between groups (S5)."
+  ],
+  "V7": [
+   6,
+   "Black ink taken from the hat, one brass accent from the hook on the shul line only; warm picture, warm body ink (C1-C3)."
+  ],
+  "V8": [
+   6,
+   "Frank Sofer Bold = heavy sefer (T2), in his bavarfen mechiten range (bfm-002/-003/-012) and the preferred chassidish type (L16); not the slot right before it (B4 = T4) and not a lead font of the last 3; no T7 signature slot exists yet."
+  ]
+ },
+ "fixes": [
+  "V5/V3 (L82, O1, L88): break the likeness to our B3 - new picture with a different setting and light (e.g. the row of brass hooks in the shul cloakroom/vestibule, or the hat on the hook beside a dark wood shul coat-rack) so 'shul' reads, and NOT a cream wall with diagonal window light; let the object side fill top to bottom (P8: 40-55% wide, full height - e.g. the hook higher and the hat larger, or a second hook/coat below as an echo) so no empty lower-left quarter.",
+  "V4 (P4, L87): mute the wall - toward ivory/stone (saturation <= 0.15), no orange-peach cast; keep the dark wainscot as the bottom anchor.",
+  "W2 [also B7 and every bavarfen]: write 'קידושא רבא' (his spelling on bfc-004, bfm-016, and our own rule books) not 'קידושא רבה'. Options: add at least one thin-tall (T4) headline option - his most common mechiten type for 'שבת / אויפרוף' (bfm-001/-005/-008/-009/-011); all 5 font options are heavy sefer/block now. [general] the name and family lines in Frank Sofer look loosely tracked - set letter_spacing to 0."
+ ],
+ "rubric_gaps": [
+  "V3 has no POSTER wording: score a poster's text column width and whether the object side is filled (P8 40-55% width, full height) instead of 'card shape'.",
+  "V5 should name the check 'compare the BACKGROUND/light set-up with our designs too' - B5 passes on object but repeats B3's wall + light + light-poster set-up.",
+  "M1 gate checks dates but not his fixed wording: add 'קידושא רבא' (and other W2 spellings) to the gate - 'רבה' is in ~20 of our designs.",
+  "M2 counts options but not their spread: require at least 2 different headline slots among the font options (B5: all heavy; B7: 2 families, 3 of them Karantina weights)."
+ ],
+ "notes": "Render loaded the background picture and the catalog fonts (no stand-in seen). Second opinion (design:design-critique): hierarchy and reading order good; weaknesses = dead lower-left corner, warm-peach cast, loose tracking on the name lines. Dates checked: 2 Teves 5787 = Shabbos Dec 12, 2026 (5787 is a full leap year, Teves 1 = Dec 11).",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

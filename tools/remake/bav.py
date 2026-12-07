@@ -23,7 +23,7 @@ def stack(p, hs, C, top, bottom, mid=None, lh=0.92, name=56, fam=50, nf=None, en
         dict(id='english-1', role='english', text='Shabbos, December 12, 2026', font=eng, size=27, color=C['ink'], y=g(0.31) + 80, dir='ltr'),
         dict(id='big-2', role='big', text='בביהמ״ד בית יוסף', font=bold, size=M, color=C['acc'], y=g(0.60)),
         dict(id='english-2', role='english', text='1250 Ocean Ave  |  Brooklyn, NY', font=eng, size=27, color=C['ink'], y=g(0.60) + 44, dir='ltr'),
-        dict(id='big-3', role='small', text='קידושא רבה אחר התפילה', font=bold, size=36, color=C['ink'], y=g(0.60) + 92),
+        dict(id='big-3', role='small', text='קידושא רבא אחר התפילה', font=bold, size=36, color=C['ink'], y=g(0.60) + 92),
         s('small-7', 'המצפים לראותכם', g(0.885)),
         dict(id='script-1', role='script', text='משה כהן וב״ב', font=nf, size=fam, color=C['head'], y=g(0.885) + 52),
     ]

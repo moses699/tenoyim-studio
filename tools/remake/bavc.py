@@ -19,7 +19,7 @@ def stack(p, hs, C, top, bottom, mid=None, name=None, nf=None, lh=0.95):
         dict(id='english-0', role='english', text='Shabbos, December 12, 2026', font='David Libre Medium', size=27, color=C['ink'], y=a + M + 56, dir='ltr'),
         dict(id='big-2', role='big', text='בביהמ״ד בית יוסף', font=bold, size=M, color=C['acc'], y=b + round(M * 0.5)),
         dict(id='english-1', role='english', text='1250 Ocean Ave  |  Brooklyn, NY', font='David Libre Medium', size=27, color=C['ink'], y=b + M + 22, dir='ltr'),
-        s('small-5', 'שחרית בשעה ⁦9:00⁩  ·  קידושא רבה אחר התפילה', b + M + 64),
+        s('small-5', 'שחרית בשעה ⁦9:00⁩  ·  קידושא רבא אחר התפילה', b + M + 64),
         s('small-6', 'החתן', hatan, 24),
         dict(id='script-1', role='script', text='יוסף', font=nf, size=N, color=C['head'], y=name1),
         dict(id='script-2', role='script', text='כהן', font=nf, size=N, color=C['head'], y=name2),

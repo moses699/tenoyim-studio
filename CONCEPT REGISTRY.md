@@ -45,10 +45,10 @@ C2-B4, C2-B5, C2-B6, C2-S5) - open sefer / gemara (C2-SI2, SI2, B15).
 ## All other designs - filled in automatically from design.json (Dec 7) so the checker can compare every concept (L87)
 C2-S1 | sheva-brachos | C2-S1 Sheva Brachos - The Seudah | Flat lay of the sheva brachos head table: gold-rimmed plates, seven green bentchers, a tilted notched cream card. Note: the card is tilted 8 degrees;  [auto - check]
 C2-U1 | upsherin | C2-U1 Upsherin - First Yarmulka | Three layered coloured cards on honey oak; the first black velvet yarmulka and tzitzis in front, honey dish and candies behind. Card tilted 3.5 degree [auto - check]
-B5 | bavarfen | B5 The New Hat | The chassan's new black Shabbos hat on a shul bench, siddur, crimson bimah; torn-edge card [auto - check]
+B5 | bavarfen | THE NEW HAT ON THE HOOK: black Shabbos hat on a brass hook, light wall poster (Dec 7; checker 89: set-up = our B3 mirrored)
 C2-B1 | bavarfen | C2-B1 Bavarfen - The Torah Mantel | Teal velvet Torah mantel with silver rimonim; the satin panel is the card. Redone Dec 4 in HIS bavarfen layout bfm-016/bfm-017 / bfc-008, but with "בא [auto - check]
-B7 | bavarfen | B7 The Gold Frame | The Gold Frame [auto - check]
-B8 | bavarfen | B8 The Whisky Barrel | The Whisky Barrel [auto - check]
+B7 | bavarfen | THE GOLD FRAME IN THE GALLERY LIGHT: carved gold frame on black damask, brass picture light (Dec 7; checker 88: frame alone = no bavarfen meaning, like his bfm-001)
+B8 | bavarfen | THE BRASS PLAQUE ON THE SHUL WALL: brass frame + 4 rosettes, ivory enamel panel, two brass wall lamps, muted ebony panelling | the aufruf set up like a dedication plaque in shul (Dec 7; whisky barrel dropped = drink repeat)
 B9 | bavarfen | B9 The Slate | The Slate [auto - check]
 C2-B2 | bavarfen | C2-B2 Bavarfen - Shabbos Schedule, Black and Gold | Black schedule card with notched corners and gold art-deco lines. Redone Dec 4 like HIS ss-005/ss-008: "שבת באווארפן" in Keter YG Bold gold, small gol [auto - check]
 C2-B3 | bavarfen | C2-B3 Bavarfen - The Candies | Poster: one crystal jar of gold-wrapped candies (the candies thrown at the chassan) on plain black. Redone Dec 4 like HIS bfc-007 / bfc-006: huge heav [auto - check]
