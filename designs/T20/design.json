@@ -1,0 +1,625 @@
+{
+  "id": "T20",
+  "title": "T20 Tenoyim - The Pieces of the Plate",
+  "status": "new",
+  "category": "tenoyim",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/T20/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/tbs-041",
+  "idea": "Mazel tov: the tenoyim plate has just been broken in its napkin. Its gold-rimmed pieces lie in the opened dusty-sage napkin on a long silver tray, waiting for the girls who each take a piece for a quick shidduch of their own - one tenoyim brings the next. Seen from above on pale stone-grey linen; the tray and napkin slip under the tall arched ivory card, and gypsophila with silver-sage eucalyptus comes out from behind its two right corners, so the front and the back are one picture (L117). ORIGINAL: the plate the moment AFTER mazel tov, its pieces still in the napkin on a tray - none of his 87 cards shows the plate, and our D1 shows a whole platter that is the card, in the act of breaking. Text deep sage-grey from the napkin. Main look (L115): MZ Mix 060 heavy modern block headline (his heavy-black type; T3 already leads with the Lulav brush, T13) with heavy serif names.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "בשבח והודיה להשי״ת הננו מתכבדים",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3e443b",
+      "y": 356,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "להזמין את קרובינו ומכירינו להשתתף",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3e443b",
+      "y": 388,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-a",
+      "role": "small",
+      "text": "בשמחת אירוסי בננו החתן",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3e443b",
+      "y": 429,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "big",
+      "text": "שמעון נ״י",
+      "font": "Frank Ruhl Libre Black",
+      "size": 62,
+      "color": "#4a5146",
+      "letter_spacing": 0,
+      "y": 473,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-b",
+      "role": "small",
+      "text": "עב״ג הכלה",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3e443b",
+      "y": 527,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "big",
+      "text": "חנה תחי׳",
+      "font": "Frank Ruhl Libre Black",
+      "size": 62,
+      "color": "#4a5146",
+      "letter_spacing": 0,
+      "y": 568,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-0",
+      "role": "script",
+      "text": "שמחת",
+      "font": "MZ Mix 060",
+      "size": 92,
+      "color": "#4a5146",
+      "y": 637,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "תנאים",
+      "font": "MZ Mix 060",
+      "size": 158,
+      "color": "#4a5146",
+      "line_height": 0.95,
+      "y": 728,
+      "x": 652,
+      "align": "center"
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#3e443b",
+      "y": 818,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז  ·  בשעה 8:30 בערב",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3e443b",
+      "y": 855,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3, 2026",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3e443b",
+      "dir": "ltr",
+      "y": 892,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "באולם ארמון חן",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#3e443b",
+      "y": 948,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1820 49th St | Brooklyn, NY",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3e443b",
+      "dir": "ltr",
+      "y": 996,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-8",
+      "role": "small",
+      "text": "משפחות",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#3e443b",
+      "y": 1039,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "script",
+      "text": "גרינפעלד ושטיין",
+      "font": "Frank Ruhl Libre Black",
+      "size": 46,
+      "color": "#4a5146",
+      "letter_spacing": 0,
+      "y": 1084,
+      "x": 652,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "MZ Mix 060 (heavy modern)",
+      "note": "Heavy modern headline, heavy serif names",
+      "swatch": "#4a5146",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Lulav CLM (brush)",
+      "note": "Brush thick-thin headline, heavy serif names",
+      "swatch": "#4a5146",
+      "set": {
+        "small-a": {
+          "y": 424
+        },
+        "name-1": {
+          "y": 468
+        },
+        "small-b": {
+          "y": 522
+        },
+        "name-2": {
+          "y": 563
+        },
+        "script-0": {
+          "font": "Lulav CLM",
+          "y": 636
+        },
+        "headline": {
+          "font": "Lulav CLM",
+          "y": 741
+        },
+        "big-3": {
+          "y": 829
+        },
+        "small-5": {
+          "y": 866
+        },
+        "english-1": {
+          "y": 903
+        },
+        "big-4": {
+          "y": 953
+        },
+        "english-2": {
+          "y": 1001
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "MZ Sefer 09 (heavy sefer)",
+      "note": "Heavy sefer headline, heavy narrow names",
+      "swatch": "#4a5146",
+      "set": {
+        "small-a": {
+          "y": 423
+        },
+        "name-1": {
+          "font": "MZ Narrow 03",
+          "size": 66,
+          "y": 471
+        },
+        "small-b": {
+          "y": 542
+        },
+        "name-2": {
+          "font": "MZ Narrow 03",
+          "size": 66,
+          "y": 587
+        },
+        "script-0": {
+          "font": "MZ Sefer 09",
+          "size": 106,
+          "y": 646
+        },
+        "headline": {
+          "font": "MZ Sefer 09",
+          "size": 182,
+          "y": 729
+        },
+        "big-3": {
+          "size": 48,
+          "y": 819
+        },
+        "small-5": {
+          "y": 857
+        },
+        "english-1": {
+          "y": 894
+        },
+        "big-4": {
+          "size": 48,
+          "y": 945
+        },
+        "english-2": {
+          "y": 995
+        },
+        "small-8": {
+          "y": 1032
+        },
+        "script-1": {
+          "font": "MZ Narrow 03"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "MZ Mix 066 (high-contrast heavy)",
+      "note": "High-contrast heavy headline, heavy narrow names",
+      "swatch": "#4a5146",
+      "set": {
+        "small-a": {
+          "y": 424
+        },
+        "name-1": {
+          "font": "MZ Narrow 07",
+          "size": 59,
+          "y": 471
+        },
+        "small-b": {
+          "y": 533
+        },
+        "name-2": {
+          "font": "MZ Narrow 07",
+          "size": 59,
+          "y": 577
+        },
+        "script-0": {
+          "font": "MZ Mix 066",
+          "size": 95,
+          "y": 642
+        },
+        "headline": {
+          "font": "MZ Mix 066",
+          "size": 163,
+          "y": 736
+        },
+        "big-3": {
+          "y": 825
+        },
+        "small-5": {
+          "y": 862
+        },
+        "english-1": {
+          "y": 899
+        },
+        "big-4": {
+          "y": 949
+        },
+        "english-2": {
+          "y": 997
+        },
+        "small-8": {
+          "y": 1035
+        },
+        "script-1": {
+          "font": "MZ Narrow 07"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "MZ Light 17 (thin)",
+      "note": "Thin headline, heavy narrow names",
+      "swatch": "#4a5146",
+      "set": {
+        "small-a": {
+          "y": 421
+        },
+        "name-1": {
+          "font": "MZ Narrow 07",
+          "size": 66,
+          "y": 470
+        },
+        "small-b": {
+          "y": 536
+        },
+        "name-2": {
+          "font": "MZ Narrow 07",
+          "size": 66,
+          "y": 582
+        },
+        "script-0": {
+          "font": "MZ Light 17",
+          "size": 106,
+          "y": 646
+        },
+        "headline": {
+          "font": "MZ Light 17",
+          "size": 182,
+          "y": 738
+        },
+        "big-3": {
+          "size": 48,
+          "y": 826
+        },
+        "small-5": {
+          "y": 864
+        },
+        "english-1": {
+          "y": 901
+        },
+        "big-4": {
+          "size": 48,
+          "y": 950
+        },
+        "english-2": {
+          "y": 1000
+        },
+        "small-8": {
+          "y": 1035
+        },
+        "script-1": {
+          "font": "MZ Narrow 07"
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "MZ Mix 051 (tall sefer)",
+      "note": "Tall sefer headline, heavy narrow names",
+      "swatch": "#4a5146",
+      "set": {
+        "small-a": {
+          "y": 420
+        },
+        "name-1": {
+          "font": "MZ Narrow 07",
+          "size": 66,
+          "y": 469
+        },
+        "small-b": {
+          "y": 535
+        },
+        "name-2": {
+          "font": "MZ Narrow 07",
+          "size": 66,
+          "y": 581
+        },
+        "script-0": {
+          "font": "MZ Mix 051",
+          "size": 106,
+          "y": 645
+        },
+        "headline": {
+          "font": "MZ Mix 051",
+          "size": 182,
+          "y": 742
+        },
+        "big-3": {
+          "size": 48,
+          "y": 829
+        },
+        "small-5": {
+          "y": 867
+        },
+        "english-1": {
+          "y": 904
+        },
+        "big-4": {
+          "size": 48,
+          "y": 951
+        },
+        "english-2": {
+          "y": 1001
+        },
+        "small-8": {
+          "y": 1035
+        },
+        "script-1": {
+          "font": "MZ Narrow 07"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Warm taupe",
+      "note": "all text warm taupe-brown from the linen, one hue",
+      "swatch": "#4e4136",
+      "set": {
+        "headline": {
+          "color": "#4e4136"
+        },
+        "script-1": {
+          "color": "#4e4136"
+        },
+        "small-2": {
+          "color": "#4e4136"
+        },
+        "small-3": {
+          "color": "#4e4136"
+        },
+        "small-a": {
+          "color": "#4e4136"
+        },
+        "name-1": {
+          "color": "#4e4136"
+        },
+        "small-b": {
+          "color": "#4e4136"
+        },
+        "name-2": {
+          "color": "#4e4136"
+        },
+        "script-0": {
+          "color": "#4e4136"
+        },
+        "big-3": {
+          "color": "#4e4136"
+        },
+        "small-5": {
+          "color": "#4e4136"
+        },
+        "english-1": {
+          "color": "#4e4136"
+        },
+        "big-4": {
+          "color": "#4e4136"
+        },
+        "english-2": {
+          "color": "#4e4136"
+        },
+        "small-8": {
+          "color": "#4e4136"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Warm black",
+      "note": "all text warm near-black, one hue",
+      "swatch": "#26211d",
+      "set": {
+        "headline": {
+          "color": "#26211d"
+        },
+        "script-1": {
+          "color": "#26211d"
+        },
+        "small-2": {
+          "color": "#26211d"
+        },
+        "small-3": {
+          "color": "#26211d"
+        },
+        "small-a": {
+          "color": "#26211d"
+        },
+        "name-1": {
+          "color": "#26211d"
+        },
+        "small-b": {
+          "color": "#26211d"
+        },
+        "name-2": {
+          "color": "#26211d"
+        },
+        "script-0": {
+          "color": "#26211d"
+        },
+        "big-3": {
+          "color": "#26211d"
+        },
+        "small-5": {
+          "color": "#26211d"
+        },
+        "english-1": {
+          "color": "#26211d"
+        },
+        "big-4": {
+          "color": "#26211d"
+        },
+        "english-2": {
+          "color": "#26211d"
+        },
+        "small-8": {
+          "color": "#26211d"
+        }
+      }
+    }
+  ],
+  "card_size": [
+    0.594,
+    0.724
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      402,
+      290,
+      935,
+      1115
+    ],
+    "block": [
+      [
+        0,
+        150,
+        395,
+        1320
+      ],
+      [
+        800,
+        60,
+        1080,
+        340
+      ],
+      [
+        800,
+        1036,
+        1080,
+        1360
+      ],
+      [
+        640,
+        1165,
+        1080,
+        1360
+      ]
+    ],
+    "cx": 652
+  }
+}
