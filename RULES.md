@@ -507,3 +507,6 @@ L107 (Dec 7, T7 checker 95): (1) the 'picture without the words' test - cover th
   touch the picture edge even when it is not cut - 3% air.
 L108 (Dec 7, W2 picture gate): never put a sefer (Tehillim, siddur, bentcher, chumash) on a seat, chair or cushion, and show a
   Hebrew sefer with its spine on the RIGHT (spine on the left = lying face-down). promptlint checks the seat part.
+L109 (Dec 7, W2 gate): compare a new picture with EVERY category's backgrounds, not only its own: `python3 tools/contact.py all new.jpg`
+  (the kallah's chair repeated the other chat's C2-BO1 Kisei shel Eliyahu). Also: when a concept fails the gate twice on the same
+  picture KIND, drop the concept - do not spend a 3rd picture on it.

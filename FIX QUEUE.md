@@ -17,6 +17,7 @@
 - [done] T17 | T17 Tenoyim - The Violin of the Vort
 
 ## wedding
+- [todo] W2 | W2 Wedding - The Kallah's Chair (Dec 7: two remake pictures NO-GO 26; chair + bow + easel = C2-BO1 picture kind - needs a new concept, L109)
 - [done] W1 | W1 Wedding - The Badeken Veil
 - [done] W2 | W2 Wedding - The Kallah's Chair
 - [done] W3 | W3 Wedding - The Ring

@@ -11,9 +11,9 @@ for d in idx['designs']:
     i = d['id'] if isinstance(d, dict) else d
     try: dj = json.load(open(f'{R}/designs/{i}/design.json'))
     except Exception: continue
-    if dj.get('category') == cat and os.path.exists(f'{R}/designs/{i}/background.jpg'):
+    if (cat == 'all' or dj.get('category') == cat) and os.path.exists(f'{R}/designs/{i}/background.jpg'):
         items.append((i, f'{R}/designs/{i}/background.jpg'))
-W, H, n = 216, 288, 7
+W, H, n = (108, 144, 14) if cat == 'all' else (216, 288, 7)
 sheet = Image.new('RGB', (W * n, (H + 18) * ((len(items) + n - 1) // n)), 'white'); dr = ImageDraw.Draw(sheet)
 for k, (i, p) in enumerate(items):
     x, y = (k % n) * W, (k // n) * (H + 18)
