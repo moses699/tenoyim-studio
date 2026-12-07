@@ -1,0 +1,108 @@
+"""MACHINE half of the scorecard (RUBRIC.md, 40 of 100 points). python3 tools/score.py <ID> [<ID> ...]
+Renders the base design + every option with the repo fonts and checks: quality gate, 7 options, centred, inside the card,
+not under the prop, no overlaps, fills the card. Writes designs/<ID>/score_machine.json. The VISUAL half (60 points) is
+scored by Claude looking at the picture (LOOP.md)."""
+import sys, json, os, copy, html, subprocess, pathlib
+from playwright.sync_api import sync_playwright
+from PIL import Image
+R = str(pathlib.Path(__file__).resolve().parents[1]); CAT = json.load(open(f'{R}/fonts/catalog.json'))
+def variants(d):
+    out = [('base', d)]
+    for o in d.get('options', []):
+        c = copy.deepcopy(d)
+        for L in c['lines']: L.update(o['set'].get(L['id'], {})); L.update(o['set'].get('*', {}))
+        out.append((o['id'], c))
+    return out
+def page(d, only=None):
+    fonts = {L['font'] for L in d['lines']}
+    css = ''.join(f"@font-face{{font-family:'{f}';src:url('file://{R}/fonts/{CAT[f]}')}}" for f in fonts if f in CAT)
+    h = ''
+    for L in d['lines']:
+        vis = 'visible' if only in (None, L['id']) else 'hidden'
+        st = (f"position:absolute;left:{L['x']}px;top:{L['y']}px;transform:translate(-50%,-50%);text-align:center;font-family:'{L['font']}';"
+              f"font-size:{L['size']}px;color:{L['color']};white-space:pre;line-height:{L.get('line_height', 1.2)};direction:{L.get('dir', 'rtl')};"
+              f"letter-spacing:{L.get('letter_spacing', 0)}px;visibility:{vis}")
+        h += f"<div data-id='{L['id']}' style=\"{st}\">{html.escape(L['text'])}</div>"
+    bg = f"background:url('file://{R}/{d['background']}') 0 0/1080px 1440px" if only is None else ''
+    return f"<meta charset=utf-8><style>{css}body{{margin:0}}</style><div id=c style='position:relative;width:1080px;height:1440px;{bg}'>{h}</div>"
+def boxes(pg, d, tmp):
+    res = {}
+    for L in d['lines']:
+        open(tmp, 'w').write(page(d, L['id'])); pg.goto('file://' + tmp); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(150)
+        pg.screenshot(path=tmp + '.png', omit_background=True)
+        bb = Image.open(tmp + '.png').getchannel('A').point(lambda a: 255 if a > 90 else 0).getbbox()
+        if bb: res[L['id']] = bb
+    return res
+def score(ID, pg):
+    d = json.load(open(f'{R}/designs/{ID}/design.json')); tmp = f'/tmp/_score_{ID}.html'
+    pts, lost = {}, []
+    # M1 quality gate on every variant (10)
+    bad = []
+    os.makedirs('/tmp/_sc', exist_ok=True)
+    if not os.path.exists('/tmp/_sc/fonts'): os.symlink(f'{R}/fonts', '/tmp/_sc/fonts')
+    for name, v in variants(d):
+        os.makedirs(f'/tmp/_sc/designs/{ID}', exist_ok=True); json.dump(v, open(f'/tmp/_sc/designs/{ID}/design.json', 'w'), ensure_ascii=False)
+        r = subprocess.run(['python3', f'{R}/tools/check_text.py', f'/tmp/_sc/designs/{ID}/design.json', f'{R}/designs/{ID}/background.jpg'], capture_output=True, text=True)
+        if r.returncode: bad.append(name + ': ' + (' | '.join(l for l in r.stdout.splitlines() if l and not l.startswith('ok')) or r.stderr.strip().splitlines()[-1:][0] if r.stderr.strip() else '')[:160])
+    pts['M1 gate'] = 8 if not bad else (4 if len(bad) <= 2 else 0); lost += bad
+    # M2 options (4)
+    n = len(d.get('options', [])); pts['M2 options'] = 3 if n >= 7 else (1 if n >= 3 else 0)
+    if n < 7: lost.append(f'only {n} options (L81 wants 7)')
+    # M3 centred (4)
+    xs = {round(L['x']) for L in d['lines']}; pts['M3 centred'] = 3 if max(xs) - min(xs) <= 3 else 0
+    if pts['M3 centred'] == 0: lost.append(f'lines not on one centre x: {sorted(xs)} (L43)')
+    lay = d.get('layout')
+    ins = ovl = fill = 0; worst_fill = None
+    for name, v in variants(d):
+        b = boxes(pg, v, tmp)
+        if lay:
+            s = lay['shape']
+            for i, (l, t, r, bt) in b.items():
+                if s[0] == 'rect' and not (s[1] <= l and r <= s[3] and s[2] <= t and bt <= s[4]): ins += 1; lost.append(f'{name}: {i} outside the card')
+                for (a, bb, c, e) in lay['block']:
+                    if l < c and a < r and t < e and bb < bt: ins += 1; lost.append(f'{name}: {i} under the prop')
+        items = sorted(b.items(), key=lambda kv: kv[1][1])
+        for k, (i, A) in enumerate(items):
+            for j, C in items[k + 1:]:
+                if A[0] < C[2] + 6 and C[0] < A[2] + 6 and A[1] < C[3] + 6 and C[1] < A[3] + 6: ovl += 1; lost.append(f'{name}: overlap {i} / {j}')
+        if lay and lay['shape'][0] == 'rect' and items:
+            H = lay['shape'][4] - lay['shape'][2]; span = (items[-1][1][3] - items[0][1][1]) / H
+            gaps = [items[k + 1][1][1] - items[k][1][3] for k in range(len(items) - 1)]; g = max(gaps) / H if gaps else 0
+            f = span >= 0.78 and g <= 0.13
+            if not f: fill += 1; worst_fill = f'{name}: text uses {span:.0%} of the card height, biggest gap {g:.0%} (L68 fill the card)'
+    pts['M4 inside + clear of prop'] = (8 if ins == 0 else 0) if lay else 0
+    if not lay: lost.append('no layout in design.json (card + prop boxes) - cannot check inside/under')
+    pts['M5 no overlaps'] = 6 if ovl == 0 else 0
+    pts['M6 fills the card'] = (4 if fill == 0 else 2 if fill <= 2 else 0) if lay else 0
+    if worst_fill: lost.append(worst_fill)
+    # M7 colour discipline (C1/C2): text in one hue + at most one accent, accent on at most 4 lines
+    import colorsys
+    def hue_l(h):
+        r, g, b = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]; hh, ll, ss = colorsys.rgb_to_hls(r, g, b); return hh * 360, ll, ss
+    fam = []
+    for L in d['lines']:
+        hh, ll, ss = hue_l(L['color'])
+        key = 'neutral' if ss < 0.18 or ll < 0.12 or ll > 0.9 else round(hh / 30) % 12
+        fam.append(key)
+    from collections import Counter
+    cnt = Counter(fam); main = cnt.most_common(1)[0][0]; others = [k for k in cnt if k != main]
+    acc_lines = sum(v for k, v in cnt.items() if k != main)
+    ok7 = len(others) <= 1 and acc_lines <= 4
+    pts['M7 colour discipline'] = 4 if ok7 else (2 if len(others) <= 1 else 0)
+    if not ok7: lost.append(f'text colours: {dict(cnt)} - want one hue + at most one accent on <= 4 lines (C1/C2)')
+    # M8 size tiers (S1): mid lines about 0.30 of the headline
+    H = max(L['size'] for L in d['lines'] if L['role'] == 'headline') if any(L['role'] == 'headline' for L in d['lines']) else 0
+    mids = sorted(L['size'] for L in d['lines'] if L['role'] in ('big', 'name', 'script') and L['id'] != 'script-0')
+    r8 = (mids[len(mids) // 2] / H) if (H and mids) else 0
+    pts['M8 size tiers'] = 4 if 0.26 <= r8 <= 0.40 else (2 if 0.22 <= r8 < 0.26 else 0)
+    if pts['M8 size tiers'] < 4: lost.append(f'mid lines are {r8:.2f} of the headline (want 0.26-0.40, S1)')
+    tot = sum(pts.values())
+    out = dict(id=ID, machine=tot, of=40, points=pts, lost=lost[:40])
+    json.dump(out, open(f'{R}/designs/{ID}/score_machine.json', 'w'), ensure_ascii=False, indent=1)
+    print(f'{ID}: machine {tot}/40', pts); [print('  -', x) for x in lost[:15]]
+    return out
+if __name__ == '__main__':
+    with sync_playwright() as p:
+        b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1440})
+        for ID in sys.argv[1:]: score(ID, pg)
+        b.close()

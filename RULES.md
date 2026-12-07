@@ -364,3 +364,10 @@ L83 (Dec 6, Moshe: "His style of layout, fonts, background - but our own designs
   his text stack / sizes / spacing / lettering type / how he uses front-middle-back for THAT simcha (from the category study),
   with our own object and composition (L80, L82). The whole process is written as a repeatable pipeline in PIPELINE.md and the
   work list is FIX QUEUE.md - follow them step by step so it can run with no one checking.
+
+L84 (Dec 6 23:49, Moshe: "whatever you say first" - he left the four open points to Claude) - from the master brain
+  (rulebooks/00 THE DESIGNER - master brain.md, 151 of his cards re-measured): (1) the hero object is BIG (30-60% of the picture
+  height) and BALANCED - a symmetric pair, a diagonal pair, or a poster object on one side; the old "one small prop, <= 8% over
+  one corner" wording is retired; (2) text in ONE hue taken from the picture + at most one accent on <= 4 lines; (3) text stays
+  straight (L43) even though he sometimes tilts the card; (4) W7 (perfume bottle) is feminine (L30) -> new concept.
+  Every design now goes through LOOP.md and is scored with RUBRIC.md (tools/score.py + the eye half); done = 95 with no X fail.

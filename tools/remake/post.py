@@ -28,7 +28,15 @@ d = {}
 if os.path.exists(f'{R}/designs/{ID}/design.json'): d = json.load(open(f'{R}/designs/{ID}/design.json'))
 d.update({'id': ID, 'title': sp['title'], 'status': 'new', 'category': sp.get('category', 'tenoyim'), 'size': [1080, 1440], 'background': f'designs/{ID}/background.jpg',
           'competitor_link': sp['comp'], 'idea': sp['idea'], 'ornaments': [], 'lines': base, 'options': opts})
-d.pop('competitor_image', None) if sp.get('drop_comp_image') else None
+d.pop('competitor_image', None)
+if os.path.exists(f'{src}/cfg.py'):
+    import runpy; c = runpy.run_path(f'{src}/cfg.py')
+    d['layout'] = {'shape': list(c['SHAPE']), 'block': [list(b) for b in c.get('BLOCK', [])], 'cx': c['CX']}
+for o in d['options']:
+    if o['id'].startswith('C'):
+        h = o['set']['headline']['color']
+        for L in base:
+            if L['id'] != 'headline' and L['color'] == next(x['color'] for x in base if x['id'] == 'headline'): o['set'].setdefault(L['id'], {'color': h})
 json.dump(d, open(f'{R}/designs/{ID}/design.json', 'w'), ensure_ascii=False, indent=2)
 cl = f'{R}/designs/{ID}/changes.md'
 if not os.path.exists(cl): open(cl, 'w').write(f"# {ID} change log\n\n| n | date | line id | what changed | reason |\n|---|---|---|---|---|\n")

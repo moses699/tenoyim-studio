@@ -1,0 +1,27 @@
+# LOOP - make, score, fix, repeat until 95 (nobody needed in the middle)
+Read first: rulebooks/00 THE DESIGNER - master brain.md, the category book + study, RULES.md, CONCEPT REGISTRY.md, RUBRIC.md.
+Position is kept in STATE.md (next design, round, last score). Every round is logged in SCORES.md.
+
+## For each design (2 per batch)
+0. PLAN (write it in SCORES.md before any picture): simcha code, card kind (scene / frame / poster), concept + one-line meaning
+   (registry check), balance kind (symmetric / diagonal / poster side), card shape, headline slot (types.json), body face,
+   the ink hue it will take from the object. Different kind / shape / slot from the last 3 designs.
+1. PICTURE: ChatGPT in the built-in browser (PIPELINE.md step 4) with the plan's balance and BIG object wording:
+   "the [object] is large, about 40% of the picture height, beside the card, overlapping its edge only a little"; symmetric:
+   "a matching pair, one on the left and one on the right"; diagonal: "one in the top-left corner and its echo in the
+   bottom-right corner". Always: card blank, nothing cut by any edge, no people / hands / letters.
+2. LOOK at the picture (V1-V4). Anything below full -> ONE fix prompt ("keep this exact image, only one change: ...") -> look
+   again. Two failed fixes -> a fresh prompt with the wording fixed. Never more than 4 pictures per design.
+3. TEXT: tools/remake/build.py with the category stack (wed.py / bav.py ...): sizes in three tiers (S1), ONE text hue taken
+   from the picture (C3) + at most one accent, the slot's fonts. Run until every pairing prints "clean".
+4. POST locally (tools/remake/post.py) and SCORE: `python3 tools/score.py <ID>` (machine 40) + look at the full and the phone
+   picture and score V1-V8 (eye 60). Write the round in SCORES.md: total, every point lost, the fix chosen.
+5. FIX the biggest loss first:
+   - picture problem (V1-V4, V5) -> back to step 1/2
+   - layout / size / colour (M4-M8, V6, V7) -> change the config, back to step 3
+   - lettering (V8) -> another font of the same slot
+   Re-score. Stop at >= 95 with no X failure. After 4 rounds still < 95 -> status "needs Moshe", note why, go on.
+6. SHIP: commit + push, check live, update CONCEPT REGISTRY / CONCEPT LOG / FIX QUEUE / STATE.md, send the 2 PNGs with the
+   score of each and one line each.
+7. LEARN: when Moshe changes or rejects something, add the rule to the master brain + RUBRIC the same day, re-score the
+   design, and note in SCORES.md whether the scorecard had caught it (calibration, RUBRIC D).
