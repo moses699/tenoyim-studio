@@ -485,3 +485,6 @@ L102 (Dec 7 08:10, E1 passed 96 - lost V6 only because the estimated line height
   real ink boxes: lines tagged with a group (tng/wedg/bavg) get exactly GIN_VIS px between lines inside a group and the rest of
   the room shared evenly between groups (it prints 'group gap'); aim for group gap 2-3x GIN_VIS (set GIN_VIS ~16). Also size the
   headline to ~65% of the card's inner width (HW = 0.65 x inner width, HMAX high enough) so it is the widest line.
+
+L103 (Dec 7 09:20, T17 gate 32): an upright arched (or round-shouldered) pale card standing on a STONE ledge outdoors reads as a
+  matzeiva at phone size - never combine them (promptlint warns). A card outdoors stands on wood, in an easel, as thin paper.
