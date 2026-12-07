@@ -25,7 +25,7 @@ def stack(p, hs, C, top, bottom, mid=50, name=62, fam=56, nf=None, lh=0.92, head
         [L('script-1', 'משה כהן וב״ב', nf, fam, C['head'], 'script', letter_spacing=0)]]
     def h(l, _g=gin):   # visual height of a line (Hebrew x-height boxes are about 0.8 of the size; headline counts its lines)
         n = l['text'].count('\n') + 1
-        return round(l['size'] * ((0.8 if l['role'] == 'headline' else (1.12 if l['font'] == nf else 0.98)) + (n - 1) * l.get('line_height', 1.0)))
+        return round(l['size'] * ((0.92 if l['role'] == 'headline' and any(c in l['text'] for c in 'ףןץךק') else 0.8 if l['role'] == 'headline' else (1.12 if l['font'] == nf else 0.98)) + (n - 1) * l.get('line_height', 1.0)))
     gh = [sum(h(l) for l in g) + gin * (len(g) - 1) for g in groups]
     free = (bottom - top) - sum(gh); gap = free / (len(groups) - 1)
     y = top; out = []

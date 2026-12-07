@@ -425,3 +425,9 @@ L91 (Dec 7 01:55, picture gate on B9): before writing a picture prompt, run `pyt
   object in a dark wood shul room' and of kiddush/sweets/drink - a new bavarfen picture needs a meaning that says AUFRUF by
   itself and a set-up none of ours uses (light palette, new place, new angle). Card 60-80% wide, 70-88% tall, a real shape,
   with thickness / a stand / a contact shadow.
+
+L92 (Dec 7 02:10, picture gate on B9 picture 2): (1) every picture needs a HERO OBJECT that is the P2 balance - a card on
+  a plain pattern has nothing to balance (V2 0). (2) The idea must be SEEN, not only written: 'women's gallery' must show the
+  shul below (bimah, Torah, aron). (3) Never an onion-dome/ogee card with a geometric star lattice - it reads as a mihrab /
+  mashrabiya (Eid template) at phone size; use Jewish shapes (round arch, twin Luchos arches) and shul objects. (4) A sharp
+  repeating pattern behind the card is busy (V4) - blur it.
