@@ -548,3 +548,10 @@ L115 (Dec 7, Moshe 14:19: "in future the main image always shows the option u pi
   main with `python3 tools/promote.py ID OPTION "reason"` - it keeps the old main as an option, keeps every other option looking
   the same, and writes the changes.md row. The checker scores the main, so pick it before the check. Done for tenoyim Dec 7:
   E1 -> Frank Ruhl Black (F2), G0 -> MZ Narrow 01 (M2), T4 -> Secular One (F5); the other 10 mains already fit his types.
+L116 (Dec 7, B16 + T19 checkers, 5 checks between them): the names must read SECOND by INK, not by font size. A light or
+  hairline face (MZ Mix 051, MZ Sefer 09, MZ Light *) at 0.34 of the headline still loses to 48-59px DAVID BOLD day/hall lines
+  on the phone. Measure before the check: name ink height >= 1.15x the tallest day/hall line AND name ink (pixel count) >= the
+  day/hall line's. What works: a heavy face of a DIFFERENT style from the headline (L16) - heavy serif names (Frank Ruhl Libre
+  Black 64-68) under a display/sans headline; heavy narrow names (MZ Narrow 03/07) under a thin or sefer headline. Narrow
+  headlines (MZ Narrow 08, Mix 057) need a big headline size, which makes the day/hall lines (0.26 of it) heavy too - prefer a
+  wider headline face for the main. After tools/promote.py, re-check every option's names (promote keeps their old fonts).
