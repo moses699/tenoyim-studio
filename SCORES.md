@@ -38,3 +38,4 @@ W12 | CHECKER first check | machine 40 | eye 52 (V5 5: pole stands on the card's
 D1 | PICTURE GATE new plate picture | 35/40 NO-GO: shards flat (17% of height), thick tile-like, echo a crumb; platter/room/light full marks | -> shard-only fix prompt
 D1 | picture 2 (shard fix: jagged thin shards, one leaning up, ~30% height; medium echo shard) | machine 40/40, preflight clean | sent to the checker (FIRST check)
 W12 | redo after checker 92: new picture (real chuppah, pole on the ground, canopy roof overhead) + lettering per L95 | machine 40/40, preflight clean | re-check pending (does not count)
+D1 | CHECKER first check | machine 40 | eye 52 (V2 5: left-heavy, echo shard too small; V4 3: snakeskin AI texture on the linen + melted acrylic stand feet; S2 headline 50% of the plate) | 92 | FAIL -> streak 0

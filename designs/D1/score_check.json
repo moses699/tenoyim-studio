@@ -1,0 +1,61 @@
+{
+ "id": "D1",
+ "machine": 40,
+ "eye": 52,
+ "total": 92,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Platter, stand, all 4 shards and every text line whole inside the picture (leaning shard starts at x~35, lowest shard ends y~1355); only the hydrangeas and the window run off the left edge (allowed, P9)."
+  ],
+  "V2": [
+   5,
+   "The broken plate is real and readable, but the balance is weak: the main shard group (leaning half-plate + 2 pieces) sits lower-left at only about 31% of the height (the floor of P3). The 'diagonal echo' is one small shard lower-right (about 8% of the height, a quarter of the left group's mass), level with the left group rather than diagonal to it. With the window and hydrangeas also on the left, the picture is left-heavy and the right half above the table is empty wall (P2, P3)."
+  ],
+  "V3": [
+   6,
+   "The card IS the platter: 71% of the width, 74% of the height (rim x~158-925, y~125-1186), a real oval shape with a gold rim, standing on a stand (P1, P6)."
+  ],
+  "V4": [
+   3,
+   "Palette right: light ivory panelled room, blurred window, white hydrangeas, whole-picture median saturation 0.06 (wall 0.15), light overall. But the tablecloth (the nearest surface, the bottom ~28% of the picture) has the crackled cell/snakeskin AI texture all over it, clear at 1:1 and visible as a mottle at full card size (L93.2, same fault as B9's rail). The acrylic stand's feet are also melted wavy shapes with no lip under the platter and almost no contact shadow (L93.1)."
+  ],
+  "V5": [
+   10,
+   "Concept (5): the mothers' plate is the core tenoyim minhag; one-line meaning; D1 owns it in the registry (W3's glass was removed for it); dignified. Picture is unlike every one of our tenoyim backgrounds (contact sheet) and unlike the other chat's C2-T1 (dark burgundy shatter). Originality (5): the plate itself is the card - none of his 83 tenoyim cards shows a plate (his drum and violin carry text, but not this object) - and it is clearly SEEN."
+  ],
+  "V6": [
+   8,
+   "Phone (390px): 'שמחת / תנאים' reads at once, then 'יוסף נ״י', then the day and the hall; 5 clear blocks (couple, headline, day+date, hall+address, family), group gaps about 3x the inside gaps (S5); smallest lines still readable (S9)."
+  ],
+  "V7": [
+   6,
+   "Ink taken from the gold rim: dark ochre #6a4c18 accent + brown-black #3d2e18 body, one warm hue family on a warm ivory picture (C1, C3, C5, C7); contrast about 6.8:1 for the accent; reads as a decal printed on the porcelain, not pasted on."
+  ],
+  "V8": [
+   6,
+   "Keter YG Bold = heavy square sefer (T2), one of his tenoyim types; preflight clean (not a lead of W12/B9/B8, T13); T9 one family in two sizes (שמחת 0.55 of תנאים); second face Ozrad CLM Bold for the names, David Libre body = 3 families (T11); no T7 signature font exists yet."
+  ]
+ },
+ "fixes": [
+  "V4 (L93.1, L93.2, L90.1): even retouch of the tablecloth to smooth plain white linen - remove the crackled cell/snakeskin pattern over the whole cloth, no seams or boxes; in the same pass make the acrylic stand a real plate stand (clean straight acrylic, a lip under the platter's bottom rim) and add a soft contact shadow where the platter and stand meet the cloth. Keep the platter, shards and room unchanged.",
+  "V2 (P2, P3): make the broken plate a real balanced pair - a bigger echo group lower-right (2 pieces, about half the mass of the left group, rising to about 20% of the height) or split the pieces so left and right weigh more evenly; keep every piece fully inside the picture and clear of the text (P9, X2). Target the shard group at 30-40% of the height, not on the floor of the range.",
+  "Text (S2, L93.3, S1, S4): the headline 'תנאים' is 383px = 50% of the platter width (S2 55-75%, builder target 0.65) - raise Keter to about 200-210px with 'שמחת' kept at 0.55-0.6; day and hall lines 46 -> 52-54px (0.26 -> ~0.29 H, his mid lines are 55-70); then spread the groups so the first line starts about y235 and the family ends about y1075 (now about 15% of the plate is empty at the top and at the bottom). Options: F6 Karantina Light (193px wide = 25% of the plate), F4 Karantina Bold (285px = 37%) and F3 Drugulin (328px = 43%) were not re-sized to the headline width - size every option with mkopts, or replace F6 with Yehuda CLM Light; add one BRUSH option (Lulav CLM, T1 - his main tenoyim headline type), now all options are sefer/condensed.",
+  "[general] Colour rhythm: the accent alternates line by line (name gold, kallah dark, headline gold, day dark, hall gold, English dark, family gold) - a striped look, and the day and hall lines have the same size and weight but different colours. Keep the accent on the headline + the names only (or give day AND hall the same colour) (C2).",
+  "[general] The couple: chassan 60px in Ozrad over the kallah 36px in David - the kallah looks demoted; his stack sets both couple lines in the same tier. Bring the kallah line to about 44-48px or set both in the same face/tier. Ozrad leaves a gap in 'נ״י' (renders as 'נ ״י') - tighten or use David for נ״י.",
+  "Registry (L82): designs/C2-T1 'The Plate Breaks' (other chat, tenoyim, plate shattering on burgundy) is still in the repo but missing from CONCEPT REGISTRY.md and index.json - list it as RETIRED / same concept as D1 so it is never revived. Not counted as X4 against D1: D1 (Dec 3) is the original owner and C2-T1 is off the studio."
+ ],
+ "rubric_gaps": [
+  "S2 headline width (55-75% of the card) is scored nowhere - neither machine nor eye; condensed-font options pass at 25% of the card (D1 F6). Add it to M8 (base and every option).",
+  "M6 measures fill against layout.shape (ellipse y 185-1125), about 60px inside the real rim (y 125-1186) - the eye sees ~15% empty at top and bottom while M6 passes. Measure against the picture's own card mask.",
+  "AI texture / prop realism (melted acrylic, crackled cloth, missing contact shadow) still has no own line; B9 and D1 both lost it under V4. Add 'every surface and prop reads as a real photographed material at 1:1' as its own eye line or name it in V4.",
+  "M7 says accent on <= 4 lines; D1 has the accent on 5 lines (name-1, script-0, headline, big-4, script-1) and got 4/4 - define whether the 2-word headline counts as one, and add a check against an alternating (striped) accent pattern.",
+  "M2 counts options but not their spread: two Karantina weights count as two; no check that his main type for the simcha (tenoyim = brush T1) is among the options.",
+  "The registry auto-fill skipped designs that are not in index.json (C2-T1, T6) - the concept check must read every designs/*/design.json, on the studio or not."
+ ],
+ "notes": "Render loaded the background and catalog fonts (Keter YG Bold, David Libre, Ozrad CLM Bold, all option fonts) - no stand-in seen. preflight.py D1 W12 B9 B8: clean. Dates checked with my own Hebrew-calendar computation: 5787 is a full leap year (385 days, Rosh Hashana Shabbos Sep 12 2026); 23 Kislev 5787 = Thursday Dec 3 2026; that Shabbos (Dec 5 = 25 Kislev, Shabbos Chanukah) reads Vayeishev (Bereishis Oct 10 ... Vayeishev Dec 5, Mikeitz Dec 12) - 'ביום ה׳ פרשת וישב', 'כ״ג כסלו תשפ״ז', 'Thursday, December 3, 2026' all agree. Wording and spelling OK (X11 none). Sizes all above the X8 minimums; 3 families; no tilt; contrast fine. Compared with all 83 of his tenoyim cards (study pictures) and our 14 tenoyim backgrounds (contact.py): D1 is the only plate/oval and the only white-porcelain set-up. Second opinion (design:design-critique): eye goes to the headline first, correct; weaknesses = striped alternating colours, kallah demoted, headline small in the big oval with empty top and bottom bands.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

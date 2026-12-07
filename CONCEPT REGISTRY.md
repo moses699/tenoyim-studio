@@ -16,6 +16,7 @@ T8 | tenoyim | gift tag + white roses | the tenoyim as a gift
 T16 | tenoyim | kinyan handkerchief | the kinyan
 T17 | tenoyim | violin of the vort | music  (only music design in tenoyim; C2-S2 cello is music too)
 C2-T2 | tenoyim | olive branches (gold foil + sprig) | peace / blessing
+C2-T1 | tenoyim | RETIRED (not on the studio) - 'The Plate Breaks', same concept as D1 (D1 keeps the plate)
 C2-T3 | tenoyim | -> THE BALANCE SCALE: brass scale, both pans level | the conditions agreed fairly by both sides (Dec 6, new)
 
 ## Wedding

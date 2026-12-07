@@ -449,3 +449,10 @@ L95 (Dec 7 03:50, checker on W12 92): PREFLIGHT before the first check (tools/pr
   sefer faces); (3) at most one design in three has every Hebrew line in one family; (4) small headline word 0.55-0.65 of the big
   one; (5) the name is not wider than the headline; (6) colour options keep the picture's warmth (no cool navy on a warm gold
   picture, C7); (7) objects at REAL scale - a chuppah pole stands on the ground and rises above the card, never on its plinth.
+
+L96 (Dec 7 04:40, checker on D1 92 - the 3rd 92-94 in a row, all lost on things the maker did not measure): (1) LOOK at every
+  big flat area (cloth, wall, wood, sky) at 1:1 in 600px crops before the gate - texture is invisible in a downsized look; (2)
+  buildr.py now prints a WARN when the headline is outside 55-75% of the card (set CARD_W to the real card width) or a name is
+  wider than the headline - no WARN on the base pairing before posting; (3) the echo object is about HALF the hero group, on the
+  opposite diagonal; (4) the kallah's name gets the same weight as the chassan's on tenoyim; (5) one hue means no visible
+  stripes - the head colour on the headline + names only, body lines one ink.

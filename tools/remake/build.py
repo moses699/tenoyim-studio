@@ -54,8 +54,15 @@ def build(v, pg):
     for i, a in enumerate(boxes):
         for c in boxes[i + 1:]:
             if a['l'] < c['r'] + 6 and c['l'] < a['r'] + 6 and a['t'] < c['b'] + 6 and c['t'] < a['b'] + 6: probs.append(f"overlap {a['id']} / {c['id']}")
-    json.dump(dict(lines=lines, hs=hs), open(f'{D}/design_{v}.json', 'w'), ensure_ascii=False, indent=1)
-    print(v, hf, hs, 'clean' if not probs else probs)
+    sh = cfg['SHAPE']; cw = (sh[3] - sh[1]) if sh[0] == 'rect' else 2 * sh[3]
+    cw = cfg.get('CARD_W', cw)
+    bx = {x['id']: x for x in boxes}; hw = (bx['headline']['r'] - bx['headline']['l']) / cw if 'headline' in bx else 0
+    warn = []
+    if hw and not 0.55 <= hw <= 0.78: warn.append(f'headline {hw:.0%} of the card (S2 55-75%)')
+    for nid in ('script-1', 'name-1'):
+        if nid in bx and 'headline' in bx and (bx[nid]['r'] - bx[nid]['l']) > (bx['headline']['r'] - bx['headline']['l']) * 1.02: warn.append(f'{nid} wider than the headline')
+    json.dump(dict(lines=lines, hs=hs, boxes=boxes, headline_w=round(hw, 3)), open(f'{D}/design_{v}.json', 'w'), ensure_ascii=False, indent=1)
+    print(v, hf, hs, 'clean' if not probs else probs, ('| WARN ' + '; '.join(warn)) if warn else '')
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1440})
     for v in cfg['PAIR']: build(v, pg)
