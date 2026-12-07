@@ -1,0 +1,55 @@
+{
+ "id": "B3",
+ "machine": 40,
+ "eye": 49,
+ "total": 89,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Decanter (stopper included), shot glass and all text whole inside the picture; only the marble ledge and wall run off the edges."
+  ],
+  "V2": [
+   10,
+   "POSTER balance (P2c): the crystal decanter + glass on the right are about 63% of the height and 44% of the width together, real proportions, text column on the free left side."
+  ],
+  "V3": [
+   6,
+   "Poster kind, no card: the text column is about 63% of the width (headline 55% of the picture) and runs from y 95 to 1145, the object side is filled from the stopper (y 330) to the ledge; only a small plain patch above the stopper."
+  ],
+  "V4": [
+   3,
+   "Light and calm in shape, but the wall is a warm peach-cream with median saturation 0.24 (his bavarfen median 0.15, L89.7) and diagonal window-shadow streaks over the top-left text area."
+  ],
+  "V5": [
+   5,
+   "Concept half: the l'chaim after the aliyah fits bavarfen and is dignified, but it is 'a second l'chaim drink' - the near-cousin example L82 names - of our T3 (marble slab + vodka + shot glasses), and a crystal decanter is also in C2-S4. Originality half: the idea has no 'ORIGINAL:' line (L88); the morning-window light on crystal is a light his whisky cards do not use, but the set-up (bottle + small glass on a ledge, text column on the free side) is his bfm-008 mirrored and lightened, and the claim 'his whisky posters are dark' is not true (bfm-012 is a light stone poster). Not X4: different vessel, light and side."
+  ],
+  "V6": [
+   8,
+   "Phone: 'באווארפן' reads at once, then the day and the shul, then the chassan's name; 6 clear blocks with tight lines inside (about 40px) and 2.5-3x gaps between groups (S5)."
+  ],
+  "V7": [
+   6,
+   "One amber-brown family taken from the whisky (#5a3208 headline/shul/name, #3a2410 body); warm ink on a warm picture; contrast fine (C1, C3, C7)."
+  ],
+  "V8": [
+   3,
+   "Secular One heavy block is his one-word chusen type (bfc-006/bfc-007, T3) - right slot. But: the chassan's name is in the headline face (L89.4, L90.3 - second face, about 76px) in the design AND every option; option F2 is Horev (L16/L89.6 - not on a chassidish card); the 'tall' option F3 is Karantina Bold, not a real thin T4 (L90.4); body again all Frank Ruhl (L90.5). No T7 slot yet, so no loss for missing script."
+  ]
+ },
+ "fixes": [
+  "V5 (L82, L88, O1): resolve the l'chaim cousin with our T3 (marble + vodka + shot glasses) - Moshe/main chat to decide which design keeps 'the l'chaim' in the registry - and give B3 ONE clearly original visual idea that is SEEN in the picture and written as 'ORIGINAL: ...' (L88 list: a new angle, the object doing something, a new setting) so it no longer reads as his bfm-008 mirrored and lightened.",
+  "V8 (L89.4, L90.3, L89.6, L90.4, L90.5): set 'יוסף / כהן' in a second face (not Secular One, not the body family), about 76px, letter_spacing 0, in the design and in every option; replace option F2 Horev (no Horev on a chassidish card) and make F3 a real thin-tall (Karantina Light / Yehuda CLM Light); vary the body family off Frank Ruhl.",
+  "V4 (P4, L89.7, L90.1): mute the wall evenly to ivory/stone (saturation <= 0.15) and soften the window streaks behind the top lines. Note: B5 (failed, todo) shares this wall + light set-up - when either is remade, make sure the two no longer read as a pair (L89.2). [general] the stacked one-word name lines are narrow (about 130px) under a 590px headline - the WHOSE looks light; a second face at a bigger size fixes this too."
+ ],
+ "rubric_gaps": [
+  "V5 / registry: L82 calls 'a second l'chaim drink' a near cousin across ALL categories, yet both T3 (tenoyim vodka) and B3 (bavarfen whisky) are registered as l'chaim. The rubric should say whether a simcha's own code object (l'chaim is his most common bavarfen object) is exempt, or which design owns it.",
+  "V5: the ORIGINAL: line is required, but designs made before L88 (B3, W11) never got one; score.py could flag a design.json 'idea' without 'ORIGINAL:'.",
+  "V5: the checker should verify the maker's claim about his cards against the study (B3 says 'his whisky posters are dark' - bfm-012 is light)."
+ ],
+ "notes": "Render loaded the background picture and the catalog fonts (no stand-in seen). Second opinion (design:design-critique): clear reading order (headline -> day -> shul -> name); the decanter wins the first glance over the headline, acceptable for a poster; weakest point is the thin stacked name. Dates checked by hand: 5787 is a full leap year (RH Sat Sep 12 2026, RH 5788 Oct 2 2027 = 385 days), 1 Teves = Fri Dec 11, so Shabbos Dec 12 = 2 Teves, parsha Miketz (Bereishis Oct 10 -> Miketz Dec 12). Wall saturation measured on background.jpg: median 0.24.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

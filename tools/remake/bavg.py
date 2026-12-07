@@ -1,13 +1,13 @@
 """bavarfen MECHITEN stack with real GROUPS (S5): lines inside a group sit close (gap IN), the free room is shared evenly
 BETWEEN the groups, so the between-gap is 2-3x the inside gap. Checker lesson Dec 7 (B7: groups ran together)."""
 ENG = 'David Libre Medium'
-def stack(p, hs, C, top, bottom, mid=50, name=62, fam=56, nf=None, lh=0.92, head_text='שבת\nבאווארפן', gin=12, intro=True, small_word=None, x=None):
+def stack(p, hs, C, top, bottom, mid=50, name=62, fam=56, nf=None, lh=0.92, head_text='שבת\nבאווארפן', gin=12, intro=True, small_word=None, x=None, small_ratio=0.6, drop=()):
     hf, reg, bold = p
     nf = nf or bold
     L = lambda i, t, f, sz, col, role='small', **k: dict(id=i, role=role, text=t, font=f, size=sz, color=col, **k)
     hl = L('headline', head_text, hf, hs, C['head'], 'headline', line_height=lh)
     # T9: two headline words in two sizes - the small word about 0.6 of the big one, same face, sits just above it
-    hg = [L('big-0', small_word, hf, round(0.6 * hs), C['head'], 'big'), hl] if small_word else [hl]
+    hg = [L('big-0', small_word, hf, round(small_ratio * hs), C['head'], 'big'), hl] if small_word else [hl]
     groups = []
     if intro:
         groups.append([L('small-2', 'הננו מתכבדים להזמין את קרובינו ומכירינו', reg, 26, C['ink']),
@@ -23,6 +23,7 @@ def stack(p, hs, C, top, bottom, mid=50, name=62, fam=56, nf=None, lh=0.92, head
          L('english-2', '1250 Ocean Ave  |  Brooklyn, NY', ENG, 27, C['ink'], 'english', dir='ltr'),
          L('big-3', 'קידושא רבא אחר התפילה', bold, 34, C['ink'])],
         [L('script-1', 'משה כהן וב״ב', nf, fam, C['head'], 'script', letter_spacing=0)]]
+    groups = [[l for l in g if l['id'] not in drop] for g in groups]
     def h(l, _g=gin):   # visual height of a line (Hebrew x-height boxes are about 0.8 of the size; headline counts its lines)
         n = l['text'].count('\n') + 1
         return round(l['size'] * ((0.92 if l['role'] == 'headline' and any(c in l['text'] for c in 'ףןץךק') else 0.8 if l['role'] == 'headline' else (1.12 if l['font'] == nf else 0.98)) + (n - 1) * l.get('line_height', 1.0)))

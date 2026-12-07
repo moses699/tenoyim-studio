@@ -431,3 +431,11 @@ L92 (Dec 7 02:10, picture gate on B9 picture 2): (1) every picture needs a HERO 
   shul below (bimah, Torah, aron). (3) Never an onion-dome/ogee card with a geometric star lattice - it reads as a mihrab /
   mashrabiya (Eid template) at phone size; use Jewish shapes (round arch, twin Luchos arches) and shul objects. (4) A sharp
   repeating pattern behind the card is busy (V4) - blur it.
+
+L93 (Dec 7 02:50, checker on B9 94 / B3 89 / W11 68): designs made before L89-L92 fail by 6-27 points - only designs made with the
+  whole loop (picture gate + L89-L92) get near 95. Two more checks become part of making the picture, BEFORE the gate:
+  1. REALISM: the card is a real object in the scene - paper thickness, a stand/base or easel, a soft contact shadow, lit by the
+     scene's own light. Put it in the FIRST prompt and say "keep the card's thickness, stand and shadow" in every fix prompt.
+  2. AI TEXTURE: look at full-size crops (rail, wood, fabric, sky) for scaly/crackled/repeating texture and broken patterns -
+     edits and upscales add it. Any found -> fix prompt "smooth plain ... remove the texture" or an even retouch.
+  3. Headline width (S2): the big headline word fills 55-75% of the card width - builder HW = 0.65 x the card's inner width.

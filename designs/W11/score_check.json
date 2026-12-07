@@ -1,0 +1,55 @@
+{
+ "id": "W11",
+ "machine": 34,
+ "eye": 34,
+ "total": 68,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Card (with its gold edge) and the whole gate, finials included, are inside the picture; only the stone pillar, ledge and trees run off the edges."
+  ],
+  "V2": [
+   5,
+   "One object in the lower-right corner, about 26% of the picture height (under P3's 30%) and a toy-scale miniature - a garden gate smaller than the card breaks real proportions (P10). Only partial echo: the stone pillar on the left gives some weight, but it is setting, not a pair."
+  ],
+  "V3": [
+   6,
+   "Ivory card with rounded corners, a gold edge and visible thickness, about 65% of the width and 74% of the height (P1, P6 'rounded rectangle')."
+  ],
+  "V4": [
+   0,
+   "Back is blurred but loud and cool: the blue-hour sky/trees have median saturation 0.53 at value 0.21 (his wedding median saturation 0.07, 92% of his wedding cards light); the warm ivory card is not in the same colour family; a sharp, rough stone pillar texture runs beside the card. Fails muted, same family and light."
+  ],
+  "V5": [
+   5,
+   "Concept half: גן נעול אחותי כלה is a dignified wedding meaning, new in the registry, but the picture does not say it - the gate is HALF OPEN (not 'locked') and at phone size reads as a garden ornament / garden party, not a wedding. Originality half: no 'ORIGINAL:' line in the idea (L88); the outdoor blue-hour setting is new for his and our wedding cards, but the set-up repeats OUR W10 (rounded cream card with gold rule, small object at the lower right on a stone ledge) and the corner-object pattern of W1/W3/W6/W7/W8/C2-W2/C2-W3 (L89.2). Not X4."
+  ],
+  "V6": [
+   4,
+   "Phone: 'חתונה' reads at once and the names read well, but the middle five lines (וואס וועט / day / date / hall / address) are evenly spaced (gaps 55/51/67/50px), so the day group and the hall group run together into one block (S5, L89.3); day and hall lines are only 0.24 of the headline (S1)."
+  ],
+  "V7": [
+   3,
+   "Navy from the sky and gold from the card edge are taken from the picture, but there are THREE text colours: navy headline/names, a neutral charcoal #2b2a2e on 7 lines, gold hall (C1/C2, machine M7 0). [general] the card is lit like daylight (value 0.95) inside a dark blue-hour scene - it looks pasted in."
+  ],
+  "V8": [
+   3,
+   "Frank Ruhl Libre Black is a heavy sefer type (T2) seen on his wedding cards (wc-014/wc-024), one family in two sizes for the headline (T9 allowed). But the groom's name is in the headline face (L89.4/L90.3 - second face) in the design and all options; every key Hebrew line is Frank Ruhl (one voice, L90.5); no option gives his favourite thin/brush 'שמחת' over a heavy 'חתונה' (T9, 05b)."
+  ]
+ },
+ "fixes": [
+  "V4/V7 (P4, P5, C7) [general]: new picture - a LIGHT, muted garden or stone setting (saturation near 0.07-0.15), or keep dusk but make the card lit by the scene (warm lantern glow, matching shadow); blur the stone pillar. Now a daylight-bright card sits in a dark saturated blue-hour scene and looks pasted in.",
+  "V2/V5 (P2, P3, P10, L88, L89.2, L92.2): make the gate the hero at REAL scale and the P2 balance - e.g. a pair of wrought-iron gate leaves framing the card (symmetric, the object framing the text), closed or with a small lock so 'נעול' is SEEN; this also breaks the 'card + small object at the lower right on a ledge' set-up that repeats our W10. Write it as 'ORIGINAL: ...'.",
+  "C1/S1/S5 (machine M7 + M8, L89.3, L89.4): one text hue - small lines in the navy family, gold only on the hall line (or none); day + hall 48 -> about 58px (0.29 H); open the gap between the date group and the hall group to 2-3x the inside gap; set the groom's name in a second face; add an option with a thin/brush 'שמחת' over the heavy 'חתונה' (T9)."
+ ],
+ "rubric_gaps": [
+  "V2: score scale realism (P10) explicitly - a miniature of a big object (a toy garden gate beside a card) can pass 'big + real' wording while reading as a toy.",
+  "V4/V7: nothing checks that the card's LIGHT agrees with the scene (a daylight-lit card in a blue-hour scene looks pasted on) - add 'the card is lit by the same light as the scene'.",
+  "V5: 'the idea must be SEEN' (L92.2) should name the case where the picture contradicts the meaning (a half-open gate for 'a locked garden')."
+ ],
+ "notes": "Render loaded the background picture and the catalog fonts (no stand-in seen). Second opinion (design:design-critique): strong headline and clean contrast; weaknesses = flat even spacing in the middle block, three text colours, card lighting not matching the dusk scene, toy-scale gate. Dates checked by hand: 1 Teves 5787 = Fri Dec 11 2026, so 5 Teves = Tuesday Dec 15 (Dinstag nacht, day-date convention as his cards). Background measured on background.jpg: sky/trees median saturation 0.53, value 0.21; gate about 26% of the height.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

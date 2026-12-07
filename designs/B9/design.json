@@ -18,7 +18,7 @@
       "font": "Karantina Bold",
       "size": 96,
       "color": "#1f2c45",
-      "y": 302,
+      "y": 297,
       "x": 387,
       "align": "center",
       "line_height": 1.2
@@ -28,10 +28,10 @@
       "role": "headline",
       "text": "אויפרוף",
       "font": "Karantina Bold",
-      "size": 160,
+      "size": 192,
       "color": "#1f2c45",
       "line_height": 0.92,
-      "y": 432,
+      "y": 442,
       "x": 387,
       "align": "center"
     },
@@ -42,7 +42,7 @@
       "font": "David Libre Medium",
       "size": 26,
       "color": "#1a2438",
-      "y": 542,
+      "y": 575,
       "x": 387,
       "align": "center",
       "line_height": 1.2
@@ -55,19 +55,7 @@
       "size": 72,
       "color": "#1f2c45",
       "letter_spacing": 0,
-      "y": 605,
-      "x": 387,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-5",
-      "role": "small",
-      "text": "לרגל נישואיו בשעטו״מ",
-      "font": "David Libre Medium",
-      "size": 26,
-      "color": "#1a2438",
-      "y": 668,
+      "y": 638,
       "x": 387,
       "align": "center",
       "line_height": 1.2
@@ -77,9 +65,9 @@
       "role": "big",
       "text": "שבת קודש פרשת מקץ",
       "font": "David Libre Bold",
-      "size": 48,
+      "size": 46,
       "color": "#1a2438",
-      "y": 728,
+      "y": 733,
       "x": 387,
       "align": "center",
       "line_height": 1.2
@@ -91,7 +79,7 @@
       "font": "David Libre Medium",
       "size": 28,
       "color": "#1a2438",
-      "y": 774,
+      "y": 779,
       "x": 387,
       "align": "center",
       "line_height": 1.2
@@ -104,7 +92,7 @@
       "size": 27,
       "color": "#1a2438",
       "dir": "ltr",
-      "y": 811,
+      "y": 816,
       "x": 387,
       "align": "center",
       "line_height": 1.2
@@ -114,9 +102,9 @@
       "role": "big",
       "text": "בביהמ״ד בית יוסף",
       "font": "David Libre Bold",
-      "size": 48,
+      "size": 46,
       "color": "#1f2c45",
-      "y": 871,
+      "y": 883,
       "x": 387,
       "align": "center",
       "line_height": 1.2
@@ -129,7 +117,7 @@
       "size": 27,
       "color": "#1a2438",
       "dir": "ltr",
-      "y": 918,
+      "y": 928,
       "x": 387,
       "align": "center",
       "line_height": 1.2
@@ -141,7 +129,7 @@
       "font": "David Libre Bold",
       "size": 34,
       "color": "#1a2438",
-      "y": 957,
+      "y": 968,
       "x": 387,
       "align": "center",
       "line_height": 1.2
@@ -151,10 +139,10 @@
       "role": "script",
       "text": "משה כהן וב״ב",
       "font": "Shlomo Bold",
-      "size": 56,
+      "size": 50,
       "color": "#1f2c45",
       "letter_spacing": 0,
-      "y": 1028,
+      "y": 1044,
       "x": 387,
       "align": "center",
       "line_height": 1.2
@@ -177,10 +165,38 @@
       "swatch": "#1f2c45",
       "set": {
         "big-0": {
-          "font": "Frank Sofer Bold"
+          "font": "Frank Sofer Bold",
+          "size": 79,
+          "y": 288
         },
         "headline": {
-          "font": "Frank Sofer Bold"
+          "font": "Frank Sofer Bold",
+          "size": 158,
+          "y": 410
+        },
+        "small-4": {
+          "y": 538
+        },
+        "name-1": {
+          "y": 602
+        },
+        "big-1": {
+          "y": 708
+        },
+        "small-6": {
+          "y": 754
+        },
+        "english-1": {
+          "y": 791
+        },
+        "big-2": {
+          "y": 870
+        },
+        "english-2": {
+          "y": 916
+        },
+        "big-3": {
+          "y": 956
         }
       }
     },
@@ -191,10 +207,38 @@
       "swatch": "#1f2c45",
       "set": {
         "big-0": {
-          "font": "Keter YG Bold"
+          "font": "Keter YG Bold",
+          "size": 79,
+          "y": 288
         },
         "headline": {
-          "font": "Keter YG Bold"
+          "font": "Keter YG Bold",
+          "size": 158,
+          "y": 410
+        },
+        "small-4": {
+          "y": 538
+        },
+        "name-1": {
+          "y": 602
+        },
+        "big-1": {
+          "y": 708
+        },
+        "small-6": {
+          "y": 754
+        },
+        "english-1": {
+          "y": 791
+        },
+        "big-2": {
+          "y": 870
+        },
+        "english-2": {
+          "y": 916
+        },
+        "big-3": {
+          "y": 956
         }
       }
     },
@@ -205,10 +249,38 @@
       "swatch": "#1f2c45",
       "set": {
         "big-0": {
-          "font": "Drugulin CLM Bold"
+          "font": "Drugulin CLM Bold",
+          "size": 90,
+          "y": 294
         },
         "headline": {
-          "font": "Drugulin CLM Bold"
+          "font": "Drugulin CLM Bold",
+          "size": 179,
+          "y": 430
+        },
+        "small-4": {
+          "y": 562
+        },
+        "name-1": {
+          "y": 625
+        },
+        "big-1": {
+          "y": 724
+        },
+        "small-6": {
+          "y": 770
+        },
+        "english-1": {
+          "y": 806
+        },
+        "big-2": {
+          "y": 878
+        },
+        "english-2": {
+          "y": 924
+        },
+        "big-3": {
+          "y": 963
         }
       }
     },
@@ -219,10 +291,38 @@
       "swatch": "#1f2c45",
       "set": {
         "big-0": {
-          "font": "Yehuda CLM Bold"
+          "font": "Yehuda CLM Bold",
+          "size": 79,
+          "y": 288
         },
         "headline": {
-          "font": "Yehuda CLM Bold"
+          "font": "Yehuda CLM Bold",
+          "size": 158,
+          "y": 410
+        },
+        "small-4": {
+          "y": 538
+        },
+        "name-1": {
+          "y": 602
+        },
+        "big-1": {
+          "y": 708
+        },
+        "small-6": {
+          "y": 754
+        },
+        "english-1": {
+          "y": 791
+        },
+        "big-2": {
+          "y": 870
+        },
+        "english-2": {
+          "y": 916
+        },
+        "big-3": {
+          "y": 956
         }
       }
     },
@@ -293,7 +393,7 @@
       112,
       240,
       662,
-      1072
+      1088
     ],
     "block": [],
     "cx": 387
