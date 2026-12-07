@@ -1,0 +1,19 @@
+{
+ "id": "B7",
+ "machine": 32,
+ "of": 40,
+ "points": {
+  "M1 gate": 8,
+  "M2 options": 3,
+  "M3 centred": 3,
+  "M4 inside + clear of prop": 8,
+  "M5 no overlaps": 0,
+  "M6 fills the card": 4,
+  "M7 colour discipline": 4,
+  "M8 size tiers": 2
+ },
+ "lost": [
+  "F3: overlap headline / small-3",
+  "mid lines are 0.24 of the headline (want 0.26-0.40, S1)"
+ ]
+}

@@ -4,3 +4,7 @@
 - next: B5, B7 (FIX QUEUE order); B8 whisky barrel needs a new concept; older designs fail M7 (3 text colours) - recolour them when their turn comes
 - scorecard: RUBRIC.md v1 (Dec 6) - machine half = tools/score.py
 - calibration: 0 of 10 designs approved by Moshe without change since the loop started
+
+## PROOF GOAL (Moshe, Dec 7 00:52: "It shouldn't stop until u have a proven system of 3 posters with a 95 percent score without redoing it")
+- proof = 3 designs IN A ROW that pass the INDEPENDENT checker at >= 95 on their FIRST check (no redo after the checker saw it)
+- streak: 0 (W7 + B4 first checks failed; their redos are re-checked but do not count for the streak)

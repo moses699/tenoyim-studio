@@ -1,6 +1,6 @@
 {
   "id": "B7",
-  "title": "B7 The Gold Frame",
+  "title": "B7 Bavarfen - The Gold Frame in the Gallery Light",
   "status": "new",
   "size": [
     1080,
@@ -8,220 +8,342 @@
   ],
   "background": "designs/B7/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/bfm-001",
-  "idea": "The Gold Frame",
+  "idea": "His FRAME kind, made ours: a carved gold baroque frame hangs on a charcoal-black damask wall like a painting in a quiet gallery, lit from above by an antique brass picture light - the chassan's aufruf 'hung up' with honour. ORIGINAL: the brass picture light and its glow (none of his frame cards is lit like a painting). The candlesticks were removed (candles = repeat). His CHUSEN card: one big 'באווארפן' in a heavy narrow block, Shabbos, shul, times, the chassan's name. All text one deep gold-brown taken from the frame.",
   "ornaments": [],
   "lines": [
     {
       "id": "small-1",
       "role": "small",
-      "text": "בס״ד",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#3a423e",
-      "x": 545,
-      "y": 269,
+      "text": "בעזרת השם יתברך",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 22,
+      "color": "#2b2118",
+      "y": 372,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+      "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
-      "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
-      "font": "David Libre Medium",
+      "text": "איך וויל דיר העפליך איינלאדענען צו מיין",
+      "font": "Frank Ruhl Libre Medium",
       "size": 26,
-      "color": "#3a423e",
-      "x": 545,
-      "y": 307,
+      "color": "#2b2118",
+      "y": 410,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
-    },
-    {
-      "id": "small-3",
-      "role": "small",
-      "text": "להשתתף בשמחתינו",
-      "font": "David Libre Medium",
-      "size": 26,
-      "color": "#3a423e",
-      "x": 545,
-      "y": 340,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
-    },
-    {
-      "id": "script-1",
-      "role": "script",
-      "text": "שבת",
-      "font": "Makabi YG",
-      "size": 87.4,
-      "color": "#1f3a2a",
-      "x": 545,
-      "y": 421,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.874px"
+      "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
-      "text": "אויפרוף",
-      "font": "Makabi YG",
-      "size": 171.6,
-      "color": "#1f3a2a",
-      "x": 545,
-      "y": 556,
-      "align": "center",
-      "line_height": 1.0
+      "text": "באווארפן",
+      "font": "Horev CLM Heavy",
+      "size": 210,
+      "color": "#5c4010",
+      "y": 547,
+      "line_height": 0.95,
+      "x": 540,
+      "align": "center"
     },
     {
-      "id": "small-4",
+      "id": "small-3",
       "role": "small",
-      "text": "של בננו החתן",
-      "font": "David Libre Medium",
+      "text": "בשעה טובה ומוצלחת",
+      "font": "Frank Ruhl Libre Medium",
       "size": 26,
-      "color": "#3a423e",
-      "x": 545,
-      "y": 668,
+      "color": "#2b2118",
+      "y": 665,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
-    },
-    {
-      "id": "name-1",
-      "role": "name",
-      "text": "יוסף נ״י",
-      "font": "David Libre Bold",
-      "size": 52,
-      "color": "#1f3a2a",
-      "x": 545,
-      "y": 719,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.52px"
-    },
-    {
-      "id": "small-5",
-      "role": "small",
-      "text": "לרגל נישואיו בשעטו״מ",
-      "font": "David Libre Medium",
-      "size": 26,
-      "color": "#3a423e",
-      "x": 545,
-      "y": 769,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "שבת קודש פרשת מקץ",
-      "font": "David Libre Bold",
-      "size": 41.6,
-      "color": "#1e2420",
-      "x": 545,
-      "y": 824,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 50,
+      "color": "#2b2118",
+      "y": 728,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.416px"
+      "line_height": 1.2
     },
     {
-      "id": "small-6",
+      "id": "small-4",
       "role": "small",
       "text": "ב׳ טבת תשפ״ז",
-      "font": "David Libre Medium",
+      "font": "Frank Ruhl Libre Medium",
       "size": 26,
-      "color": "#3a423e",
-      "x": 545,
-      "y": 868,
+      "color": "#2b2118",
+      "y": 773,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
-      "id": "english-1",
+      "id": "english-0",
       "role": "english",
       "text": "Shabbos, December 12, 2026",
       "font": "David Libre Medium",
-      "size": 28.1,
-      "color": "#1e2420",
-      "x": 545,
-      "y": 903,
+      "size": 27,
+      "color": "#2b2118",
+      "y": 809,
+      "dir": "ltr",
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.281px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
       "text": "בביהמ״ד בית יוסף",
-      "font": "David Libre Bold",
-      "size": 41.6,
-      "color": "#1e2420",
-      "x": 545,
-      "y": 957,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 50,
+      "color": "#5c4010",
+      "y": 868,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.416px"
+      "line_height": 1.2
     },
     {
-      "id": "english-2",
+      "id": "english-1",
       "role": "english",
       "text": "1250 Ocean Ave  |  Brooklyn, NY",
       "font": "David Libre Medium",
-      "size": 28.1,
-      "color": "#1e2420",
-      "x": 545,
-      "y": 1003,
+      "size": 27,
+      "color": "#2b2118",
+      "y": 915,
+      "dir": "ltr",
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.281px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "big-3",
-      "role": "big",
-      "text": "קידושא רבה אחר התפילה",
-      "font": "David Libre Bold",
-      "size": 33.3,
-      "color": "#1e2420",
-      "x": 545,
-      "y": 1049,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.333px"
-    },
-    {
-      "id": "small-7",
+      "id": "small-5",
       "role": "small",
-      "text": "המצפים לראותכם",
-      "font": "David Libre Medium",
+      "text": "שחרית בשעה ⁦9:00⁩  ·  קידושא רבה אחר התפילה",
+      "font": "Frank Ruhl Libre Medium",
       "size": 26,
-      "color": "#3a423e",
-      "x": 545,
-      "y": 1097,
+      "color": "#2b2118",
+      "y": 957,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "החתן",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 24,
+      "color": "#2b2118",
+      "y": 1027,
+      "x": 540,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "script",
+      "text": "יוסף",
+      "font": "Horev CLM Heavy",
+      "size": 64,
+      "color": "#5c4010",
+      "y": 1084,
+      "x": 540,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "script-2",
       "role": "script",
-      "text": "משה כהן וב״ב",
-      "font": "David Libre Bold",
-      "size": 45.8,
-      "color": "#1f3a2a",
-      "x": 545,
-      "y": 1143,
+      "text": "כהן",
+      "font": "Horev CLM Heavy",
+      "size": 64,
+      "color": "#5c4010",
+      "y": 1158,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.458px"
+      "line_height": 1.2
     }
   ],
   "category": "bavarfen",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/bfm-001-thumb-wm-1784144416757.jpg?width=480&quality=72&resize=contain"
+  "options": [
+    {
+      "id": "F1",
+      "label": "Horev (heavy narrow)",
+      "note": "Heavy narrow block",
+      "swatch": "#5c4010",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Karantina Bold (tall)",
+      "note": "Tall condensed bold",
+      "swatch": "#5c4010",
+      "set": {
+        "headline": {
+          "font": "Karantina Bold",
+          "size": 172,
+          "y": 528
+        },
+        "small-3": {
+          "y": 630
+        },
+        "big-1": {
+          "y": 703
+        },
+        "small-4": {
+          "y": 748
+        },
+        "english-0": {
+          "y": 784
+        },
+        "big-2": {
+          "y": 853
+        },
+        "english-1": {
+          "y": 900
+        },
+        "small-5": {
+          "y": 942
+        },
+        "script-1": {
+          "font": "Karantina Bold"
+        },
+        "script-2": {
+          "font": "Karantina Bold"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Yiddishkeit",
+      "note": "Heavy chassidish block",
+      "swatch": "#5c4010",
+      "set": {
+        "headline": {
+          "font": "Yiddishkeit Bold",
+          "size": 174,
+          "y": 529
+        },
+        "small-3": {
+          "y": 632
+        },
+        "big-1": {
+          "y": 704
+        },
+        "small-4": {
+          "y": 749
+        },
+        "english-0": {
+          "y": 785
+        },
+        "big-2": {
+          "y": 853
+        },
+        "english-1": {
+          "y": 900
+        },
+        "small-5": {
+          "y": 942
+        },
+        "script-1": {
+          "font": "Yiddishkeit Bold"
+        },
+        "script-2": {
+          "font": "Yiddishkeit Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Karantina Regular",
+      "note": "Tall condensed",
+      "swatch": "#5c4010",
+      "set": {
+        "headline": {
+          "font": "Karantina Regular"
+        },
+        "script-1": {
+          "font": "Karantina Regular"
+        },
+        "script-2": {
+          "font": "Karantina Regular"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Karantina Light",
+      "note": "Tall condensed, light",
+      "swatch": "#5c4010",
+      "set": {
+        "headline": {
+          "font": "Karantina Light"
+        },
+        "script-1": {
+          "font": "Karantina Light"
+        },
+        "script-2": {
+          "font": "Karantina Light"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Black",
+      "note": "all text black",
+      "swatch": "#1d1b1c",
+      "set": {
+        "headline": {
+          "color": "#1d1b1c"
+        },
+        "script-1": {
+          "color": "#1d1b1c"
+        },
+        "big-2": {
+          "color": "#1d1b1c"
+        },
+        "script-2": {
+          "color": "#1d1b1c"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Burgundy",
+      "note": "all text deep burgundy",
+      "swatch": "#5a1a22",
+      "set": {
+        "headline": {
+          "color": "#5a1a22"
+        },
+        "script-1": {
+          "color": "#5a1a22"
+        },
+        "big-2": {
+          "color": "#5a1a22"
+        },
+        "script-2": {
+          "color": "#5a1a22"
+        }
+      }
+    }
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      282,
+      360,
+      798,
+      1215
+    ],
+    "block": [],
+    "cx": 540
+  }
 }
