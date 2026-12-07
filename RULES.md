@@ -534,3 +534,6 @@ L112 (Dec 7, B12 checker 85): (1) preflight now also compares with the latest ch
   (3) at most 5 bold lines under the headline - small lines like 'קידושא רבא' stay regular; (4) every design gets its OWN sample
   names/shul/family (bavg.py chassan= shul= family=) so two designs of a category are never twins; (5) a picture whose card is
   under 70% tall is not sent to the first check - fix the picture first (it costs 3 eye points for sure).
+L113 (Dec 7, B2 picture gate - hard fail): NOTHING may rest on seforim - no hat, shtreimel, becher, cup, card or cloth on a
+  sefer or a stack of seforim (bizayon seforim; Kitzur SA 28:9 - only another sefer may go on a sefer). promptlint checks it.
+  Seforim in a picture stand or lie on their own, spines to the right, with nothing on top.

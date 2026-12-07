@@ -14,6 +14,7 @@ for w, why in [('hand', 'X6 hands in the picture'), ('arm', 'X6'), ('finger', 'X
         bad.append(f'"{w.strip()}" - {why}')
 if 'handkerchief' in low and re.search(r'gold[- ]edged board|on a board', low): bad.append('L30 handkerchief on a gold-edged board')
 if re.search(r'\barch', low) and re.search(r'stone ledge|stone plinth|plinth|outdoor|courtyard', low): bad.append('L103 arched card + stone ledge/plinth/outdoors = matzeiva look')
+if re.search(r'seforim|sefer|siddur|chumash|gemara|tehillim', low) and re.search(r'(on top of|resting on|rests on|sits on|placed on|standing on|lies on|lying on) (top of )?(the |a )?(stack|seforim|sefer|books|siddur|chumash|gemara|tehillim)', low): bad.append('L113 nothing may rest ON seforim (bizayon seforim) - only another sefer')
 if re.search(r'tehillim|siddur|sefer|seforim|chumash|gemara|bentcher|machzor', low) and re.search(r'on the seat|on (a|the) (chair|cushion|bench seat)|seat of the chair', low) and not re.search(r'nothing on the seat|seat is empty', low): bad.append('L108 a sefer on a seat / cushion - never put seforim where people sit')
 if re.search(r'veil|sheet|cloth', low) and re.search(r'over the (top of the )?(arch|card)', low): bad.append('L100 cloth over an upright card = ghost/covered mirror')
 for need, why in [('no people', 'every prompt: no people'), ('no hands', 'every prompt: no hands'), ('no text', 'every prompt: no text'),
