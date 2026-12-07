@@ -1,62 +1,121 @@
 {
  "id": "B16",
  "machine": 40,
- "eye": 52,
- "total": 92,
+ "eye": 51,
+ "total": 91,
  "pass": false,
  "hard_fails": [],
  "eye_points": {
   "V1": [
    8,
-   "Nothing that matters is cut. The card runs x 45-712, y 88-1150. The tas stand base ends at x 1040, which leaves 40px (3.7%) of air (L107.4). Only the satin and the gypsophila stem run off the edges, which is allowed."
+   "Nothing that matters is cut. The background is byte-for-byte the same as at the last check (no git change to background.jpg). The card runs x 45-712, y 88-1150, and the tas stand keeps about 40px (3.7%) of air at the right edge. Only the satin and the gypsophila run off the edges, which is allowed."
   ],
   "V2": [
    10,
-   "Poster-side balance: the big arched card on the left, and the silver tas on its walnut stand on the right, beside the card and not covering it. The stand is about 56% of the picture height. The objects are real, photographed and in real proportion. The gypsophila is a small echo, but the card itself carries the balance."
+   "Poster-side balance: the big arched card is on the left and the silver tas on its walnut stand is on the right. The stand is about 56% of the picture height and sits beside the card without covering it. The objects are real and in proportion, and the gypsophila is the small echo. The picture is unchanged."
   ],
   "V3": [
    6,
-   "The card is 61.8% wide and 74.5% tall. Its shape is real: a segmental-arch top, a gold rim, a blind-embossed inner border, and a walnut easel with thickness and a shadow."
+   "The card is 61.8% wide and 74.5% tall. It has a real shape: a segmental-arch top, a gold rim, a blind-embossed border, and a walnut easel with thickness and a shadow."
   ],
   "V4": [
    6,
-   "The picture is byte-for-byte the same as at the last check (git: no change to background.jpg). The cream wall and ivory satin are calm, light, muted and warm. The right-edge retouch was verified clean at the last check. Compared with his bfm-016 / bfm-017 (light cream silk cards), it is the same quality and the same light language."
+   "The cream wall and ivory satin are calm, light, muted and warm. It is the same light language as his bfm-016 and bfm-017, which I compared side by side from the local study pictures."
   ],
   "V5": [
    5,
-   "Scored by the rubric as written. ORIGINALITY full (5): none of his 33 bavarfen cards has Torah silver. A tas with crown and bells, hanging by its chains on its own stand, is a clear visual idea, it is SEEN, and the idea names it as ORIGINAL:. It is not the same as any of ours side by side at phone size: C2-B1 is a teal velvet mantel whose satin is the card, and C2-CB2 is a pair of rimonim on blue velvet. The arched card + gypsophila on cream silk is his bfm-016 set-up, which may be used (L88 / L111). CONCEPT lost (0 of 5): the concept did not change. Under L82, a second Torah ornament with the meaning 'the Torah dressed for the chassan's aliyah' is a near cousin of OUR bavarfen C2-B1 'The Torah Mantel' (mantel + silver rimonim), like 'a second music instrument'. It is a near MEANING, so it is a concept question, not an originality one. It is also still missing from CONCEPT REGISTRY.md. It is dignified and belongs to the aufruf Shabbos, so it is not X4 or X5. If Moshe accepts it beside C2-B1, V5 becomes 10."
+   "Unchanged since the last check, and scored the same way. ORIGINALITY is full (5): none of his 33 bavarfen cards has Torah silver, the tas hanging by its chains on its own stand is SEEN, and the idea names it as ORIGINAL:. CONCEPT is 0 of 5 (L82): a second Torah ornament with the meaning 'the Torah dressed for the chassan's aliyah' is a near cousin of our C2-B1 Torah Mantel (mantel + silver rimonim). B16 is still missing from CONCEPT REGISTRY.md. This needs Moshe's word; text cannot fix it."
   ],
   "V6": [
-   8,
-   "FIXED. The chassan's name now reads second, in the base and in every option, by measured ink and not only by font size. Base: 'דוד נ״י' (MZ Narrow 03, 71px) has 47px of ink at density 0.33. The day line 'פרשת מקץ' is 33px (with the ץ tail) and the shul line is 28px, at 0.34. Options, name ink against the tallest detail line: F2 50 vs 43 (that 43 includes the ץ descender; the shul is 36), F3 57 vs 44, F4 47 vs 35, F5 49 vs 33, F6 42 vs 32. The name is always the second-tallest heavy text after the headline, and it is narrower than 'שבת' (154 vs 164 in the base). At 390px the eye goes headline -> name -> parsha/shul. The headline is the widest line in every option (base 458 vs shul 340). The 5 groups are clear blocks: about 12px inside a group, 78-80px between groups."
+   4,
+   "HALF. It broke again with the main change. The new main kept the details at 0.27 of the bigger headline (David Libre Bold 59px, up from 46), but the name moved to MZ Mix 051. That face has heavy roofs, hairline stems and pin-ball feet, and at 75px it is light. MEASURED by diffing against the bare background: the name 'דוד נ״י' has 44px of ink and 2086 ink pixels, at density 0.28. 'פרשת מקץ' has 40px of ink (with the ץ tail) and 3692 pixels, at density 0.38. 'בביהמ״ד אור תורה' has 37px and 5572 pixels. So the name is only 1.10x the tallest detail line (the target was 1.15x or more) and has 0.57x the parsha line's ink. At 390px the eye goes headline -> the shul line -> 'פרשת מקץ' -> the name, so the name reads 3rd or 4th, not 2nd. The name is also 170px wide against 168px for 'שבת', so it is slightly wider than the small word (L106.4 / L112.2). What still works: the headline reads at a glance and is the widest line (459px, about 0.69 of the card), and the groups are clear blocks (12-19px inside a group, 52-87px between groups). The options with heavy narrow names (F3, F4, F5, F6) all read name-second: 1.27-1.45x the tallest detail line. F1, C1 and C2 now inherit the light MZ Mix 051 name and read weaker."
   ],
   "V7": [
    6,
-   "Walnut brown #4a2d1c / #3b2617 is taken from the stand and the easel. It is one hue with no stripes, warm on a warm picture, and the contrast is well over 7:1. The colour options C1 warm silver-brown #4d4038 and C2 brown-black #2a1d16 both keep the warmth (C3 / C7)."
+   "Walnut brown #4a2d1c / #3b2617 is taken from the stand and the easel. It is one hue with no stripes, warm on a warm picture, and the contrast is well over 7:1. C1 warm silver-brown and C2 brown-black both keep the warmth."
   ],
   "V8": [
-   3,
-   "Half lost to T13 / L105. To fix the name, the rebuild changed the BASE headline from MZ Narrow 08 (narrow-heavy, a new class) to MZ Sefer 09. The design labels it 'heavy sefer' and the catalog calls it calligraphic-sefer, which is his T2 heavy-sefer slot. The previous design, T18, is Frank Sofer Bold (heavy sefer), and T17 before W12 is Frank Ruhl Black. The last three bavarfen, B13 Frank Sofer, B14 Shlomo and B15 Romm Vilna, are all heavy sefer too. So this is the same headline slot two designs in a row, and the 4th sefer bavarfen in a row. The type fits bavarfen (his bfm-002 / 003 / 012), and the other parts are fine: 3 families (Sefer 09, David Libre, Narrow 03), the name face is a different class (narrow-heavy), and every glyph is present. Quality: at 1:1 Sefer 09 is the weakest thing on the card, much rougher than his crisp faces (bfm-003, bfm-012). It has wobbly outlines, 'pin' terminals on the ו / ר / ף stems, and uneven, loose letter spacing (a big gap after the א). The T7 signature script is not scored, because no T7 face is approved (consistent with the earlier checks)."
+   6,
+   "The base headline MZ Narrow 08 is narrow-heavy, his heavy-block type (bfc-006 / bfc-007), as the last check asked. T13 is clean: the previous designs are T18 Frank Sofer (sefer), W12 Yehuda CLM Bold and T17 Frank Ruhl Black, and the bavarfen run B13-B15 was sefer. The name face is in a different class (MZ Mix 051, calligraphic-sefer, L97.2). There are 3 families (Narrow 08, David Libre, Mix 051) and every glyph is present. No T7 signature face is approved, so that part is not scored. Note [general]: at 1:1 the Narrow 08 outlines are soft and slightly wobbly (the ף tail leans). It is acceptable, but less crisp than his heavy block cards."
   ]
  },
  "fixes": [
-  "V8, 3 pts (T13 / L105): this one fix alone gives 95 = PASS. Make the BASE headline a type class that is not heavy sefer. The simplest is to put back MZ Narrow 08 (narrow-heavy, his bavarfen heavy-block type bfc-006 / 007, which the last check accepted), as F1 / Main, with the name staying second as it is now: name ink at least 1.15x the tallest detail line, and narrower than 'שבת'. Then keep MZ Sefer 09 as an option only. A thin-tall T4 base (his most common mechiten type) would also do. Then re-measure the name against the day and shul lines in the new base.",
-  "V5 concept, 5 pts (L82): the concept is unchanged. A second Torah ornament for the aliyah is a near cousin of our C2-B1 Torah mantel + rimonim. Text cannot fix this. Ask Moshe whether B16 may stand beside C2-B1 (or which one keeps 'Torah ornaments'). Also add B16 to CONCEPT REGISTRY.md (it is missing) and its set-up to the SET-UPS list.",
-  "[general] Typography: the MZ Sefer 09 headline (base) and MZ Mix 017 (F6) have pin-shaped spurs at the stem feet, wobbly outlines and uneven letter spacing (the א-ו gap is about 2x the others). Next to the crisp David body it reads less refined than his cards (L42). The ף foot also ends in a small crossbar-and-point spur. Check it at print size; if it stays, tighten the spacing.",
-  "[general] Options spread (L106.3): F1 (MZ Sefer 09) and F6 (MZ Mix 017) look almost the same at phone size: the same calligraphic-sefer with pin feet. Replace F6 with a different kind, such as a refined pen / scribe face or the crisp narrow-heavy Narrow 07.",
-  "[general] F5 MZ Brush 05: the 'א' has a stray diagonal stroke through it that reads like a strike-out at phone size, so it looks casual. Check it before Moshe sees it, or swap it for another brush face.",
-  "[general] F3: the bold shul line is 451px of ink against the light headline's 454. That is technically narrower, but they read as the same width (S2 / L102). Bring F3's day / shul lines from 61 to about 56px."
+  "V6, 4 pts (S1 / L89.4 / L97.1), and it gives 95 = PASS: the name must read second in the MAIN. The simplest fix is to make F3 the main (python3 tools/promote.py B16 F3 \"name reads second; thin-tall is his most common mechiten type\"). F3 has the MZ Mix 057 light-narrow headline (his thin-tall T4 'שבת / אויפרוף', 06b section 5) and the name in MZ Narrow 07 84px. Its name ink is 55px against 41px for the parsha line (1.34x), and the name is 174 wide against 180 for 'שבת'. T13 is clean against T18 sefer. In F3, also set the day / shul lines from 61 to 59 (0.26 H, M8 still passes) so the bold shul line (452) does not read as wide as the light headline (454). If you keep Narrow 08 as the main instead: none of the serif name faces I measured gets the name to 1.15x and the weight while staying narrower than 'שבת' (Frank Ruhl Black 70 = 42px of ink but 176px wide; Keter YG Bold 66 = 39px). A heavy face of a third class (not narrow-heavy, L97.2) at about 46px of ink, or a two-line name, would be needed.",
+  "V5 concept, 5 pts (L82): unchanged. A second Torah ornament for the aliyah is a near cousin of our C2-B1 Torah mantel + rimonim. Ask Moshe whether B16 may stand beside C2-B1. Add B16 to CONCEPT REGISTRY.md (it is still missing) and its set-up to the SET-UPS list.",
+  "Options F1, C1 and C2 (L97.2 / L81): the promote left them without a name font override, so they now inherit MZ Mix 051 (calligraphic-sefer) under the MZ Sefer 09 headline (also calligraphic-sefer). That is the same style class for the name and the headline, and the name reads weak (1.24x by height but 0.82x by ink, light stems). Give name-1 and script-1 back their heavy narrow face (MZ Narrow 03, as in the old main) in F1, C1 and C2. Also fix F1's stale note 'heavy narrow names'. Consider making C1 / C2 recolour the MAIN look (Narrow 08) instead of the old Sefer 09 main.",
+  "[general] Hierarchy / consistency: the main card mixes three display flavours. The headline is a soft heavy block, the name and family are an ornamental pin-stem sefer (heavy roofs, hairline stems, ball feet), and the body is crisp David. At phone size the pin stems vanish and the name and family look top-heavy and faint. One heavy name face that shares weight with the headline or the bold body would calm it.",
+  "[general] F5 MZ Brush 05: the stray diagonal stroke through the 'א' is still there and reads as a strike-out at phone size. Swap the brush face or check it before Moshe sees it.",
+  "[general] F1 (MZ Sefer 09) and F6 (MZ Mix 017) still look almost the same at phone size (L106.3): the same calligraphic-sefer with pin feet. Replace one with a pen / scribe face."
  ],
  "rubric_gaps": [
-  "preflight T13 misses MZ fonts. It maps MZ kind 'calligraphic-sefer' to class 'mz-sefer', so MZ Sefer 09 / Mix 017 never match the 'sefer' class of Frank Sofer / Frank Ruhl / Shlomo. B16's base passed preflight with the same slot as the previous design, T18. Map calligraphic-sefer to 'sefer' (and narrow-heavy / condensed consistently).",
-  "preflight run with no recent IDs compares only with same-category designs that have a score_check.json, so B13-B15 (all sefer, never checked) are skipped. It should always include the last 3 designs in index.json order AND the last 3 of the category, checked or not.",
-  "The measured-ink name check asked for last time works now, but nothing re-checks T13 when a rebuild changes the BASE font to fix another rule. Preflight must run the T13 check on every rebuild.",
-  "Second opinion (design-critique: first impression, hierarchy, consistency, accessibility): the hierarchy is now right (headline -> name -> parsha / shul), the contrast passes, and the smallest line (the date, 28px) reads. It found the rough Sefer 09 outlines and spacing, the F1/F6 look-alike, F5's stray stroke on the א, and F3's equal-width shul line. These are tagged [general]."
+  "preflight passed the new main ('B16 preflight clean'), but V6 broke. preflight checks the name against the day line by FONT SIZE (75 > 59), not by measured INK height and stroke weight. A light display face at 75px can carry less ink than a bold 59px line. Add the measured-ink check (name ink height >= 1.15x the tallest detail line, and ink density not under that line's) to preflight, run on the main AND every option after every promote / font change.",
+  "tools/promote.py changes the main without re-checking the options that inherit from the base lines. Here F1 / C1 / C2 silently picked up the new name font (a same-class pairing, L97.2). promote.py (or preflight) should run the class / name checks on every option after a promote.",
+  "score.py --render leaves the old /tmp/check_B16_F2.png (an option that no longer exists) in /tmp. It should clear the old option renders first so a checker never looks at a stale picture.",
+  "Second opinion (design-critique: first impression, hierarchy, consistency, accessibility): eye order on the phone is headline -> bold shul line -> parsha -> name, which is wrong for an invitation whose second question is 'whose'. Contrast passes, and the smallest line ('של בננו החתן' 26px) is at the minimum. It also found the three-flavour type mix and the F5 'א' stroke. These are tagged [general]. Also noted for calibration: HIS mechiten cards (bfm-016, bfm-012) set the chassan's name SMALL inside 'של בני החתן ...' and the FAMILY big at the bottom. Our L89.4 'name reads second' is our rule, not his habit. Worth asking Moshe once."
  ],
- "notes": "Independent re-check after the second rebuild. Scored fresh. The machine half is 40/40 (score.py --render, 8 options rendered, all MZ fonts loaded from fonts/mz with no stand-in), and preflight is clean, but see the rubric gaps. The background is unchanged since the last check (no git change to background.jpg). The edge retouch, the crown ball (no cross, L114), the blank nameplate and the absence of hands and people were all verified at that check. MEASURED by diffing each render with the bare background (ink height / width / density per line), in the base and in F2-F6 and C1-C2. The name is second in all of them, so the V6 fix asked for at 91 is done. The new loss is V8: the base headline moved to a heavy-sefer face, the same slot as T18 and B13-B15. Compared with his bfm-016, bfm-017, bfm-003 and bfm-012 (local study pictures). DATE: 2 Teves 5787 = Shabbos Dec 12, 2026, parshas Miketz. Correct. The family is now 'יעקב ברגר', a neutral sample name.",
+ "notes": "Independent re-check after the main was changed to the F2 look (MZ Narrow 08) and the main names were set in MZ Mix 051 75px. Scored fresh. Machine 40/40 (score.py --render, 7 options rendered, every MZ font loaded from fonts/mz, no stand-in). Preflight is clean. The background is unchanged since the last check (no git change to background.jpg), so the crown ball (no cross, L114), the blank nameplate, the absence of hands and people, and the clean edge retouch all stand from the earlier checks. MEASURED by diffing every render with the bare background (ink height / width / pixels / density per line) in the base, F1, F3-F6, C1 and C2. Base gaps: שבת->headline 12px; inside groups 12-19px; between groups 52 / 53 / 52 / 87px. The text fills the card from y 214 to 1095. V8 is now fixed (narrow-heavy main, T13 clean). The new loss is V6: the main name face is too light against the details, which were enlarged to 59px. Compared with his bfm-016, bfm-012, bfc-007 and bfc-006 (local study pictures). DATE: 2 Teves 5787 = Shabbos Dec 12, 2026, parshas Miketz. Correct.",
  "checked_by": "[CLAUDE-CHECKER]",
  "date": "2026-12-07",
  "previous": [
+  {
+   "id": "B16",
+   "machine": 40,
+   "eye": 52,
+   "total": 92,
+   "pass": false,
+   "hard_fails": [],
+   "eye_points": {
+    "V1": [
+     8,
+     "Nothing that matters is cut. The card runs x 45-712, y 88-1150. The tas stand base ends at x 1040, which leaves 40px (3.7%) of air (L107.4). Only the satin and the gypsophila stem run off the edges, which is allowed."
+    ],
+    "V2": [
+     10,
+     "Poster-side balance: the big arched card on the left, and the silver tas on its walnut stand on the right, beside the card and not covering it. The stand is about 56% of the picture height. The objects are real, photographed and in real proportion. The gypsophila is a small echo, but the card itself carries the balance."
+    ],
+    "V3": [
+     6,
+     "The card is 61.8% wide and 74.5% tall. Its shape is real: a segmental-arch top, a gold rim, a blind-embossed inner border, and a walnut easel with thickness and a shadow."
+    ],
+    "V4": [
+     6,
+     "The picture is byte-for-byte the same as at the last check (git: no change to background.jpg). The cream wall and ivory satin are calm, light, muted and warm. The right-edge retouch was verified clean at the last check. Compared with his bfm-016 / bfm-017 (light cream silk cards), it is the same quality and the same light language."
+    ],
+    "V5": [
+     5,
+     "Scored by the rubric as written. ORIGINALITY full (5): none of his 33 bavarfen cards has Torah silver. A tas with crown and bells, hanging by its chains on its own stand, is a clear visual idea, it is SEEN, and the idea names it as ORIGINAL:. It is not the same as any of ours side by side at phone size: C2-B1 is a teal velvet mantel whose satin is the card, and C2-CB2 is a pair of rimonim on blue velvet. The arched card + gypsophila on cream silk is his bfm-016 set-up, which may be used (L88 / L111). CONCEPT lost (0 of 5): the concept did not change. Under L82, a second Torah ornament with the meaning 'the Torah dressed for the chassan's aliyah' is a near cousin of OUR bavarfen C2-B1 'The Torah Mantel' (mantel + silver rimonim), like 'a second music instrument'. It is a near MEANING, so it is a concept question, not an originality one. It is also still missing from CONCEPT REGISTRY.md. It is dignified and belongs to the aufruf Shabbos, so it is not X4 or X5. If Moshe accepts it beside C2-B1, V5 becomes 10."
+    ],
+    "V6": [
+     8,
+     "FIXED. The chassan's name now reads second, in the base and in every option, by measured ink and not only by font size. Base: 'דוד נ״י' (MZ Narrow 03, 71px) has 47px of ink at density 0.33. The day line 'פרשת מקץ' is 33px (with the ץ tail) and the shul line is 28px, at 0.34. Options, name ink against the tallest detail line: F2 50 vs 43 (that 43 includes the ץ descender; the shul is 36), F3 57 vs 44, F4 47 vs 35, F5 49 vs 33, F6 42 vs 32. The name is always the second-tallest heavy text after the headline, and it is narrower than 'שבת' (154 vs 164 in the base). At 390px the eye goes headline -> name -> parsha/shul. The headline is the widest line in every option (base 458 vs shul 340). The 5 groups are clear blocks: about 12px inside a group, 78-80px between groups."
+    ],
+    "V7": [
+     6,
+     "Walnut brown #4a2d1c / #3b2617 is taken from the stand and the easel. It is one hue with no stripes, warm on a warm picture, and the contrast is well over 7:1. The colour options C1 warm silver-brown #4d4038 and C2 brown-black #2a1d16 both keep the warmth (C3 / C7)."
+    ],
+    "V8": [
+     3,
+     "Half lost to T13 / L105. To fix the name, the rebuild changed the BASE headline from MZ Narrow 08 (narrow-heavy, a new class) to MZ Sefer 09. The design labels it 'heavy sefer' and the catalog calls it calligraphic-sefer, which is his T2 heavy-sefer slot. The previous design, T18, is Frank Sofer Bold (heavy sefer), and T17 before W12 is Frank Ruhl Black. The last three bavarfen, B13 Frank Sofer, B14 Shlomo and B15 Romm Vilna, are all heavy sefer too. So this is the same headline slot two designs in a row, and the 4th sefer bavarfen in a row. The type fits bavarfen (his bfm-002 / 003 / 012), and the other parts are fine: 3 families (Sefer 09, David Libre, Narrow 03), the name face is a different class (narrow-heavy), and every glyph is present. Quality: at 1:1 Sefer 09 is the weakest thing on the card, much rougher than his crisp faces (bfm-003, bfm-012). It has wobbly outlines, 'pin' terminals on the ו / ר / ף stems, and uneven, loose letter spacing (a big gap after the א). The T7 signature script is not scored, because no T7 face is approved (consistent with the earlier checks)."
+    ]
+   },
+   "fixes": [
+    "V8, 3 pts (T13 / L105): this one fix alone gives 95 = PASS. Make the BASE headline a type class that is not heavy sefer. The simplest is to put back MZ Narrow 08 (narrow-heavy, his bavarfen heavy-block type bfc-006 / 007, which the last check accepted), as F1 / Main, with the name staying second as it is now: name ink at least 1.15x the tallest detail line, and narrower than 'שבת'. Then keep MZ Sefer 09 as an option only. A thin-tall T4 base (his most common mechiten type) would also do. Then re-measure the name against the day and shul lines in the new base.",
+    "V5 concept, 5 pts (L82): the concept is unchanged. A second Torah ornament for the aliyah is a near cousin of our C2-B1 Torah mantel + rimonim. Text cannot fix this. Ask Moshe whether B16 may stand beside C2-B1 (or which one keeps 'Torah ornaments'). Also add B16 to CONCEPT REGISTRY.md (it is missing) and its set-up to the SET-UPS list.",
+    "[general] Typography: the MZ Sefer 09 headline (base) and MZ Mix 017 (F6) have pin-shaped spurs at the stem feet, wobbly outlines and uneven letter spacing (the א-ו gap is about 2x the others). Next to the crisp David body it reads less refined than his cards (L42). The ף foot also ends in a small crossbar-and-point spur. Check it at print size; if it stays, tighten the spacing.",
+    "[general] Options spread (L106.3): F1 (MZ Sefer 09) and F6 (MZ Mix 017) look almost the same at phone size: the same calligraphic-sefer with pin feet. Replace F6 with a different kind, such as a refined pen / scribe face or the crisp narrow-heavy Narrow 07.",
+    "[general] F5 MZ Brush 05: the 'א' has a stray diagonal stroke through it that reads like a strike-out at phone size, so it looks casual. Check it before Moshe sees it, or swap it for another brush face.",
+    "[general] F3: the bold shul line is 451px of ink against the light headline's 454. That is technically narrower, but they read as the same width (S2 / L102). Bring F3's day / shul lines from 61 to about 56px."
+   ],
+   "rubric_gaps": [
+    "preflight T13 misses MZ fonts. It maps MZ kind 'calligraphic-sefer' to class 'mz-sefer', so MZ Sefer 09 / Mix 017 never match the 'sefer' class of Frank Sofer / Frank Ruhl / Shlomo. B16's base passed preflight with the same slot as the previous design, T18. Map calligraphic-sefer to 'sefer' (and narrow-heavy / condensed consistently).",
+    "preflight run with no recent IDs compares only with same-category designs that have a score_check.json, so B13-B15 (all sefer, never checked) are skipped. It should always include the last 3 designs in index.json order AND the last 3 of the category, checked or not.",
+    "The measured-ink name check asked for last time works now, but nothing re-checks T13 when a rebuild changes the BASE font to fix another rule. Preflight must run the T13 check on every rebuild.",
+    "Second opinion (design-critique: first impression, hierarchy, consistency, accessibility): the hierarchy is now right (headline -> name -> parsha / shul), the contrast passes, and the smallest line (the date, 28px) reads. It found the rough Sefer 09 outlines and spacing, the F1/F6 look-alike, F5's stray stroke on the א, and F3's equal-width shul line. These are tagged [general]."
+   ],
+   "notes": "Independent re-check after the second rebuild. Scored fresh. The machine half is 40/40 (score.py --render, 8 options rendered, all MZ fonts loaded from fonts/mz with no stand-in), and preflight is clean, but see the rubric gaps. The background is unchanged since the last check (no git change to background.jpg). The edge retouch, the crown ball (no cross, L114), the blank nameplate and the absence of hands and people were all verified at that check. MEASURED by diffing each render with the bare background (ink height / width / density per line), in the base and in F2-F6 and C1-C2. The name is second in all of them, so the V6 fix asked for at 91 is done. The new loss is V8: the base headline moved to a heavy-sefer face, the same slot as T18 and B13-B15. Compared with his bfm-016, bfm-017, bfm-003 and bfm-012 (local study pictures). DATE: 2 Teves 5787 = Shabbos Dec 12, 2026, parshas Miketz. Correct. The family is now 'יעקב ברגר', a neutral sample name.",
+   "checked_by": "[CLAUDE-CHECKER]",
+   "date": "2026-12-07"
+  },
   {
    "id": "B16",
    "machine": 40,
