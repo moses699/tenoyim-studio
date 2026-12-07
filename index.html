@@ -405,7 +405,9 @@ async function view(id) {
       img.onerror = () => { his.insertAdjacentHTML('beforeend', `<p class="muted">Picture not available. <a target="_blank" href="${d.competitor_link}">Open his design</a></p>`); img.remove(); };
       if (phone) { const ph = document.createElement('div'); ph.className = 'phone'; ph.appendChild(img); his.appendChild(ph); } else his.appendChild(img);
     } else his.insertAdjacentHTML('beforeend', `<p class="muted"><a target="_blank" href="${d.competitor_link}">Open his design</a></p>`);
+    ours.insertAdjacentHTML('beforeend', '<div style="margin-top:10px"><button class="primary editGo" style="background:#1a73e8;border-color:#1a73e8;font-size:16px;padding:10px 20px">✏ Edit this design</button></div>');
     pair.appendChild(ours); pair.appendChild(his); wrap.appendChild(pair);
+    wrap.querySelectorAll('.editGo').forEach(b => b.onclick = () => window.startEditNow && window.startEditNow());
     if (phone) wrap.insertAdjacentHTML('beforeend', '<p class="muted">Phone size, as in WhatsApp (about 360px wide). Every line should be easy to read here.</p>');
   };
   draw();
@@ -415,7 +417,8 @@ async function view(id) {
     $('#optBar').innerHTML = `<div class="panel" style="margin-bottom:12px"><h3 style="margin-bottom:6px">Font &amp; colour options - tap to try, then pick the one you like</h3>
       <div class="opts">${opts.map((o, i) => `<button class="opt ${i === optIdx ? 'on' : ''} ${liked === o.id ? 'liked' : ''}" data-i="${i}">${o.swatch ? `<span class="sw" style="background:${o.swatch}"></span>` : ''}${i + 1}. ${esc(o.label)}</button>`).join('')}</div>
       <p class="muted" style="margin:4px 0 8px">${esc(opts[optIdx].note || '')}</p>
-      <button class="primary" id="likeBtn">★ I like option ${optIdx + 1}</button> <span id="likeState" class="state"></span></div>`;
+      <button class="primary" id="likeBtn">★ I like option ${optIdx + 1}</button> <button class="primary editGo" style="background:#1a73e8;border-color:#1a73e8">✏ Edit this design</button> <span id="likeState" class="state"></span></div>`;
+    document.querySelectorAll('.editGo').forEach(b => b.onclick = () => window.startEditNow && window.startEditNow());
     document.querySelectorAll('.opt').forEach(b => b.onclick = () => {
       optIdx = +b.dataset.i; try { sessionStorage.setItem('opt_' + id, opts[optIdx].id); } catch (e) {}
       d = withOption(d0, opts[optIdx]); picked = null; draw(); drawOpts();
@@ -434,12 +437,15 @@ async function view(id) {
   };
   drawOpts();
   $('#dlSel').onchange = async e => { const k = e.target.value; e.target.value = ''; if (!k) return; try { await studioDownload(d, k); } catch (err) { toast('Could not make the file: ' + err.message); } };
-  $('#editBtn').onclick = () => {
+  const startEdit = () => {
     const showMain = on => { $('#stageWrap').style.display = on ? '' : 'none'; $('#optBar').style.display = on ? '' : 'none'; $('#editBtn').style.display = on ? '' : 'none'; $('#sizeBtn').style.display = on ? '' : 'none'; };
     showMain(false);
     openEditor({ d0, d, optLabel: optIdx > 0 || (opts[optIdx] && opts[optIdx].set && Object.keys(opts[optIdx].set).length) ? (opts[optIdx] || {}).label : '', host: $('#editHost'),
       onClose: () => { $('#editHost').innerHTML = ''; showMain(true); view(id); } });
+    window.scrollTo(0, $('#editHost').getBoundingClientRect().top + window.scrollY - 70);
   };
+  window.startEditNow = startEdit; $('#editBtn').onclick = startEdit;
+  document.querySelectorAll('.editGo').forEach(b => b.onclick = startEdit);
   $('#sizeBtn').onclick = () => { phone = !phone; $('#sizeBtn').textContent = phone ? 'Full size' : 'Phone size'; draw(); };
   $('#clearNote').onclick = () => { $('#note').value = ''; };
   setupVoice(id, () => picked);

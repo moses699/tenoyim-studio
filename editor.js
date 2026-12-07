@@ -158,7 +158,7 @@
           </span>
         </div>
         <div id="eState" class="state"></div>
-        <p class="muted" style="margin:4px 0 0">Tap a line to pick it. Drag it to move it (it snaps to the centre line). Change it on the right. <b>Save</b> keeps it and writes down what you changed.</p>
+        <p class="muted" style="margin:4px 0 0">Tap a line to pick it (or several: "Pick several lines" / Shift+click). Drag to move (it snaps to the centre line). Change it on the right. <b>Save</b> keeps it and writes down what you changed.</p>
       </div>
       <div class="pair" style="align-items:flex-start">
         <div id="eStage" style="position:relative;touch-action:none"></div>
@@ -179,49 +179,120 @@
     function push() { undo.push(clone(lines)); if (undo.length > 80) undo.shift(); redo = []; dirty = true; }
     function doUndo() { if (!undo.length) return; redo.push(clone(lines)); lines = undo.pop(); dirty = true; draw(); panel(); words(); }
     function doRedo() { if (!redo.length) return; undo.push(clone(lines)); lines = redo.pop(); dirty = true; draw(); panel(); words(); }
+    let sels = new Set(), multi = false;               // several lines picked at once (Moshe Dec 7: "click on a few to move a few at a time")
     const cur = () => lines.find(l => l.id === sel);
+    const picked = () => lines.filter(l => sels.has(l.id));
+    function pick(id, add) {
+      if (add) { if (sels.has(id) && sels.size > 1) { sels.delete(id); if (sel === id) sel = [...sels].pop(); } else { sels.add(id); sel = id; } }
+      else if (!sels.has(id) || sels.size === 1) { sels = new Set([id]); sel = id; }
+      else sel = id;
+    }
 
     function draw() {
       const st = $('#eStage'), s = scaleOf(); st.innerHTML = '';
-      const view = renderCanvas({ ...d0, lines }, s, { onPick: (L) => { sel = L.id; draw(); panel(); } });
+      const view = renderCanvas({ ...d0, lines }, s, {});
       st.appendChild(view);
-      // centre guide
       st.insertAdjacentHTML('beforeend', `<div id="eGuide" style="display:none;position:absolute;top:0;bottom:0;left:${cx * s}px;width:0;border-left:1px dashed #e8463a;pointer-events:none"></div>`);
       view.querySelectorAll('.ln').forEach(el => {
         const LL = lines.find(l => l.id === el.dataset.id);
         if (LL && LL.align !== 'right') { el.style.left = LL.x + 'px'; el.style.width = 'max-content'; el.style.transform = `translate(-50%,-50%)${LL.rotate ? ` rotate(${LL.rotate}deg)` : ''}`; el.style.rotate = ''; }
-        el.style.cursor = 'move'; el.style.outline = el.dataset.id === sel ? '2px solid #1a73e8' : '1px dashed rgba(26,115,232,.35)';
+        el.style.cursor = 'move';
+        el.style.outline = sels.has(el.dataset.id) ? (el.dataset.id === sel ? '3px solid #1a73e8' : '3px solid #34a853') : '1px dashed rgba(26,115,232,.35)';
         el.addEventListener('pointerdown', ev => {
-          ev.preventDefault(); const id = el.dataset.id; sel = id; const L = cur(); if (!L) return;
-          const sx = ev.clientX, sy = ev.clientY, ox = L.x, oy = L.y; let moved = false;
+          ev.preventDefault(); const id = el.dataset.id;
+          const add = multi || ev.shiftKey || ev.ctrlKey || ev.metaKey;
+          const wasSel = sels.has(id);
+          if (!(wasSel && !add)) pick(id, add); else sel = id;
+          const group = picked(); if (!group.length) { draw(); panel(); return; }
+          const start = group.map(l => [l, l.x, l.y]), els = group.map(l => view.querySelector(`.ln[data-id="${CSS.escape(l.id)}"]`));
+          const sx = ev.clientX, sy = ev.clientY; let moved = false;
           el.setPointerCapture(ev.pointerId);
           const mv = e => {
-            const dx = (e.clientX - sx) / s, dy = (e.clientY - sy) / s;
+            let dx = (e.clientX - sx) / s; const dy = (e.clientY - sy) / s;
             if (!moved && Math.hypot(dx, dy) < 2) return;
             if (!moved) { push(); moved = true; }
-            let nx = Math.round(ox + dx); const ny = Math.round(oy + dy);
-            const snap = Math.abs(nx - cx) < 8; if (snap) nx = cx;
+            const me = start.find(t => t[0].id === id); let snap = false;
+            if (me && Math.abs(me[1] + dx - cx) < 8) { dx = cx - me[1]; snap = true; }
             $('#eGuide').style.display = snap ? 'block' : 'none';
-            L.x = nx; L.y = ny;
-            if (L.align === 'right') el.style.right = (1080 - nx) + 'px'; else el.style.left = nx + 'px';
-            el.style.top = ny + 'px';
+            start.forEach(([L, ox, oy], i) => {
+              L.x = Math.round(ox + dx); L.y = Math.round(oy + dy); const E = els[i]; if (!E) return;
+              if (L.align === 'right') E.style.right = (1080 - L.x) + 'px'; else E.style.left = L.x + 'px';
+              E.style.top = L.y + 'px';
+            });
           };
-          const up = () => { el.removeEventListener('pointermove', mv); el.removeEventListener('pointerup', up); $('#eGuide').style.display = 'none'; draw(); panel(); };
+          const up = () => { el.removeEventListener('pointermove', mv); el.removeEventListener('pointerup', up); $('#eGuide').style.display = 'none'; draw(); panel(); words(); };
           el.addEventListener('pointermove', mv); el.addEventListener('pointerup', up);
         });
       });
     }
+    function boxes() {          // each picked line's height on the canvas (from the page), for equal spacing
+      const s = scaleOf(), out = {};
+      document.querySelectorAll('#eStage .ln').forEach(el => { const r = el.getBoundingClientRect(); out[el.dataset.id] = r.height / s; });
+      return out;
+    }
+    function equalSpacing() {
+      let group = picked(); if (group.length < 3) group = lines.slice();
+      group = group.filter(l => l.align !== 'right').sort((a, b) => a.y - b.y); if (group.length < 3) return toast('Pick 3 or more lines (or none for all lines).');
+      const h = boxes(); push();
+      const top = group[0].y - h[group[0].id] / 2, bot = group[group.length - 1].y + h[group[group.length - 1].id] / 2;
+      const sum = group.reduce((t, l) => t + h[l.id], 0), gap = (bot - top - sum) / (group.length - 1);
+      let y = top; group.forEach(l => { l.y = Math.round(y + h[l.id] / 2); y += h[l.id] + gap; });
+      draw(); panel(); toast(`Equal spacing on ${group.length} lines (gap ${Math.round(gap)}px)`);
+    }
+
+    // font list: every name written IN its own font, with the line's words, so he can see what each font looks like
+    function fontPicker(box, sample, current, onPick) {
+      box.innerHTML = `<div class="row" style="margin:8px 0 4px"><input class="fq" placeholder="Search fonts (e.g. MZ Narrow, Tall, Ktav)..." style="flex:1;padding:6px">
+        <button class="fp" title="Previous font">◀</button><button class="fn" title="Next font">▶</button></div>
+        <div class="fl" style="height:230px;overflow:auto;border:1px solid var(--line);border-radius:8px"></div>`;
+      const list = box.querySelector('.fl'), txt = (sample || 'שמחת תנאים').replace(/\n/g, ' ').slice(0, 28);
+      list.innerHTML = fontNames.map(f => `<div class="fi" data-f="${esc(f)}" style="padding:4px 8px;cursor:pointer;border-bottom:1px solid #f0eee9;${f === current ? 'background:#e8f0fe;' : ''}">
+          <div style="font-size:11px;color:#6c716b;font-family:Inter,sans-serif">${esc(f)}${f.startsWith('MZ ') ? ' · ours' : ''}</div>
+          <div class="fs" dir="auto" style="font-size:24px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(txt)}</div></div>`).join('');
+      const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const f = e.target.dataset.f; fontFace(f);
+        const t = e.target.querySelector('.fs'); t.style.fontFamily = familyOf(f); t.style.fontWeight = weightOf(f, 400); io.unobserve(e.target); }), { root: list, rootMargin: '120px' });
+      list.querySelectorAll('.fi').forEach(el => { io.observe(el); el.onclick = () => onPick(el.dataset.f); });
+      const on = list.querySelector(`.fi[data-f="${CSS.escape(current || '')}"]`); if (on) setTimeout(() => { list.scrollTop = on.offsetTop - 60; }, 0);
+      box.querySelector('.fq').oninput = e => { const q = e.target.value.toLowerCase(); list.querySelectorAll('.fi').forEach(el => el.style.display = !q || el.dataset.f.toLowerCase().includes(q) ? '' : 'none'); };
+      const step = k => { const vis = [...list.querySelectorAll('.fi')].filter(el => el.style.display !== 'none').map(el => el.dataset.f); const i = vis.indexOf(current); onPick(vis[(i + k + vis.length) % vis.length]); };
+      box.querySelector('.fp').onclick = () => step(-1); box.querySelector('.fn').onclick = () => step(1);
+    }
+    const multiBar = () => `<div class="row" style="margin-bottom:8px"><button id="eMulti" style="${multi ? 'background:#34a853;color:#fff;border-color:#34a853' : ''}">${multi ? '☑ Picking several: ON' : '☐ Pick several lines'}</button>
+        <button id="eAll">All lines</button><button id="eNone">None</button></div>
+        <p class="muted" style="margin:0 0 6px">On a computer you can also hold Shift and click lines.</p>`;
+    const moveRow = () => `<div class="row" style="margin-top:8px">Move
+          <button data-mv="-1,0">←</button><button data-mv="1,0">→</button><button data-mv="0,-1">↑</button><button data-mv="0,1">↓</button>
+          <span class="muted">(Shift = 10px)</span> <button id="lCtr">Centre</button> <button id="lEq">↕ Equal spacing</button></div>`;
+    function bindCommon(box, group) {
+      $('#eMulti').onclick = () => { multi = !multi; panel(); };
+      $('#eAll').onclick = () => { sels = new Set(lines.map(l => l.id)); sel = lines[0].id; draw(); panel(); };
+      $('#eNone').onclick = () => { sels = new Set(); sel = null; draw(); panel(); };
+      box.querySelectorAll('[data-mv]').forEach(b => b.onclick = ev => { const [dx, dy] = b.dataset.mv.split(',').map(Number), k = ev.shiftKey ? 10 : 1; push(); group().forEach(l => { l.x += dx * k; l.y += dy * k; }); draw(); panel(); });
+      $('#lCtr').onclick = () => { push(); group().forEach(l => { l.x = cx; }); draw(); panel(); };
+      $('#lEq').onclick = equalSpacing;
+    }
 
     function panel() {
-      const L = cur(), box = $('#eLine');
-      if (!L) { box.innerHTML = '<h3>Pick a line</h3><p class="muted">Tap any text on the design.</p>'; return; }
+      const box = $('#eLine'), group = picked();
+      if (!group.length) { box.innerHTML = multiBar() + '<h3>Pick a line</h3><p class="muted">Tap any text on the design. To move a few together: press "Pick several lines", tap them, then drag one.</p>' + moveRow();
+        bindCommon(box, () => lines); return; }
+      if (group.length > 1) {
+        box.innerHTML = multiBar() + `<h3>${group.length} lines picked</h3><p class="muted" dir="auto">${group.map(l => esc(l.id)).join(', ')}</p>
+          <div class="row">Size of all <button id="gSm">A−</button><button id="gBg">A+</button>  Colour of all <input id="gCol" type="color" value="${/^#[0-9a-f]{6}$/i.test(group[0].color) ? group[0].color : '#000000'}"></div>
+          <div class="muted" style="margin-top:8px">Font for all of them:</div><div id="gFonts"></div>` + moveRow();
+        bindCommon(box, picked);
+        $('#gSm').onclick = () => { push(); group.forEach(l => { l.size = Math.round(l.size * 0.95 * 10) / 10; if (l.effect) applyEffect(l, l.effect); }); draw(); };
+        $('#gBg').onclick = () => { push(); group.forEach(l => { l.size = Math.round(l.size * 1.05 * 10) / 10; if (l.effect) applyEffect(l, l.effect); }); draw(); };
+        $('#gCol').onchange = e => { push(); group.forEach(l => { l.color = e.target.value; if (l.effect) applyEffect(l, l.effect); }); draw(); };
+        fontPicker($('#gFonts'), group[0].text, group[0].font, f => { push(); group.forEach(l => { l.font = f; }); draw(); panel(); });
+        return;
+      }
+      const L = group[0]; sel = L.id;
       const min = L.role === 'headline' ? ((/\n/.test(L.text) || !/ /.test(L.text.trim())) ? 158 : 110) : (L.id.startsWith('name') ? 34 : (MIN[L.role] || 0));
       const eff = effectOf(L);
-      box.innerHTML = `<h3>Line: ${esc(L.id)} <span class="muted">(${esc(L.role || '')})</span></h3>
+      box.innerHTML = multiBar() + `<h3>Line: ${esc(L.id)} <span class="muted">(${esc(L.role || '')})</span></h3>
         <textarea id="lText" dir="auto" style="min-height:54px">${esc(L.text)}</textarea>
-        <div class="row" style="margin:8px 0"><input id="lFontQ" placeholder="Search fonts..." style="flex:1;padding:6px">
-          <button id="lFPrev" title="Previous font">◀</button><button id="lFNext" title="Next font">▶</button></div>
-        <select id="lFont" size="6" style="width:100%">${fontNames.map(f => `<option ${f === L.font ? 'selected' : ''}>${esc(f)}</option>`).join('')}</select>
+        <div class="muted" style="margin-top:6px">Font now: <b>${esc(L.font)}</b> - tap a font below:</div><div id="lFonts"></div>
         <div class="row" style="margin-top:8px">Size <button id="lSm">A−</button><input id="lSize" type="number" step="1" value="${L.size}" style="width:76px;padding:5px"><button id="lBg">A+</button>
           <span id="lMin" class="muted"></span></div>
         <input id="lSizeR" type="range" min="14" max="320" value="${L.size}" style="width:100%">
@@ -229,21 +300,15 @@
           <span class="muted">${esc(L.color)}</span>
           Spacing <input id="lLs" type="number" step="0.5" value="${pxOf(L.letter_spacing)}" style="width:62px;padding:5px">px</div>
         <div class="row" style="margin-top:6px">Effect <select id="lEff">${EFFECTS.map(([k, n]) => `<option value="${k}" ${k === eff ? 'selected' : ''}>${n}</option>`).join('')}</select>
-          <span id="lC2w" style="display:${['gradient', 'glow', 'outline'].includes(eff) ? 'inline' : 'none'}">2nd colour <input id="lC2" type="color" value="${/^#[0-9a-f]{6}$/i.test(L.color2 || '') ? L.color2 : '#b08a3c'}"></span></div>
-        <div class="row" style="margin-top:8px">Move
-          <button data-mv="-1,0">←</button><button data-mv="1,0">→</button><button data-mv="0,-1">↑</button><button data-mv="0,1">↓</button>
-          <span class="muted">(Shift = 10px)</span> <button id="lCtr">Centre</button></div>
-        <p class="muted" style="margin:6px 0 0">x ${L.x}, y ${L.y}</p>`;
+          <span id="lC2w" style="display:${['gradient', 'glow', 'outline'].includes(eff) ? 'inline' : 'none'}">2nd colour <input id="lC2" type="color" value="${/^#[0-9a-f]{6}$/i.test(L.color2 || '') ? L.color2 : '#b08a3c'}"></span></div>` +
+        moveRow() + `<p class="muted" style="margin:6px 0 0">x ${L.x}, y ${L.y}</p>`;
+      bindCommon(box, () => [L]);
       const set = (fn, live) => { if (!live) push(); fn(L); dirty = true; draw(); };
       const showMin = () => { $('#lMin').textContent = min && L.size < min - 0.5 ? `below the minimum ${min}px` : ''; $('#lMin').style.color = '#a33'; };
       showMin();
       let tFirst = true;
       $('#lText').oninput = e => { if (tFirst) { push(); tFirst = false; } L.text = e.target.value; dirty = true; draw(); words(); };
-      const pick = f => { set(l => { l.font = f; }); panel(); };
-      $('#lFont').onchange = e => pick(e.target.value);
-      $('#lFontQ').oninput = e => { const q = e.target.value.toLowerCase(); [...$('#lFont').options].forEach(o => o.hidden = q && !o.value.toLowerCase().includes(q)); };
-      const step = k => { const vis = [...$('#lFont').options].filter(o => !o.hidden).map(o => o.value); const i = vis.indexOf(L.font); pick(vis[(i + k + vis.length) % vis.length]); };
-      $('#lFPrev').onclick = () => step(-1); $('#lFNext').onclick = () => step(1);
+      fontPicker($('#lFonts'), L.text, L.font, f => { set(l => { l.font = f; }); panel(); });
       const size = v => { L.size = Math.max(10, Math.round(v * 10) / 10); if (L.effect) applyEffect(L, L.effect); $('#lSize').value = L.size; $('#lSizeR').value = L.size; showMin(); draw(); };
       $('#lSm').onclick = () => { push(); size(L.size * 0.95); }; $('#lBg').onclick = () => { push(); size(L.size * 1.05); };
       $('#lSize').onchange = e => { push(); size(+e.target.value); };
@@ -254,19 +319,17 @@
       $('#lLs').onchange = e => set(l => { l.letter_spacing = (+e.target.value || 0) + 'px'; if (!+e.target.value) delete l.letter_spacing; });
       $('#lEff').onchange = e => { set(l => applyEffect(l, e.target.value, l.color2)); panel(); };
       if ($('#lC2')) $('#lC2').onchange = e => { set(l => applyEffect(l, effectOf(l), e.target.value)); };
-      box.querySelectorAll('[data-mv]').forEach(b => b.onclick = ev => { const [dx, dy] = b.dataset.mv.split(',').map(Number), k = ev.shiftKey ? 10 : 1; set(l => { l.x += dx * k; l.y += dy * k; }); panel(); });
-      $('#lCtr').onclick = () => { set(l => { l.x = cx; }); panel(); };
     }
 
     function words() {
       const w = $('#eWords');
       w.innerHTML = lines.map(l => `<div class="row" style="margin-bottom:4px;flex-wrap:nowrap"><span class="muted" style="width:70px;flex:none;font-size:11px">${esc(l.id)}</span>
-        <input data-w="${esc(l.id)}" dir="auto" value="${esc(l.text.replace(/\n/g, ' / '))}" style="flex:1;padding:5px;${l.id === sel ? 'border:2px solid #1a73e8' : ''}"></div>`).join('') +
+        <input data-w="${esc(l.id)}" dir="auto" value="${esc(l.text.replace(/\n/g, ' / '))}" style="flex:1;padding:5px;${sels.has(l.id) ? 'border:2px solid #1a73e8' : ''}"></div>`).join('') +
         '<p class="muted">" / " = a new line inside the same block.</p>';
       w.querySelectorAll('[data-w]').forEach(inp => {
         let first = true;
         inp.oninput = () => { if (first) { push(); first = false; } const L = lines.find(l => l.id === inp.dataset.w); L.text = inp.value.replace(/\s*\/\s*/g, '\n'); dirty = true; draw(); if (L.id === sel) { const t = $('#lText'); if (t) t.value = L.text; } };
-        inp.onfocus = () => { sel = inp.dataset.w; draw(); panel(); };
+        inp.onfocus = () => { pick(inp.dataset.w, multi); draw(); panel(); };
       });
     }
 
@@ -291,9 +354,9 @@
       const tag = (e.target.tagName || '').toLowerCase(); if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); doUndo(); }
       else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'y') { e.preventDefault(); doRedo(); }
-      else if (sel && ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key)) {
-        e.preventDefault(); const k = e.shiftKey ? 10 : 1, L = cur(); push();
-        if (e.key === 'ArrowLeft') L.x -= k; if (e.key === 'ArrowRight') L.x += k; if (e.key === 'ArrowUp') L.y -= k; if (e.key === 'ArrowDown') L.y += k;
+      else if (sels.size && ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key)) {
+        e.preventDefault(); const k = e.shiftKey ? 10 : 1; push();
+        picked().forEach(L => { if (e.key === 'ArrowLeft') L.x -= k; if (e.key === 'ArrowRight') L.x += k; if (e.key === 'ArrowUp') L.y -= k; if (e.key === 'ArrowDown') L.y += k; });
         draw(); panel();
       }
     };
