@@ -373,7 +373,7 @@ async function view(id) {
   const opts0 = d0.options || [];
   const opts = (opts0.length && !(opts0[0].set && Object.keys(opts0[0].set).length)) ? opts0
     : [{ id: 'MAIN', label: 'Main design', note: 'The design as it is saved - the same as on the front page.', set: {} }, ...opts0];
-  let optIdx = 0; try { optIdx = Math.max(0, opts.findIndex(o => o.id === sessionStorage.getItem('opt_' + id))); } catch (e) {}
+  let optIdx = 0;   // always open on the Main design (same as the front page); the option he liked keeps its green ring
   let d = withOption(d0, opts[optIdx]);
   let picked = null;
   const app = $('#app');
