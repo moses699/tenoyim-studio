@@ -467,3 +467,7 @@ L98 (Dec 7 05:40, picture gate on T16: a hand = X6 hard fail, and I had L40 'no 
   goes through `python3 tools/promptlint.py "<prompt>"` before it is sent - it catches X6 (hands, people, faces), L30 rejected
   ideas, L92 ogee/mihrab, L94 Gothic/indoor chuppah, known repeats, and requires 'no people, no hands, no text', card thickness,
   contact shadow and low saturation in the prompt. The T16 kinyan idea is only allowed WITHOUT a hand.
+
+L99 (Dec 7 06:30): NEVER send a design to its first check on a picture that has not had a GO from the picture gate in its
+  FINAL form - every fix prompt or retouch after a gate gets a new gate. W12 and D1 skipped the re-gate after their fixes and
+  both failed the first check at 92; B9 had a GO and got 94 -> 100. Send to the first check only with picture >= 37/40.

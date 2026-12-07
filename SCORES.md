@@ -42,3 +42,5 @@ D1 | CHECKER first check | machine 40 | eye 52 (V2 5: left-heavy, echo shard too
 W12 | CHECKER re-check after redo | machine 40 | eye 45 (V3 3 card 58% x 63%; V5 5 C2-H1 cousin; V6 4 name 56 under the 58 day line; V8 3 Yehuda soft + Gladia same style, no brush) | 85 | FAIL (redo; fixes broke L90.3) -> L97 preflight
 T16 | PICTURE GATE (hand lifting a plain handkerchief) | 27/40 + X6 hard fail (hands) + reads as a waiter's napkin / white flag; set-up like G0/D1 | NO-GO -> promptlint.py (L98)
 D1 | CHECKER re-check after redo | machine 40 | eye 55 (V2 5 echo pair small/level) | 95 | PASS (redo - does not count for the streak)
+W1 | PICTURE GATE edit 1 (big satin veil) | 27/40 NO-GO: reads as a satin scarf on a gold-edged board (L30/T16 zone), pool covers the card corner, gold satin curtain 0.27 | -> fix: matte gathered badeken veil; mute curtain
+W1 | PICTURE GATE fix 2 (matte crepe, knotted band) | 24/40 NO-GO: still reads as a scarf knotted on a gold-edged board (L30/T16 cousin), covers 11-24% of the card, glossy curtain stripes | -> 2 fixes failed: fresh prompt (veil over a round arch, falling behind both sides)
