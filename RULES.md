@@ -505,3 +505,5 @@ L107 (Dec 7, T7 checker 95): (1) the 'picture without the words' test - cover th
   search compares the KIND of picture too (a fruit plant + its fruit = T17), not only objects and meaning words; (3) every option's
   headline keeps 20px of air from the real object pixels (leaves over the card), not only from the prop box; (4) no object may
   touch the picture edge even when it is not cut - 3% air.
+L108 (Dec 7, W2 picture gate): never put a sefer (Tehillim, siddur, bentcher, chumash) on a seat, chair or cushion, and show a
+  Hebrew sefer with its spine on the RIGHT (spine on the left = lying face-down). promptlint checks the seat part.
