@@ -1,0 +1,331 @@
+/* Studio EDITOR (Moshe, Dec 7 2026): "Edit this design" - drag any line, change words / font / size / colour, effects
+   (gold foil, emboss, shadow...), the standard words for each simcha, undo/redo, download JPG/PNG/PDF, and SAVE back to
+   GitHub. Every save writes designs/<ID>/design.json + a row per change in changes.md + designs/<ID>/edits/<time>_<WHO>.json
+   (before -> after), so Claude learns how Moshe and the designer change things.
+   Idea taken (only these parts) from the designer's poster maker. Uses helpers from index.html:
+   renderCanvas, fontFace, familyOf, weightOf, catalog, getTok, getWho, getLogin, REPO_API, b64, toast, esc, $ */
+(function () {
+  const EFFECTS = [
+    ['flat', 'Plain'], ['foil', 'Gold foil'], ['silver', 'Silver foil'], ['gradient', 'Two-colour gradient'],
+    ['emboss', 'Emboss (raised)'], ['engraved', 'Engraved (pressed in)'], ['shadow', 'Soft shadow'], ['glow', 'Glow'], ['outline', 'Outline']];
+  const MIN = { small: 22, english: 27, big: 32, name: 34, headline: 110 };   // check_text.py minimums (warn only)
+  const clone = o => JSON.parse(JSON.stringify(o));
+  const pxOf = v => (v === undefined || v === null || v === '' || v === 0) ? 0 : (typeof v === 'number' ? v : parseFloat(v) || 0);
+
+  // one effect -> the CSS fields renderCanvas already understands (shadow / gradient / filter / stroke)
+  function applyEffect(L, eff, c2) {
+    delete L.shadow; delete L.gradient; delete L.filter; delete L.stroke;
+    L.effect = eff; if (c2) L.color2 = c2;
+    const k = Math.max(1, L.size / 60);
+    if (eff === 'foil') { L.gradient = 'linear-gradient(180deg,#f8e9a8 0%,#e0b955 38%,#a8771f 52%,#d9ad4b 70%,#f3d886 100%)'; L.filter = `drop-shadow(0 ${k.toFixed(1)}px ${k.toFixed(1)}px rgba(0,0,0,.35))`; }
+    else if (eff === 'silver') { L.gradient = 'linear-gradient(180deg,#ffffff 0%,#d6d9de 40%,#8e949c 52%,#c9cdd3 70%,#f4f5f7 100%)'; L.filter = `drop-shadow(0 ${k.toFixed(1)}px ${k.toFixed(1)}px rgba(0,0,0,.35))`; }
+    else if (eff === 'gradient') L.gradient = `linear-gradient(180deg,${L.color} 0%,${L.color2 || '#b08a3c'} 100%)`;
+    else if (eff === 'emboss') L.shadow = `-${k.toFixed(1)}px -${k.toFixed(1)}px 0 rgba(255,255,255,.75), ${k.toFixed(1)}px ${k.toFixed(1)}px ${k.toFixed(1)}px rgba(0,0,0,.35)`;
+    else if (eff === 'engraved') L.shadow = `0 ${k.toFixed(1)}px 0 rgba(255,255,255,.65), 0 -${k.toFixed(1)}px 0 rgba(0,0,0,.35)`;
+    else if (eff === 'shadow') L.shadow = `0 ${(3 * k).toFixed(1)}px ${(7 * k).toFixed(1)}px rgba(0,0,0,.45)`;
+    else if (eff === 'glow') L.shadow = `0 0 ${(8 * k).toFixed(1)}px ${L.color2 || 'rgba(255,240,200,.95)'}, 0 0 ${(18 * k).toFixed(1)}px ${L.color2 || 'rgba(255,240,200,.7)'}`;
+    else if (eff === 'outline') L.stroke = `${Math.max(1, Math.round(k * 1.5))}px ${L.color2 || '#ffffff'}`;
+    if (eff === 'flat') { delete L.effect; delete L.color2; }
+  }
+  const effectOf = L => L.effect || (L.gradient ? 'gradient' : L.shadow ? 'shadow' : L.stroke ? 'outline' : 'flat');
+
+  /* ---------- drawing to a real picture (download) - same placement as the page ---------- */
+  function parseShadows(s) {
+    if (!s) return [];
+    return s.split(/,(?![^(]*\))/).map(p => {
+      const col = (p.match(/rgba?\([^)]*\)|#[0-9a-f]{3,8}/i) || ['rgba(0,0,0,.4)'])[0];
+      const n = p.replace(col, '').trim().split(/\s+/).map(parseFloat).filter(v => !isNaN(v));
+      return { x: n[0] || 0, y: n[1] || 0, blur: n[2] || 0, color: col };
+    });
+  }
+  function parseGradient(g) {
+    const stops = [...g.matchAll(/(rgba?\([^)]*\)|#[0-9a-f]{3,8})\s*([\d.]+%)?/gi)].map((m, i, a) => [m[1], m[2] ? parseFloat(m[2]) / 100 : i / Math.max(1, a.length - 1)]);
+    return stops;
+  }
+  async function drawDesign(d, scale) {
+    const c = document.createElement('canvas'); c.width = Math.round(1080 * scale); c.height = Math.round(1440 * scale);
+    const x = c.getContext('2d'); x.scale(scale, scale);
+    const img = await new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = d.background + '?t=' + Date.now(); });
+    x.drawImage(img, 0, 0, 1080, 1440);
+    for (const L of d.lines) {
+      fontFace(L.font);
+      const fam = familyOf(L.font), wt = weightOf(L.font, L.italic ? 500 : 400);
+      const font = `${L.italic ? 'italic ' : ''}${wt} ${L.size}px ${fam}`;
+      try { await document.fonts.load(font, L.text); } catch (e) {}
+      x.font = font; x.direction = L.dir === 'ltr' ? 'ltr' : 'rtl';
+      try { x.letterSpacing = pxOf(L.letter_spacing) + 'px'; } catch (e) {}
+      const rows = String(L.text).split('\n'), lh = L.size * (L.line_height || 1.2), top = L.y - rows.length * lh / 2;
+      const m0 = x.measureText('אבגabc'), asc = m0.fontBoundingBoxAscent || L.size * .8, des = m0.fontBoundingBoxDescent || L.size * .25;
+      x.textAlign = L.align === 'right' ? 'right' : 'center';
+      x.save();
+      if (L.rotate) { x.translate(L.x, L.y); x.rotate(L.rotate * Math.PI / 180); x.translate(-L.x, -L.y); }
+      rows.forEach((t, i) => {
+        const base = top + i * lh + (lh - (asc + des)) / 2 + asc;
+        let fill = L.color;
+        if (L.gradient) {
+          const g = x.createLinearGradient(0, base - asc, 0, base + des * .4);
+          parseGradient(L.gradient).forEach(([col, at]) => { try { g.addColorStop(Math.min(1, Math.max(0, at)), col); } catch (e) {} });
+          fill = g;
+        }
+        const shadows = parseShadows(L.shadow).concat(L.filter && /drop-shadow/.test(L.filter) ? parseShadows(L.filter.replace(/drop-shadow\(|\)$/g, '')) : []);
+        for (const s of shadows) { x.save(); x.shadowColor = s.color; x.shadowOffsetX = s.x * scale; x.shadowOffsetY = s.y * scale; x.shadowBlur = s.blur * scale; x.fillStyle = fill; x.fillText(t, L.x, base); x.restore(); }
+        if (L.stroke) { const m = L.stroke.match(/([\d.]+)px\s+(.+)/); if (m) { x.save(); x.lineWidth = parseFloat(m[1]) * 2; x.strokeStyle = m[2]; x.lineJoin = 'round'; x.strokeText(t, L.x, base); x.restore(); } }
+        x.fillStyle = fill; x.fillText(t, L.x, base);
+      });
+      x.restore();
+    }
+    return c;
+  }
+  // tiny PDF writer (no outside library): one page, the picture as a JPEG
+  function jpegToPdf(dataUrl, pxW, pxH, inW, inH) {
+    const bin = atob(dataUrl.split(',')[1]); const img = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) img[i] = bin.charCodeAt(i);
+    const W = inW * 72, H = inH * 72, enc = new TextEncoder(), parts = [], offs = []; let len = 0;
+    const put = x => { const b = typeof x === 'string' ? enc.encode(x) : x; parts.push(b); len += b.length; };
+    const obj = (n, body) => { offs[n] = len; put(`${n} 0 obj\n`); body(); put('\nendobj\n'); };
+    put('%PDF-1.4\n%\xff\xff\n');
+    obj(1, () => put('<< /Type /Catalog /Pages 2 0 R >>'));
+    obj(2, () => put('<< /Type /Pages /Kids [3 0 R] /Count 1 >>'));
+    obj(3, () => put(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${W} ${H}] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>`));
+    obj(4, () => { put(`<< /Type /XObject /Subtype /Image /Width ${pxW} /Height ${pxH} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${img.length} >>\nstream\n`); put(img); put('\nendstream'); });
+    const cs = `q ${W} 0 0 ${H} 0 0 cm /Im0 Do Q`;
+    obj(5, () => put(`<< /Length ${cs.length} >>\nstream\n${cs}\nendstream`));
+    const xref = len; put(`xref\n0 6\n0000000000 65535 f \n`); for (let n = 1; n <= 5; n++) put(String(offs[n]).padStart(10, '0') + ' 00000 n \n');
+    put(`trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF`);
+    return new Blob(parts, { type: 'application/pdf' });
+  }
+  async function download(d, kind) {
+    const name = ((d.title || '').startsWith(d.id) ? '' : (d.id || 'design') + '-') + (d.title || '').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').slice(0, 40);
+    const save = (url, fn) => { const a = document.createElement('a'); a.href = url; a.download = fn; document.body.appendChild(a); a.click(); a.remove(); };
+    toast('Making the file...');
+    if (kind === 'pdf') {
+      const c = await drawDesign(d, 2400 / 1440);                     // 6 x 8 inch at 300 dpi
+      const url = URL.createObjectURL(jpegToPdf(c.toDataURL('image/jpeg', 0.95), c.width, c.height, 6, 8)); save(url, name + '.pdf'); setTimeout(() => URL.revokeObjectURL(url), 5000);
+    } else {
+      const c = await drawDesign(d, kind === 'png' ? 2 : 1);
+      save(c.toDataURL(kind === 'png' ? 'image/png' : 'image/jpeg', 0.93), name + (kind === 'png' ? '.png' : '.jpg'));
+    }
+    toast('Downloaded ✓');
+  }
+
+  /* ---------- GitHub save ---------- */
+  async function ghGet(path) {
+    const r = await fetch(`${REPO_API}/contents/${path.split('/').map(encodeURIComponent).join('/')}?ref=main&t=${Date.now()}`, { headers: { Authorization: 'Bearer ' + getTok(), Accept: 'application/vnd.github+json' } });
+    if (r.status === 404) return null; if (!r.ok) throw new Error('GitHub said ' + r.status);
+    const j = await r.json(); return { sha: j.sha, text: decodeURIComponent(escape(atob(j.content.replace(/\n/g, '')))) };
+  }
+  async function ghPut(path, text, message, sha) {
+    const body = { message, content: b64(text) }; if (sha) body.sha = sha;
+    const r = await fetch(`${REPO_API}/contents/${path.split('/').map(encodeURIComponent).join('/')}`, { method: 'PUT', headers: { Authorization: 'Bearer ' + getTok(), Accept: 'application/vnd.github+json' }, body: JSON.stringify(body) });
+    if (!r.ok) throw new Error('GitHub said ' + r.status);
+  }
+  const FIELDS = ['text', 'font', 'size', 'color', 'x', 'y', 'letter_spacing', 'line_height', 'effect', 'color2'];
+  function changesOf(before, after) {
+    const rows = [], bm = Object.fromEntries(before.map(l => [l.id, l]));
+    for (const a of after) {
+      const b = bm[a.id];
+      if (!b) { rows.push([a.id, `new line "${a.text.replace(/\n/g, ' / ')}" (${a.font} ${a.size}px ${a.color} at x ${a.x}, y ${a.y})`]); continue; }
+      const parts = [];
+      for (const f of FIELDS) {
+        const bv = b[f] === undefined ? '' : b[f], av = a[f] === undefined ? '' : a[f];
+        if (String(bv) !== String(av)) parts.push(f === 'text' ? `text "${String(bv).replace(/\n/g, ' / ')}" -> "${String(av).replace(/\n/g, ' / ')}"` : `${f === 'color' ? 'colour' : f} ${bv || '-'} -> ${av || '-'}`);
+      }
+      if (parts.length) rows.push([a.id, parts.join(', ')]);
+    }
+    const am = new Set(after.map(l => l.id));
+    before.filter(b => !am.has(b.id)).forEach(b => rows.push([b.id, `line removed ("${b.text.replace(/\n/g, ' / ')}")`]));
+    return rows;
+  }
+
+  /* ---------- the editor ---------- */
+  window.openEditor = async function (opts) {
+    // opts: { d0, d (with the option on screen), optLabel, host (element), onClose }
+    const { d0, host } = opts;
+    let lines = clone(opts.d.lines), sel = null, undo = [], redo = [], dirty = false;
+    const startLines = clone(lines);
+    let wordsets = {}; try { wordsets = await fetch('wordsets.json?t=' + Date.now()).then(r => r.json()); } catch (e) {}
+    const cat = d0.category || 'tenoyim';
+    const fontNames = Object.keys(catalog).sort((a, b) => (a.startsWith('MZ ') - b.startsWith('MZ ')) || a.localeCompare(b));
+    const lay = d0.layout || {}; const cx = lay.cx || 540;
+
+    host.innerHTML = `
+      <div class="panel" style="margin-bottom:12px;border-color:#1a73e8">
+        <div class="row" style="justify-content:space-between">
+          <b style="font-size:16px">✏ Editing ${esc(d0.id)}${opts.optLabel ? ` <span class="muted">(started from option: ${esc(opts.optLabel)})</span>` : ''}</b>
+          <span class="row">
+            <button id="eUndo" title="Undo (Ctrl+Z)">↶ Undo</button><button id="eRedo" title="Redo (Ctrl+Y)">↷ Redo</button>
+            <select id="eDl"><option value="">⬇ Download...</option><option value="jpg">JPG for WhatsApp</option><option value="png">PNG, sharp (2x)</option><option value="pdf">PDF for print (6x8 in, 300 dpi)</option></select>
+            <button class="primary" id="eSave">💾 Save</button><button id="eClose">Close</button>
+          </span>
+        </div>
+        <div id="eState" class="state"></div>
+        <p class="muted" style="margin:4px 0 0">Tap a line to pick it. Drag it to move it (it snaps to the centre line). Change it on the right. <b>Save</b> keeps it and writes down what you changed.</p>
+      </div>
+      <div class="pair" style="align-items:flex-start">
+        <div id="eStage" style="position:relative;touch-action:none"></div>
+        <div style="flex:1;min-width:300px;max-width:420px">
+          <div class="panel" id="eLine"><h3>Pick a line</h3><p class="muted">Tap any text on the design.</p></div>
+          <div class="panel"><h3>Words</h3>
+            <div class="row" style="margin-bottom:8px">
+              <button id="eStd">Use the standard words for ${esc(cat)}</button>
+              <button id="eSaveStd" title="Make these words the standard for this simcha">★ Make these the standard</button>
+            </div>
+            <div id="eWords" style="max-height:360px;overflow:auto"></div>
+          </div>
+        </div>
+      </div>`;
+    const setState = (t, cls) => { const s = $('#eState'); s.textContent = t; s.className = 'state ' + (cls || ''); };
+    const scaleOf = () => Math.min(640, Math.max(360, (host.clientWidth || 1000) - 460)) / 1080;
+
+    function push() { undo.push(clone(lines)); if (undo.length > 80) undo.shift(); redo = []; dirty = true; }
+    function doUndo() { if (!undo.length) return; redo.push(clone(lines)); lines = undo.pop(); dirty = true; draw(); panel(); words(); }
+    function doRedo() { if (!redo.length) return; undo.push(clone(lines)); lines = redo.pop(); dirty = true; draw(); panel(); words(); }
+    const cur = () => lines.find(l => l.id === sel);
+
+    function draw() {
+      const st = $('#eStage'), s = scaleOf(); st.innerHTML = '';
+      const view = renderCanvas({ ...d0, lines }, s, { onPick: (L) => { sel = L.id; draw(); panel(); } });
+      st.appendChild(view);
+      // centre guide
+      st.insertAdjacentHTML('beforeend', `<div id="eGuide" style="display:none;position:absolute;top:0;bottom:0;left:${cx * s}px;width:0;border-left:1px dashed #e8463a;pointer-events:none"></div>`);
+      view.querySelectorAll('.ln').forEach(el => {
+        const LL = lines.find(l => l.id === el.dataset.id);
+        if (LL && LL.align !== 'right') { el.style.left = LL.x + 'px'; el.style.width = 'max-content'; el.style.transform = `translate(-50%,-50%)${LL.rotate ? ` rotate(${LL.rotate}deg)` : ''}`; el.style.rotate = ''; }
+        el.style.cursor = 'move'; el.style.outline = el.dataset.id === sel ? '2px solid #1a73e8' : '1px dashed rgba(26,115,232,.35)';
+        el.addEventListener('pointerdown', ev => {
+          ev.preventDefault(); const id = el.dataset.id; sel = id; const L = cur(); if (!L) return;
+          const sx = ev.clientX, sy = ev.clientY, ox = L.x, oy = L.y; let moved = false;
+          el.setPointerCapture(ev.pointerId);
+          const mv = e => {
+            const dx = (e.clientX - sx) / s, dy = (e.clientY - sy) / s;
+            if (!moved && Math.hypot(dx, dy) < 2) return;
+            if (!moved) { push(); moved = true; }
+            let nx = Math.round(ox + dx); const ny = Math.round(oy + dy);
+            const snap = Math.abs(nx - cx) < 8; if (snap) nx = cx;
+            $('#eGuide').style.display = snap ? 'block' : 'none';
+            L.x = nx; L.y = ny;
+            if (L.align === 'right') el.style.right = (1080 - nx) + 'px'; else el.style.left = nx + 'px';
+            el.style.top = ny + 'px';
+          };
+          const up = () => { el.removeEventListener('pointermove', mv); el.removeEventListener('pointerup', up); $('#eGuide').style.display = 'none'; draw(); panel(); };
+          el.addEventListener('pointermove', mv); el.addEventListener('pointerup', up);
+        });
+      });
+    }
+
+    function panel() {
+      const L = cur(), box = $('#eLine');
+      if (!L) { box.innerHTML = '<h3>Pick a line</h3><p class="muted">Tap any text on the design.</p>'; return; }
+      const min = L.role === 'headline' ? ((/\n/.test(L.text) || !/ /.test(L.text.trim())) ? 158 : 110) : (L.id.startsWith('name') ? 34 : (MIN[L.role] || 0));
+      const eff = effectOf(L);
+      box.innerHTML = `<h3>Line: ${esc(L.id)} <span class="muted">(${esc(L.role || '')})</span></h3>
+        <textarea id="lText" dir="auto" style="min-height:54px">${esc(L.text)}</textarea>
+        <div class="row" style="margin:8px 0"><input id="lFontQ" placeholder="Search fonts..." style="flex:1;padding:6px">
+          <button id="lFPrev" title="Previous font">◀</button><button id="lFNext" title="Next font">▶</button></div>
+        <select id="lFont" size="6" style="width:100%">${fontNames.map(f => `<option ${f === L.font ? 'selected' : ''}>${esc(f)}</option>`).join('')}</select>
+        <div class="row" style="margin-top:8px">Size <button id="lSm">A−</button><input id="lSize" type="number" step="1" value="${L.size}" style="width:76px;padding:5px"><button id="lBg">A+</button>
+          <span id="lMin" class="muted"></span></div>
+        <input id="lSizeR" type="range" min="14" max="320" value="${L.size}" style="width:100%">
+        <div class="row" style="margin-top:6px">Colour <input id="lCol" type="color" value="${/^#[0-9a-f]{6}$/i.test(L.color) ? L.color : '#000000'}">
+          <span class="muted">${esc(L.color)}</span>
+          Spacing <input id="lLs" type="number" step="0.5" value="${pxOf(L.letter_spacing)}" style="width:62px;padding:5px">px</div>
+        <div class="row" style="margin-top:6px">Effect <select id="lEff">${EFFECTS.map(([k, n]) => `<option value="${k}" ${k === eff ? 'selected' : ''}>${n}</option>`).join('')}</select>
+          <span id="lC2w" style="display:${['gradient', 'glow', 'outline'].includes(eff) ? 'inline' : 'none'}">2nd colour <input id="lC2" type="color" value="${/^#[0-9a-f]{6}$/i.test(L.color2 || '') ? L.color2 : '#b08a3c'}"></span></div>
+        <div class="row" style="margin-top:8px">Move
+          <button data-mv="-1,0">←</button><button data-mv="1,0">→</button><button data-mv="0,-1">↑</button><button data-mv="0,1">↓</button>
+          <span class="muted">(Shift = 10px)</span> <button id="lCtr">Centre</button></div>
+        <p class="muted" style="margin:6px 0 0">x ${L.x}, y ${L.y}</p>`;
+      const set = (fn, live) => { if (!live) push(); fn(L); dirty = true; draw(); };
+      const showMin = () => { $('#lMin').textContent = min && L.size < min - 0.5 ? `below the minimum ${min}px` : ''; $('#lMin').style.color = '#a33'; };
+      showMin();
+      let tFirst = true;
+      $('#lText').oninput = e => { if (tFirst) { push(); tFirst = false; } L.text = e.target.value; dirty = true; draw(); words(); };
+      const pick = f => { set(l => { l.font = f; }); panel(); };
+      $('#lFont').onchange = e => pick(e.target.value);
+      $('#lFontQ').oninput = e => { const q = e.target.value.toLowerCase(); [...$('#lFont').options].forEach(o => o.hidden = q && !o.value.toLowerCase().includes(q)); };
+      const step = k => { const vis = [...$('#lFont').options].filter(o => !o.hidden).map(o => o.value); const i = vis.indexOf(L.font); pick(vis[(i + k + vis.length) % vis.length]); };
+      $('#lFPrev').onclick = () => step(-1); $('#lFNext').onclick = () => step(1);
+      const size = v => { L.size = Math.max(10, Math.round(v * 10) / 10); if (L.effect) applyEffect(L, L.effect); $('#lSize').value = L.size; $('#lSizeR').value = L.size; showMin(); draw(); };
+      $('#lSm').onclick = () => { push(); size(L.size * 0.95); }; $('#lBg').onclick = () => { push(); size(L.size * 1.05); };
+      $('#lSize').onchange = e => { push(); size(+e.target.value); };
+      let rFirst = true; $('#lSizeR').oninput = e => { if (rFirst) { push(); rFirst = false; } size(+e.target.value); };
+      $('#lSizeR').onchange = () => { rFirst = true; };
+      $('#lCol').oninput = e => { set(l => { l.color = e.target.value; if (l.effect) applyEffect(l, l.effect); }); };
+      $('#lCol').onchange = () => panel();
+      $('#lLs').onchange = e => set(l => { l.letter_spacing = (+e.target.value || 0) + 'px'; if (!+e.target.value) delete l.letter_spacing; });
+      $('#lEff').onchange = e => { set(l => applyEffect(l, e.target.value, l.color2)); panel(); };
+      if ($('#lC2')) $('#lC2').onchange = e => { set(l => applyEffect(l, effectOf(l), e.target.value)); };
+      box.querySelectorAll('[data-mv]').forEach(b => b.onclick = ev => { const [dx, dy] = b.dataset.mv.split(',').map(Number), k = ev.shiftKey ? 10 : 1; set(l => { l.x += dx * k; l.y += dy * k; }); panel(); });
+      $('#lCtr').onclick = () => { set(l => { l.x = cx; }); panel(); };
+    }
+
+    function words() {
+      const w = $('#eWords');
+      w.innerHTML = lines.map(l => `<div class="row" style="margin-bottom:4px;flex-wrap:nowrap"><span class="muted" style="width:70px;flex:none;font-size:11px">${esc(l.id)}</span>
+        <input data-w="${esc(l.id)}" dir="auto" value="${esc(l.text.replace(/\n/g, ' / '))}" style="flex:1;padding:5px;${l.id === sel ? 'border:2px solid #1a73e8' : ''}"></div>`).join('') +
+        '<p class="muted">" / " = a new line inside the same block.</p>';
+      w.querySelectorAll('[data-w]').forEach(inp => {
+        let first = true;
+        inp.oninput = () => { if (first) { push(); first = false; } const L = lines.find(l => l.id === inp.dataset.w); L.text = inp.value.replace(/\s*\/\s*/g, '\n'); dirty = true; draw(); if (L.id === sel) { const t = $('#lText'); if (t) t.value = L.text; } };
+        inp.onfocus = () => { sel = inp.dataset.w; draw(); panel(); };
+      });
+    }
+
+    $('#eStd').onclick = () => {
+      const ws = wordsets[cat]; if (!ws) return toast('No standard words saved for this simcha yet.');
+      push(); let n = 0; lines.forEach(l => { if (ws.lines[l.id] !== undefined && ws.lines[l.id] !== l.text) { l.text = ws.lines[l.id]; n++; } });
+      dirty = true; draw(); panel(); words(); toast(n ? `${n} lines got the standard words` : 'The words are already the standard ones');
+    };
+    $('#eSaveStd').onclick = async () => {
+      if (!getTok() || !getWho()) { openConnect(); return; }
+      if (!confirm(`Make the words on this design the STANDARD words for ${cat}?\nNew designs and "Use the standard words" will use them.`)) return;
+      try {
+        const g = await ghGet('wordsets.json'); const all = g ? JSON.parse(g.text) : {};
+        all[cat] = { from: d0.id, note: `saved from the editor by [${getWho()}] ${new Date().toISOString().slice(0, 10)}`, lines: Object.fromEntries(lines.map(l => [l.id, l.text])) };
+        await ghPut('wordsets.json', JSON.stringify(all, null, 1), `[${getWho()}] standard words for ${cat} (from ${d0.id})`, g && g.sha);
+        wordsets = all; toast('Saved as the standard words ✓');
+      } catch (e) { toast('Could not save (' + e.message + ')'); }
+    };
+    $('#eUndo').onclick = doUndo; $('#eRedo').onclick = doRedo;
+    const keys = e => {
+      if (!document.body.contains(host) || !$('#eStage')) { document.removeEventListener('keydown', keys); return; }
+      const tag = (e.target.tagName || '').toLowerCase(); if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); doUndo(); }
+      else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'y') { e.preventDefault(); doRedo(); }
+      else if (sel && ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key)) {
+        e.preventDefault(); const k = e.shiftKey ? 10 : 1, L = cur(); push();
+        if (e.key === 'ArrowLeft') L.x -= k; if (e.key === 'ArrowRight') L.x += k; if (e.key === 'ArrowUp') L.y -= k; if (e.key === 'ArrowDown') L.y += k;
+        draw(); panel();
+      }
+    };
+    document.addEventListener('keydown', keys);
+    $('#eDl').onchange = async e => { const k = e.target.value; e.target.value = ''; if (!k) return; try { await download({ ...d0, lines }, k); } catch (err) { console.error(err); toast('Could not make the file: ' + err.message); } };
+    $('#eClose').onclick = () => { if (dirty && !confirm('Close without saving your changes?')) return; document.removeEventListener('keydown', keys); opts.onClose(false); };
+    $('#eSave').onclick = async () => {
+      const rows = changesOf(d0.lines, lines);
+      if (!rows.length) return setState('Nothing changed yet.', 'bad');
+      if (!getTok() || !getWho()) { setState('Connect once first (who you are + your key), then press Save again.', 'bad'); openConnect(); return; }
+      const who = getWho(), login = getLogin(), now = new Date(), pad = n => String(n).padStart(2, '0');
+      const date = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`, stamp = `${date}_${pad(now.getHours())}-${pad(now.getMinutes())}-${pad(now.getSeconds())}`;
+      setState('Saving...');
+      try {
+        const g = await ghGet(`designs/${d0.id}/design.json`); if (!g) throw new Error('design not found');
+        const live = JSON.parse(g.text);
+        if (JSON.stringify(live.lines) !== JSON.stringify(d0.lines) && !confirm('Someone else saved this design after you opened it. Save your version over it?')) { setState('Not saved.', 'bad'); return; }
+        live.lines = clone(lines);
+        // the saved version shows first (an option with nothing to change = the design as saved)
+        live.options = [{ id: 'E1', label: `As edited by ${who}`, note: `Saved by hand in the studio editor, ${date}`, set: {} }, ...(live.options || []).filter(o => o.id !== 'E1')];
+        await ghPut(`designs/${d0.id}/design.json`, JSON.stringify(live, null, 1) + '\n', `[${who}] ${d0.id}: ${rows.length} line${rows.length > 1 ? 's' : ''} edited in the studio editor`, g.sha);
+        const log = await ghGet(`designs/${d0.id}/changes.md`);
+        const add = rows.map(([id, what]) => `| - | ${date} | ${id} | ${what.replace(/\|/g, '/')} | edited by hand in the studio editor${opts.optLabel ? ' (started from option: ' + opts.optLabel.replace(/\|/g, '/') + ')' : ''}. By: [${who}] |`).join('\n');
+        await ghPut(`designs/${d0.id}/changes.md`, (log ? log.text.replace(/\s*$/, '\n') : '| n | date | line | change | reason |\n|---|---|---|---|---|\n') + add + '\n', `[${who}] ${d0.id}: change log for the editor save`, log && log.sha);
+        const rec = { design: d0.id, by: who, github: login || null, date: now.toISOString(), started_from_option: opts.optLabel || null, changes: rows.map(([id, what]) => ({ line: id, what })), before: d0.lines, after: lines };
+        await ghPut(`designs/${d0.id}/edits/${stamp}_${who}.json`, JSON.stringify(rec, null, 1), `[${who}] ${d0.id}: editor record`);
+        dirty = false; setState(`Saved ✓ (${rows.length} change${rows.length > 1 ? 's' : ''} written down). The page updates in about a minute.`, 'ok');
+        if (typeof markNoted === 'function') markNoted(d0.id);
+      } catch (e) { console.error(e); setState('Could not save (' + e.message + '). Your changes are still here; try Save again.', 'bad'); }
+    };
+    window.addEventListener('beforeunload', ev => { if (dirty && $('#eStage')) { ev.preventDefault(); ev.returnValue = ''; } });
+    draw(); panel(); words();
+  };
+  window.studioDownload = download;
+})();

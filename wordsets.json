@@ -1,0 +1,182 @@
+{
+ "tenoyim": {
+  "from": "T7",
+  "note": "standard wording for this simcha - press \"Use the standard words\" in the editor; lines are matched by their id",
+  "lines": {
+   "small-2": "בשבח והודיה להשי״ת הננו מתכבדים",
+   "small-3": "להזמין את קרובינו ומכירינו להשתתף",
+   "small-a": "בשמחת אירוסי בננו החתן",
+   "name-1": "יוסף נ״י",
+   "small-b": "עב״ג הכלה",
+   "name-2": "מרים תחי׳",
+   "script-0": "שמחת",
+   "headline": "תנאים",
+   "big-3": "ביום ה׳ פרשת וישב",
+   "small-5": "כ״ג כסלו תשפ״ז  ·  בשעה 8:30 בערב",
+   "english-1": "Thursday, December 3, 2026",
+   "big-4": "באולם ארמון",
+   "english-2": "1250 Ocean Ave | Brooklyn, NY",
+   "small-8": "משפחות",
+   "script-1": "כהן ושטערן"
+  }
+ },
+ "bavarfen": {
+  "from": "B9",
+  "note": "standard wording for this simcha - press \"Use the standard words\" in the editor; lines are matched by their id",
+  "lines": {
+   "big-0": "שבת",
+   "headline": "אויפרוף",
+   "small-4": "של בננו החתן",
+   "name-1": "יוסף נ״י",
+   "big-1": "שבת קודש פרשת מקץ",
+   "small-6": "ב׳ טבת תשפ״ז",
+   "english-1": "Shabbos, December 12, 2026",
+   "big-2": "בביהמ״ד בית יוסף",
+   "english-2": "1250 Ocean Ave  |  Brooklyn, NY",
+   "big-3": "קידושא רבא אחר התפילה",
+   "script-1": "משה כהן וב״ב"
+  }
+ },
+ "wedding": {
+  "from": "W1",
+  "note": "standard wording for this simcha - press \"Use the standard words\" in the editor; lines are matched by their id",
+  "lines": {
+   "small-1": "ברוב שבח והודיה להשי״ת",
+   "small-2": "וויל איך דיר פערזענליך איינלאדענען צו מיין",
+   "script-0": "שמחת",
+   "headline": "חתונה",
+   "small-3": "וואס וועט פארקומען בשעטו״מ",
+   "big-1": "דינסטאג נאכט",
+   "small-4": "ה׳ טבת תשפ״ז לפ״ק",
+   "big-2": "אולם ארמון",
+   "english-1": "1250 Ocean Ave, Brooklyn NY",
+   "small-5": "החתן",
+   "script-1": "יוסף יצחק",
+   "script-2": "כהן"
+  }
+ },
+ "sheva-brachos": {
+  "from": "SB1",
+  "note": "standard wording for this simcha - press \"Use the standard words\" in the editor; lines are matched by their id",
+  "lines": {
+   "small-1": "בס״ד",
+   "small-2": "הננו מתכבדים להזמינכם להשתתף בסעודת",
+   "headline": "שבע\nברכות",
+   "small-3": "לכבוד",
+   "name-1": "החתן יוסף נ״י",
+   "small-4": "והכלה",
+   "name-2": "מרים תחי׳",
+   "big-1": "ביום ה׳ פרשת ויגש",
+   "small-5": "ז׳ טבת תשפ״ז",
+   "english-1": "Thursday, December 17, 2026",
+   "big-2": "במעון משפחת שטרן",
+   "english-2": "1250 Ocean Ave  |  Brooklyn, NY",
+   "big-3": "בשעה 8:00 בערב",
+   "script-1": "משה כהן וב״ב"
+  }
+ },
+ "its-a-boy": {
+  "from": "BO2",
+  "note": "standard wording for this simcha - press \"Use the standard words\" in the editor; lines are matched by their id",
+  "lines": {
+   "small-1": "בס״ד",
+   "small-2": "בשבח והודיה להשי״ת הננו מתכבדים להזמינכם",
+   "small-3": "להשתתף בשמחת הברית של בננו נ״י",
+   "headline": "וואך נאכט",
+   "big-1": "ליל ה׳ פרשת ויגש",
+   "small-4": "אור ליום ה׳ ז׳ טבת תשפ״ז",
+   "english-1": "Wednesday night, December 16, 2026",
+   "big-2": "במעונינו",
+   "english-2": "1250 Ocean Ave  |  Brooklyn, NY",
+   "big-3": "משעה 9:00 בערב",
+   "script-1": "הברית מילה",
+   "small-5": "תתקיים אי״ה למחרתו ביום ה׳",
+   "big-4": "בביהמ״ד בית יוסף",
+   "big-5": "בשעה 8:30 בבוקר",
+   "small-6": "המזמינים בשמחה",
+   "script-2": "משה כהן וב״ב"
+  }
+ },
+ "its-a-girl": {
+  "from": "G1",
+  "note": "standard wording for this simcha - press \"Use the standard words\" in the editor; lines are matched by their id",
+  "lines": {
+   "small-1": "בס״ד",
+   "small-2": "בשבח והודיה להשי״ת",
+   "small-3": "הננו מתכבדים להזמינכם",
+   "headline": "קידושא\nרבא",
+   "name-1": "לרגל הולדת בתנו שתחי׳",
+   "big-1": "שבת קודש פרשת מקץ",
+   "small-4": "ב׳ טבת תשפ״ז",
+   "english-1": "Shabbos, December 12, 2026",
+   "big-2": "בביהמ״ד בית יוסף",
+   "english-2": "1250 Ocean Ave  |  Brooklyn, NY",
+   "big-3": "אחר התפילה",
+   "small-5": "המזמינים בשמחה",
+   "script-1": "משה כהן וב״ב"
+  }
+ },
+ "bar-mitzvah": {
+  "from": "BM1",
+  "note": "standard wording for this simcha - press \"Use the standard words\" in the editor; lines are matched by their id",
+  "lines": {
+   "small-1": "בס״ד",
+   "small-2": "בשבח והודיה להשי״ת הננו מתכבדים",
+   "small-3": "להזמינכם להשתתף בשמחתינו",
+   "script-1": "שמחת",
+   "headline": "בר\nמצוה",
+   "small-4": "של בננו היקר",
+   "name-1": "מנחם מענדל",
+   "small-5": "נ״י",
+   "small-6": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+   "big-1": "ביום ד׳ פרשת ויגש",
+   "small-7": "ו׳ טבת תשפ״ז",
+   "english-1": "Wednesday, December 16, 2026",
+   "big-2": "באולם ארמון",
+   "english-2": "1250 Ocean Ave  |  Brooklyn, NY",
+   "big-3": "בשעה 7:30 בערב",
+   "small-8": "המזמינים בשמחה",
+   "script-2": "משה כהן וב״ב"
+  }
+ },
+ "upsherin": {
+  "from": "U1",
+  "note": "standard wording for this simcha - press \"Use the standard words\" in the editor; lines are matched by their id",
+  "lines": {
+   "small-1": "בס״ד",
+   "small-2": "בשבח והודיה להשי״ת הננו מתכבדים להזמינכם",
+   "small-3": "להשתתף בשמחת החלאקה",
+   "headline": "אפשערן",
+   "small-4": "של בננו היקר",
+   "name-1": "שמואל נ״י",
+   "big-1": "ביום א׳ פרשת שמות",
+   "small-5": "י״ז טבת תשפ״ז",
+   "english-1": "Sunday, December 27, 2026",
+   "big-2": "במעונינו",
+   "english-2": "1250 Ocean Ave  |  Brooklyn, NY",
+   "big-3": "בשעה 11:00 בבוקר",
+   "small-6": "ידידיהם המצפים לבואכם",
+   "script-1": "משה כהן וב״ב"
+  }
+ },
+ "siyum": {
+  "from": "SI1",
+  "note": "standard wording for this simcha - press \"Use the standard words\" in the editor; lines are matched by their id",
+  "lines": {
+   "small-1": "בס״ד",
+   "small-2": "הננו מתכבדים להזמינכם להשתתף",
+   "small-3": "לרגל שמחת",
+   "headline": "סיום",
+   "script-1": "מסכת בבא קמא",
+   "small-4": "שנלמדה ע״י חברי החבורה",
+   "big-1": "ביום ה׳ פרשת ויגש",
+   "small-5": "ז׳ טבת תשפ״ז",
+   "english-1": "Thursday, December 17, 2026",
+   "big-2": "בביהמ״ד בית יוסף",
+   "english-2": "1250 Ocean Ave  |  Brooklyn, NY",
+   "big-3": "בשעה 9:00 בערב",
+   "small-6": "המצפים לבואכם",
+   "script-2": "חבורת לומדי הדף"
+  }
+ }
+}

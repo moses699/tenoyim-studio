@@ -116,6 +116,8 @@
     <li>Open a design. Tap any line to see its name (like <b>name-1</b>).</li>
     <li>Tell your AI what to change, by voice or typing, in ChatGPT (Codex) or Claude (Claude Code), once it is connected (see "Prompt for your AI"). It changes this page directly through GitHub. The voice-note button here is an extra: it turns your speech into text you can paste.</li>
     <li>Your AI changes the design and writes down what changed and why. This page updates in about a minute.</li>
+    <li>Or change it yourself: press <b>✏ Edit this design</b>. Drag any line, make it bigger or smaller, change the words, font, colour or effect (gold foil, emboss, shadow...), then press <b>Save</b>. Every change is written down so Claude learns your taste.</li>
+    <li><b>⬇ Download</b> saves the design as a JPG for WhatsApp, a sharp PNG, or a PDF for print.</li>
     <li>When a design is good, tell your AI "D1 approved".</li>
   </ol>
   <p class="muted">You never need to edit files. About 10-15 designs is all we need: every change teaches the system the look you want.</p>
@@ -348,11 +350,14 @@ async function view(id) {
           <h2 style="margin:0">${esc(d.title)}</h2><span class="badge ${d.status}">${d.status}</span>
           <span id="notedBadge"></span>
           <span class="sp" style="flex:1"></span>
+          <button id="editBtn" class="primary" style="background:#1a73e8;border-color:#1a73e8">✏ Edit this design</button>
+          <select id="dlSel"><option value="">⬇ Download</option><option value="jpg">JPG for WhatsApp</option><option value="png">PNG, sharp</option><option value="pdf">PDF for print</option></select>
           <button id="sizeBtn">Full size</button>
           <button id="prevBtn">← Previous</button>
           <button class="primary" id="nextBtn">Next design →</button>
         </div>
         <div id="optBar"></div>
+        <div id="editHost"></div>
         <div id="stageWrap"></div>
         <p class="muted">Tap any line to see its name. Idea: ${esc(d.idea || '')}</p>
       </div>
@@ -428,6 +433,13 @@ async function view(id) {
     };
   };
   drawOpts();
+  $('#dlSel').onchange = async e => { const k = e.target.value; e.target.value = ''; if (!k) return; try { await studioDownload(d, k); } catch (err) { toast('Could not make the file: ' + err.message); } };
+  $('#editBtn').onclick = () => {
+    const showMain = on => { $('#stageWrap').style.display = on ? '' : 'none'; $('#optBar').style.display = on ? '' : 'none'; $('#editBtn').style.display = on ? '' : 'none'; $('#sizeBtn').style.display = on ? '' : 'none'; };
+    showMain(false);
+    openEditor({ d0, d, optLabel: optIdx > 0 || (opts[optIdx] && opts[optIdx].set && Object.keys(opts[optIdx].set).length) ? (opts[optIdx] || {}).label : '', host: $('#editHost'),
+      onClose: () => { $('#editHost').innerHTML = ''; showMain(true); view(id); } });
+  };
   $('#sizeBtn').onclick = () => { phone = !phone; $('#sizeBtn').textContent = phone ? 'Full size' : 'Phone size'; draw(); };
   $('#clearNote').onclick = () => { $('#note').value = ''; };
   setupVoice(id, () => picked);
@@ -497,5 +509,6 @@ async function route() {
   route();
 })();
 </script>
+<script src="editor.js"></script>
 </body>
 </html>

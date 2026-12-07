@@ -24,6 +24,7 @@ request really can't be understood.
 - WHO CODE (required): every commit message you make starts with `[DESIGNER-AI]`, and every row you add to changes.md says `By: [DESIGNER-AI]`. See WHO.md.
 - `CONCEPT LOG.md`: every idea already used. Read it before a new design; add a line after.
 - `rulebooks/`: one rule book per category + `00 HOW HE THINKS - read first.md`. Read 00 and the design's category book before any change.
+- `designs/<ID>/edits/*.json`: hand edits saved from the studio editor (✏ Edit this design): who, when, every change before -> after. Read them with the notes; the editor already added the changes.md rows.
 - `designs/<ID>/notes/*.md`: voice notes saved from the website (Save note button), one file per note. Read them before changing a design; when you carry one out, add a row to changes.md quoting the note.
 - `fonts/catalog.json`: every font that can be used. Use only these names.
 - `RULES.md`: the design rules learned so far. Read it before changing anything, and follow it.
