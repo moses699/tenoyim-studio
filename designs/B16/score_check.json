@@ -1,18 +1,18 @@
 {
  "id": "B16",
  "machine": 40,
- "eye": 51,
- "total": 91,
+ "eye": 52,
+ "total": 92,
  "pass": false,
  "hard_fails": [],
  "eye_points": {
   "V1": [
    8,
-   "Nothing that matters is cut. The card runs x 45-712, y 88-1150. The tas stand runs y 460-1265 and its base ends at x 1040 (40px of air, L107.4). The gypsophila stem ends at x 50. Only the satin runs off the edges, which is allowed."
+   "Nothing that matters is cut. The card runs x 45-712, y 88-1150. The tas stand base ends at x 1040, which leaves 40px (3.7%) of air (L107.4). Only the satin and the gypsophila stem run off the edges, which is allowed."
   ],
   "V2": [
    10,
-   "Poster-side balance: the big arched card on the left, and the silver tas on its walnut stand on the right, beside the card and not covering it. The stand is about 56% of the height. It looks real and photographed, with real proportions. The gypsophila echo is small, but the card carries the balance."
+   "Poster-side balance: the big arched card on the left, and the silver tas on its walnut stand on the right, beside the card and not covering it. The stand is about 56% of the picture height. The objects are real, photographed and in real proportion. The gypsophila is a small echo, but the card itself carries the balance."
   ],
   "V3": [
    6,
@@ -20,104 +20,165 @@
   ],
   "V4": [
    6,
-   "The cream wall and ivory satin are calm, light, muted and warm. The right-edge retouch at x 1058-1080, y 1197-1279 (the only pixels changed against the first version) is clean: column gradient median about 1 level, no hard step and no grey block. It now reads as the stand base's soft shadow fading off the edge (L99 verified at 1:1, 3x and 4x with a contrast stretch). The satin keeps a faint woven jacquard pattern (high-pass std 3.7 against the wall's 0.8). It follows the folds, is away from the text, and cannot be seen at phone size, so it reads as a real damask satin, not a seam. Not scored."
+   "The picture is byte-for-byte the same as at the last check (git: no change to background.jpg). The cream wall and ivory satin are calm, light, muted and warm. The right-edge retouch was verified clean at the last check. Compared with his bfm-016 / bfm-017 (light cream silk cards), it is the same quality and the same light language."
   ],
   "V5": [
    5,
-   "ORIGINALITY full (5): none of his 33 bavarfen cards has Torah silver. A tas with crown and bells hanging by its chains on its own stand is a clear visual idea, it is SEEN, and the idea now names it as ORIGINAL:. It is not the same picture as any of ours side by side: C2-B1 is a teal velvet mantel whose satin is the card, C2-CB2 is a pair of rimonim on blue velvet, and B12 is challos. CONCEPT lost (0 of 5): the concept did not change in the rebuild. (1) L82 / L106.1: a second Torah ornament 'dressing the Torah for the aufruf' is a near cousin of OUR bavarfen C2-B1 'The Torah Mantel' (mantel + silver rimonim). Its meaning, the chassan's aliyah, is also B9's meaning (from the ezras nashim, the open Torah with rimonim). (2) L107.1, picture without the words: a tas with a crown on a stand says Torah or shul in general. A silver Torah crown is even his Hachnosas Sefer Torah code (master brain section 9); it does not say aufruf by itself. Dignified, and it belongs to the Shabbos of the aliyah, so it is not X4 or X5."
+   "Scored by the rubric as written. ORIGINALITY full (5): none of his 33 bavarfen cards has Torah silver. A tas with crown and bells, hanging by its chains on its own stand, is a clear visual idea, it is SEEN, and the idea names it as ORIGINAL:. It is not the same as any of ours side by side at phone size: C2-B1 is a teal velvet mantel whose satin is the card, and C2-CB2 is a pair of rimonim on blue velvet. The arched card + gypsophila on cream silk is his bfm-016 set-up, which may be used (L88 / L111). CONCEPT lost (0 of 5): the concept did not change. Under L82, a second Torah ornament with the meaning 'the Torah dressed for the chassan's aliyah' is a near cousin of OUR bavarfen C2-B1 'The Torah Mantel' (mantel + silver rimonim), like 'a second music instrument'. It is a near MEANING, so it is a concept question, not an originality one. It is also still missing from CONCEPT REGISTRY.md. It is dignified and belongs to the aufruf Shabbos, so it is not X4 or X5. If Moshe accepts it beside C2-B1, V5 becomes 10."
   ],
   "V6": [
-   4,
-   "On the phone the heavy 'אויפרוף' reads first. It is now the widest line: 458px of ink against the shul line's 428. 'שבת' is 0.65 of it, kiddush is regular, and the 5 groups are clear blocks. Half is lost (S1 / L89.4 / L97.1): the chassan's name is still not the second read. 'דוד נ״י' (MZ Mix 051, 75px) measures 44px ink height with an ink density of 0.26. The bold David 'פרשת מקץ' (58px) is 43px tall at 0.32 density, and 'בביהמ״ד אור תורה' is 428px wide and bold. The eye goes headline -> shul -> parsha -> name. In the options it is worse: the name ink is 38px in F2 and F5 (MZ Narrow 03, 58px) and 36px in F4 (Mix 051, 61px), smaller than the 43px day line. Only F3 and F6 (Narrow 07 / 01) put the name clearly second."
+   8,
+   "FIXED. The chassan's name now reads second, in the base and in every option, by measured ink and not only by font size. Base: 'דוד נ״י' (MZ Narrow 03, 71px) has 47px of ink at density 0.33. The day line 'פרשת מקץ' is 33px (with the ץ tail) and the shul line is 28px, at 0.34. Options, name ink against the tallest detail line: F2 50 vs 43 (that 43 includes the ץ descender; the shul is 36), F3 57 vs 44, F4 47 vs 35, F5 49 vs 33, F6 42 vs 32. The name is always the second-tallest heavy text after the headline, and it is narrower than 'שבת' (154 vs 164 in the base). At 390px the eye goes headline -> name -> parsha/shul. The headline is the widest line in every option (base 458 vs shul 340). The 5 groups are clear blocks: about 12px inside a group, 78-80px between groups."
   ],
   "V7": [
    6,
-   "Walnut brown #4a2d1c / #3b2617 is taken from the stand and easel. It is one hue with no stripes, warm on a warm picture, and the contrast is well over 7:1. The colour options C1 warm silver-brown #4d4038 and C2 brown-black #2a1d16 both keep the warmth (C3 / C7)."
+   "Walnut brown #4a2d1c / #3b2617 is taken from the stand and the easel. It is one hue with no stripes, warm on a warm picture, and the contrast is well over 7:1. The colour options C1 warm silver-brown #4d4038 and C2 brown-black #2a1d16 both keep the warmth (C3 / C7)."
   ],
   "V8": [
-   6,
-   "The heavy narrow block (MZ Narrow 08, narrow-heavy) fits his bavarfen heavy-block type (bfc-006/007). It is a new class against the last 3 designs (T18 Frank Sofer, W12 Yehuda, T17 Frank Ruhl Black) and the last bavarfen (B13-B15 sefer/scribe), so T13 / L105 are OK. 'שבת' / 'אויפרוף' are one family in two sizes (T9 allows it). There are exactly 3 families (Narrow 08, David Libre, Mix 051), the name face is a different class (calligraphic-sefer, jobs include names), and every glyph is present. The name (169px) and 'שבת' (167px) are a 2px tie, which cannot be seen. The family line is not in a T7 signature script. MZ Ktav faces exist, but none is approved for the T7 slot (fonts/types.json is empty, and Ktav 05 read as casual handwriting). Not scored, consistent with the T18 and earlier B16 checks."
+   3,
+   "Half lost to T13 / L105. To fix the name, the rebuild changed the BASE headline from MZ Narrow 08 (narrow-heavy, a new class) to MZ Sefer 09. The design labels it 'heavy sefer' and the catalog calls it calligraphic-sefer, which is his T2 heavy-sefer slot. The previous design, T18, is Frank Sofer Bold (heavy sefer), and T17 before W12 is Frank Ruhl Black. The last three bavarfen, B13 Frank Sofer, B14 Shlomo and B15 Romm Vilna, are all heavy sefer too. So this is the same headline slot two designs in a row, and the 4th sefer bavarfen in a row. The type fits bavarfen (his bfm-002 / 003 / 012), and the other parts are fine: 3 families (Sefer 09, David Libre, Narrow 03), the name face is a different class (narrow-heavy), and every glyph is present. Quality: at 1:1 Sefer 09 is the weakest thing on the card, much rougher than his crisp faces (bfm-003, bfm-012). It has wobbly outlines, 'pin' terminals on the ו / ר / ף stems, and uneven, loose letter spacing (a big gap after the א). The T7 signature script is not scored, because no T7 face is approved (consistent with the earlier checks)."
   ]
  },
  "fixes": [
-  "V6, 4 pts (S1 / L89.4 / L97.1). This one fix alone gives 95 = PASS: make the chassan's name the SECOND read by measured ink, not by font size. In the base, bring 'פרשת מקץ' and 'בביהמ״ד אור תורה' from 58 down to about 48-50px (still above 42, and the headline stays the widest line). Set 'דוד נ״י' in a heavier names face of a different class from the narrow-heavy headline (a medium/bold calligraphic-sefer with the 'names' job), with an ink height of at least about 50px. Keep it no wider than 'שבת' (167px), so widen 'שבת' a little or use a narrower face. In F2, F4 and F5 the name ink (36-38px) is SMALLER than the 43px day line: fix those options the same way (F3 and F6 already work).",
-  "V5 concept, 5 pts (L82 / L106.1 / L107.1). The rebuild did not change the concept. A second 'Torah dressed for the aufruf' ornament is a near cousin of our C2-B1 Torah mantel + rimonim, and the aliyah meaning is B9's. With the card covered, a crowned tas says Torah, shul or Hachnosas Sefer Torah, not aufruf. Text cannot fix this. Ask Moshe whether B16 may stand beside C2-B1 (or which one keeps 'Torah ornaments'), or have the concept planner find a picture that says AUFRUF by itself. If Moshe accepts it, V5 becomes 10.",
-  "[general] Options spread (L106.3): F3 MZ Mix 057, F4 MZ Light 17 and F6 MZ Tall 11 are three near-identical light condensed sans at phone size. Replace one with a different kind (a refined pen / scribe face, or a heavy sefer that reads cleaner than Sefer 09).",
-  "[general] F2 MZ Sefer 09: the 'ו' and 'ר' stems have knobbed feet and the letter spacing of 'אויפרוף' is loose, so it looks uneven. F5 MZ Brush 05: the 'א' has a stray diagonal pen tail and reads casual. Check both at print size before Moshe sees them.",
-  "[general] Typography: at 1:1 the MZ Narrow 08 headline has soft, slightly wobbly outlines with rounded, hand-painted ends. Next to the crisp David it can read as a sign-painter or marker face (L42 risk). Fine on the phone, but check it at print size.",
-  "Minor (L112.4 / [general]): the sample family 'אברהם פריד' is the name of a famous chassidish singer, so the card can read as HIS simcha. Use a neutral sample family name.",
-  "Optional picture polish (no points): a 6x2px faint nick under the rod above the crown ball (x 859-865, y 514-515), and the faint jacquard on the satin (only if Moshe asks for plainer cloth)."
+  "V8, 3 pts (T13 / L105): this one fix alone gives 95 = PASS. Make the BASE headline a type class that is not heavy sefer. The simplest is to put back MZ Narrow 08 (narrow-heavy, his bavarfen heavy-block type bfc-006 / 007, which the last check accepted), as F1 / Main, with the name staying second as it is now: name ink at least 1.15x the tallest detail line, and narrower than 'שבת'. Then keep MZ Sefer 09 as an option only. A thin-tall T4 base (his most common mechiten type) would also do. Then re-measure the name against the day and shul lines in the new base.",
+  "V5 concept, 5 pts (L82): the concept is unchanged. A second Torah ornament for the aliyah is a near cousin of our C2-B1 Torah mantel + rimonim. Text cannot fix this. Ask Moshe whether B16 may stand beside C2-B1 (or which one keeps 'Torah ornaments'). Also add B16 to CONCEPT REGISTRY.md (it is missing) and its set-up to the SET-UPS list.",
+  "[general] Typography: the MZ Sefer 09 headline (base) and MZ Mix 017 (F6) have pin-shaped spurs at the stem feet, wobbly outlines and uneven letter spacing (the א-ו gap is about 2x the others). Next to the crisp David body it reads less refined than his cards (L42). The ף foot also ends in a small crossbar-and-point spur. Check it at print size; if it stays, tighten the spacing.",
+  "[general] Options spread (L106.3): F1 (MZ Sefer 09) and F6 (MZ Mix 017) look almost the same at phone size: the same calligraphic-sefer with pin feet. Replace F6 with a different kind, such as a refined pen / scribe face or the crisp narrow-heavy Narrow 07.",
+  "[general] F5 MZ Brush 05: the 'א' has a stray diagonal stroke through it that reads like a strike-out at phone size, so it looks casual. Check it before Moshe sees it, or swap it for another brush face.",
+  "[general] F3: the bold shul line is 451px of ink against the light headline's 454. That is technically narrower, but they read as the same width (S2 / L102). Bring F3's day / shul lines from 61 to about 56px."
  ],
  "rubric_gaps": [
-  "preflight / L97.1 compare the name with the day/hall lines by FONT SIZE. Mix 051 at 75px has the same ink height (44px) as David Bold at 58px and is lighter (density 0.26 vs 0.32), and in F2/F4/F5 the name ink is smaller than the day line. All passed. Add a measured-ink check: name ink height >= 1.15x the tallest bold detail line, and ink density not under 0.9x, in the base and every option.",
-  "Second opinion (design-critique framework: hierarchy, spacing, typography, consistency): it found the name-weight problem (also V6), the three look-alike light sans options, the uneven Sefer 09 / Brush 05 glyphs, and the soft Narrow 08 outlines. The last three are tagged [general]. It also found a sample name that is a real public figure; nothing in the rubric checks for this."
+  "preflight T13 misses MZ fonts. It maps MZ kind 'calligraphic-sefer' to class 'mz-sefer', so MZ Sefer 09 / Mix 017 never match the 'sefer' class of Frank Sofer / Frank Ruhl / Shlomo. B16's base passed preflight with the same slot as the previous design, T18. Map calligraphic-sefer to 'sefer' (and narrow-heavy / condensed consistently).",
+  "preflight run with no recent IDs compares only with same-category designs that have a score_check.json, so B13-B15 (all sefer, never checked) are skipped. It should always include the last 3 designs in index.json order AND the last 3 of the category, checked or not.",
+  "The measured-ink name check asked for last time works now, but nothing re-checks T13 when a rebuild changes the BASE font to fix another rule. Preflight must run the T13 check on every rebuild.",
+  "Second opinion (design-critique: first impression, hierarchy, consistency, accessibility): the hierarchy is now right (headline -> name -> parsha / shul), the contrast passes, and the smallest line (the date, 28px) reads. It found the rough Sefer 09 outlines and spacing, the F1/F6 look-alike, F5's stray stroke on the א, and F3's equal-width shul line. These are tagged [general]."
  ],
- "notes": "Independent re-check after the rebuild. The machine half is 40/40 (score.py --render, 8 options rendered, all MZ fonts loaded from fonts/mz with no stand-in). CHANGES VERIFIED: the headline is now the widest line in the base and in every option (450-458px against the shul's 428). 'שבת' is 0.65. Kiddush is regular. The address and shul are its own (4710 18th Ave / אור תורה, not on any other design). The colour options are warm. PICTURE CHECKS (L99 / L114): (1) RIGHT EDGE: the diff against the first background shows the only change is x 1058-1079, y 1197-1279. At 3x/4x with a contrast stretch there is no grey block and no hard vertical step (column-gradient median about 1); the base's shadow fades smoothly to the edge. Clean. (2) CROWN BALL, x 835-900, y 495-560 at 8x with a contrast stretch: a plain round silver ball with only a soft highlight above it. NO cross, NO stem, NO stub. The faint 6x2px nick under the rod is unchanged and invisible at 1:1 and on the phone. L114 passes. (3) The tas nameplate is blank, there are no hands or people, and nothing rests on a sefer. DATE: 2 Teves 5787 = Shabbos Dec 12, 2026, parshas Miketz (5787 is a full 385-day year, 1 Teves = Dec 11). Correct. Compared with C2-B1, C2-CB2, B9, B12 (ideas + registry) and the rubric's L111 rule for layout repeats.",
+ "notes": "Independent re-check after the second rebuild. Scored fresh. The machine half is 40/40 (score.py --render, 8 options rendered, all MZ fonts loaded from fonts/mz with no stand-in), and preflight is clean, but see the rubric gaps. The background is unchanged since the last check (no git change to background.jpg). The edge retouch, the crown ball (no cross, L114), the blank nameplate and the absence of hands and people were all verified at that check. MEASURED by diffing each render with the bare background (ink height / width / density per line), in the base and in F2-F6 and C1-C2. The name is second in all of them, so the V6 fix asked for at 91 is done. The new loss is V8: the base headline moved to a heavy-sefer face, the same slot as T18 and B13-B15. Compared with his bfm-016, bfm-017, bfm-003 and bfm-012 (local study pictures). DATE: 2 Teves 5787 = Shabbos Dec 12, 2026, parshas Miketz. Correct. The family is now 'יעקב ברגר', a neutral sample name.",
  "checked_by": "[CLAUDE-CHECKER]",
  "date": "2026-12-07",
- "previous": {
-  "id": "B16",
-  "machine": 40,
-  "eye": 45,
-  "total": 85,
-  "pass": false,
-  "hard_fails": [],
-  "eye_points": {
-   "V1": [
-    8,
-    "Nothing that matters is cut. The card runs x 45-712, y 88-1150, with its arch top 88px below the picture top. The tas stand runs y 460-1265 and its base ends at x 1040 (40px of air, 3.7%, L107.4). The gypsophila stem ends at x 50. Only the satin runs off the edges, which is allowed."
+ "previous": [
+  {
+   "id": "B16",
+   "machine": 40,
+   "eye": 51,
+   "total": 91,
+   "pass": false,
+   "hard_fails": [],
+   "eye_points": {
+    "V1": [
+     8,
+     "Nothing that matters is cut. The card runs x 45-712, y 88-1150. The tas stand runs y 460-1265 and its base ends at x 1040 (40px of air, L107.4). The gypsophila stem ends at x 50. Only the satin runs off the edges, which is allowed."
+    ],
+    "V2": [
+     10,
+     "Poster-side balance: the big arched card on the left, and the silver tas on its walnut stand on the right, beside the card and not covering it. The stand is about 56% of the height. It looks real and photographed, with real proportions. The gypsophila echo is small, but the card carries the balance."
+    ],
+    "V3": [
+     6,
+     "The card is 61.8% wide and 74.5% tall. Its shape is real: a segmental-arch top, a gold rim, a blind-embossed inner border, and a walnut easel with thickness and a shadow."
+    ],
+    "V4": [
+     6,
+     "The cream wall and ivory satin are calm, light, muted and warm. The right-edge retouch at x 1058-1080, y 1197-1279 (the only pixels changed against the first version) is clean: column gradient median about 1 level, no hard step and no grey block. It now reads as the stand base's soft shadow fading off the edge (L99 verified at 1:1, 3x and 4x with a contrast stretch). The satin keeps a faint woven jacquard pattern (high-pass std 3.7 against the wall's 0.8). It follows the folds, is away from the text, and cannot be seen at phone size, so it reads as a real damask satin, not a seam. Not scored."
+    ],
+    "V5": [
+     5,
+     "ORIGINALITY full (5): none of his 33 bavarfen cards has Torah silver. A tas with crown and bells hanging by its chains on its own stand is a clear visual idea, it is SEEN, and the idea now names it as ORIGINAL:. It is not the same picture as any of ours side by side: C2-B1 is a teal velvet mantel whose satin is the card, C2-CB2 is a pair of rimonim on blue velvet, and B12 is challos. CONCEPT lost (0 of 5): the concept did not change in the rebuild. (1) L82 / L106.1: a second Torah ornament 'dressing the Torah for the aufruf' is a near cousin of OUR bavarfen C2-B1 'The Torah Mantel' (mantel + silver rimonim). Its meaning, the chassan's aliyah, is also B9's meaning (from the ezras nashim, the open Torah with rimonim). (2) L107.1, picture without the words: a tas with a crown on a stand says Torah or shul in general. A silver Torah crown is even his Hachnosas Sefer Torah code (master brain section 9); it does not say aufruf by itself. Dignified, and it belongs to the Shabbos of the aliyah, so it is not X4 or X5."
+    ],
+    "V6": [
+     4,
+     "On the phone the heavy 'אויפרוף' reads first. It is now the widest line: 458px of ink against the shul line's 428. 'שבת' is 0.65 of it, kiddush is regular, and the 5 groups are clear blocks. Half is lost (S1 / L89.4 / L97.1): the chassan's name is still not the second read. 'דוד נ״י' (MZ Mix 051, 75px) measures 44px ink height with an ink density of 0.26. The bold David 'פרשת מקץ' (58px) is 43px tall at 0.32 density, and 'בביהמ״ד אור תורה' is 428px wide and bold. The eye goes headline -> shul -> parsha -> name. In the options it is worse: the name ink is 38px in F2 and F5 (MZ Narrow 03, 58px) and 36px in F4 (Mix 051, 61px), smaller than the 43px day line. Only F3 and F6 (Narrow 07 / 01) put the name clearly second."
+    ],
+    "V7": [
+     6,
+     "Walnut brown #4a2d1c / #3b2617 is taken from the stand and easel. It is one hue with no stripes, warm on a warm picture, and the contrast is well over 7:1. The colour options C1 warm silver-brown #4d4038 and C2 brown-black #2a1d16 both keep the warmth (C3 / C7)."
+    ],
+    "V8": [
+     6,
+     "The heavy narrow block (MZ Narrow 08, narrow-heavy) fits his bavarfen heavy-block type (bfc-006/007). It is a new class against the last 3 designs (T18 Frank Sofer, W12 Yehuda, T17 Frank Ruhl Black) and the last bavarfen (B13-B15 sefer/scribe), so T13 / L105 are OK. 'שבת' / 'אויפרוף' are one family in two sizes (T9 allows it). There are exactly 3 families (Narrow 08, David Libre, Mix 051), the name face is a different class (calligraphic-sefer, jobs include names), and every glyph is present. The name (169px) and 'שבת' (167px) are a 2px tie, which cannot be seen. The family line is not in a T7 signature script. MZ Ktav faces exist, but none is approved for the T7 slot (fonts/types.json is empty, and Ktav 05 read as casual handwriting). Not scored, consistent with the T18 and earlier B16 checks."
+    ]
+   },
+   "fixes": [
+    "V6, 4 pts (S1 / L89.4 / L97.1). This one fix alone gives 95 = PASS: make the chassan's name the SECOND read by measured ink, not by font size. In the base, bring 'פרשת מקץ' and 'בביהמ״ד אור תורה' from 58 down to about 48-50px (still above 42, and the headline stays the widest line). Set 'דוד נ״י' in a heavier names face of a different class from the narrow-heavy headline (a medium/bold calligraphic-sefer with the 'names' job), with an ink height of at least about 50px. Keep it no wider than 'שבת' (167px), so widen 'שבת' a little or use a narrower face. In F2, F4 and F5 the name ink (36-38px) is SMALLER than the 43px day line: fix those options the same way (F3 and F6 already work).",
+    "V5 concept, 5 pts (L82 / L106.1 / L107.1). The rebuild did not change the concept. A second 'Torah dressed for the aufruf' ornament is a near cousin of our C2-B1 Torah mantel + rimonim, and the aliyah meaning is B9's. With the card covered, a crowned tas says Torah, shul or Hachnosas Sefer Torah, not aufruf. Text cannot fix this. Ask Moshe whether B16 may stand beside C2-B1 (or which one keeps 'Torah ornaments'), or have the concept planner find a picture that says AUFRUF by itself. If Moshe accepts it, V5 becomes 10.",
+    "[general] Options spread (L106.3): F3 MZ Mix 057, F4 MZ Light 17 and F6 MZ Tall 11 are three near-identical light condensed sans at phone size. Replace one with a different kind (a refined pen / scribe face, or a heavy sefer that reads cleaner than Sefer 09).",
+    "[general] F2 MZ Sefer 09: the 'ו' and 'ר' stems have knobbed feet and the letter spacing of 'אויפרוף' is loose, so it looks uneven. F5 MZ Brush 05: the 'א' has a stray diagonal pen tail and reads casual. Check both at print size before Moshe sees them.",
+    "[general] Typography: at 1:1 the MZ Narrow 08 headline has soft, slightly wobbly outlines with rounded, hand-painted ends. Next to the crisp David it can read as a sign-painter or marker face (L42 risk). Fine on the phone, but check it at print size.",
+    "Minor (L112.4 / [general]): the sample family 'אברהם פריד' is the name of a famous chassidish singer, so the card can read as HIS simcha. Use a neutral sample family name.",
+    "Optional picture polish (no points): a 6x2px faint nick under the rod above the crown ball (x 859-865, y 514-515), and the faint jacquard on the satin (only if Moshe asks for plainer cloth)."
    ],
-   "V2": [
-    10,
-    "Poster-side balance: the big arched card on the left, and the silver tas on its walnut stand on the right, beside the card and not covering it. The stand is 805px tall (56% of the height) and the tas plate with its crown is about 40%. It looks real and photographed, with real proportions. Note only: the gypsophila echo at the lower left is much less than L96.3's 'about half the hero group'. It reads as a small accent, but the card itself carries the balance."
+   "rubric_gaps": [
+    "preflight / L97.1 compare the name with the day/hall lines by FONT SIZE. Mix 051 at 75px has the same ink height (44px) as David Bold at 58px and is lighter (density 0.26 vs 0.32), and in F2/F4/F5 the name ink is smaller than the day line. All passed. Add a measured-ink check: name ink height >= 1.15x the tallest bold detail line, and ink density not under 0.9x, in the base and every option.",
+    "Second opinion (design-critique framework: hierarchy, spacing, typography, consistency): it found the name-weight problem (also V6), the three look-alike light sans options, the uneven Sefer 09 / Brush 05 glyphs, and the soft Narrow 08 outlines. The last three are tagged [general]. It also found a sample name that is a real public figure; nothing in the rubric checks for this."
    ],
-   "V3": [
-    6,
-    "The card is 61.8% wide and 74.5% tall (card_size, confirmed on the picture). Its shape is real: a segmental-arch top, a fine gold rim and a blind-embossed inner border. It stands in a low walnut easel and has visible thickness."
-   ],
-   "V4": [
-    3,
-    "The cream wall and ivory satin are calm, light, muted and in one warm family (P4/P5). Half is lost to retouch faults at 1:1 (L90.1 / L93.2 / L96.1). (1) A blurred grey-brown ghost block sits at the very right edge, x 1066-1080, y 1210-1265 (RGB about 160/140/122 against the satin's 205/188/172). Its left edge is a hard vertical step at x 1067, y 1212-1226. It is the leftover of the right-edge pad and shows as a small grey nick at phone size too. (2) The satin carries a faint swirling, crackled AI jacquard texture all over it, visible at 1:1 (left and right crops)."
-   ],
-   "V5": [
-    5,
-    "ORIGINALITY full (5): none of his 33 bavarfen cards has Torah silver. A tas with crown and bells hanging by its chains on a display stand is a clear visual idea of its own, and it is SEEN. CONCEPT half lost (0 of 5): (1) L82 / L106.1: the meaning 'the Torah dressed in its silver for the chassan's aliyah' is a near cousin of OUR C2-B1 Bavarfen 'The Torah Mantel' (Torah mantel with silver rimonim, the same category and the same meaning). The picture also echoes C2-CB2 (an arched ivory card next to silver Torah ornaments with bells). (2) L107.1, picture without the words: with the card covered, a tas on a stand says Torah or shul in general (hachnosas sefer Torah, bar mitzvah, a Judaica display), not aufruf by itself. (3) The 'idea' has no 'ORIGINAL:' line (L88). The palette and layout are not a repeat: under L111 it is not 'the same as ours side by side' (B12 is also a pale arched card on white cloth, but centred with challos)."
-   ],
-   "V6": [
-    4,
-    "On the phone the heavy 'אויפרוף' reads first, and the 5 groups are clear blocks: inside-group ink gaps are about 12-20px, and between groups about 65-80px. Half is lost: (1) the headline is NOT the widest line (S2 / L102 / the E1 precedent). By measured ink, 'אויפרוף' is 409px, but the day line 'שבת קודש פרשת מקץ' is 454px and the shul line is 426px. (2) The chassan's name 'אהרן נ״י' is set in MZ Light 05, a hairline face whose catalog jobs are 'body, small print'. At 70px it reads WEAKER than the 54px bold David day and shul lines, so the second read is the date, not the name (S1 / L89.4). (3) L112.3: 'קידושא רבא אחר התפילה' is set in David Libre Bold, but the kiddush line should stay regular."
-   ],
-   "V7": [
-    6,
-    "The walnut brown #4a2d1c / #3b2617 comes from the stand and the easel. It is one hue with no stripes. Warm ink on an ivory card agrees with the walnut and cream (C3/C7), and the contrast is well over 7:1."
-   ],
-   "V8": [
-    3,
-    "The heavy narrow block (MZ Narrow 08, narrow-heavy) fits his bavarfen heavy-block type (bfc-006/007) and is a new type class against the last 3 designs (T18 Frank Sofer, W12 Yehuda, T17 Frank Ruhl Black) and the last 3 bavarfen (B13-B15, sefer/scribe), so T13 / L105 are OK. Exactly 3 families. Every glyph is present, including the ״ in נ״י and וב״ב. Half lost: (1) L106.4 / L112.2: the small headline word 'שבת' is 114px of ink, and the name 'אהרן נ״י' is 207px, 1.8x WIDER, so the family line (255px) is wider too. (2) L95.4 / L90.2: 'שבת' is 98 / 195 = 0.50 of the big word, below 0.55-0.65. (3) The name face is a body/small-print face (MZ Light 05), not a names face. A refined signature script for the family line is not scored as missing, to stay consistent with the T18 check."
-   ]
+   "notes": "Independent re-check after the rebuild. The machine half is 40/40 (score.py --render, 8 options rendered, all MZ fonts loaded from fonts/mz with no stand-in). CHANGES VERIFIED: the headline is now the widest line in the base and in every option (450-458px against the shul's 428). 'שבת' is 0.65. Kiddush is regular. The address and shul are its own (4710 18th Ave / אור תורה, not on any other design). The colour options are warm. PICTURE CHECKS (L99 / L114): (1) RIGHT EDGE: the diff against the first background shows the only change is x 1058-1079, y 1197-1279. At 3x/4x with a contrast stretch there is no grey block and no hard vertical step (column-gradient median about 1); the base's shadow fades smoothly to the edge. Clean. (2) CROWN BALL, x 835-900, y 495-560 at 8x with a contrast stretch: a plain round silver ball with only a soft highlight above it. NO cross, NO stem, NO stub. The faint 6x2px nick under the rod is unchanged and invisible at 1:1 and on the phone. L114 passes. (3) The tas nameplate is blank, there are no hands or people, and nothing rests on a sefer. DATE: 2 Teves 5787 = Shabbos Dec 12, 2026, parshas Miketz (5787 is a full 385-day year, 1 Teves = Dec 11). Correct. Compared with C2-B1, C2-CB2, B9, B12 (ideas + registry) and the rubric's L111 rule for layout repeats.",
+   "checked_by": "[CLAUDE-CHECKER]",
+   "date": "2026-12-07"
   },
-  "fixes": [
-   "V5 concept, 5 pts (L82 / L106.1 / L107.1): the 'Torah's silver for his aliyah' meaning is a near cousin of our C2-B1 Torah mantel with silver rimonim (bavarfen) and echoes C2-CB2 (rimonim with bells beside an arched ivory card). Text cannot fix this. Either ask Moshe whether a second 'Torah dressed for the aufruf' design may stand next to C2-B1, or the concept planner must find a picture that says AUFRUF by itself. Also add the missing 'ORIGINAL:' line to the idea (L88).",
-   "V4, 3 pts (L90.1 / L93.2 / L96.1, then a re-gate per L99): retouch the grey ghost block at the right edge, x 1066-1080, y 1210-1265. Blend it evenly into the stand's soft cast shadow and the satin, with no hard edge at x 1067. Smooth the faint crackled AI jacquard texture on the satin (an even low-frequency retouch or a fix prompt: 'smooth plain ivory satin, soft folds, no pattern, no texture', keeping the card, tas, stand and gypsophila unchanged).",
-   "V6, 4 pts (S2 / L102): make the headline the widest line. Either widen 'אויפרוף' to about 470px of ink (about 0.65 of the card's inner width; size about 195 -> 225) and move the lines below it down, or bring the day and shul lines from 54 down to about 48px (still at or above 42) so both are narrower than the headline. Do the same in every option (all their headlines are 383-423px, against a 454px day line).",
-   "V6 (S1 / L89.4): set the chassan's name in a NAME face with real weight (a medium/bold face whose catalog jobs include 'names', in a different style class from the narrow-heavy headline), so it is the second thing read, ahead of the bold day line.",
-   "V8, 3 pts (L106.4 / L112.2 / L95.4): enlarge 'שבת' from 98 to about 117px (0.60 of H) and keep the name narrower than it. 'אהרן נ״י' must be under about 135px of ink, so use a narrower names face or 2 lines. Check the measured ink, not estimates.",
-   "V6 (L112.3): set 'קידושא רבא אחר התפילה' in David Libre Medium (regular), not Bold.",
-   "[general] Options spread (L106.3 / L110.4): F2 MZ Tall 11, F3 Mix 057, F4 Light 17 and F6 Mix 033 are four near-identical light condensed sans at phone size. Replace two of them with a heavy sefer face (his chassidish default, T2) and a real brush face (MZ Brush 0x). F5's MZ Ktav 05 headline reads as casual everyday handwriting (L42 risk), not a refined pen.",
-   "[general] Colour options: C2 'Black' #1d1b1c is a neutral black on a warm walnut/cream picture. C3 says a warm picture gets brown-black (#2e2414 / #3a2414). C1 graphite #43464d is cool against the warm picture (L95.6), although it is taken from the silver. Consider a warm silver-taupe instead.",
-   "[general] Typography: at 1:1 the MZ Narrow 08 outlines are soft and bumpy (the פ bowl and the ו / ר stems wobble). Next to the crisp David body it can look traced. Check it at print size before Moshe sees it.",
-   "Minor (L112.4): the shul name and family are new, but the address '1250 Ocean Ave | Brooklyn, NY' is the same as on B9, B11, B13, B14 and B15. Give B16 its own address."
-  ],
-  "rubric_gaps": [
-   "M8 / preflight check size ratios only. Nothing checks that the headline is the WIDEST line (S2 / L102), so B16 got M 40/40 with a day line 45px wider than the headline. Add a measured-ink width check: headline width > every other line, in the base and every option.",
-   "V6 / L97 check that the name is BIGGER than the day line by font size only. A hairline face at 70px reads weaker than a bold face at 54px. Add a visual-weight check (ink density x height) or a rule that the name face must be medium or heavier.",
-   "The font catalog has 'jobs' (body / names / headline), but preflight does not check that a name line uses a face whose jobs include 'names'.",
-   "Options spread: preflight counts brush / thin / heavy classes, but not near-identical options. Four light condensed sans passed. Add 'no two options of the same kind' using the catalog 'kind' field.",
-   "L99 re-gate after retouches: add an automatic edge check to the picture gate (a gradient step or hard vertical edge in the outer 20px band), since pad seams sit exactly where the eye does not look.",
-   "The second-opinion design critique (general hierarchy, typography and consistency) found the four extra items tagged [general] above: options sameness, the neutral and cool colour options, the outline quality, and the name weight."
-  ],
-  "notes": "This is the first independent check. The machine half is 40/40 (score.py --render, 8 options rendered, all MZ fonts loaded from fonts/mz with no stand-in), and preflight is clean. EXTRA PICTURE CHECKS (retouches after the gate, L99): (1) CROWN BALL, x 855-880, y 505-548, at 4x and 8x with a contrast stretch: NO cross, NO cross stem, NO grey stub. The wall above the ball is flat (mean 209, std 0.84, against 1.29 beside it). The only trace is a 6x2px faint darker nick under the rod at x 859-865, y 514-515 (about 18 levels darker). It is invisible at 1:1 and at phone size and is optional to clean. L114 passes. (2) RIGHT EDGE OF THE SATIN, x 1040-1080, y 1190-1440: below y 1270 there is no seam (the column gradient is flat, median 2.8). But at y 1210-1265 there is a blurred grey-brown block 14px wide at the very edge, with a hard left edge at x 1067. It is a visible pad seam/ghost at 1:1 and a small grey nick on the phone (V4). (3) MIRRORED STAND BASE: no recognizable mirrored copy of the base (no wood grain, no moulding). The grey block above is probably its blurred leftover: its top-left corner sits where a mirrored base corner would be, so clean it out. Date checked: 5787 is a full leap year, so 1 Teves = Fri Dec 11 and 2 Teves = Shabbos Dec 12, 2026, parshas Miketz. Correct; it is also Zos Chanukah (Kislev has 30 days). The tas nameplate is blank (no letters, X6 OK), no hands or people, and nothing rests on a sefer. Compared with our bavarfen contact sheet (22 backgrounds) and C2-B1 / C2-CB2.",
-  "checked_by": "[CHECKER]",
-  "date": "2026-12-07"
- }
+  {
+   "id": "B16",
+   "machine": 40,
+   "eye": 45,
+   "total": 85,
+   "pass": false,
+   "hard_fails": [],
+   "eye_points": {
+    "V1": [
+     8,
+     "Nothing that matters is cut. The card runs x 45-712, y 88-1150, with its arch top 88px below the picture top. The tas stand runs y 460-1265 and its base ends at x 1040 (40px of air, 3.7%, L107.4). The gypsophila stem ends at x 50. Only the satin runs off the edges, which is allowed."
+    ],
+    "V2": [
+     10,
+     "Poster-side balance: the big arched card on the left, and the silver tas on its walnut stand on the right, beside the card and not covering it. The stand is 805px tall (56% of the height) and the tas plate with its crown is about 40%. It looks real and photographed, with real proportions. Note only: the gypsophila echo at the lower left is much less than L96.3's 'about half the hero group'. It reads as a small accent, but the card itself carries the balance."
+    ],
+    "V3": [
+     6,
+     "The card is 61.8% wide and 74.5% tall (card_size, confirmed on the picture). Its shape is real: a segmental-arch top, a fine gold rim and a blind-embossed inner border. It stands in a low walnut easel and has visible thickness."
+    ],
+    "V4": [
+     3,
+     "The cream wall and ivory satin are calm, light, muted and in one warm family (P4/P5). Half is lost to retouch faults at 1:1 (L90.1 / L93.2 / L96.1). (1) A blurred grey-brown ghost block sits at the very right edge, x 1066-1080, y 1210-1265 (RGB about 160/140/122 against the satin's 205/188/172). Its left edge is a hard vertical step at x 1067, y 1212-1226. It is the leftover of the right-edge pad and shows as a small grey nick at phone size too. (2) The satin carries a faint swirling, crackled AI jacquard texture all over it, visible at 1:1 (left and right crops)."
+    ],
+    "V5": [
+     5,
+     "ORIGINALITY full (5): none of his 33 bavarfen cards has Torah silver. A tas with crown and bells hanging by its chains on a display stand is a clear visual idea of its own, and it is SEEN. CONCEPT half lost (0 of 5): (1) L82 / L106.1: the meaning 'the Torah dressed in its silver for the chassan's aliyah' is a near cousin of OUR C2-B1 Bavarfen 'The Torah Mantel' (Torah mantel with silver rimonim, the same category and the same meaning). The picture also echoes C2-CB2 (an arched ivory card next to silver Torah ornaments with bells). (2) L107.1, picture without the words: with the card covered, a tas on a stand says Torah or shul in general (hachnosas sefer Torah, bar mitzvah, a Judaica display), not aufruf by itself. (3) The 'idea' has no 'ORIGINAL:' line (L88). The palette and layout are not a repeat: under L111 it is not 'the same as ours side by side' (B12 is also a pale arched card on white cloth, but centred with challos)."
+    ],
+    "V6": [
+     4,
+     "On the phone the heavy 'אויפרוף' reads first, and the 5 groups are clear blocks: inside-group ink gaps are about 12-20px, and between groups about 65-80px. Half is lost: (1) the headline is NOT the widest line (S2 / L102 / the E1 precedent). By measured ink, 'אויפרוף' is 409px, but the day line 'שבת קודש פרשת מקץ' is 454px and the shul line is 426px. (2) The chassan's name 'אהרן נ״י' is set in MZ Light 05, a hairline face whose catalog jobs are 'body, small print'. At 70px it reads WEAKER than the 54px bold David day and shul lines, so the second read is the date, not the name (S1 / L89.4). (3) L112.3: 'קידושא רבא אחר התפילה' is set in David Libre Bold, but the kiddush line should stay regular."
+    ],
+    "V7": [
+     6,
+     "The walnut brown #4a2d1c / #3b2617 comes from the stand and the easel. It is one hue with no stripes. Warm ink on an ivory card agrees with the walnut and cream (C3/C7), and the contrast is well over 7:1."
+    ],
+    "V8": [
+     3,
+     "The heavy narrow block (MZ Narrow 08, narrow-heavy) fits his bavarfen heavy-block type (bfc-006/007) and is a new type class against the last 3 designs (T18 Frank Sofer, W12 Yehuda, T17 Frank Ruhl Black) and the last 3 bavarfen (B13-B15, sefer/scribe), so T13 / L105 are OK. Exactly 3 families. Every glyph is present, including the ״ in נ״י and וב״ב. Half lost: (1) L106.4 / L112.2: the small headline word 'שבת' is 114px of ink, and the name 'אהרן נ״י' is 207px, 1.8x WIDER, so the family line (255px) is wider too. (2) L95.4 / L90.2: 'שבת' is 98 / 195 = 0.50 of the big word, below 0.55-0.65. (3) The name face is a body/small-print face (MZ Light 05), not a names face. A refined signature script for the family line is not scored as missing, to stay consistent with the T18 check."
+    ]
+   },
+   "fixes": [
+    "V5 concept, 5 pts (L82 / L106.1 / L107.1): the 'Torah's silver for his aliyah' meaning is a near cousin of our C2-B1 Torah mantel with silver rimonim (bavarfen) and echoes C2-CB2 (rimonim with bells beside an arched ivory card). Text cannot fix this. Either ask Moshe whether a second 'Torah dressed for the aufruf' design may stand next to C2-B1, or the concept planner must find a picture that says AUFRUF by itself. Also add the missing 'ORIGINAL:' line to the idea (L88).",
+    "V4, 3 pts (L90.1 / L93.2 / L96.1, then a re-gate per L99): retouch the grey ghost block at the right edge, x 1066-1080, y 1210-1265. Blend it evenly into the stand's soft cast shadow and the satin, with no hard edge at x 1067. Smooth the faint crackled AI jacquard texture on the satin (an even low-frequency retouch or a fix prompt: 'smooth plain ivory satin, soft folds, no pattern, no texture', keeping the card, tas, stand and gypsophila unchanged).",
+    "V6, 4 pts (S2 / L102): make the headline the widest line. Either widen 'אויפרוף' to about 470px of ink (about 0.65 of the card's inner width; size about 195 -> 225) and move the lines below it down, or bring the day and shul lines from 54 down to about 48px (still at or above 42) so both are narrower than the headline. Do the same in every option (all their headlines are 383-423px, against a 454px day line).",
+    "V6 (S1 / L89.4): set the chassan's name in a NAME face with real weight (a medium/bold face whose catalog jobs include 'names', in a different style class from the narrow-heavy headline), so it is the second thing read, ahead of the bold day line.",
+    "V8, 3 pts (L106.4 / L112.2 / L95.4): enlarge 'שבת' from 98 to about 117px (0.60 of H) and keep the name narrower than it. 'אהרן נ״י' must be under about 135px of ink, so use a narrower names face or 2 lines. Check the measured ink, not estimates.",
+    "V6 (L112.3): set 'קידושא רבא אחר התפילה' in David Libre Medium (regular), not Bold.",
+    "[general] Options spread (L106.3 / L110.4): F2 MZ Tall 11, F3 Mix 057, F4 Light 17 and F6 Mix 033 are four near-identical light condensed sans at phone size. Replace two of them with a heavy sefer face (his chassidish default, T2) and a real brush face (MZ Brush 0x). F5's MZ Ktav 05 headline reads as casual everyday handwriting (L42 risk), not a refined pen.",
+    "[general] Colour options: C2 'Black' #1d1b1c is a neutral black on a warm walnut/cream picture. C3 says a warm picture gets brown-black (#2e2414 / #3a2414). C1 graphite #43464d is cool against the warm picture (L95.6), although it is taken from the silver. Consider a warm silver-taupe instead.",
+    "[general] Typography: at 1:1 the MZ Narrow 08 outlines are soft and bumpy (the פ bowl and the ו / ר stems wobble). Next to the crisp David body it can look traced. Check it at print size before Moshe sees it.",
+    "Minor (L112.4): the shul name and family are new, but the address '1250 Ocean Ave | Brooklyn, NY' is the same as on B9, B11, B13, B14 and B15. Give B16 its own address."
+   ],
+   "rubric_gaps": [
+    "M8 / preflight check size ratios only. Nothing checks that the headline is the WIDEST line (S2 / L102), so B16 got M 40/40 with a day line 45px wider than the headline. Add a measured-ink width check: headline width > every other line, in the base and every option.",
+    "V6 / L97 check that the name is BIGGER than the day line by font size only. A hairline face at 70px reads weaker than a bold face at 54px. Add a visual-weight check (ink density x height) or a rule that the name face must be medium or heavier.",
+    "The font catalog has 'jobs' (body / names / headline), but preflight does not check that a name line uses a face whose jobs include 'names'.",
+    "Options spread: preflight counts brush / thin / heavy classes, but not near-identical options. Four light condensed sans passed. Add 'no two options of the same kind' using the catalog 'kind' field.",
+    "L99 re-gate after retouches: add an automatic edge check to the picture gate (a gradient step or hard vertical edge in the outer 20px band), since pad seams sit exactly where the eye does not look.",
+    "The second-opinion design critique (general hierarchy, typography and consistency) found the four extra items tagged [general] above: options sameness, the neutral and cool colour options, the outline quality, and the name weight."
+   ],
+   "notes": "This is the first independent check. The machine half is 40/40 (score.py --render, 8 options rendered, all MZ fonts loaded from fonts/mz with no stand-in), and preflight is clean. EXTRA PICTURE CHECKS (retouches after the gate, L99): (1) CROWN BALL, x 855-880, y 505-548, at 4x and 8x with a contrast stretch: NO cross, NO cross stem, NO grey stub. The wall above the ball is flat (mean 209, std 0.84, against 1.29 beside it). The only trace is a 6x2px faint darker nick under the rod at x 859-865, y 514-515 (about 18 levels darker). It is invisible at 1:1 and at phone size and is optional to clean. L114 passes. (2) RIGHT EDGE OF THE SATIN, x 1040-1080, y 1190-1440: below y 1270 there is no seam (the column gradient is flat, median 2.8). But at y 1210-1265 there is a blurred grey-brown block 14px wide at the very edge, with a hard left edge at x 1067. It is a visible pad seam/ghost at 1:1 and a small grey nick on the phone (V4). (3) MIRRORED STAND BASE: no recognizable mirrored copy of the base (no wood grain, no moulding). The grey block above is probably its blurred leftover: its top-left corner sits where a mirrored base corner would be, so clean it out. Date checked: 5787 is a full leap year, so 1 Teves = Fri Dec 11 and 2 Teves = Shabbos Dec 12, 2026, parshas Miketz. Correct; it is also Zos Chanukah (Kislev has 30 days). The tas nameplate is blank (no letters, X6 OK), no hands or people, and nothing rests on a sefer. Compared with our bavarfen contact sheet (22 backgrounds) and C2-B1 / C2-CB2.",
+   "checked_by": "[CHECKER]",
+   "date": "2026-12-07"
+  }
+ ]
 }
