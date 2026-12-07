@@ -1,0 +1,36 @@
+"""Preflight before the independent first check (L95). python3 tools/preflight.py <ID> <recent ID> <recent ID> <recent ID>
+Prints problems the checker took points for (V8 / C7 / S2) that score.py does not see. Exit 1 if any."""
+import json, sys, os, colorsys
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ID, recent = sys.argv[1], sys.argv[2:]
+d = json.load(open(f'{R}/designs/{ID}/design.json')); L = {l['id']: l for l in d['lines']}
+fam = lambda f: ' '.join(w for w in f.split() if w not in ('Bold', 'Black', 'Light', 'Medium', 'Regular', 'Heavy', 'SemiBold', 'ExtraBold'))
+SEFER = ('Frank Ruhl Libre', 'Keter YG', 'Drugulin CLM', 'Frank Sofer', 'Shlomo', 'Yehuda CLM', 'Hadassah', 'Vilna Sofer', 'Romm Vilna')
+heavy = lambda f: any(f.startswith(s) for s in SEFER) and any(w in f for w in ('Bold', 'Black', 'Heavy'))
+bad = []
+H = L['headline']['font']
+for r in recent:
+    try:
+        rh = json.load(open(f'{R}/designs/{r}/design.json'))
+        rl = next(l for l in rh['lines'] if l['id'] == 'headline')['font']
+        if fam(rl) == fam(H): bad.append(f'T13: headline font {H} is also the lead of {r} ({rl})')
+    except Exception as e: bad.append(f'cannot read {r}: {e}')
+names = [l for l in d['lines'] if l['id'].startswith(('name', 'script-1', 'script-2'))]
+for n in names:
+    if fam(n['font']) == fam(H): bad.append(f"L90.3: {n['id']} is in the headline family {n['font']}")
+    elif heavy(n['font']) and heavy(H): bad.append(f"L95.2: {n['id']} {n['font']} and headline {H} are both heavy sefer faces - pick a different style")
+heb = {fam(l['font']) for l in d['lines'] if l.get('dir') != 'ltr'}
+if len(heb) == 1: bad.append(f'L95.3: every Hebrew line is {heb}')
+small = next((l for l in d['lines'] if l['id'] in ('big-0', 'script-0')), None)
+if small and not 0.5 <= small['size'] / L['headline']['size'] <= 0.66: bad.append(f"L95.4: small headline word {small['size']} = {small['size']/L['headline']['size']:.2f} of the headline (want 0.55-0.65)")
+for n in names:
+    wn, wh = len(n['text']) * n['size'] * 0.55, max(len(t) for t in L['headline']['text'].split('\n')) * L['headline']['size'] * 0.55
+    if wn > wh * 1.05: bad.append(f"L95.5: {n['id']} looks wider than the headline (~{wn:.0f} vs ~{wh:.0f}px)")
+def hue(c): r, g, b = (int(c[i:i + 2], 16) / 255 for i in (1, 3, 5)); h, s, v = colorsys.rgb_to_hsv(r, g, b); return h * 360, s
+bh, bs = hue(L['headline']['color'])
+for o in d.get('options', []):
+    if o['id'].startswith('C'):
+        h, s = hue(o['swatch'])
+        if bs > 0.25 and s > 0.25 and (bh < 70 or bh > 330) and 180 < h < 280: bad.append(f"L95.6/C7: colour option {o['label']} {o['swatch']} is cool on a warm design")
+print(ID, 'preflight', 'clean' if not bad else ''); [print('  -', b) for b in bad]
+sys.exit(1 if bad else 0)
