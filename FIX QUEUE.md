@@ -31,8 +31,8 @@
 
 ## bavarfen
 - [done] B1 | B1 Bavarfen - Candies at the Aufruf
-- [todo] B2 | B2 At the Tisch
-- [todo] B3 | B3 L'chaim Decanter
+- [done] B2 | B2 Bavarfen - The Shtreimel at the Tisch (loop 93, needs Moshe)
+- [done] B3 | B3 Bavarfen - L'chaim in the Morning Light (loop 96)
 - [todo] B4 | B4 Seder HaShabbos
 - [todo] B5 | B5 The New Hat
 - [todo] C2-B1 | C2-B1 Bavarfen - The Torah Mantel

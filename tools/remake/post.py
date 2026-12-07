@@ -5,7 +5,7 @@ sp = json.load(open(sys.argv[1])); ID = sp['id']; src = sp['src']
 def diff(a_lines, b_lines):
     st = {}
     for a, b in zip(a_lines, b_lines):
-        dd = {k: b.get(k) for k in ('font', 'size', 'color', 'line_height') if a.get(k) != b.get(k)}
+        dd = {k: b.get(k) for k in ('font', 'size', 'color', 'line_height', 'y', 'x') if a.get(k) != b.get(k)}
         if dd: st[a['id']] = dd
     return st
 os.makedirs(f'{R}/designs/{ID}', exist_ok=True)

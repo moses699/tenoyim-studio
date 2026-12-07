@@ -371,3 +371,7 @@ L84 (Dec 6 23:49, Moshe: "whatever you say first" - he left the four open points
   one corner" wording is retired; (2) text in ONE hue taken from the picture + at most one accent on <= 4 lines; (3) text stays
   straight (L43) even though he sometimes tilts the card; (4) W7 (perfume bottle) is feminine (L30) -> new concept.
   Every design now goes through LOOP.md and is scored with RUBRIC.md (tools/score.py + the eye half); done = 95 with no X fail.
+
+L85 (Dec 7, learned in the loop on B2): "make the object bigger" with the card in the middle makes the object cover the card
+  (text room lost). Place the CARD off-centre first, then the object BESIDE it (not in front), touching the card edge by <= 6%
+  of its width - see LOOP.md step 1. And after two failed fix prompts, write a fresh prompt instead of a third fix.

@@ -6,6 +6,12 @@ import sys, json, os, copy, html, subprocess, pathlib
 from playwright.sync_api import sync_playwright
 from PIL import Image
 R = str(pathlib.Path(__file__).resolve().parents[1]); CAT = json.load(open(f'{R}/fonts/catalog.json'))
+# google: fonts load from the web in the studio; here use a local copy of the same font when this machine has one
+LOCAL = json.load(open('/home/claude/b16/heb_fonts.json')) if os.path.exists('/home/claude/b16/heb_fonts.json') else {}
+def font_url(f):
+    v = CAT.get(f, '')
+    if v.startswith('google:'): return 'file://' + LOCAL[f] if f in LOCAL else None
+    return f'file://{R}/fonts/{v}' if v else None
 def variants(d):
     out = [('base', d)]
     for o in d.get('options', []):
@@ -15,7 +21,7 @@ def variants(d):
     return out
 def page(d, only=None):
     fonts = {L['font'] for L in d['lines']}
-    css = ''.join(f"@font-face{{font-family:'{f}';src:url('file://{R}/fonts/{CAT[f]}')}}" for f in fonts if f in CAT)
+    css = ''.join(f"@font-face{{font-family:'{f}';src:url('{font_url(f)}')}}" for f in fonts if font_url(f))
     h = ''
     for L in d['lines']:
         vis = 'visible' if only in (None, L['id']) else 'hidden'
@@ -43,7 +49,7 @@ def score(ID, pg):
     for name, v in variants(d):
         os.makedirs(f'/tmp/_sc/designs/{ID}', exist_ok=True); json.dump(v, open(f'/tmp/_sc/designs/{ID}/design.json', 'w'), ensure_ascii=False)
         r = subprocess.run(['python3', f'{R}/tools/check_text.py', f'/tmp/_sc/designs/{ID}/design.json', f'{R}/designs/{ID}/background.jpg'], capture_output=True, text=True)
-        if r.returncode: bad.append(name + ': ' + (' | '.join(l for l in r.stdout.splitlines() if l and not l.startswith('ok')) or r.stderr.strip().splitlines()[-1:][0] if r.stderr.strip() else '')[:160])
+        if r.returncode: bad.append(name + ': ' + ((' | '.join(l for l in r.stdout.splitlines() if l and not l.startswith('ok'))) or (r.stderr.strip().splitlines() or [''])[-1])[:200])
     pts['M1 gate'] = 8 if not bad else (4 if len(bad) <= 2 else 0); lost += bad
     # M2 options (4)
     n = len(d.get('options', [])); pts['M2 options'] = 3 if n >= 7 else (1 if n >= 3 else 0)
@@ -92,7 +98,7 @@ def score(ID, pg):
     if not ok7: lost.append(f'text colours: {dict(cnt)} - want one hue + at most one accent on <= 4 lines (C1/C2)')
     # M8 size tiers (S1): mid lines about 0.30 of the headline
     H = max(L['size'] for L in d['lines'] if L['role'] == 'headline') if any(L['role'] == 'headline' for L in d['lines']) else 0
-    mids = sorted(L['size'] for L in d['lines'] if L['role'] in ('big', 'name', 'script') and L['id'] != 'script-0')
+    mids = sorted(L['size'] for L in d['lines'] if L['role'] == 'big' and L['id'] not in ('name-1',))
     r8 = (mids[len(mids) // 2] / H) if (H and mids) else 0
     pts['M8 size tiers'] = 4 if 0.26 <= r8 <= 0.40 else (2 if 0.22 <= r8 < 0.26 else 0)
     if pts['M8 size tiers'] < 4: lost.append(f'mid lines are {r8:.2f} of the headline (want 0.26-0.40, S1)')

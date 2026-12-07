@@ -1,5 +1,5 @@
 """bavarfen MECHITEN stack (his order, study 06b): parents invite, 'שבת / אויפרוף' 2 lines, chassan, Shabbos, shul, kiddush, family."""
-def stack(p, hs, C, top, bottom, mid=None, lh=0.92, name=56, fam=50, nf=None, eng='David Libre Medium'):
+def stack(p, hs, C, top, bottom, mid=None, lh=0.92, name=56, fam=50, nf=None, eng='David Libre Medium', head_text='שבת\nאויפרוף', short=False):
     hf, reg, bold = p
     M = mid or max(44, min(66, round(0.29 * hs)))   # S1: mid lines about 0.30 of the headline
     nf = nf or hf
@@ -10,11 +10,11 @@ def stack(p, hs, C, top, bottom, mid=None, lh=0.92, name=56, fam=50, nf=None, en
     y0 = hy + round(hs * lh) + 40           # first line under it
     rest = bottom - y0
     g = lambda r: round(y0 + r * rest)
-    return [
+    out = [
         s('small-1', 'בס״ד', f(0.0), 22),
         s('small-2', 'הננו מתכבדים להזמין את קרובינו ומכירינו', f(0.0) + 36),
         s('small-3', 'להשתתף בשמחתינו', f(0.0) + 70),
-        dict(id='headline', role='headline', text='שבת\nאויפרוף', font=hf, size=hs, color=C['head'], y=hy, line_height=lh),
+        dict(id='headline', role='headline', text=head_text, font=hf, size=hs, color=C['head'], y=hy, line_height=lh),
         s('small-4', 'של בננו החתן', g(0.0)),
         dict(id='name-1', role='big', text='יוסף נ״י', font=nf, size=name, color=C['head'], y=g(0.0) + 50),
         s('small-5', 'לרגל נישואיו בשעטו״מ', g(0.0) + 100),
@@ -27,3 +27,8 @@ def stack(p, hs, C, top, bottom, mid=None, lh=0.92, name=56, fam=50, nf=None, en
         s('small-7', 'המצפים לראותכם', g(0.885)),
         dict(id='script-1', role='script', text='משה כהן וב״ב', font=nf, size=fam, color=C['head'], y=g(0.885) + 52),
     ]
+    if short:   # small card: drop the two tiny lines that carry least (בס״ד, המצפים) - L33 fewer lines, never smaller
+        out = [L for L in out if L['id'] not in ('small-1', 'small-7')]
+        for L in out:
+            if L['id'] == 'script-1': L['y'] = g(0.90) + 20
+    return out

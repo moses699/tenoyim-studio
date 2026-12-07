@@ -33,6 +33,8 @@ W10 | wedding | -> GOLDEN APPLES in a silver filigree bowl | Shir HaShirim 2:3 ×
 
 ## Bavarfen
 B1 | bavarfen | CANDIES AT THE AUFRUF: silver bowl of wrapped candies on the bimah cover | the sweet life thrown at the chassan (Dec 6; KEEPS candies - C2-B3 must get a new concept)
+B2 | bavarfen | THE SHTREIMEL AT THE TISCH: fur shtreimel beside the card on the tisch table (becher removed) | the chassan's aufruf Shabbos at the tisch (Dec 7; B5 'new hat' is a near cousin -> B5 needs a new concept)
+B3 | bavarfen | L'CHAIM IN THE MORNING LIGHT: crystal whisky decanter, light poster | the l'chaim after the aliyah (Dec 7; B8 whisky barrel must get a new concept)
 
 ## Other categories - not checked yet (to do two at a time)
 Known repeats to fix: silver becher (B2, B4, BM2, B14, C2-S4, C2-G2) - whisky (B3, B8) - candles / candlesticks (SB1, C2-W3,

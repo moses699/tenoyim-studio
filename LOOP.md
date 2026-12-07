@@ -7,11 +7,13 @@ Position is kept in STATE.md (next design, round, last score). Every round is lo
    (registry check), balance kind (symmetric / diagonal / poster side), card shape, headline slot (types.json), body face,
    the ink hue it will take from the object. Different kind / shape / slot from the last 3 designs.
 1. PICTURE: ChatGPT in the built-in browser (PIPELINE.md step 4) with the plan's balance and BIG object wording:
-   "the [object] is large, about 40% of the picture height, beside the card, overlapping its edge only a little"; symmetric:
+   place the CARD off-centre first ("its left edge at about 36% of the picture width, right edge at 92%") and the object
+   BESIDE it, never in front: "the [object] stands beside the card on the left part of the table, about 30% of the picture
+   height, only just touching the card's lower-left edge (covering at most 6% of the card's width)" (L85); symmetric:
    "a matching pair, one on the left and one on the right"; diagonal: "one in the top-left corner and its echo in the
    bottom-right corner". Always: card blank, nothing cut by any edge, no people / hands / letters.
 2. LOOK at the picture (V1-V4). Anything below full -> ONE fix prompt ("keep this exact image, only one change: ...") -> look
-   again. Two failed fixes -> a fresh prompt with the wording fixed. Never more than 4 pictures per design.
+   again. Two failed fixes -> a FRESH prompt with the wording fixed (do not keep fixing). At most 5 pictures per design.
 3. TEXT: tools/remake/build.py with the category stack (wed.py / bav.py ...): sizes in three tiers (S1), ONE text hue taken
    from the picture (C3) + at most one accent, the slot's fonts. Run until every pairing prints "clean".
 4. POST locally (tools/remake/post.py) and SCORE: `python3 tools/score.py <ID>` (machine 40) + look at the full and the phone

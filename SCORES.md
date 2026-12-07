@@ -1,1 +1,19 @@
 # SCORES - every loop round (design | round | machine/40 | eye/60 | total | lost | fix)
+
+## B2 Bavarfen - The Chassan's Shtreimel (PLAN, Dec 6 23:59)
+simcha bavarfen (black+gold / amber / cream) | kind SCENE | concept: the shtreimel the chassan will wear - the aufruf Shabbos
+is his first Shabbos as a chassan at the tisch (becher removed = repeat) | balance DIAGONAL (shtreimel lower-left, chandelier
+glow top-right) | card: notched corners, gold double border | slot T2 heavy sefer (Shlomo Bold) | body Frank Ruhl | ink: dark
+brown from the fur, one hue + dark gold accent on the shul line | MECHITEN stack, headline "שבת / באווארפן"
+
+## B3 Bavarfen - L'chaim in the Morning Light (PLAN, Dec 6 23:59)
+simcha bavarfen | kind POSTER (light, not his dark whisky posters) | concept: the l'chaim after the aliyah - a crystal decanter of
+whisky in the morning light (B8 barrel = the whisky repeat, gets a new concept later) | balance POSTER: decanter right, text
+column left | slot T3 heavy block (Secular One) | ink: deep amber-brown from the whisky, one hue | CHUSEN stack: "באווארפן"
+one word, chassan name at the bottom (fixes Moshe's B3 note: "all on the right side and the top left is empty")
+B3 | round 1 | machine 26/40 | - | - | gate: sample date text (bavarfen needs "שבת קודש פרשת מקץ" + English date); F3 false overlaps | fixed the CHUSEN stack wording; score.py now loads google: fonts from the local copy
+B3 | round 2 | machine 40/40 | eye 56/60 (V5 8: whisky is still shared with B8 until B8 gets its new concept; V6 7: middle block a little small on the phone; V8 5: no signature-script font yet) | 96 | - | PASS
+B2 | picture 1 | shtreimel cut by the left edge (V1) -> fix prompt | picture 2 | shtreimel covered 45% of the card (X2) -> fix | picture 3 | OK but the shtreimel is small (19% of the height)
+B2 | round 1 | machine (expected 40) | eye 49/60 (V2 5: object 19% of the height, want 30-60; V4 4: busy sun-stripes behind; V6 6: dense middle; V8 5: no signature font) | 89 | biggest loss V2 + V4 | picture 4: bigger shtreimel kept at the far left + calmer wall
+B2 | picture 4 | bigger shtreimel but in FRONT of the card (covered 30% of it) -> lesson L85 | picture 5 (fresh prompt, card off-centre, object beside) | shtreimel cut by the left edge -> fix | picture 6 | OK
+B2 | round 2 | machine 40/40 (Drugulin + Romm Vilna options swapped for Frank Sofer + Suez One: lines too close) | eye 53/60 (V2 7: shtreimel 23% of the height and both decorations on the left - poster-like balance; V3 5: card 57% wide; V6 7; V8 5: no signature font) | 93 | - | NEEDS MOSHE (6 pictures used; next try: an even bigger object beside a card that starts at 40%)
