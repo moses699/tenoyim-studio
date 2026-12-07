@@ -1,280 +1,328 @@
 {
-  "id": "T4",
-  "title": "T4 Tenoyim - The Knot",
-  "status": "new",
-  "size": [
-    1080,
-    1440
-  ],
-  "background": "designs/T4/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
-  "idea": "NEW concept (L82): two silk ribbons - deep navy and champagne gold, one from each family - tied together in one knot at the corner of a rounded cream card on oatmeal linen. At the tenoyim the two families are tied together. Replaces the clarinet + accordion (his dark-poster set-up and a second music design next to T17).",
-  "ornaments": [],
-  "lines": [
-    {
-      "id": "small-1",
-      "role": "small",
-      "text": "בס״ד",
-      "font": "Heebo Medium",
-      "size": 22,
-      "color": "#2a2a30",
-      "y": 186,
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
+ "id": "T4",
+ "title": "T4 Tenoyim - The Knot",
+ "status": "new",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/T4/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
+ "idea": "NEW concept (L82): two silk ribbons - deep navy and champagne gold, one from each family - tied together in one knot at the corner of a rounded cream card on oatmeal linen. At the tenoyim the two families are tied together. Replaces the clarinet + accordion (his dark-poster set-up and a second music design next to T17).",
+ "ornaments": [],
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "בס״ד",
+   "font": "Heebo Medium",
+   "size": 22,
+   "color": "#2a2a30",
+   "y": 186,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "בשבח והודיה להשי״ת הננו מתכבדים להזמין",
+   "font": "Heebo Medium",
+   "size": 25,
+   "color": "#2a2a30",
+   "y": 224,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "את קרובינו ומכירינו להשתתף בשמחתינו",
+   "font": "Heebo Medium",
+   "size": 25,
+   "color": "#2a2a30",
+   "y": 256,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
+   "font": "Heebo ExtraBold",
+   "size": 34,
+   "color": "#2a2a30",
+   "y": 306,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "עב״ג הכלה מרים תחי׳",
+   "font": "Heebo ExtraBold",
+   "size": 34,
+   "color": "#2a2a30",
+   "y": 348,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "שמחת\nתנאים",
+   "font": "Ellinia CLM Bold",
+   "size": 185,
+   "color": "#1f2a48",
+   "y": 520,
+   "line_height": 0.92,
+   "x": 540,
+   "align": "center"
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+   "font": "Heebo Medium",
+   "size": 25,
+   "color": "#2a2a30",
+   "y": 698,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-3",
+   "role": "big",
+   "text": "ביום ה׳ פרשת וישב",
+   "font": "Heebo ExtraBold",
+   "size": 42,
+   "color": "#7a5a20",
+   "y": 744,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "כ״ג כסלו תשפ״ז",
+   "font": "Heebo Medium",
+   "size": 25,
+   "color": "#2a2a30",
+   "y": 784,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "Thursday, December 3, 2026",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#2a2a30",
+   "y": 816,
+   "dir": "ltr",
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-4",
+   "role": "big",
+   "text": "באולם ארמון",
+   "font": "Heebo ExtraBold",
+   "size": 42,
+   "color": "#7a5a20",
+   "y": 860,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "1250 Ocean Ave | Brooklyn, NY",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#2a2a30",
+   "y": 906,
+   "dir": "ltr",
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "בשעה 8:30 בערב",
+   "font": "Heebo Medium",
+   "size": 25,
+   "color": "#2a2a30",
+   "y": 942,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "script-1",
+   "role": "script",
+   "text": "משפחות כהן - שטערן",
+   "font": "Ellinia CLM Bold",
+   "size": 40,
+   "color": "#1f2a48",
+   "y": 994,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  }
+ ],
+ "category": "tenoyim",
+ "made_by": "[CLAUDE-MAIN]",
+ "options": [
+  {
+   "id": "M1",
+   "label": "MZ Mix 034 (condensed)",
+   "note": "Our new condensed headline; names in the body bold face, David Libre Bold",
+   "swatch": "#1f2a48",
+   "set": {
+    "headline": {
+     "font": "MZ Mix 034",
+     "size": 200.9
     },
-    {
-      "id": "small-2",
-      "role": "small",
-      "text": "בשבח והודיה להשי״ת הננו מתכבדים להזמין",
-      "font": "Heebo Medium",
-      "size": 25,
-      "color": "#2a2a30",
-      "y": 224,
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-3",
-      "role": "small",
-      "text": "את קרובינו ומכירינו להשתתף בשמחתינו",
-      "font": "Heebo Medium",
-      "size": 25,
-      "color": "#2a2a30",
-      "y": 256,
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-1",
-      "role": "big",
-      "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
-      "font": "Heebo ExtraBold",
-      "size": 34,
-      "color": "#2a2a30",
-      "y": 306,
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-2",
-      "role": "big",
-      "text": "עב״ג הכלה מרים תחי׳",
-      "font": "Heebo ExtraBold",
-      "size": 34,
-      "color": "#2a2a30",
-      "y": 348,
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "headline",
-      "role": "headline",
-      "text": "שמחת\nתנאים",
-      "font": "Ellinia CLM Bold",
-      "size": 185,
-      "color": "#1f2a48",
-      "y": 520,
-      "line_height": 0.92,
-      "x": 540,
-      "align": "center"
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "Heebo Medium",
-      "size": 25,
-      "color": "#2a2a30",
-      "y": 698,
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-3",
-      "role": "big",
-      "text": "ביום ה׳ פרשת וישב",
-      "font": "Heebo ExtraBold",
-      "size": 42,
-      "color": "#7a5a20",
-      "y": 744,
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-5",
-      "role": "small",
-      "text": "כ״ג כסלו תשפ״ז",
-      "font": "Heebo Medium",
-      "size": 25,
-      "color": "#2a2a30",
-      "y": 784,
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "english-1",
-      "role": "english",
-      "text": "Thursday, December 3, 2026",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#2a2a30",
-      "y": 816,
-      "dir": "ltr",
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-4",
-      "role": "big",
-      "text": "באולם ארמון",
-      "font": "Heebo ExtraBold",
-      "size": 42,
-      "color": "#7a5a20",
-      "y": 860,
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "english-2",
-      "role": "english",
-      "text": "1250 Ocean Ave | Brooklyn, NY",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#2a2a30",
-      "y": 906,
-      "dir": "ltr",
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "בשעה 8:30 בערב",
-      "font": "Heebo Medium",
-      "size": 25,
-      "color": "#2a2a30",
-      "y": 942,
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "script-1",
-      "role": "script",
-      "text": "משפחות כהן - שטערן",
-      "font": "Ellinia CLM Bold",
-      "size": 40,
-      "color": "#1f2a48",
-      "y": 994,
-      "x": 540,
-      "align": "center",
-      "line_height": 1.2
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 37.4
     }
-  ],
-  "category": "tenoyim",
-  "made_by": "[CLAUDE-MAIN]",
-  "options": [
-    {
-      "id": "F1",
-      "label": "Ellinia CLM Bold",
-      "note": "Elegant thin-modern in deep navy: calm, like the silk. (Claude's pick)",
-      "swatch": "#1f2a48",
-      "set": {}
+   }
+  },
+  {
+   "id": "M2",
+   "label": "MZ Narrow 03 (heavy narrow)",
+   "note": "Our new heavy narrow headline; names in the body bold face, David Libre Bold",
+   "swatch": "#1f2a48",
+   "set": {
+    "headline": {
+     "font": "MZ Narrow 03",
+     "size": 188.3
     },
-    {
-      "id": "F2",
-      "label": "Hillel CLM Medium",
-      "note": "His thin-modern type, lighter.",
-      "swatch": "#1f2a48",
-      "set": {
-        "headline": {
-          "font": "Hillel CLM Medium"
-        },
-        "script-1": {
-          "font": "Hillel CLM Medium"
-        }
-      }
-    },
-    {
-      "id": "F3",
-      "label": "Bona Nova Bold",
-      "note": "Elegant classic serif.",
-      "swatch": "#1f2a48",
-      "set": {
-        "headline": {
-          "font": "Bona Nova Bold"
-        },
-        "script-1": {
-          "font": "Bona Nova Bold"
-        }
-      }
-    },
-    {
-      "id": "F4",
-      "label": "Cardo Bold",
-      "note": "Book serif: classic.",
-      "swatch": "#1f2a48",
-      "set": {
-        "headline": {
-          "font": "Cardo Bold"
-        },
-        "script-1": {
-          "font": "Cardo Bold"
-        }
-      }
-    },
-    {
-      "id": "F5",
-      "label": "Secular One",
-      "note": "Modern heavy: strongest.",
-      "swatch": "#1f2a48",
-      "set": {
-        "headline": {
-          "font": "Secular One"
-        },
-        "script-1": {
-          "font": "Secular One"
-        }
-      }
-    },
-    {
-      "id": "C1",
-      "label": "Ellinia CLM Bold - champagne gold",
-      "note": "Same font, the gold of the second ribbon.",
-      "swatch": "#7a5a20",
-      "set": {
-        "headline": {
-          "color": "#7a5a20"
-        },
-        "script-1": {
-          "color": "#7a5a20"
-        }
-      }
-    },
-    {
-      "id": "C2",
-      "label": "Ellinia CLM Bold - black",
-      "note": "Same font, near-black.",
-      "swatch": "#1c1714",
-      "set": {
-        "headline": {
-          "color": "#1c1714"
-        },
-        "script-1": {
-          "color": "#1c1714"
-        }
-      }
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 34.0
     }
-  ]
+   }
+  },
+  {
+   "id": "M3",
+   "label": "MZ Tall 05 (thin tall)",
+   "note": "Our new thin tall headline; names in the body bold face, David Libre Bold",
+   "swatch": "#1f2a48",
+   "set": {
+    "headline": {
+     "font": "MZ Tall 05",
+     "size": 204.3
+    },
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 37.4
+    }
+   }
+  },
+  {
+   "id": "F1",
+   "label": "Ellinia CLM Bold",
+   "note": "Elegant thin-modern in deep navy: calm, like the silk. (Claude's pick)",
+   "swatch": "#1f2a48",
+   "set": {}
+  },
+  {
+   "id": "F2",
+   "label": "Hillel CLM Medium",
+   "note": "His thin-modern type, lighter.",
+   "swatch": "#1f2a48",
+   "set": {
+    "headline": {
+     "font": "Hillel CLM Medium"
+    },
+    "script-1": {
+     "font": "Hillel CLM Medium"
+    }
+   }
+  },
+  {
+   "id": "F3",
+   "label": "Bona Nova Bold",
+   "note": "Elegant classic serif.",
+   "swatch": "#1f2a48",
+   "set": {
+    "headline": {
+     "font": "Bona Nova Bold"
+    },
+    "script-1": {
+     "font": "Bona Nova Bold"
+    }
+   }
+  },
+  {
+   "id": "F4",
+   "label": "Cardo Bold",
+   "note": "Book serif: classic.",
+   "swatch": "#1f2a48",
+   "set": {
+    "headline": {
+     "font": "Cardo Bold"
+    },
+    "script-1": {
+     "font": "Cardo Bold"
+    }
+   }
+  },
+  {
+   "id": "F5",
+   "label": "Secular One",
+   "note": "Modern heavy: strongest.",
+   "swatch": "#1f2a48",
+   "set": {
+    "headline": {
+     "font": "Secular One"
+    },
+    "script-1": {
+     "font": "Secular One"
+    }
+   }
+  },
+  {
+   "id": "C1",
+   "label": "Ellinia CLM Bold - champagne gold",
+   "note": "Same font, the gold of the second ribbon.",
+   "swatch": "#7a5a20",
+   "set": {
+    "headline": {
+     "color": "#7a5a20"
+    },
+    "script-1": {
+     "color": "#7a5a20"
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "label": "Ellinia CLM Bold - black",
+   "note": "Same font, near-black.",
+   "swatch": "#1c1714",
+   "set": {
+    "headline": {
+     "color": "#1c1714"
+    },
+    "script-1": {
+     "color": "#1c1714"
+    }
+   }
+  }
+ ]
 }

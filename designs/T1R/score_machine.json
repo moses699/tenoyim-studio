@@ -1,0 +1,20 @@
+{
+ "id": "T1R",
+ "machine": 20,
+ "of": 40,
+ "points": {
+  "M1 gate": 8,
+  "M2 options": 3,
+  "M3 centred": 3,
+  "M4 inside + clear of prop": 0,
+  "M5 no overlaps": 6,
+  "M6 fills the card": 0,
+  "M7 colour discipline": 0,
+  "M8 size tiers": 0
+ },
+ "lost": [
+  "no layout in design.json (card + prop boxes) - cannot check inside/under",
+  "text colours: {'neutral': 11, 5: 2, 1: 2} - want one hue + at most one accent on <= 4 lines (C1/C2)",
+  "mid lines are 0.22 of the headline (want 0.26-0.40, S1)"
+ ]
+}

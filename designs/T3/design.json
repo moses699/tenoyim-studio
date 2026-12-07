@@ -1,539 +1,625 @@
 {
-  "id": "T3",
-  "title": "T3 Tenoyim - L'chaim: Lekach un Bronfen",
-  "status": "new",
-  "size": [
+ "id": "T3",
+ "title": "T3 Tenoyim - L'chaim: Lekach un Bronfen",
+ "status": "new",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/T3/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/card/tca-004",
+ "idea": "The l'chaim of the tenoyim evening: when the tenoyim are read and the plate is broken, everyone says l'chaim over bronfen and lekach. A frosted schnapps bottle stands frozen into a block of real ice on a low pewter tray on the left; a glossy honey cake with two cut slices lies on a walnut board at the bottom right, in front of the brass easel foot of a tall clipped-corner ivory card; pale greige wall, white linen, muted evenly. ORIGINAL: the bottle frozen into a block of ice - the bronfen made ready for the l'chaim - paired with the lekach, and no glasses at all; his l'chaim cards show bottles with cups. His tenoyim card: opening, the couple (both names in a second face, Ellinia), 'שמחת' small over a big 'תנאים' (T9), day + date + time, hall, the families; groups reflowed on the real ink (S5). All text one honey brown taken from the cake.",
+ "ornaments": [],
+ "lines": [
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "בשבח והודיה להשי״ת הננו מתכבדים",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#3a2414",
+   "y": 178,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "להזמין את קרובינו ומכירינו להשתתף",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#3a2414",
+   "y": 215,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-a",
+   "role": "small",
+   "text": "בשמחת אירוסי בננו החתן",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#3a2414",
+   "y": 276,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "name-1",
+   "role": "big",
+   "text": "יוסף נ״י",
+   "font": "Ellinia CLM Bold",
+   "size": 55,
+   "color": "#5a3416",
+   "letter_spacing": 0,
+   "y": 324,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-b",
+   "role": "small",
+   "text": "עב״ג הכלה",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#3a2414",
+   "y": 378,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "name-2",
+   "role": "big",
+   "text": "מרים תחי׳",
+   "font": "Ellinia CLM Bold",
+   "size": 55,
+   "color": "#5a3416",
+   "letter_spacing": 0,
+   "y": 425,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "script-0",
+   "role": "script",
+   "text": "שמחת",
+   "font": "Lulav CLM",
+   "size": 92,
+   "color": "#5a3416",
+   "y": 519,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "תנאים",
+   "font": "Lulav CLM",
+   "size": 158,
+   "color": "#5a3416",
+   "line_height": 0.95,
+   "y": 626,
+   "x": 648,
+   "align": "center"
+  },
+  {
+   "id": "big-3",
+   "role": "big",
+   "text": "ביום ה׳ פרשת וישב",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 52,
+   "color": "#3a2414",
+   "y": 738,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "כ״ג כסלו תשפ״ז  ·  בשעה 8:30 בערב",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#3a2414",
+   "y": 783,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "Thursday, December 3, 2026",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#3a2414",
+   "dir": "ltr",
+   "y": 821,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-4",
+   "role": "big",
+   "text": "באולם ארמון",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 52,
+   "color": "#3a2414",
+   "y": 903,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "1250 Ocean Ave | Brooklyn, NY",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#3a2414",
+   "dir": "ltr",
+   "y": 955,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-8",
+   "role": "small",
+   "text": "משפחות",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 25,
+   "color": "#3a2414",
+   "y": 1018,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "script-1",
+   "role": "script",
+   "text": "כהן ושטערן",
+   "font": "Ellinia CLM Bold",
+   "size": 50,
+   "color": "#5a3416",
+   "letter_spacing": 0,
+   "y": 1057,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  }
+ ],
+ "category": "tenoyim",
+ "made_by": "[CLAUDE-MAIN]",
+ "options": [
+  {
+   "id": "M1",
+   "label": "MZ Brush 05 (brush)",
+   "note": "Our new brush headline; names in MZ Heavy 03",
+   "swatch": "#5a3416",
+   "set": {
+    "name-1": {
+     "font": "MZ Heavy 03",
+     "size": 47.7
+    },
+    "name-2": {
+     "font": "MZ Heavy 03",
+     "size": 49.0
+    },
+    "script-0": {
+     "font": "MZ Brush 05",
+     "size": 136.8
+    },
+    "headline": {
+     "font": "MZ Brush 05",
+     "size": 205.4
+    },
+    "script-1": {
+     "font": "MZ Heavy 03",
+     "size": 42.5
+    }
+   }
+  },
+  {
+   "id": "M2",
+   "label": "MZ Narrow 01 (heavy narrow)",
+   "note": "Our new heavy narrow headline; names in MZ Mix 038",
+   "swatch": "#5a3416",
+   "set": {
+    "name-1": {
+     "font": "MZ Mix 038",
+     "size": 46.4
+    },
+    "name-2": {
+     "font": "MZ Mix 038",
+     "size": 43.1
+    },
+    "script-0": {
+     "font": "MZ Narrow 01",
+     "size": 156.4,
+     "y": 492.0
+    },
+    "headline": {
+     "font": "MZ Narrow 01",
+     "size": 174.4
+    },
+    "script-1": {
+     "font": "MZ Mix 038",
+     "size": 39.7
+    }
+   }
+  },
+  {
+   "id": "M3",
+   "label": "MZ Mix 051 (tall sefer)",
+   "note": "Our new tall sefer headline; names in MZ Display 09",
+   "swatch": "#5a3416",
+   "set": {
+    "name-1": {
+     "font": "MZ Display 09",
+     "size": 52.8
+    },
+    "name-2": {
+     "font": "MZ Display 09",
+     "size": 52.7
+    },
+    "script-0": {
+     "font": "MZ Mix 051",
+     "size": 142.5,
+     "y": 509.0
+    },
+    "headline": {
+     "font": "MZ Mix 051",
+     "size": 205.4
+    },
+    "script-1": {
+     "font": "MZ Display 09",
+     "size": 47.4
+    }
+   }
+  },
+  {
+   "id": "F1",
+   "label": "Lulav (brush)",
+   "note": "Brush letters",
+   "swatch": "#5a3416",
+   "set": {}
+  },
+  {
+   "id": "F2",
+   "label": "Karantina Bold (tall)",
+   "note": "Tall condensed bold",
+   "swatch": "#5a3416",
+   "set": {
+    "small-a": {
+     "y": 269
+    },
+    "name-1": {
+     "y": 317
+    },
+    "small-b": {
+     "y": 371
+    },
+    "name-2": {
+     "y": 418
+    },
+    "script-0": {
+     "font": "Karantina Bold",
+     "size": 133,
+     "y": 502
+    },
+    "headline": {
+     "font": "Karantina Bold",
+     "size": 230,
+     "y": 621
+    },
+    "big-3": {
+     "y": 752
+    },
+    "small-5": {
+     "y": 797
+    },
+    "english-1": {
+     "y": 835
+    },
+    "big-4": {
+     "y": 910
+    },
+    "english-2": {
+     "y": 962
+    }
+   }
+  },
+  {
+   "id": "F3",
+   "label": "Yehuda (round sans)",
+   "note": "Round sans letters",
+   "swatch": "#5a3416",
+   "set": {
+    "small-a": {
+     "y": 282
+    },
+    "name-1": {
+     "y": 330
+    },
+    "small-b": {
+     "y": 384
+    },
+    "name-2": {
+     "y": 431
+    },
+    "script-0": {
+     "font": "Yehuda CLM Bold",
+     "size": 100,
+     "y": 528
+    },
+    "headline": {
+     "font": "Yehuda CLM Bold",
+     "size": 172
+    },
+    "big-3": {
+     "y": 726
+    },
+    "small-5": {
+     "y": 771
+    },
+    "english-1": {
+     "y": 809
+    },
+    "big-4": {
+     "y": 897
+    },
+    "english-2": {
+     "y": 949
+    }
+   }
+  },
+  {
+   "id": "F4",
+   "label": "Yehuda Light (thin round)",
+   "note": "Thin round letters",
+   "swatch": "#5a3416",
+   "set": {
+    "small-a": {
+     "y": 282
+    },
+    "name-1": {
+     "y": 330
+    },
+    "small-b": {
+     "y": 384
+    },
+    "name-2": {
+     "y": 431
+    },
+    "script-0": {
+     "font": "Yehuda CLM Light",
+     "size": 100,
+     "y": 528
+    },
+    "headline": {
+     "font": "Yehuda CLM Light",
+     "size": 173,
+     "y": 625
+    },
+    "big-3": {
+     "y": 726
+    },
+    "small-5": {
+     "y": 771
+    },
+    "english-1": {
+     "y": 809
+    },
+    "big-4": {
+     "y": 897
+    },
+    "english-2": {
+     "y": 949
+    }
+   }
+  },
+  {
+   "id": "F5",
+   "label": "Keter (square sefer)",
+   "note": "Square sefer letters",
+   "swatch": "#5a3416",
+   "set": {
+    "small-a": {
+     "y": 275
+    },
+    "name-1": {
+     "y": 323
+    },
+    "small-b": {
+     "y": 377
+    },
+    "name-2": {
+     "y": 424
+    },
+    "script-0": {
+     "font": "Keter YG Bold",
+     "size": 112,
+     "y": 517
+    },
+    "headline": {
+     "font": "Keter YG Bold",
+     "size": 193,
+     "y": 629
+    },
+    "big-3": {
+     "y": 741
+    },
+    "small-5": {
+     "y": 786
+    },
+    "english-1": {
+     "y": 824
+    },
+    "big-4": {
+     "y": 904
+    },
+    "english-2": {
+     "y": 956
+    }
+   }
+  },
+  {
+   "id": "F6",
+   "label": "Frank Ruhl Black (sefer)",
+   "note": "Heavy sefer letters",
+   "swatch": "#5a3416",
+   "set": {
+    "small-a": {
+     "y": 278
+    },
+    "name-1": {
+     "y": 326
+    },
+    "small-b": {
+     "y": 380
+    },
+    "name-2": {
+     "y": 427
+    },
+    "script-0": {
+     "font": "Frank Ruhl Libre Black",
+     "size": 106,
+     "y": 516
+    },
+    "headline": {
+     "font": "Frank Ruhl Libre Black",
+     "size": 182,
+     "y": 618
+    },
+    "big-3": {
+     "y": 735
+    },
+    "small-5": {
+     "y": 780
+    },
+    "english-1": {
+     "y": 818
+    },
+    "big-4": {
+     "y": 901
+    },
+    "english-2": {
+     "y": 953
+    }
+   }
+  },
+  {
+   "id": "C1",
+   "label": "Black",
+   "note": "all text near-black, one hue",
+   "swatch": "#1d1b1c",
+   "set": {
+    "headline": {
+     "color": "#1d1b1c"
+    },
+    "script-1": {
+     "color": "#1d1b1c"
+    },
+    "small-2": {
+     "color": "#2a2220"
+    },
+    "small-3": {
+     "color": "#2a2220"
+    },
+    "small-a": {
+     "color": "#2a2220"
+    },
+    "name-1": {
+     "color": "#2a2220"
+    },
+    "small-b": {
+     "color": "#2a2220"
+    },
+    "name-2": {
+     "color": "#2a2220"
+    },
+    "script-0": {
+     "color": "#1d1b1c"
+    },
+    "big-3": {
+     "color": "#2a2220"
+    },
+    "small-5": {
+     "color": "#2a2220"
+    },
+    "english-1": {
+     "color": "#2a2220"
+    },
+    "big-4": {
+     "color": "#2a2220"
+    },
+    "english-2": {
+     "color": "#2a2220"
+    },
+    "small-8": {
+     "color": "#2a2220"
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "label": "Dark honey",
+   "note": "headline and names dark honey",
+   "swatch": "#4a2a10",
+   "set": {
+    "headline": {
+     "color": "#4a2a10"
+    },
+    "script-1": {
+     "color": "#4a2a10"
+    },
+    "script-0": {
+     "color": "#4a2a10"
+    },
+    "name-1": {
+     "color": "#4a2a10"
+    },
+    "name-2": {
+     "color": "#4a2a10"
+    }
+   }
+  }
+ ],
+ "card_size": [
+  0.61,
+  0.71
+ ],
+ "layout": {
+  "shape": [
+   "rect",
+   372,
+   150,
+   923,
+   1095
+  ],
+  "block": [
+   [
+    0,
+    560,
+    316,
+    1250
+   ],
+   [
+    560,
+    1150,
     1080,
     1440
+   ]
   ],
-  "background": "designs/T3/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tca-004",
-  "idea": "The l'chaim of the tenoyim evening: when the tenoyim are read and the plate is broken, everyone says l'chaim over bronfen and lekach. A frosted schnapps bottle stands frozen into a block of real ice on a low pewter tray on the left; a glossy honey cake with two cut slices lies on a walnut board at the bottom right, in front of the brass easel foot of a tall clipped-corner ivory card; pale greige wall, white linen, muted evenly. ORIGINAL: the bottle frozen into a block of ice - the bronfen made ready for the l'chaim - paired with the lekach, and no glasses at all; his l'chaim cards show bottles with cups. His tenoyim card: opening, the couple (both names in a second face, Ellinia), 'שמחת' small over a big 'תנאים' (T9), day + date + time, hall, the families; groups reflowed on the real ink (S5). All text one honey brown taken from the cake.",
-  "ornaments": [],
-  "lines": [
-    {
-      "id": "small-2",
-      "role": "small",
-      "text": "בשבח והודיה להשי״ת הננו מתכבדים",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#3a2414",
-      "y": 178,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-3",
-      "role": "small",
-      "text": "להזמין את קרובינו ומכירינו להשתתף",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#3a2414",
-      "y": 215,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-a",
-      "role": "small",
-      "text": "בשמחת אירוסי בננו החתן",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 27,
-      "color": "#3a2414",
-      "y": 276,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "name-1",
-      "role": "big",
-      "text": "יוסף נ״י",
-      "font": "Ellinia CLM Bold",
-      "size": 55,
-      "color": "#5a3416",
-      "letter_spacing": 0,
-      "y": 324,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-b",
-      "role": "small",
-      "text": "עב״ג הכלה",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 27,
-      "color": "#3a2414",
-      "y": 378,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "name-2",
-      "role": "big",
-      "text": "מרים תחי׳",
-      "font": "Ellinia CLM Bold",
-      "size": 55,
-      "color": "#5a3416",
-      "letter_spacing": 0,
-      "y": 425,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "script-0",
-      "role": "script",
-      "text": "שמחת",
-      "font": "Lulav CLM",
-      "size": 92,
-      "color": "#5a3416",
-      "y": 519,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "headline",
-      "role": "headline",
-      "text": "תנאים",
-      "font": "Lulav CLM",
-      "size": 158,
-      "color": "#5a3416",
-      "line_height": 0.95,
-      "y": 626,
-      "x": 648,
-      "align": "center"
-    },
-    {
-      "id": "big-3",
-      "role": "big",
-      "text": "ביום ה׳ פרשת וישב",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 52,
-      "color": "#3a2414",
-      "y": 738,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-5",
-      "role": "small",
-      "text": "כ״ג כסלו תשפ״ז  ·  בשעה 8:30 בערב",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 27,
-      "color": "#3a2414",
-      "y": 783,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "english-1",
-      "role": "english",
-      "text": "Thursday, December 3, 2026",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 27,
-      "color": "#3a2414",
-      "dir": "ltr",
-      "y": 821,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-4",
-      "role": "big",
-      "text": "באולם ארמון",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 52,
-      "color": "#3a2414",
-      "y": 903,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "english-2",
-      "role": "english",
-      "text": "1250 Ocean Ave | Brooklyn, NY",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 27,
-      "color": "#3a2414",
-      "dir": "ltr",
-      "y": 955,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-8",
-      "role": "small",
-      "text": "משפחות",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 25,
-      "color": "#3a2414",
-      "y": 1018,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "script-1",
-      "role": "script",
-      "text": "כהן ושטערן",
-      "font": "Ellinia CLM Bold",
-      "size": 50,
-      "color": "#5a3416",
-      "letter_spacing": 0,
-      "y": 1057,
-      "x": 648,
-      "align": "center",
-      "line_height": 1.2
-    }
-  ],
-  "category": "tenoyim",
-  "made_by": "[CLAUDE-MAIN]",
-  "options": [
-    {
-      "id": "F1",
-      "label": "Lulav (brush)",
-      "note": "Brush letters",
-      "swatch": "#5a3416",
-      "set": {}
-    },
-    {
-      "id": "F2",
-      "label": "Karantina Bold (tall)",
-      "note": "Tall condensed bold",
-      "swatch": "#5a3416",
-      "set": {
-        "small-a": {
-          "y": 269
-        },
-        "name-1": {
-          "y": 317
-        },
-        "small-b": {
-          "y": 371
-        },
-        "name-2": {
-          "y": 418
-        },
-        "script-0": {
-          "font": "Karantina Bold",
-          "size": 133,
-          "y": 502
-        },
-        "headline": {
-          "font": "Karantina Bold",
-          "size": 230,
-          "y": 621
-        },
-        "big-3": {
-          "y": 752
-        },
-        "small-5": {
-          "y": 797
-        },
-        "english-1": {
-          "y": 835
-        },
-        "big-4": {
-          "y": 910
-        },
-        "english-2": {
-          "y": 962
-        }
-      }
-    },
-    {
-      "id": "F3",
-      "label": "Yehuda (round sans)",
-      "note": "Round sans letters",
-      "swatch": "#5a3416",
-      "set": {
-        "small-a": {
-          "y": 282
-        },
-        "name-1": {
-          "y": 330
-        },
-        "small-b": {
-          "y": 384
-        },
-        "name-2": {
-          "y": 431
-        },
-        "script-0": {
-          "font": "Yehuda CLM Bold",
-          "size": 100,
-          "y": 528
-        },
-        "headline": {
-          "font": "Yehuda CLM Bold",
-          "size": 172
-        },
-        "big-3": {
-          "y": 726
-        },
-        "small-5": {
-          "y": 771
-        },
-        "english-1": {
-          "y": 809
-        },
-        "big-4": {
-          "y": 897
-        },
-        "english-2": {
-          "y": 949
-        }
-      }
-    },
-    {
-      "id": "F4",
-      "label": "Yehuda Light (thin round)",
-      "note": "Thin round letters",
-      "swatch": "#5a3416",
-      "set": {
-        "small-a": {
-          "y": 282
-        },
-        "name-1": {
-          "y": 330
-        },
-        "small-b": {
-          "y": 384
-        },
-        "name-2": {
-          "y": 431
-        },
-        "script-0": {
-          "font": "Yehuda CLM Light",
-          "size": 100,
-          "y": 528
-        },
-        "headline": {
-          "font": "Yehuda CLM Light",
-          "size": 173,
-          "y": 625
-        },
-        "big-3": {
-          "y": 726
-        },
-        "small-5": {
-          "y": 771
-        },
-        "english-1": {
-          "y": 809
-        },
-        "big-4": {
-          "y": 897
-        },
-        "english-2": {
-          "y": 949
-        }
-      }
-    },
-    {
-      "id": "F5",
-      "label": "Keter (square sefer)",
-      "note": "Square sefer letters",
-      "swatch": "#5a3416",
-      "set": {
-        "small-a": {
-          "y": 275
-        },
-        "name-1": {
-          "y": 323
-        },
-        "small-b": {
-          "y": 377
-        },
-        "name-2": {
-          "y": 424
-        },
-        "script-0": {
-          "font": "Keter YG Bold",
-          "size": 112,
-          "y": 517
-        },
-        "headline": {
-          "font": "Keter YG Bold",
-          "size": 193,
-          "y": 629
-        },
-        "big-3": {
-          "y": 741
-        },
-        "small-5": {
-          "y": 786
-        },
-        "english-1": {
-          "y": 824
-        },
-        "big-4": {
-          "y": 904
-        },
-        "english-2": {
-          "y": 956
-        }
-      }
-    },
-    {
-      "id": "F6",
-      "label": "Frank Ruhl Black (sefer)",
-      "note": "Heavy sefer letters",
-      "swatch": "#5a3416",
-      "set": {
-        "small-a": {
-          "y": 278
-        },
-        "name-1": {
-          "y": 326
-        },
-        "small-b": {
-          "y": 380
-        },
-        "name-2": {
-          "y": 427
-        },
-        "script-0": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 106,
-          "y": 516
-        },
-        "headline": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 182,
-          "y": 618
-        },
-        "big-3": {
-          "y": 735
-        },
-        "small-5": {
-          "y": 780
-        },
-        "english-1": {
-          "y": 818
-        },
-        "big-4": {
-          "y": 901
-        },
-        "english-2": {
-          "y": 953
-        }
-      }
-    },
-    {
-      "id": "C1",
-      "label": "Black",
-      "note": "all text near-black, one hue",
-      "swatch": "#1d1b1c",
-      "set": {
-        "headline": {
-          "color": "#1d1b1c"
-        },
-        "script-1": {
-          "color": "#1d1b1c"
-        },
-        "small-2": {
-          "color": "#2a2220"
-        },
-        "small-3": {
-          "color": "#2a2220"
-        },
-        "small-a": {
-          "color": "#2a2220"
-        },
-        "name-1": {
-          "color": "#2a2220"
-        },
-        "small-b": {
-          "color": "#2a2220"
-        },
-        "name-2": {
-          "color": "#2a2220"
-        },
-        "script-0": {
-          "color": "#1d1b1c"
-        },
-        "big-3": {
-          "color": "#2a2220"
-        },
-        "small-5": {
-          "color": "#2a2220"
-        },
-        "english-1": {
-          "color": "#2a2220"
-        },
-        "big-4": {
-          "color": "#2a2220"
-        },
-        "english-2": {
-          "color": "#2a2220"
-        },
-        "small-8": {
-          "color": "#2a2220"
-        }
-      }
-    },
-    {
-      "id": "C2",
-      "label": "Dark honey",
-      "note": "headline and names dark honey",
-      "swatch": "#4a2a10",
-      "set": {
-        "headline": {
-          "color": "#4a2a10"
-        },
-        "script-1": {
-          "color": "#4a2a10"
-        },
-        "script-0": {
-          "color": "#4a2a10"
-        },
-        "name-1": {
-          "color": "#4a2a10"
-        },
-        "name-2": {
-          "color": "#4a2a10"
-        }
-      }
-    }
-  ],
-  "card_size": [
-    0.61,
-    0.71
-  ],
-  "layout": {
-    "shape": [
-      "rect",
-      372,
-      150,
-      923,
-      1095
-    ],
-    "block": [
-      [
-        0,
-        560,
-        316,
-        1250
-      ],
-      [
-        560,
-        1150,
-        1080,
-        1440
-      ]
-    ],
-    "cx": 648
-  }
+  "cx": 648
+ }
 }

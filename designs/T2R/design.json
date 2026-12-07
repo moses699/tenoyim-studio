@@ -1,296 +1,344 @@
 {
-  "id": "T2R",
-  "title": "T2R Tenoyim - The Mazel Tov Call",
-  "status": "new",
-  "size": [
-    1080,
-    1440
-  ],
-  "background": "designs/T2R/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
-  "idea": "NEW concept (L82): the mazel tov phone call - a vintage cream-and-brass rotary telephone beside an onion-dome (ogee) ivory card on a walnut hall table, deep teal damask behind. The moment the news goes out to the family. Replaces the Shas gift + pocket watch (seforim and the watch repeat other designs).",
-  "ornaments": [],
-  "lines": [
-    {
-      "id": "small-1",
-      "role": "small",
-      "text": "בס״ד",
-      "font": "David Libre Medium",
-      "size": 22,
-      "color": "#2b2724",
-      "y": 240,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
+ "id": "T2R",
+ "title": "T2R Tenoyim - The Mazel Tov Call",
+ "status": "new",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/T2R/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
+ "idea": "NEW concept (L82): the mazel tov phone call - a vintage cream-and-brass rotary telephone beside an onion-dome (ogee) ivory card on a walnut hall table, deep teal damask behind. The moment the news goes out to the family. Replaces the Shas gift + pocket watch (seforim and the watch repeat other designs).",
+ "ornaments": [],
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "בס״ד",
+   "font": "David Libre Medium",
+   "size": 22,
+   "color": "#2b2724",
+   "y": 240,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "בשבח והודיה להשי״ת הננו מתכבדים",
+   "font": "David Libre Medium",
+   "size": 24,
+   "color": "#2b2724",
+   "y": 290,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "להזמין את קרובינו ומכירינו להשתתף",
+   "font": "David Libre Medium",
+   "size": 24,
+   "color": "#2b2724",
+   "y": 322,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
+   "font": "David Libre Bold",
+   "size": 33,
+   "color": "#2b2724",
+   "y": 370,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "עב״ג הכלה מרים תחי׳",
+   "font": "David Libre Bold",
+   "size": 33,
+   "color": "#2b2724",
+   "y": 410,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "שמחת\nתנאים",
+   "font": "Suez One",
+   "size": 179,
+   "color": "#12403f",
+   "y": 584,
+   "line_height": 0.92,
+   "x": 468,
+   "align": "center"
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+   "font": "David Libre Medium",
+   "size": 24,
+   "color": "#2b2724",
+   "y": 764,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-3",
+   "role": "big",
+   "text": "ביום ה׳ פרשת וישב",
+   "font": "David Libre Bold",
+   "size": 42,
+   "color": "#735521",
+   "y": 810,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "כ״ג כסלו תשפ״ז",
+   "font": "David Libre Medium",
+   "size": 24,
+   "color": "#2b2724",
+   "y": 850,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "Thursday, December 3, 2026",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#2b2724",
+   "y": 882,
+   "dir": "ltr",
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-4",
+   "role": "big",
+   "text": "באולם ארמון",
+   "font": "David Libre Bold",
+   "size": 42,
+   "color": "#735521",
+   "y": 932,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "1250 Ocean Ave | Brooklyn, NY",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#2b2724",
+   "y": 974,
+   "dir": "ltr",
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "בשעה 8:00 בערב",
+   "font": "David Libre Medium",
+   "size": 24,
+   "color": "#2b2724",
+   "y": 1008,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-7",
+   "role": "small",
+   "text": "ידידינו המצפים לבואכם",
+   "font": "David Libre Medium",
+   "size": 23,
+   "color": "#2b2724",
+   "y": 1052,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "script-1",
+   "role": "script",
+   "text": "כהן ושטערן",
+   "font": "Suez One",
+   "size": 50,
+   "color": "#12403f",
+   "y": 1100,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  }
+ ],
+ "category": "tenoyim",
+ "made_by": "[CLAUDE-MAIN]",
+ "options": [
+  {
+   "id": "M1",
+   "label": "MZ Sefer 09 (sefer)",
+   "note": "Our new sefer headline; names in the body bold face, David Libre Bold",
+   "swatch": "#12403f",
+   "set": {
+    "headline": {
+     "font": "MZ Sefer 09",
+     "size": 209.6
     },
-    {
-      "id": "small-2",
-      "role": "small",
-      "text": "בשבח והודיה להשי״ת הננו מתכבדים",
-      "font": "David Libre Medium",
-      "size": 24,
-      "color": "#2b2724",
-      "y": 290,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-3",
-      "role": "small",
-      "text": "להזמין את קרובינו ומכירינו להשתתף",
-      "font": "David Libre Medium",
-      "size": 24,
-      "color": "#2b2724",
-      "y": 322,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-1",
-      "role": "big",
-      "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
-      "font": "David Libre Bold",
-      "size": 33,
-      "color": "#2b2724",
-      "y": 370,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-2",
-      "role": "big",
-      "text": "עב״ג הכלה מרים תחי׳",
-      "font": "David Libre Bold",
-      "size": 33,
-      "color": "#2b2724",
-      "y": 410,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "headline",
-      "role": "headline",
-      "text": "שמחת\nתנאים",
-      "font": "Suez One",
-      "size": 179,
-      "color": "#12403f",
-      "y": 584,
-      "line_height": 0.92,
-      "x": 468,
-      "align": "center"
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "David Libre Medium",
-      "size": 24,
-      "color": "#2b2724",
-      "y": 764,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-3",
-      "role": "big",
-      "text": "ביום ה׳ פרשת וישב",
-      "font": "David Libre Bold",
-      "size": 42,
-      "color": "#735521",
-      "y": 810,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-5",
-      "role": "small",
-      "text": "כ״ג כסלו תשפ״ז",
-      "font": "David Libre Medium",
-      "size": 24,
-      "color": "#2b2724",
-      "y": 850,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "english-1",
-      "role": "english",
-      "text": "Thursday, December 3, 2026",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#2b2724",
-      "y": 882,
-      "dir": "ltr",
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-4",
-      "role": "big",
-      "text": "באולם ארמון",
-      "font": "David Libre Bold",
-      "size": 42,
-      "color": "#735521",
-      "y": 932,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "english-2",
-      "role": "english",
-      "text": "1250 Ocean Ave | Brooklyn, NY",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#2b2724",
-      "y": 974,
-      "dir": "ltr",
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "בשעה 8:00 בערב",
-      "font": "David Libre Medium",
-      "size": 24,
-      "color": "#2b2724",
-      "y": 1008,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-7",
-      "role": "small",
-      "text": "ידידינו המצפים לבואכם",
-      "font": "David Libre Medium",
-      "size": 23,
-      "color": "#2b2724",
-      "y": 1052,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "script-1",
-      "role": "script",
-      "text": "כהן ושטערן",
-      "font": "Suez One",
-      "size": 50,
-      "color": "#12403f",
-      "y": 1100,
-      "x": 468,
-      "align": "center",
-      "line_height": 1.2
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 45.0
     }
-  ],
-  "category": "tenoyim",
-  "made_by": "[CLAUDE-MAIN]",
-  "options": [
-    {
-      "id": "F1",
-      "label": "Suez One",
-      "note": "Round, friendly heavy display, deep teal: warm like a happy phone call. (Claude's pick)",
-      "swatch": "#12403f",
-      "set": {}
+   }
+  },
+  {
+   "id": "M2",
+   "label": "MZ Narrow 07 (heavy narrow)",
+   "note": "Our new heavy narrow headline; names in the body bold face, David Libre Bold",
+   "swatch": "#12403f",
+   "set": {
+    "headline": {
+     "font": "MZ Narrow 07",
+     "size": 189.8
     },
-    {
-      "id": "F2",
-      "label": "Frank Ruhl Libre Black",
-      "note": "His heavy black type (tbs-047).",
-      "swatch": "#12403f",
-      "set": {
-        "headline": {
-          "font": "Hadassah Bold",
-          "size": 172
-        },
-        "script-1": {
-          "font": "Hadassah Bold"
-        }
-      }
-    },
-    {
-      "id": "F3",
-      "label": "Hadassah Bold",
-      "note": "His one-colour heavy block (tbs-051).",
-      "swatch": "#12403f",
-      "set": {
-        "headline": {
-          "font": "Noto Serif Hebrew Black",
-          "size": 180
-        },
-        "script-1": {
-          "font": "Noto Serif Hebrew Black"
-        }
-      }
-    },
-    {
-      "id": "F4",
-      "label": "Noto Serif Hebrew Black",
-      "note": "Heavy classic serif.",
-      "swatch": "#12403f",
-      "set": {
-        "headline": {
-          "font": "Karantina Bold",
-          "size": 185
-        },
-        "script-1": {
-          "font": "Karantina Bold"
-        }
-      }
-    },
-    {
-      "id": "F5",
-      "label": "Karantina Bold",
-      "note": "Tall condensed: modern.",
-      "swatch": "#12403f",
-      "set": {
-        "headline": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 185
-        },
-        "script-1": {
-          "font": "Frank Ruhl Libre Black"
-        }
-      }
-    },
-    {
-      "id": "C1",
-      "label": "Suez One - dark gold",
-      "note": "Same font, dark gold like the brass.",
-      "swatch": "#735521",
-      "set": {
-        "headline": {
-          "color": "#735521"
-        },
-        "script-1": {
-          "color": "#735521"
-        }
-      }
-    },
-    {
-      "id": "C2",
-      "label": "Suez One - walnut",
-      "note": "Same font, walnut brown.",
-      "swatch": "#3a2414",
-      "set": {
-        "headline": {
-          "color": "#3a2414"
-        },
-        "script-1": {
-          "color": "#3a2414"
-        }
-      }
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 38.7
     }
-  ]
+   }
+  },
+  {
+   "id": "M3",
+   "label": "MZ Light 05 (thin light)",
+   "note": "Our new thin light headline; names in the body bold face, David Libre Bold",
+   "swatch": "#12403f",
+   "set": {
+    "headline": {
+     "font": "MZ Light 05",
+     "size": 204.6
+    },
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 49.9
+    }
+   }
+  },
+  {
+   "id": "F1",
+   "label": "Suez One",
+   "note": "Round, friendly heavy display, deep teal: warm like a happy phone call. (Claude's pick)",
+   "swatch": "#12403f",
+   "set": {}
+  },
+  {
+   "id": "F2",
+   "label": "Frank Ruhl Libre Black",
+   "note": "His heavy black type (tbs-047).",
+   "swatch": "#12403f",
+   "set": {
+    "headline": {
+     "font": "Hadassah Bold",
+     "size": 172
+    },
+    "script-1": {
+     "font": "Hadassah Bold"
+    }
+   }
+  },
+  {
+   "id": "F3",
+   "label": "Hadassah Bold",
+   "note": "His one-colour heavy block (tbs-051).",
+   "swatch": "#12403f",
+   "set": {
+    "headline": {
+     "font": "Noto Serif Hebrew Black",
+     "size": 180
+    },
+    "script-1": {
+     "font": "Noto Serif Hebrew Black"
+    }
+   }
+  },
+  {
+   "id": "F4",
+   "label": "Noto Serif Hebrew Black",
+   "note": "Heavy classic serif.",
+   "swatch": "#12403f",
+   "set": {
+    "headline": {
+     "font": "Karantina Bold",
+     "size": 185
+    },
+    "script-1": {
+     "font": "Karantina Bold"
+    }
+   }
+  },
+  {
+   "id": "F5",
+   "label": "Karantina Bold",
+   "note": "Tall condensed: modern.",
+   "swatch": "#12403f",
+   "set": {
+    "headline": {
+     "font": "Frank Ruhl Libre Black",
+     "size": 185
+    },
+    "script-1": {
+     "font": "Frank Ruhl Libre Black"
+    }
+   }
+  },
+  {
+   "id": "C1",
+   "label": "Suez One - dark gold",
+   "note": "Same font, dark gold like the brass.",
+   "swatch": "#735521",
+   "set": {
+    "headline": {
+     "color": "#735521"
+    },
+    "script-1": {
+     "color": "#735521"
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "label": "Suez One - walnut",
+   "note": "Same font, walnut brown.",
+   "swatch": "#3a2414",
+   "set": {
+    "headline": {
+     "color": "#3a2414"
+    },
+    "script-1": {
+     "color": "#3a2414"
+    }
+   }
+  }
+ ]
 }

@@ -1,309 +1,357 @@
 {
-  "id": "T16",
-  "title": "T16 Tenoyim - The Kinyan Handkerchief",
-  "status": "new",
-  "category": "tenoyim",
-  "size": [
-    1080,
-    1440
-  ],
-  "background": "designs/T16/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tks-013",
-  "idea": "The kinyan handkerchief (kinyan sudar) of the tenoyim on a layered gold-edged cartouche card, aubergine paper, walnut",
-  "ornaments": [],
-  "lines": [
-    {
-      "id": "small-1",
-      "role": "small",
-      "text": "בס״ד",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 24,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 188,
-      "line_height": 1.2,
-      "align": "center"
+ "id": "T16",
+ "title": "T16 Tenoyim - The Kinyan Handkerchief",
+ "status": "new",
+ "category": "tenoyim",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/T16/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/card/tks-013",
+ "idea": "The kinyan handkerchief (kinyan sudar) of the tenoyim on a layered gold-edged cartouche card, aubergine paper, walnut",
+ "ornaments": [],
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "בס״ד",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 24,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 188,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "בשבח והודיה להשי״ת הננו מתכבדים להזמין",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 28,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 230,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "את קרובינו ומכירינו להשתתף בשמחתינו",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 28,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 264,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 38,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 314,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "עב״ג הכלה מרים תחי׳",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 38,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 358,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "שמחת\nתנאים",
+   "font": "Shlomo Bold",
+   "size": 186,
+   "color": "#3e1430",
+   "x": 505,
+   "y": 545,
+   "line_height": 0.95,
+   "align": "center"
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 28,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 732,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "big-3",
+   "role": "big",
+   "text": "ביום ה׳ פרשת וישב",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 44,
+   "color": "#735521",
+   "x": 505,
+   "y": 780,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "כ״ג כסלו תשפ״ז",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 28,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 816,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "Thursday, December 3, 2026",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 28,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 850,
+   "dir": "ltr",
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "big-4",
+   "role": "big",
+   "text": "באולם ארמון",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 44,
+   "color": "#735521",
+   "x": 505,
+   "y": 906,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "1250 Ocean Ave  |  Brooklyn, NY",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 28,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 948,
+   "dir": "ltr",
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "בשעה 8:30 בערב",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 28,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 982,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "small-7",
+   "role": "small",
+   "text": "ידידינו המצפים לבואכם",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 25,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 1020,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "small-8",
+   "role": "small",
+   "text": "משפחות",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 25,
+   "color": "#2e2420",
+   "x": 505,
+   "y": 1052,
+   "line_height": 1.2,
+   "align": "center"
+  },
+  {
+   "id": "script-1",
+   "role": "script",
+   "text": "כהן ושטערן",
+   "font": "Shlomo Bold",
+   "size": 56,
+   "color": "#3e1430",
+   "x": 505,
+   "y": 1100,
+   "line_height": 1.2,
+   "align": "center"
+  }
+ ],
+ "options": [
+  {
+   "id": "M1",
+   "label": "MZ Tall 08 (thin tall)",
+   "note": "Our new thin tall headline; names in the body bold face, Frank Ruhl Libre Bold",
+   "swatch": "#3e1430",
+   "set": {
+    "headline": {
+     "font": "MZ Tall 08",
+     "size": 205.3
     },
-    {
-      "id": "small-2",
-      "role": "small",
-      "text": "בשבח והודיה להשי״ת הננו מתכבדים להזמין",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 28,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 230,
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "small-3",
-      "role": "small",
-      "text": "את קרובינו ומכירינו להשתתף בשמחתינו",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 28,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 264,
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "big-1",
-      "role": "big",
-      "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 38,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 314,
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "big-2",
-      "role": "big",
-      "text": "עב״ג הכלה מרים תחי׳",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 38,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 358,
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "headline",
-      "role": "headline",
-      "text": "שמחת\nתנאים",
-      "font": "Shlomo Bold",
-      "size": 186,
-      "color": "#3e1430",
-      "x": 505,
-      "y": 545,
-      "line_height": 0.95,
-      "align": "center"
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 28,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 732,
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "big-3",
-      "role": "big",
-      "text": "ביום ה׳ פרשת וישב",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 44,
-      "color": "#735521",
-      "x": 505,
-      "y": 780,
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "small-5",
-      "role": "small",
-      "text": "כ״ג כסלו תשפ״ז",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 28,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 816,
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "english-1",
-      "role": "english",
-      "text": "Thursday, December 3, 2026",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 28,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 850,
-      "dir": "ltr",
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "big-4",
-      "role": "big",
-      "text": "באולם ארמון",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 44,
-      "color": "#735521",
-      "x": 505,
-      "y": 906,
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "english-2",
-      "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 28,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 948,
-      "dir": "ltr",
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "בשעה 8:30 בערב",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 28,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 982,
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "small-7",
-      "role": "small",
-      "text": "ידידינו המצפים לבואכם",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 25,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 1020,
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "small-8",
-      "role": "small",
-      "text": "משפחות",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 25,
-      "color": "#2e2420",
-      "x": 505,
-      "y": 1052,
-      "line_height": 1.2,
-      "align": "center"
-    },
-    {
-      "id": "script-1",
-      "role": "script",
-      "text": "כהן ושטערן",
-      "font": "Shlomo Bold",
-      "size": 56,
-      "color": "#3e1430",
-      "x": 505,
-      "y": 1100,
-      "line_height": 1.2,
-      "align": "center"
+    "script-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 55.2
     }
-  ],
-  "options": [
-    {
-      "id": "F1",
-      "label": "Shlomo Bold",
-      "note": "His classic sefer type (tks-013): heavy, dignified, reads like the shtar itself. (Claude's pick)",
-      "swatch": "#3e1430",
-      "set": {}
+   }
+  },
+  {
+   "id": "M2",
+   "label": "MZ Light 05 (thin light)",
+   "note": "Our new thin light headline; names in the body bold face, Frank Ruhl Libre Bold",
+   "swatch": "#3e1430",
+   "set": {
+    "headline": {
+     "font": "MZ Light 05",
+     "size": 204.5
     },
-    {
-      "id": "F2",
-      "label": "Frank Ruhl Black",
-      "note": "Same family as the small text - calm, but no hero.",
-      "swatch": "#3e1430",
-      "set": {
-        "headline": {
-          "font": "Frank Ruhl Libre Black"
-        },
-        "script-1": {
-          "font": "Frank Ruhl Libre Black"
-        }
-      }
-    },
-    {
-      "id": "F3",
-      "label": "Keter YG Bold",
-      "note": "His stone-slab classic (tcs-001): elegant, lighter.",
-      "swatch": "#3e1430",
-      "set": {
-        "headline": {
-          "font": "Keter YG Bold"
-        },
-        "script-1": {
-          "font": "Keter YG Bold"
-        }
-      }
-    },
-    {
-      "id": "F4",
-      "label": "Hadassah Bold",
-      "note": "Heavy block (tbs-051): rounder, more modern.",
-      "swatch": "#3e1430",
-      "set": {
-        "headline": {
-          "font": "Hadassah Bold"
-        },
-        "script-1": {
-          "font": "Hadassah Bold"
-        }
-      }
-    },
-    {
-      "id": "F5",
-      "label": "David Libre Bold",
-      "note": "Clean classic, the most plain.",
-      "swatch": "#3e1430",
-      "set": {
-        "headline": {
-          "font": "David Libre Bold"
-        },
-        "script-1": {
-          "font": "David Libre Bold"
-        }
-      }
-    },
-    {
-      "id": "C1",
-      "label": "Shlomo Bold - navy",
-      "note": "Same font, deep navy instead of aubergine.",
-      "swatch": "#1f2a44",
-      "set": {
-        "headline": {
-          "color": "#1f2a44"
-        },
-        "script-1": {
-          "color": "#1f2a44"
-        }
-      }
-    },
-    {
-      "id": "C2",
-      "label": "Shlomo Bold - black + bronze",
-      "note": "Same font, near-black with bronze day/hall.",
-      "swatch": "#1c1714",
-      "set": {
-        "headline": {
-          "color": "#1c1714"
-        },
-        "script-1": {
-          "color": "#1c1714"
-        },
-        "big-3": {
-          "color": "#6b4a22"
-        },
-        "big-4": {
-          "color": "#6b4a22"
-        }
-      }
+    "script-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 58.1
     }
-  ]
+   }
+  },
+  {
+   "id": "M3",
+   "label": "MZ Narrow 07 (heavy narrow)",
+   "note": "Our new heavy narrow headline; names in the body bold face, Frank Ruhl Libre Bold",
+   "swatch": "#3e1430",
+   "set": {
+    "headline": {
+     "font": "MZ Narrow 07",
+     "size": 197.1
+    },
+    "script-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 49.8
+    }
+   }
+  },
+  {
+   "id": "F1",
+   "label": "Shlomo Bold",
+   "note": "His classic sefer type (tks-013): heavy, dignified, reads like the shtar itself. (Claude's pick)",
+   "swatch": "#3e1430",
+   "set": {}
+  },
+  {
+   "id": "F2",
+   "label": "Frank Ruhl Black",
+   "note": "Same family as the small text - calm, but no hero.",
+   "swatch": "#3e1430",
+   "set": {
+    "headline": {
+     "font": "Frank Ruhl Libre Black"
+    },
+    "script-1": {
+     "font": "Frank Ruhl Libre Black"
+    }
+   }
+  },
+  {
+   "id": "F3",
+   "label": "Keter YG Bold",
+   "note": "His stone-slab classic (tcs-001): elegant, lighter.",
+   "swatch": "#3e1430",
+   "set": {
+    "headline": {
+     "font": "Keter YG Bold"
+    },
+    "script-1": {
+     "font": "Keter YG Bold"
+    }
+   }
+  },
+  {
+   "id": "F4",
+   "label": "Hadassah Bold",
+   "note": "Heavy block (tbs-051): rounder, more modern.",
+   "swatch": "#3e1430",
+   "set": {
+    "headline": {
+     "font": "Hadassah Bold"
+    },
+    "script-1": {
+     "font": "Hadassah Bold"
+    }
+   }
+  },
+  {
+   "id": "F5",
+   "label": "David Libre Bold",
+   "note": "Clean classic, the most plain.",
+   "swatch": "#3e1430",
+   "set": {
+    "headline": {
+     "font": "David Libre Bold"
+    },
+    "script-1": {
+     "font": "David Libre Bold"
+    }
+   }
+  },
+  {
+   "id": "C1",
+   "label": "Shlomo Bold - navy",
+   "note": "Same font, deep navy instead of aubergine.",
+   "swatch": "#1f2a44",
+   "set": {
+    "headline": {
+     "color": "#1f2a44"
+    },
+    "script-1": {
+     "color": "#1f2a44"
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "label": "Shlomo Bold - black + bronze",
+   "note": "Same font, near-black with bronze day/hall.",
+   "swatch": "#1c1714",
+   "set": {
+    "headline": {
+     "color": "#1c1714"
+    },
+    "script-1": {
+     "color": "#1c1714"
+    },
+    "big-3": {
+     "color": "#6b4a22"
+    },
+    "big-4": {
+     "color": "#6b4a22"
+    }
+   }
+  }
+ ]
 }
