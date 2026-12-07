@@ -192,7 +192,8 @@
       const st = $('#eStage'), s = scaleOf(); st.innerHTML = '';
       const view = renderCanvas({ ...d0, lines }, s, {});
       st.appendChild(view);
-      st.insertAdjacentHTML('beforeend', `<div id="eGuide" style="display:none;position:absolute;top:0;bottom:0;left:${cx * s}px;width:0;border-left:1px dashed #e8463a;pointer-events:none"></div>`);
+      st.insertAdjacentHTML('beforeend', `<div id="eGuide" style="display:none;position:absolute;top:0;bottom:0;left:${cx * s}px;width:0;border-left:1px dashed #e8463a;pointer-events:none"></div>
+        <div id="eGuideH" style="display:none;position:absolute;left:0;right:0;height:0;border-top:1px dashed #e8463a;pointer-events:none"></div>`);
       view.querySelectorAll('.ln').forEach(el => {
         const LL = lines.find(l => l.id === el.dataset.id);
         if (LL && LL.align !== 'right') { el.style.left = LL.x + 'px'; el.style.width = 'max-content'; el.style.transform = `translate(-50%,-50%)${LL.rotate ? ` rotate(${LL.rotate}deg)` : ''}`; el.style.rotate = ''; }
@@ -208,19 +209,23 @@
           const sx = ev.clientX, sy = ev.clientY; let moved = false;
           el.setPointerCapture(ev.pointerId);
           const mv = e => {
-            let dx = (e.clientX - sx) / s; const dy = (e.clientY - sy) / s;
+            let dx = (e.clientX - sx) / s; let dy = (e.clientY - sy) / s;
             if (!moved && Math.hypot(dx, dy) < 2) return;
             if (!moved) { push(); moved = true; }
             const me = start.find(t => t[0].id === id); let snap = false;
             if (me && Math.abs(me[1] + dx - cx) < 8) { dx = cx - me[1]; snap = true; }
             $('#eGuide').style.display = snap ? 'block' : 'none';
+            // snap level with another line (so two lines side by side sit exactly straight)
+            let snapY = null;
+            if (me) { const ids = new Set(start.map(t => t[0].id)); for (const o of lines) { if (ids.has(o.id)) continue; if (Math.abs(me[2] + dy - o.y) < 7) { dy = o.y - me[2]; snapY = o.y; break; } } }
+            const gh = $('#eGuideH'); gh.style.display = snapY === null ? 'none' : 'block'; if (snapY !== null) gh.style.top = (snapY * s) + 'px';
             start.forEach(([L, ox, oy], i) => {
               L.x = Math.round(ox + dx); L.y = Math.round(oy + dy); const E = els[i]; if (!E) return;
               if (L.align === 'right') E.style.right = (1080 - L.x) + 'px'; else E.style.left = L.x + 'px';
               E.style.top = L.y + 'px';
             });
           };
-          const up = () => { el.removeEventListener('pointermove', mv); el.removeEventListener('pointerup', up); $('#eGuide').style.display = 'none'; draw(); panel(); words(); };
+          const up = () => { el.removeEventListener('pointermove', mv); el.removeEventListener('pointerup', up); $('#eGuide').style.display = 'none'; $('#eGuideH').style.display = 'none'; draw(); panel(); words(); };
           el.addEventListener('pointermove', mv); el.addEventListener('pointerup', up);
         });
       });
@@ -272,7 +277,15 @@
         <p class="muted" style="margin:0 0 6px">On a computer you can also hold Shift and click lines.</p>`;
     const moveRow = () => `<div class="row" style="margin-top:8px">Move
           <button data-mv="-1,0">←</button><button data-mv="1,0">→</button><button data-mv="0,-1">↑</button><button data-mv="0,1">↓</button>
-          <span class="muted">(Shift = 10px)</span> <button id="lCtr">Centre</button> <button id="lEq">↕ Equal spacing</button></div>`;
+          <span class="muted">(Shift = 10px)</span> <button id="lCtr">Centre</button> <button id="lEq">↕ Equal spacing</button></div>
+        <div class="row" style="margin-top:6px"><button id="lSpr" title="More space between the lines, from the top line down">⇕ Spread out</button><button id="lTgt" title="Less space between the lines">⇕ Pull together</button>
+          ${picked().length > 1 ? '<button id="lLvl" title="Put the picked lines at the same height, side by side">⟷ Same height</button><button id="lJoin" title="Make the picked lines one line">⊕ Join into one line</button>' : ''}</div>
+        <p class="muted" style="margin:4px 0 0">Spread / Pull work on the picked lines (or the whole design if none are picked). The top line stays put.</p>`;
+    function spread(k) {
+      let g = picked(); if (g.length < 2) g = lines.slice(); push();
+      const top = Math.min(...g.map(l => l.y)); g.forEach(l => { l.y = Math.round(top + (l.y - top) * k); });
+      draw(); panel(); toast(k > 1 ? 'Spread out' : 'Pulled together');
+    }
     function bindCommon(box, group) {
       $('#eMulti').onclick = () => { multi = !multi; panel(); };
       $('#eAll').onclick = () => { sels = new Set(lines.map(l => l.id)); sel = lines[0].id; draw(); panel(); };
@@ -280,6 +293,15 @@
       box.querySelectorAll('[data-mv]').forEach(b => b.onclick = ev => { const [dx, dy] = b.dataset.mv.split(',').map(Number), k = ev.shiftKey ? 10 : 1; push(); group().forEach(l => { l.x += dx * k; l.y += dy * k; }); draw(); panel(); });
       $('#lCtr').onclick = () => { push(); group().forEach(l => { l.x = cx; }); draw(); panel(); };
       $('#lEq').onclick = equalSpacing;
+      $('#lSpr').onclick = () => spread(1.05); $('#lTgt').onclick = () => spread(0.95);
+      if ($('#lLvl')) $('#lLvl').onclick = () => { const g = picked(), ref = cur() || g[0]; push(); g.forEach(l => { l.y = ref.y; }); draw(); panel(); toast('Same height - drag one to place them'); };
+      if ($('#lJoin')) $('#lJoin').onclick = () => {
+        const g = picked().slice().sort((a, b) => a.y - b.y || b.x - a.x); if (g.length < 2) return;
+        if (!confirm(`Join ${g.length} lines into one line:\n"${g.map(l => l.text.replace(/\n/g, ' ')).join(' ')}"?`)) return;
+        push(); const keep = g[0]; keep.text = g.map(l => l.text.replace(/\n/g, ' ')).join(' '); keep.x = cx;
+        const drop = new Set(g.slice(1).map(l => l.id)); lines = lines.filter(l => !drop.has(l.id));
+        sels = new Set([keep.id]); sel = keep.id; draw(); panel(); words(); toast('Joined into ' + keep.id);
+      };
     }
 
     function panel() {
