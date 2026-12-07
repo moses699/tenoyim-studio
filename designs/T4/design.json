@@ -75,7 +75,7 @@
    "id": "headline",
    "role": "headline",
    "text": "שמחת\nתנאים",
-   "font": "Ellinia CLM Bold",
+   "font": "Secular One",
    "size": 185,
    "color": "#1f2a48",
    "y": 520,
@@ -173,7 +173,7 @@
    "id": "script-1",
    "role": "script",
    "text": "משפחות כהן - שטערן",
-   "font": "Ellinia CLM Bold",
+   "font": "Secular One",
    "size": 40,
    "color": "#1f2a48",
    "y": 994,
@@ -238,7 +238,14 @@
    "label": "Ellinia CLM Bold",
    "note": "Elegant thin-modern in deep navy: calm, like the silk. (Claude's pick)",
    "swatch": "#1f2a48",
-   "set": {}
+   "set": {
+    "headline": {
+     "font": "Ellinia CLM Bold"
+    },
+    "script-1": {
+     "font": "Ellinia CLM Bold"
+    }
+   }
   },
   {
    "id": "F2",
@@ -283,30 +290,18 @@
    }
   },
   {
-   "id": "F5",
-   "label": "Secular One",
-   "note": "Modern heavy: strongest.",
-   "swatch": "#1f2a48",
-   "set": {
-    "headline": {
-     "font": "Secular One"
-    },
-    "script-1": {
-     "font": "Secular One"
-    }
-   }
-  },
-  {
    "id": "C1",
    "label": "Ellinia CLM Bold - champagne gold",
    "note": "Same font, the gold of the second ribbon.",
    "swatch": "#7a5a20",
    "set": {
     "headline": {
-     "color": "#7a5a20"
+     "color": "#7a5a20",
+     "font": "Ellinia CLM Bold"
     },
     "script-1": {
-     "color": "#7a5a20"
+     "color": "#7a5a20",
+     "font": "Ellinia CLM Bold"
     }
    }
   },
@@ -317,10 +312,12 @@
    "swatch": "#1c1714",
    "set": {
     "headline": {
-     "color": "#1c1714"
+     "color": "#1c1714",
+     "font": "Ellinia CLM Bold"
     },
     "script-1": {
-     "color": "#1c1714"
+     "color": "#1c1714",
+     "font": "Ellinia CLM Bold"
     }
    }
   }

@@ -542,3 +542,9 @@ L113 (Dec 7, B2 picture gate - hard fail): NOTHING may rest on seforim - no hat,
 L114 (Dec 7, B16 tas): the image model put a CROSS finial on the Torah crown (Christian crown shape). Any crown, Torah crown or
   breastplate: write 'a small crown topped by a plain round silver ball, NO cross, no fleur-de-lis' - and check every crown at 1:1
   before the gate. A cross anywhere is a hard fail (retouch it out or redo).
+L115 (Dec 7, Moshe 14:19: "in future the main image always shows the option u pick as part of the approved loop"): the MAIN look
+  (design.lines - what the front page and the first view show) is always the option we judge the best fit for his style and our
+  rules, never just the first one built. Build P1 as that pick; if a later option fits better (or the checker says so), make it the
+  main with `python3 tools/promote.py ID OPTION "reason"` - it keeps the old main as an option, keeps every other option looking
+  the same, and writes the changes.md row. The checker scores the main, so pick it before the check. Done for tenoyim Dec 7:
+  E1 -> Frank Ruhl Black (F2), G0 -> MZ Narrow 01 (M2), T4 -> Secular One (F5); the other 10 mains already fit his types.

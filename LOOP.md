@@ -13,6 +13,8 @@ Position is kept in STATE.md (next design, round, last score). Every round is lo
    "a matching pair, one on the left and one on the right"; diagonal: "one in the top-left corner and its echo in the
    bottom-right corner". Always: card blank, nothing cut by any edge, no people / hands / letters.
 2a. PICTURE GATE (L90): an INDEPENDENT agent scores the bare picture (V1-V5, 40 points) against his cards AND our own
+
+- MAIN = THE PICK (L115): before the independent check, the option that best fits his style becomes the main look (build it as P1, or `tools/promote.py ID OPT "reason"`). The front page always shows the pick.
    backgrounds of the category, and says GO / NO-GO. NO-GO -> new picture before any text is built (pictures are the
    biggest loss: B5 89, B7 88, B8 84 all lost most on V4/V5).
 2. LOOK at the picture (V1-V4). Anything below full -> ONE fix prompt ("keep this exact image, only one change: ...") -> look

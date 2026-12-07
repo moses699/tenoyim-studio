@@ -5573,5 +5573,401 @@
    "תנאים": 1.761
   },
   "batch": "batch5"
+ },
+ {
+  "name": "MZ Hand 01",
+  "file": "MZ-Hand-01.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "BAYabiaOmer",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 97.8,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.65,
+   "תנאים": 2.201
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 02",
+  "file": "MZ-Hand-02.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "LiaJulliet",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 96.9,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.643,
+   "תנאים": 2.98
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 03",
+  "file": "MZ-Hand-03.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "FbJuggling",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 97.5,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.456,
+   "תנאים": 2.819
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 04",
+  "file": "MZ-Hand-04.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "LiaMichal-Kasov-Regular-4",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 99.0,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.76,
+   "תנאים": 2.27
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 05",
+  "file": "MZ-Hand-05.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "LiaAnita",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 97.5,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.696,
+   "תנאים": 2.19
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 06",
+  "file": "MZ-Hand-06.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "FbAspaklarya",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 99.3,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.686,
+   "תנאים": 2.261
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 07",
+  "file": "MZ-Hand-07.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "FbMelatefMudgash",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 99.8,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.545,
+   "תנאים": 2.099
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 08",
+  "file": "MZ-Hand-08.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "FbTeva",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 99.3,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.6,
+   "תנאים": 2.904
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 09",
+  "file": "MZ-Hand-09.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "FbLiddar-Bold_0",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 98.0,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.23,
+   "תנאים": 2.616
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 10",
+  "file": "MZ-Hand-10.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "BAYabiaOmer",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 97.6,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.451,
+   "תנאים": 2.027
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 11",
+  "file": "MZ-Hand-11.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "FbTeva",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 96.9,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.131,
+   "תנאים": 2.604
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 12",
+  "file": "MZ-Hand-12.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "LiaMichal-Kasov-Regular-4",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 97.4,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.05,
+   "תנאים": 2.517
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 13",
+  "file": "MZ-Hand-13.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "LiaJulliet",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 93.1,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.695,
+   "תנאים": 3.071
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 14",
+  "file": "MZ-Hand-14.ttf",
+  "kind": "script",
+  "letters": "script",
+  "like_his_family": "FbJuggling",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 97.7,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.209,
+   "תנאים": 2.712
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Mix 064",
+  "file": "MZ-Mix-064.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "Mugrabi",
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "judge_score": 90.8,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.487,
+   "תנאים": 2.74
+  },
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Mix 065",
+  "file": "MZ-Mix-065.ttf",
+  "kind": "high-contrast-display",
+  "letters": "sefer",
+  "like_his_family": "PublicoBanner",
+  "jobs": [
+   "headline"
+  ],
+  "judge_score": 91.9,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.153,
+   "תנאים": 2.355
+  },
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Mix 066",
+  "file": "MZ-Mix-066.ttf",
+  "kind": "high-contrast-display",
+  "letters": "block",
+  "like_his_family": "FbSocializm",
+  "jobs": [
+   "headline"
+  ],
+  "judge_score": 92.3,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.509,
+   "תנאים": 2.884
+  },
+  "batch": "batch6"
+ },
+ {
+  "name": "MZ Mix 067",
+  "file": "MZ-Mix-067.ttf",
+  "kind": "light-modern",
+  "letters": "block",
+  "like_his_family": "FbJabutinskiHebEng",
+  "jobs": [
+   "body",
+   "small lines"
+  ],
+  "judge_score": 94.8,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.401,
+   "תנאים": 2.714
+  },
+  "batch": "batch6"
  }
 ]

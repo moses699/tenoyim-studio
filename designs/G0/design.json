@@ -75,7 +75,7 @@
    "id": "headline",
    "role": "headline",
    "text": "שמחת\nתנאים",
-   "font": "Bellefair",
+   "font": "MZ Narrow 01",
    "size": 190,
    "color": "#3c4655",
    "y": 556,
@@ -198,7 +198,7 @@
    "role": "script",
    "text": "כהן ושטערן",
    "font": "Frank Ruhl Libre Bold",
-   "size": 50,
+   "size": 50.0,
    "color": "#3c4655",
    "y": 1118,
    "x": 630,
@@ -218,22 +218,6 @@
     "headline": {
      "font": "MZ Light 05",
      "size": 172.8
-    },
-    "script-1": {
-     "font": "Frank Ruhl Libre Bold",
-     "size": 50.0
-    }
-   }
-  },
-  {
-   "id": "M2",
-   "label": "MZ Narrow 01 (heavy narrow)",
-   "note": "Our new heavy narrow headline; names in the body bold face, Frank Ruhl Libre Bold",
-   "swatch": "#3c4655",
-   "set": {
-    "headline": {
-     "font": "MZ Narrow 01",
-     "size": 215.4
     },
     "script-1": {
      "font": "Frank Ruhl Libre Bold",
@@ -262,7 +246,12 @@
    "label": "Bellefair",
    "note": "Light, elegant classic in slate grey: soft like the porcelain doves. (Claude's pick)",
    "swatch": "#3c4655",
-   "set": {}
+   "set": {
+    "headline": {
+     "font": "Bellefair",
+     "size": 190
+    }
+   }
   },
   {
    "id": "F2",
@@ -271,7 +260,8 @@
    "swatch": "#3c4655",
    "set": {
     "headline": {
-     "font": "Keter YG Bold"
+     "font": "Keter YG Bold",
+     "size": 190
     },
     "script-1": {
      "font": "Keter YG Bold"
@@ -300,7 +290,8 @@
    "swatch": "#3c4655",
    "set": {
     "headline": {
-     "font": "Bona Nova Bold"
+     "font": "Bona Nova Bold",
+     "size": 190
     },
     "script-1": {
      "font": "Bona Nova Bold"
@@ -314,7 +305,8 @@
    "swatch": "#3c4655",
    "set": {
     "headline": {
-     "font": "Hillel CLM Medium"
+     "font": "Hillel CLM Medium",
+     "size": 190
     },
     "script-1": {
      "font": "Hillel CLM Medium"
@@ -328,7 +320,9 @@
    "swatch": "#735521",
    "set": {
     "headline": {
-     "color": "#735521"
+     "color": "#735521",
+     "font": "Bellefair",
+     "size": 190
     },
     "script-1": {
      "color": "#735521"
@@ -342,7 +336,9 @@
    "swatch": "#1f2a44",
    "set": {
     "headline": {
-     "color": "#1f2a44"
+     "color": "#1f2a44",
+     "font": "Bellefair",
+     "size": 190
     },
     "script-1": {
      "color": "#1f2a44"
