@@ -476,3 +476,7 @@ L100 (Dec 7 07:00, W1 badeken: 4 pictures, gate 27 / 24 / 35 / 32): an object th
   stand) easily turns into a figure, ghost or tombstone. Never put a cloth over an upright arched card. Before a new picture, a
   separate CONCEPT PLANNER agent (knows all rules, SCORES and both contact sheets) proposes the concept and the exact prompt;
   the maker generates, then the picture gate judges. The maker no longer invents concepts alone.
+
+L101 (Dec 7 07:50, picture gate on W6): check the HALACHA / MINHAG behind an object before using it - the 'chassan's crown' clashes
+  with the post-Churban ban on bridegrooms' crowns (Mishnah Sotah 9:14). Same family as L94 (indoor chuppah, covered mirror).
+  W6's crown concept waits for Moshe.
