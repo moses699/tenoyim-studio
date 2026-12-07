@@ -4,7 +4,7 @@ Read before every new design or remake. One line per design: ID | category | MAI
 
 ## Tenoyim (checked Dec 6)
 D1 | tenoyim | THE PLATE IS THE CARD: gold-rimmed oval platter on a stand + jagged shards of the mothers' plate | the mothers break the plate (Dec 7 remade)
-E1 | tenoyim | shtar on a writing slope + wax seal stamp | the written conditions
+E1 | tenoyim | THE SHTAR AND THE WITNESSES: deckled parchment shtar in a walnut block + two quills in crystal inkwells (symmetric pair) | the written conditions, signed before two witnesses (Dec 7 remade)
 F1 | tenoyim | Jerusalem Old City at dawn through a stone window (almond twig) | remember Jerusalem
 G0 | tenoyim | TWO PORCELAIN DOVES facing each other on a marble mantel | the pair, 'yonasi' (Dec 6, new)
 T1R | tenoyim | calla lilies on green velvet | the only flower design in tenoyim
