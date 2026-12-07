@@ -4,6 +4,7 @@ Every save to this repository starts with a WHO code in [brackets]: in the commi
 |---|---|---|
 | [MOSHE] | Moshe | voice notes from the studio website, or edits on GitHub |
 | [DESIGNER] | the designer | voice notes from the studio website (his own GitHub key) |
+| [YAAKOV] | Yaakov | voice notes, picks and editor saves from the studio website (his own GitHub key) |
 | [DESIGNER-AI] | the designer's ChatGPT (Codex) or Claude (Code) | design changes it makes for him |
 | [CLAUDE-MAIN] | Claude, Moshe's main chat (rules, rule books, studio website, new designs) | uploads through Moshe's Chrome |
 | [CLAUDE-2] | Claude, Moshe's second chat (more designs) | uploads through Moshe's Chrome |

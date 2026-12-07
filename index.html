@@ -264,7 +264,7 @@ const b64 = s => btoa(unescape(encodeURIComponent(s)));
 const getWho = () => { try { return localStorage.getItem('whoCode') || ''; } catch (e) { return ''; } };
 const getLogin = () => { try { return localStorage.getItem('ghLogin') || ''; } catch (e) { return ''; } };
 async function rememberLogin(tok) { try { const u = await fetch('https://api.github.com/user', { headers: { Authorization: 'Bearer ' + tok } }).then(r => r.json()); if (u.login) localStorage.setItem('ghLogin', u.login); } catch (e) {} }
-const WHO_OPTS = `<option value="">Who are you?</option><option value="MOSHE">Moshe</option><option value="DESIGNER">The designer</option>`;
+const WHO_OPTS = `<option value="">Who are you?</option><option value="MOSHE">Moshe</option><option value="DESIGNER">The designer</option><option value="YAAKOV">Yaakov</option>`;
 async function saveToGitHub(path, text, message) {
   const tok = getTok(); if (!tok) throw new Error('not connected');
   const r = await fetch(`${REPO_API}/contents/${path.split('/').map(encodeURIComponent).join('/')}`, {
@@ -479,7 +479,7 @@ function setupPage() {
   </div>`;
   if (getWho()) $('#whoIn2').value = getWho();
   $('#connBtn2').onclick = async () => {
-    const m = $('#tokMsg2'); const who = $('#whoIn2').value; if (!who) { m.className = 'state bad'; m.textContent = 'Pick who you are first (Moshe or the designer).'; return; }
+    const m = $('#tokMsg2'); const who = $('#whoIn2').value; if (!who) { m.className = 'state bad'; m.textContent = 'Pick who you are first (Moshe, the designer or Yaakov).'; return; }
     localStorage.setItem('whoCode', who);
     const tok = $('#tokIn2').value.trim(); if (!tok) return; m.className = 'state'; m.textContent = 'Checking...';
     try {
