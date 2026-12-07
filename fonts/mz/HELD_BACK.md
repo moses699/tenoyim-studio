@@ -9,3 +9,8 @@ Narrow for "אויפרוף" on bavarfen cards: MZ Narrow 08 (heavy, 2.16 em) and
 ## Batch 6 (Dec 7 2026)
 Installed: MZ Hand 01-14 (Hebrew cursive handwriting, kind "script") and MZ Mix 064-067. Checked here: 27 letters, ׳ ״ |, 0-9, A-Z, metrics 950/-340.
 Note: in the Hand fonts ״ sits high and loose ("נ"י" reads as נ "י at small size) - use them for a family/signature line without ״, or for one-word names; not for "נ״י"/"וב״ב" lines.
+
+## Batch 7 (Dec 7 2026)
+Installed: MZ Hand 15-26. Checked here: 27 letters, ׳ ״ |, 0-9, A-Z, metrics 950/-340.
+MZ Hand 23 and 26 are hand-PRINT (block letters by hand) and set ״ tight - usable for warm name lines ("יוסף נ״י").
+The other ten are Hebrew cursive like batch 6: ״ sits loose, so family/signature lines without ״ only.

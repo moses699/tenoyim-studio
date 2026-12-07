@@ -5969,5 +5969,281 @@
    "תנאים": 2.714
   },
   "batch": "batch6"
+ },
+ {
+  "name": "MZ Hand 15",
+  "file": "MZ-Hand-15.ttf",
+  "kind": "script",
+  "letters": "cursive handwriting",
+  "like_his_family": "FbMelatefMudgash",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 99.7,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.838,
+   "תנאים": 2.34
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
+ },
+ {
+  "name": "MZ Hand 16",
+  "file": "MZ-Hand-16.ttf",
+  "kind": "script",
+  "letters": "cursive handwriting",
+  "like_his_family": "LiaAnita",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 99.3,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.792,
+   "תנאים": 2.293
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
+ },
+ {
+  "name": "MZ Hand 17",
+  "file": "MZ-Hand-17.ttf",
+  "kind": "script",
+  "letters": "cursive handwriting",
+  "like_his_family": "FbLiddar-Bold_0",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 98.8,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.116,
+   "תנאים": 2.634
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
+ },
+ {
+  "name": "MZ Hand 18",
+  "file": "MZ-Hand-18.ttf",
+  "kind": "script",
+  "letters": "cursive handwriting",
+  "like_his_family": "FbTeva",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 98.5,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.82,
+   "תנאים": 3.136
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
+ },
+ {
+  "name": "MZ Hand 19",
+  "file": "MZ-Hand-19.ttf",
+  "kind": "script",
+  "letters": "cursive handwriting",
+  "like_his_family": "BAYabiaOmer",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 97.9,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.569,
+   "תנאים": 2.116
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
+ },
+ {
+  "name": "MZ Hand 20",
+  "file": "MZ-Hand-20.ttf",
+  "kind": "script",
+  "letters": "cursive handwriting",
+  "like_his_family": "FbJuggling",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 98.0,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.418,
+   "תנאים": 2.828
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
+ },
+ {
+  "name": "MZ Hand 21",
+  "file": "MZ-Hand-21.ttf",
+  "kind": "script",
+  "letters": "cursive handwriting",
+  "like_his_family": "LiaJulliet",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 98.1,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.564,
+   "תנאים": 2.938
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
+ },
+ {
+  "name": "MZ Hand 22",
+  "file": "MZ-Hand-22.ttf",
+  "kind": "script",
+  "letters": "cursive handwriting",
+  "like_his_family": "FbMelatefMudgash",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 98.8,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.662,
+   "תנאים": 2.264
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
+ },
+ {
+  "name": "MZ Hand 23",
+  "file": "MZ-Hand-23.ttf",
+  "kind": "script",
+  "letters": "hand-print (block letters written by hand)",
+  "like_his_family": "FbLiddar-Bold_0",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 94.9,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.116,
+   "תנאים": 2.485
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
+ },
+ {
+  "name": "MZ Hand 24",
+  "file": "MZ-Hand-24.ttf",
+  "kind": "script",
+  "letters": "cursive handwriting",
+  "like_his_family": "BAYabiaOmer",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 97.8,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.757,
+   "תנאים": 2.36
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
+ },
+ {
+  "name": "MZ Hand 25",
+  "file": "MZ-Hand-25.ttf",
+  "kind": "script",
+  "letters": "cursive handwriting",
+  "like_his_family": "LiaMichal-Kasov-Regular-4",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 98.1,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.893,
+   "תנאים": 2.403
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
+ },
+ {
+  "name": "MZ Hand 26",
+  "file": "MZ-Hand-26.ttf",
+  "kind": "script",
+  "letters": "hand-print (block letters written by hand)",
+  "like_his_family": "FbAspaklarya",
+  "jobs": [
+   "names (handwriting)",
+   "short headline words"
+  ],
+  "judge_score": 98.0,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.116,
+   "תנאים": 2.485
+  },
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "light-modern"
+  ],
+  "batch": "batch7"
  }
 ]
