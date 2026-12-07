@@ -10,7 +10,8 @@ def diff(a_lines, b_lines):
     return st
 os.makedirs(f'{R}/designs/{ID}', exist_ok=True)
 old = f'{R}/designs/{ID}/background.jpg'
-if os.path.exists(old) and sp.get('keep_old_bg'):
+import filecmp
+if os.path.exists(old) and sp.get('keep_old_bg') and not filecmp.cmp(old, f'{src}/background.jpg', shallow=False):  # re-post: no duplicate copy
     n = 1
     while os.path.exists(f'{R}/designs/{ID}/background_v{n}.jpg'): n += 1
     shutil.copy(old, f'{R}/designs/{ID}/background_v{n}.jpg')

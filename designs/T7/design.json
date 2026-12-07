@@ -1,121 +1,135 @@
 {
   "id": "T7",
-  "title": "T7 Tenoyim - The Young Oak",
+  "title": "T7 Tenoyim - What Our Fathers Planted",
   "status": "new",
   "size": [
     1080,
     1440
   ],
   "background": "designs/T7/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/category/tenoyim",
-  "idea": "NEW concept (L82): a young oak sapling in an aged terracotta pot beside a hexagon ivory card on a pale-oak console - at the tenoyim a new family tree is planted, to grow strong. Replaces the pampas vase (decor, a third flower-type design).",
+  "competitor_link": "https://ihopetoseeyou.com/card/tca-004",
+  "idea": "כי היכי דשתלי לי אבהתי שתלי נמי לבראי (Taanis 23a) - Choni haMe'agel saw a man planting a carob tree that gives fruit only after seventy years: 'as my fathers planted for me, so I plant for my children.' At the tenoyim the parents take on the conditions for their children - they plant for the next generation. A young carob tree, lifted with its root ball wrapped in burlap and tied with jute, waits to be planted beside a tall scooped-corner ivory card with a gilt edge, leaning on the wall on a limed-oak potting bench; a wooden trug of ripe carob pods - the fruit of what the fathers planted - at the lower left; pale sage wall, muted evenly. ORIGINAL: the tree shown NOT YET PLANTED, its root ball in burlap - the planting still to come, as the tenoyim are the promise before the wedding; and a garden-room bench, which none of his cards uses. His tenoyim card: opening, the couple (both names in a second face, Frank Sofer), 'שמחת' small over a big 'תנאים' (T9), day + date + time, hall, the families; groups reflowed on the real ink (S5). All text one carob brown.",
   "ornaments": [],
   "lines": [
     {
-      "id": "small-1",
-      "role": "small",
-      "text": "בס״ד",
-      "font": "Rubik Medium",
-      "size": 22,
-      "color": "#2f2a25",
-      "y": 268,
-      "x": 453,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
       "id": "small-2",
       "role": "small",
-      "text": "בשבח והודיה להשי״ת הננו מתכבדים להזמין",
-      "font": "Rubik Medium",
-      "size": 24,
-      "color": "#2f2a25",
-      "y": 306,
-      "x": 453,
+      "text": "בשבח והודיה להשי״ת הננו מתכבדים",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3b2716",
+      "y": 218,
+      "x": 382,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
-      "text": "את קרובינו ומכירינו להשתתף בשמחתינו",
-      "font": "Rubik Medium",
-      "size": 24,
-      "color": "#2f2a25",
-      "y": 338,
-      "x": 453,
+      "text": "להזמין את קרובינו ומכירינו להשתתף",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3b2716",
+      "y": 252,
+      "x": 382,
       "align": "center",
       "line_height": 1.2
     },
     {
-      "id": "big-1",
-      "role": "big",
-      "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
-      "font": "Rubik Bold",
-      "size": 34,
-      "color": "#2f2a25",
-      "y": 390,
-      "x": 453,
+      "id": "small-a",
+      "role": "small",
+      "text": "בשמחת אירוסי בננו החתן",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3b2716",
+      "y": 320,
+      "x": 382,
       "align": "center",
       "line_height": 1.2
     },
     {
-      "id": "big-2",
+      "id": "name-1",
       "role": "big",
-      "text": "עב״ג הכלה מרים תחי׳",
-      "font": "Rubik Bold",
-      "size": 34,
-      "color": "#2f2a25",
-      "y": 432,
-      "x": 453,
+      "text": "יוסף נ״י",
+      "font": "Frank Sofer Bold",
+      "size": 60,
+      "color": "#4a2f18",
+      "letter_spacing": 0,
+      "y": 371,
+      "x": 382,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-b",
+      "role": "small",
+      "text": "עב״ג הכלה",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3b2716",
+      "y": 420,
+      "x": 382,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "big",
+      "text": "מרים תחי׳",
+      "font": "Frank Sofer Bold",
+      "size": 60,
+      "color": "#4a2f18",
+      "letter_spacing": 0,
+      "y": 468,
+      "x": 382,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-0",
+      "role": "script",
+      "text": "שמחת",
+      "font": "Aharoni CLM Bold",
+      "size": 112,
+      "color": "#4a2f18",
+      "y": 563,
+      "x": 382,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
-      "text": "שמחת\nתנאים",
-      "font": "Hillel CLM Medium",
-      "size": 184,
-      "color": "#3d4a24",
-      "y": 598,
-      "line_height": 0.92,
-      "x": 453,
+      "text": "תנאים",
+      "font": "Aharoni CLM Bold",
+      "size": 186,
+      "color": "#4a2f18",
+      "line_height": 0.95,
+      "y": 661,
+      "x": 382,
       "align": "center"
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "Rubik Medium",
-      "size": 25,
-      "color": "#2f2a25",
-      "y": 772,
-      "x": 453,
-      "align": "center",
-      "line_height": 1.2
     },
     {
       "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
-      "font": "Rubik Bold",
-      "size": 42,
-      "color": "#6b4a26",
-      "y": 818,
-      "x": 453,
+      "font": "David Libre Bold",
+      "size": 50,
+      "color": "#3b2716",
+      "y": 779,
+      "x": 382,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
-      "text": "כ״ג כסלו תשפ״ז",
-      "font": "Rubik Medium",
-      "size": 25,
-      "color": "#2f2a25",
-      "y": 858,
-      "x": 453,
+      "text": "כ״ג כסלו תשפ״ז  ·  בשעה 8:30 בערב",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3b2716",
+      "y": 820,
+      "x": 382,
       "align": "center",
       "line_height": 1.2
     },
@@ -125,10 +139,10 @@
       "text": "Thursday, December 3, 2026",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#2f2a25",
-      "y": 890,
+      "color": "#3b2716",
       "dir": "ltr",
-      "x": 453,
+      "y": 859,
+      "x": 382,
       "align": "center",
       "line_height": 1.2
     },
@@ -136,11 +150,11 @@
       "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
-      "font": "Rubik Bold",
-      "size": 42,
-      "color": "#6b4a26",
-      "y": 938,
-      "x": 453,
+      "font": "David Libre Bold",
+      "size": 50,
+      "color": "#3b2716",
+      "y": 944,
+      "x": 382,
       "align": "center",
       "line_height": 1.2
     },
@@ -150,34 +164,22 @@
       "text": "1250 Ocean Ave | Brooklyn, NY",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#2f2a25",
-      "y": 978,
+      "color": "#3b2716",
       "dir": "ltr",
-      "x": 453,
+      "y": 997,
+      "x": 382,
       "align": "center",
       "line_height": 1.2
     },
     {
-      "id": "small-6",
-      "role": "small",
-      "text": "בשעה 8:30 בערב",
-      "font": "Rubik Medium",
-      "size": 24,
-      "color": "#2f2a25",
-      "y": 1010,
-      "x": 453,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-7",
+      "id": "small-8",
       "role": "small",
       "text": "משפחות",
-      "font": "Rubik Medium",
-      "size": 23,
-      "color": "#2f2a25",
-      "y": 1046,
-      "x": 453,
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#3b2716",
+      "y": 1067,
+      "x": 382,
       "align": "center",
       "line_height": 1.2
     },
@@ -185,11 +187,12 @@
       "id": "script-1",
       "role": "script",
       "text": "כהן ושטערן",
-      "font": "Hillel CLM Medium",
-      "size": 42,
-      "color": "#3d4a24",
-      "y": 1082,
-      "x": 453,
+      "font": "Frank Sofer Bold",
+      "size": 46,
+      "color": "#4a2f18",
+      "letter_spacing": 0,
+      "y": 1109,
+      "x": 382,
       "align": "center",
       "line_height": 1.2
     }
@@ -199,98 +202,369 @@
   "options": [
     {
       "id": "F1",
-      "label": "Hillel CLM Medium",
-      "note": "His thin-modern type in deep leaf green: calm and fresh like the young tree. (Claude's pick)",
-      "swatch": "#3d4a24",
+      "label": "Aharoni (heavy block)",
+      "note": "Heavy block letters",
+      "swatch": "#4a2f18",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "Karantina Bold",
-      "note": "Tall condensed: strong and modern.",
-      "swatch": "#3d4a24",
+      "label": "Yehuda Light (thin round)",
+      "note": "Thin round letters",
+      "swatch": "#4a2f18",
       "set": {
-        "headline": {
-          "font": "Karantina Bold",
-          "size": 190
+        "small-a": {
+          "y": 322
         },
-        "script-1": {
-          "font": "Karantina Bold"
+        "name-1": {
+          "y": 373
+        },
+        "small-b": {
+          "y": 422
+        },
+        "name-2": {
+          "y": 470
+        },
+        "script-0": {
+          "font": "Yehuda CLM Light",
+          "size": 103,
+          "y": 570
+        },
+        "headline": {
+          "font": "Yehuda CLM Light",
+          "size": 171,
+          "y": 666
+        },
+        "big-3": {
+          "y": 775
+        },
+        "small-5": {
+          "y": 816
+        },
+        "english-1": {
+          "y": 855
+        },
+        "big-4": {
+          "y": 942
+        },
+        "english-2": {
+          "y": 995
         }
       }
     },
     {
       "id": "F3",
-      "label": "Secular One",
-      "note": "Modern heavy: friendly.",
-      "swatch": "#3d4a24",
+      "label": "Keter (square sefer)",
+      "note": "Square sefer letters",
+      "swatch": "#4a2f18",
       "set": {
-        "headline": {
-          "font": "Secular One",
-          "size": 168
+        "small-a": {
+          "y": 315
         },
-        "script-1": {
-          "font": "Secular One"
+        "name-1": {
+          "y": 366
+        },
+        "small-b": {
+          "y": 415
+        },
+        "name-2": {
+          "y": 463
+        },
+        "script-0": {
+          "font": "Keter YG Bold",
+          "size": 115,
+          "y": 559
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 191,
+          "y": 673
+        },
+        "big-3": {
+          "y": 790
+        },
+        "small-5": {
+          "y": 831
+        },
+        "english-1": {
+          "y": 870
+        },
+        "big-4": {
+          "y": 949
+        },
+        "english-2": {
+          "y": 1002
         }
       }
     },
     {
       "id": "F4",
-      "label": "Ellinia CLM Bold",
-      "note": "Elegant thin-modern.",
-      "swatch": "#3d4a24",
+      "label": "Frank Ruhl Light (thin sefer)",
+      "note": "Thin sefer letters",
+      "swatch": "#4a2f18",
       "set": {
-        "headline": {
-          "font": "Ellinia CLM Bold",
-          "size": 159
+        "small-a": {
+          "y": 317
         },
-        "script-1": {
-          "font": "Ellinia CLM Bold"
+        "name-1": {
+          "y": 368
+        },
+        "small-b": {
+          "y": 417
+        },
+        "name-2": {
+          "y": 465
+        },
+        "script-0": {
+          "font": "Frank Ruhl Libre Light",
+          "size": 115,
+          "y": 556
+        },
+        "headline": {
+          "font": "Frank Ruhl Libre Light",
+          "size": 191,
+          "y": 662
+        },
+        "big-3": {
+          "y": 785
+        },
+        "small-5": {
+          "y": 826
+        },
+        "english-1": {
+          "y": 865
+        },
+        "big-4": {
+          "y": 947
+        },
+        "english-2": {
+          "y": 1000
         }
       }
     },
     {
       "id": "F5",
-      "label": "Pfennig Bold",
-      "note": "Clean and clear.",
-      "swatch": "#3d4a24",
+      "label": "Hadassah (classic heavy)",
+      "note": "Classic heavy Hebrew",
+      "swatch": "#4a2f18",
       "set": {
-        "headline": {
-          "font": "Pfennig Bold",
-          "size": 163
+        "small-a": {
+          "y": 322
         },
-        "script-1": {
-          "font": "Pfennig Bold"
+        "name-1": {
+          "y": 373
+        },
+        "small-b": {
+          "y": 422
+        },
+        "name-2": {
+          "y": 470
+        },
+        "script-0": {
+          "font": "Hadassah Bold",
+          "size": 97,
+          "y": 574
+        },
+        "headline": {
+          "font": "Hadassah Bold",
+          "size": 162,
+          "y": 674
+        },
+        "big-3": {
+          "y": 775
+        },
+        "small-5": {
+          "y": 816
+        },
+        "english-1": {
+          "y": 855
+        },
+        "big-4": {
+          "y": 942
+        },
+        "english-2": {
+          "y": 995
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "Lulav (brush)",
+      "note": "Brush letters",
+      "swatch": "#4a2f18",
+      "set": {
+        "small-a": {
+          "y": 315
+        },
+        "name-1": {
+          "y": 366
+        },
+        "small-b": {
+          "y": 415
+        },
+        "name-2": {
+          "y": 463
+        },
+        "script-0": {
+          "font": "Lulav CLM",
+          "size": 97,
+          "y": 559
+        },
+        "headline": {
+          "font": "Lulav CLM",
+          "size": 162,
+          "y": 670
+        },
+        "big-3": {
+          "y": 789
+        },
+        "small-5": {
+          "y": 830
+        },
+        "english-1": {
+          "y": 869
+        },
+        "big-4": {
+          "y": 949
+        },
+        "english-2": {
+          "y": 1002
         }
       }
     },
     {
       "id": "C1",
-      "label": "Hillel CLM - terracotta",
-      "note": "Same font, the colour of the clay pot.",
-      "swatch": "#8a4a2a",
+      "label": "Black",
+      "note": "all text near-black, one hue",
+      "swatch": "#1d1b1c",
       "set": {
         "headline": {
-          "color": "#8a4a2a"
+          "color": "#1d1b1c"
         },
         "script-1": {
-          "color": "#8a4a2a"
+          "color": "#1d1b1c"
+        },
+        "small-2": {
+          "color": "#2a2220"
+        },
+        "small-3": {
+          "color": "#2a2220"
+        },
+        "small-a": {
+          "color": "#2a2220"
+        },
+        "name-1": {
+          "color": "#2a2220"
+        },
+        "small-b": {
+          "color": "#2a2220"
+        },
+        "name-2": {
+          "color": "#2a2220"
+        },
+        "script-0": {
+          "color": "#2a2220"
+        },
+        "big-3": {
+          "color": "#2a2220"
+        },
+        "small-5": {
+          "color": "#2a2220"
+        },
+        "english-1": {
+          "color": "#2a2220"
+        },
+        "big-4": {
+          "color": "#2a2220"
+        },
+        "english-2": {
+          "color": "#2a2220"
+        },
+        "small-8": {
+          "color": "#2a2220"
         }
       }
     },
     {
       "id": "C2",
-      "label": "Hillel CLM - dark gold",
-      "note": "Same font, dark gold like the edge.",
-      "swatch": "#735521",
+      "label": "Deep olive",
+      "note": "all text deep olive from the leaves, one hue",
+      "swatch": "#38422a",
       "set": {
         "headline": {
-          "color": "#735521"
+          "color": "#38422a"
         },
         "script-1": {
-          "color": "#735521"
+          "color": "#38422a"
+        },
+        "small-2": {
+          "color": "#2f3524"
+        },
+        "small-3": {
+          "color": "#2f3524"
+        },
+        "small-a": {
+          "color": "#2f3524"
+        },
+        "name-1": {
+          "color": "#2f3524"
+        },
+        "small-b": {
+          "color": "#2f3524"
+        },
+        "name-2": {
+          "color": "#2f3524"
+        },
+        "script-0": {
+          "color": "#2f3524"
+        },
+        "big-3": {
+          "color": "#2f3524"
+        },
+        "small-5": {
+          "color": "#2f3524"
+        },
+        "english-1": {
+          "color": "#2f3524"
+        },
+        "big-4": {
+          "color": "#2f3524"
+        },
+        "english-2": {
+          "color": "#2f3524"
+        },
+        "small-8": {
+          "color": "#2f3524"
         }
       }
     }
-  ]
+  ],
+  "card_size": [
+    0.6,
+    0.73
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      112,
+      195,
+      652,
+      1150
+    ],
+    "block": [
+      [
+        690,
+        0,
+        1080,
+        1440
+      ],
+      [
+        0,
+        1160,
+        480,
+        1440
+      ]
+    ],
+    "cx": 382
+  }
 }

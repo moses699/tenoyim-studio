@@ -11,7 +11,7 @@ T1R | tenoyim | calla lilies on green velvet | the only flower design in tenoyim
 T2R | tenoyim | VINTAGE ROTARY TELEPHONE on a hall table | the mazel tov call (Dec 6, new)
 T3 | tenoyim | L'CHAIM - LEKACH UN BRONFEN: schnapps bottle frozen into a block of ice on a pewter tray + honey cake on a walnut board, clipped-corner ivory card on a brass easel, greige wall | the l'chaim over bronfen and lekach (Dec 7 remake, was marble slab + vodka bucket). T3 KEEPS the l'chaim meaning; B3's decanter l'chaim must get a new concept (L82/L106)
 T4 | tenoyim | -> THE KNOT: two silk ribbons (navy + gold) tied in one knot | two families tied together (Dec 6, new)
-T7 | tenoyim | YOUNG OAK SAPLING in a terracotta pot | a new family tree planted (Dec 6, new)
+T7 | tenoyim | WHAT OUR FATHERS PLANTED: young carob tree, root ball in burlap, not yet planted + bowl of carob pods, scooped-corner gilt-edge card on a limed-oak bench, sage wall | Taanis 23a (Choni): as my fathers planted for me, I plant for my children - the parents commit for the next generation (Dec 7 remake, was oak sapling)
 T8 | tenoyim | gift tag + white roses | the tenoyim as a gift
 T16 | tenoyim | kinyan handkerchief | the kinyan
 T17 | tenoyim | GRAPES OF THE VINE: a living vine with a matching pair of deep purple clusters beside a deckled paper card in an easel | ענבי הגפן בענבי הגפן (Pesachim 49a) - a fitting match (Dec 7; violin = wedding code, dropped)
