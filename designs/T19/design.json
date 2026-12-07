@@ -261,47 +261,54 @@
     },
     {
       "id": "F3",
-      "label": "MZ Mix 066 (high-contrast heavy)",
-      "note": "High-contrast heavy headline, heavy serif names",
+      "label": "MZ Sefer 09 (heavy sefer)",
+      "note": "Heavy sefer headline, heavy narrow names",
       "swatch": "#5b3940",
       "set": {
         "small-a": {
-          "y": 344
+          "y": 339
         },
         "name-1": {
-          "size": 66,
-          "y": 403
+          "font": "MZ Narrow 03",
+          "y": 409
         },
         "small-b": {
-          "y": 449
+          "y": 455
         },
         "name-2": {
-          "size": 66,
-          "y": 492
+          "font": "MZ Narrow 03",
+          "y": 502
         },
         "script-0": {
-          "font": "MZ Mix 066",
-          "size": 100
+          "font": "MZ Sefer 09",
+          "size": 115,
+          "y": 596
         },
         "headline": {
-          "font": "MZ Mix 066",
-          "size": 173,
-          "y": 684
+          "font": "MZ Sefer 09",
+          "size": 198,
+          "y": 686
         },
         "big-3": {
-          "y": 790
+          "y": 793
         },
         "small-5": {
-          "y": 828
+          "y": 831
         },
         "english-1": {
-          "y": 865
+          "y": 868
         },
         "big-4": {
-          "y": 931
+          "y": 929
         },
         "english-2": {
-          "y": 975
+          "y": 973
+        },
+        "small-8": {
+          "y": 1020
+        },
+        "script-1": {
+          "font": "MZ Narrow 03"
         }
       }
     },
@@ -316,33 +323,34 @@
         },
         "name-1": {
           "font": "MZ Narrow 07",
-          "y": 403
+          "size": 66
         },
         "small-b": {
-          "y": 450
+          "y": 448
         },
         "name-2": {
           "font": "MZ Narrow 07",
-          "y": 498
+          "size": 66,
+          "y": 495
         },
         "script-0": {
           "font": "MZ Mix 051",
           "size": 115,
-          "y": 593
+          "y": 591
         },
         "headline": {
           "font": "MZ Mix 051",
           "size": 198,
-          "y": 697
+          "y": 695
         },
         "big-3": {
-          "y": 800
+          "y": 799
         },
         "small-5": {
-          "y": 838
+          "y": 837
         },
         "english-1": {
-          "y": 875
+          "y": 874
         },
         "big-4": {
           "y": 934
@@ -365,45 +373,42 @@
       "swatch": "#5b3940",
       "set": {
         "small-a": {
-          "y": 339
+          "y": 335
         },
         "name-1": {
           "font": "MZ Narrow 07",
-          "size": 57,
-          "y": 398
-        },
-        "small-b": {
-          "y": 441
+          "size": 67,
+          "y": 400
         },
         "name-2": {
           "font": "MZ Narrow 07",
-          "size": 57,
-          "y": 485
+          "size": 67,
+          "y": 495
         },
         "script-0": {
           "font": "Lulav CLM",
           "size": 97,
-          "y": 583
+          "y": 595
         },
         "headline": {
           "font": "Lulav CLM",
           "size": 167,
-          "y": 695
+          "y": 707
         },
         "big-3": {
-          "y": 796
+          "y": 804
         },
         "small-5": {
-          "y": 834
+          "y": 842
         },
         "english-1": {
-          "y": 871
+          "y": 879
         },
         "big-4": {
-          "y": 932
+          "y": 936
         },
         "english-2": {
-          "y": 976
+          "y": 980
         },
         "small-8": {
           "y": 1023
