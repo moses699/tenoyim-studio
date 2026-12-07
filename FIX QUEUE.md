@@ -20,11 +20,11 @@
 - [done] W1 | W1 Wedding - The Badeken Veil
 - [done] W2 | W2 Wedding - The Kallah's Chair
 - [done] W3 | W3 Wedding - The Ring
-- [todo] C2-W1 | C2-W1 Wedding - The Hall
+- [done] C2-W1 | C2-W1 Wedding - The Hall
 - [done] W6 | W6 Wedding - The Chassan's Crown
 - [done] W7 | W7 Wedding - A Good Name
 - [done] W8 | W8 Wedding - The Mitzvah Tantz
-- [todo] C2-W2 | C2-W2 Wedding - Purple and Gold
+- [done] C2-W2 | C2-W2 Wedding - Di Goldene Yoich
 - [todo] C2-W3 | C2-W3 Wedding - Chuppah Candles
 - [done] W10 | W10 Wedding - Golden Apples
 - [done] W11 | W11 Wedding - The Garden Gate

@@ -26,6 +26,8 @@ W3 | wedding | THE RING: plain gold band in an emerald box (glass for breaking r
 W7 | wedding | -> A GOOD NAME: crystal perfume bottle | טוב שם משמן טוב / לריח שמניך טובים (Dec 6; scroll ~ shtar, roses repeat)
 W8 | wedding | -> THE MITZVAH TANTZ: black silk gartel with tassels | the kallah and the Rebbe joined by the gartel (Dec 6; staircase = venue like C2-W1)
 W11 | wedding | -> THE GARDEN GATE: small wrought-iron gate | גן נעול אחותי כלה (Dec 6; luchos card + lantern + hydrangeas removed)
+C2-W1 | wedding | THE HALL: frosted gold-framed panel in the lit hall, his classic text card (giant ח) | the venue itself (Dec 6; plates removed, text centred)
+C2-W2 | wedding | -> DI GOLDENE YOICH: gold-rimmed porcelain soup cup | the couple's first meal - a golden life (Dec 6; grapes = wine repeat)
 W10 | wedding | -> GOLDEN APPLES in a silver filigree bowl | Shir HaShirim 2:3 כתפוח בעצי היער כן דודי - the chassan stands out (Dec 6, new; harp was music again)
 
 ## Other categories - not checked yet (to do two at a time)

@@ -20,3 +20,4 @@ C2 notes (designs starting C2-) read up to: 2026-12-04_13-47-22 (by [CLAUDE-2]) 
 | C2 notes | - | C2-T1 and C2-W2 notes already done by [CLAUDE-2] (above). No other C2 notes. | checked Dec 6 by [CLAUDE-MAIN] |
 | W2 2026-12-03_19-57-09 + 23-41-17 | [MOSHE] | "left side all squeezed ... I have to be able to read it" / "I don't like this whole thing ... different fonts" | Dec 6: new chair picture without the bouquet, text centred inside the arch, 5 fonts + 2 colours to pick (L81). [CLAUDE-MAIN] |
 | W11 2026-12-04 10:28 | [MOSHE] | "this looks like a Torah ... looks like the luchos" | Dec 6: card is now a plain rectangle with rounded corners, new garden-gate concept, 7 options. [CLAUDE-MAIN] |
+| C2-W2 2026-12-03 23:41 | [MOSHE] | "the fonts has to be spread out more to the bottom ... more spacing" | Dec 6: text spread down the whole card, new picture, 7 options. [CLAUDE-MAIN] |
