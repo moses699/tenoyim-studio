@@ -410,3 +410,12 @@ L89 (Dec 7 01:10, independent checker on B5 89 + B7 88 - both failed their first
   6. Font options: 5-6 different families, at least one thin-tall (T4); no Horev on a chassidish card (L16 - "only for a modern card").
   7. A poster's object side is filled top to bottom (P8, object 40-55% wide); a light/warm wall is muted (his bavarfen median
      saturation 0.15) - a dark wall may be stronger in hue but must be near-black (his bfc-007/bfc-010).
+
+L90 (Dec 7 01:40, checker on B8 84): I broke my own L89.1 (a plaque is a card kind). From now on the bare PICTURE goes to an
+  independent picture gate (LOOP 2a) BEFORE any text is built; NO-GO = new picture. Also:
+  1. Retouching (muting a wall) must be even over the whole area - no boxes or seams; lit lamps must visibly light the wall/card.
+  2. T9: a 2-word headline is set in two sizes - the small word (שבת) about 0.6 of the big one (bavg.py small_word=).
+  3. The name and the family line go in a SECOND face (not the headline's family, not the body family), name about 76px,
+     bigger than the day line.
+  4. A "thin tall" option must really be thin (Karantina Light, Yehuda CLM Light) - not a medium weight.
+  5. Do not set every Hebrew line in one family across designs (B2 and B8 were all Frank Ruhl): vary the body family too.

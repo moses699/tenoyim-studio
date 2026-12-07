@@ -37,7 +37,7 @@
 - [todo] B5 | B5 The New Hat (checker 89: new set-up, not our B3; fill the object side; mute the wall)
 - [todo] C2-B1 | C2-B1 Bavarfen - The Torah Mantel
 - [todo] B7 | B7 The Gold Frame (checker 88: needs a bavarfen meaning; name bigger, group gaps; no Horev)
-- [done] B8 | B8 Bavarfen - The Brass Plaque on the Shul Wall (waiting for the checker)
+- [todo] B8 | B8 Bavarfen - The Brass Plaque on the Shul Wall (checker 84: plaque = card kind, no shul meaning, pairs with B7 - new concept)
 - [todo] B9 | B9 The Slate
 - [todo] C2-B2 | C2-B2 Bavarfen - Shabbos Schedule, Black and Gold
 - [todo] C2-B3 | C2-B3 Bavarfen - The Candies

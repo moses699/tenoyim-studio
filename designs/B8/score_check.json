@@ -1,0 +1,58 @@
+{
+ "id": "B8",
+ "machine": 40,
+ "eye": 44,
+ "total": 84,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Plaque, its four rosettes, both wall lamps and all text are whole inside the picture; only the background panelling runs off the edges."
+  ],
+  "V2": [
+   10,
+   "FRAME kind with a symmetric pair (P2a): the brass plaque is the object, centred and real (72% wide x 73% tall), and the two brass sconces balance it left and right. Scored the same way as B7 (70 x 75% frame = full). The lamps themselves are small (22% of the height) and the brass frame is a thin plain moulding, not his rich 3D frame (P7)."
+  ],
+  "V3": [
+   6,
+   "Ivory plaque panel about 75% of the picture width, a real framed panel with notched inner corners and rosettes (P1, P6)."
+  ],
+  "V4": [
+   3,
+   "Muted dark wall OK as a value: the ebony wall is near-black (V 0.13-0.18, HSV S 0.36), like his dark bfc-007 (S 0.90 V 0.16) and bfc-010 (S 0.55 V 0.11), so L89.7 is met. But the muting was done in patches: around each lamp a rectangle of the ORIGINAL warm walnut was left (S 0.6-0.7) with hard straight seams at y~378 and x~150 / x~930 - a visible two-tone box on both sides at full size and still faintly on the phone. Also the two lamps are lit but throw no glow on the wall or the plaque. Not a calm, even back."
+  ],
+  "V5": [
+   0,
+   "Fails both halves. CONCEPT: L89.1 names exactly this case - 'a card KIND (frame, schedule, plaque) is not a concept by itself: the picture must also say WHICH simcha'. Nothing in the picture says shul, aufruf or chassan: a brass-framed notice on dark panelling with two sconces reads as a hotel lobby, law office or club; 'the shul's dedication plaque' is only in the words. SET-UP: L89.2 - side by side with OUR B7 it reads as a pair: a metal frame filling the middle of a dark wall, cream panel, brass light fixture(s) at the top, heavy brown headline (B7 was already marked down for 'frame alone = no bavarfen meaning'). ORIGINALITY: wall plaque + sconces are in none of his cards, but the new element (brass wall lights over a framed card) is a near cousin of B7's own ORIGINAL (the brass picture light) - not a new idea against ours. Not X4: the concept words and the frame style differ from B7 and it is not his picture recoloured (his nearest is bfm-003, a wood-framed matted panel on fur)."
+  ],
+  "V6": [
+   8,
+   "Phone: 'שבת / באווארפן' reads at once, then 'יוסף נ״י' right under it, then the day and the shul; 4 clear groups (inside gaps ~11px, between ~33-37px = 3x, S5). Weak spot: the name is only 176px wide while the day line (415px) and family line are much wider, so the WHOSE is visually lighter than the WHEN."
+  ],
+  "V7": [
+   6,
+   "All text one brass-brown family (#5a3a12 key lines, #3a2614 body) taken from the frame; warm picture, warm ink; contrast fine (C1, C3, C7)."
+  ],
+  "V8": [
+   3,
+   "Frank Ruhl Libre Black is heavy sefer (T2), in his mechiten range (bfm-002/-003/-012), not the slot of B7 just before it (T3) and not a lead font of the last 3 (B5 Frank Sofer, B7 Horev) - OK. But: (1) L89.4 - the chassan's name is Frank Ruhl Libre Bold, the headline's own family one weight lighter, not a second face; in fact every Hebrew line is Frank Ruhl Libre (one voice), and it repeats our B2's lettering (Frank Ruhl Libre Black 'שבת / ...' + names in FRL); (2) T9 - 'שבת' and 'באווארפן' are the same size AND the same weight (both 159px Black); (3) L89.6 - the 'thin tall' option F6 is Karantina Regular, a medium condensed weight (Karantina Light exists), and F5/F6 are the same family, so there is no real thin-tall T4 headline among the options. No T7 signature slot exists yet (fonts/types.json missing), so no loss for the family line."
+  ]
+ },
+ "fixes": [
+  "V5 (L89.1, L89.2, O2, L82): give the picture a bavarfen meaning and leave the B7 set-up. The plaque-on-panelling picture must SAY shul/aufruf: e.g. the plaque beside the aron kodesh curtain edge or the bimah rail, a ner tamid, a row of shul seats/shtenders in soft focus, or the chassan's tallis bag / a tall shtreimel (L86) on the ledge under it - one real bavarfen object 30%+ of the height. And break the likeness to B7 (dark wall + centred metal frame + brass light on top): different light (window daylight, a LIGHT wall - his bavarfen is 75% light), different side/placement (plaque off-centre with the object beside it, L85), or a different camera angle (L88). If it cannot be made to say 'shul' in the picture, drop the plaque concept.",
+  "V4 (P4, L89.7): redo the wall muting evenly over the whole wall - no warm walnut rectangles around the lamps with straight seams at y~378 and x~150/930 - and let the lit sconces throw a soft glow onto the wall and the top of the plaque (light logic) so they do not look pasted on.",
+  "V8 (L89.4, T9, L89.6): set the chassan's name (and the family) in a second face - e.g. a brush/pen type (Lulav, Nesher Gadol for one word, Frank Sofer) at ~76px so it outweighs the 52px day line - and make the headline two-tier: 'שבת' about 0.55-0.65 of 'באווארפן' (or in a lighter weight). Replace F6 Karantina Regular with a true thin-tall T4 (Karantina Light, Yehuda CLM Light or Tnua Libre) and keep 5 different families. [general] Bottom margin: the family line ends ~23px above the inner border while the headline has ~64px above it - move the stack up ~20px or trim the headline gap so top and bottom margins match (S4)."
+ ],
+ "rubric_gaps": [
+  "V4: no line for retouch craft - patchy digital edits (masked rectangles, seams, a two-tone wall) should cost points explicitly; check the wall's saturation in a grid, not only the median.",
+  "V2 vs P7: a FRAME kind gets full V2 for any centred frame, even a thin plain moulding with small accessory objects (B8 lamps 22% of the height). Say what counts for a frame: a rich 3D frame filling 80-95% (P7), or else score it as a scene whose object must be 30%+.",
+  "V5 / L89.2: the check 'compare with our own designs' needs a concrete test - lay the new background beside every same-category background (contact sheet) and list shared set-up features (wall tone, card kind, placement, light source); 3 or more shared = zero on originality.",
+  "V8: T9 (two-word headline never same size AND weight) and L89.4 (name in a second face) are not in the machine half; M-checks could flag both from design.json (headline line sizes, name font family == headline family).",
+  "M2: still counts options but not whether the 'thin tall' option is really thin (Karantina Regular labelled thin); tag fonts by slot (fonts/types.json is still missing).",
+  "[general] Light logic (raised at B7 too): lit lamps in the picture must light the wall/card - no rubric line checks this."
+ ],
+ "notes": "Render loaded the background picture and the catalog fonts (no stand-in seen). Compared with all 32 of his bavarfen cards (study/bav contact sheet) and with all our bavarfen backgrounds (B1-B15, C2-B1..B6): the nearest of OURS is B7 (gold frame on dark damask + brass picture light), then C2-B4 (walnut shul notice board); the nearest of HIS is bfm-003 (wood-framed matted panel) - not a copy. Saturation (HSV, median): B8 wall below the seam S 0.36 V 0.17, top wall S 0.27 V 0.18, lamp patches S 0.62-0.71 V 0.35, panel S 0.11 V 0.91; his bfc-007 S 0.90 V 0.16, bfc-010 S 0.55 V 0.11, his bavarfen median S 0.14. Second opinion (design:design-critique): strong, formal first read (gold frame + heavy headline), clean grouping and contrast; but it reads as a formal notice/directory rather than a simcha, the plaque lighting does not match the lit sconces, the name is visually lighter than the wide day line, the headline is one undifferentiated weight, and the bottom margin is tighter than the top. Dates per the gate (M1) and the B5 check: 2 Teves 5787 = Shabbos Dec 12, 2026, parshas Mikeitz.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

@@ -12,6 +12,9 @@ Position is kept in STATE.md (next design, round, last score). Every round is lo
    height, only just touching the card's lower-left edge (covering at most 6% of the card's width)" (L85); symmetric:
    "a matching pair, one on the left and one on the right"; diagonal: "one in the top-left corner and its echo in the
    bottom-right corner". Always: card blank, nothing cut by any edge, no people / hands / letters.
+2a. PICTURE GATE (L90): an INDEPENDENT agent scores the bare picture (V1-V5, 40 points) against his cards AND our own
+   backgrounds of the category, and says GO / NO-GO. NO-GO -> new picture before any text is built (pictures are the
+   biggest loss: B5 89, B7 88, B8 84 all lost most on V4/V5).
 2. LOOK at the picture (V1-V4). Anything below full -> ONE fix prompt ("keep this exact image, only one change: ...") -> look
    again. Two failed fixes -> a FRESH prompt with the wording fixed (do not keep fixing). At most 5 pictures per design.
 3. TEXT: tools/remake/build.py with the category stack (wed.py / bav.py ...): sizes in three tiers (S1), ONE text hue taken
