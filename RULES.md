@@ -375,3 +375,9 @@ L84 (Dec 6 23:49, Moshe: "whatever you say first" - he left the four open points
 L85 (Dec 7, learned in the loop on B2): "make the object bigger" with the card in the middle makes the object cover the card
   (text room lost). Place the CARD off-centre first, then the object BESIDE it (not in front), touching the card edge by <= 6%
   of its width - see LOOP.md step 1. And after two failed fix prompts, write a fresh prompt instead of a third fix.
+
+L86 (Dec 7 00:10, Moshe: "certain people use, we can keep, but so you know we wear the shtreimels he has on his site") - a
+  shtreimel in OUR pictures looks like HIS: TALL, round, the long fur standing UPRIGHT (darker brown with lighter golden tips),
+  black velvet crown inside the top - not the low, wide, flat fur ring of B2 (some people wear that one; B2 stays). Prompt
+  wording: "a tall Chassidic shtreimel - a high round fur hat with long upright brown fur tails with lighter tips, black velvet
+  top" . The Shabbos hat of B5 is also worn by some people: it stays a separate concept (not a forced remake).

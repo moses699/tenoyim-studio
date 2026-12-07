@@ -138,7 +138,7 @@ O3 Variety in a batch: no two designs in a row with the same kind, card shape, p
 |---|---|---|---|
 | Tenoyim | cream, sage, blush, gold; black+gold; plum | flowers (calla, roses), tag, columns/arches, music, l'chaim, quill/scroll, envelope | שמחת / תנאים (or מסיבת תנאים, תנאים alone) |
 | Wedding | purple+gold, black+gold, cream+eucalyptus, navy | violin/piano/sax, wine bottle+glass, stone arch with vines, roses, ornate frame | שמחת (small) / חתונה (huge) |
-| Bavarfen | black+gold, whisky amber, cream, fur brown | whisky/tequila bottle + glass, shtreimel, wine splash, candlesticks (schedule), gold frame | באווארפן alone, or שבת / אויפרוף |
+| Bavarfen | black+gold, whisky amber, cream, fur brown | whisky/tequila bottle + glass, shtreimel (TALL, upright fur, L86), wine splash, candlesticks (schedule), gold frame | באווארפן alone, or שבת / אויפרוף |
 | Sheva Brachos | black+gold, cream, blush roses | cello/violin, roses, the hall, kraft envelope | שבע / ברכות |
 | Bar Mitzvah | navy+gold, black+gold | tefillin, velvet, shtender, Torah + curtain | בר / מצוה + the boy's name |
 | Boy | baby blue, navy, silver; shalom zachar: slate + amber | crib, booties; beer + arbes; columns + scroll (pidyon) | שלום / זכר, וואך נאכט, ברית מילה, פדיון הבן |
