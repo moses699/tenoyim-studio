@@ -144,6 +144,7 @@
     const startLines = clone(lines);
     let wordsets = {}; try { wordsets = await fetch('wordsets.json?t=' + Date.now()).then(r => r.json()); } catch (e) {}
     const cat = d0.category || 'tenoyim';
+    let mzKind = {}; try { (await fetch('fonts/mz/mz_catalog.json?t=' + Date.now()).then(r => r.json())).forEach(f => { mzKind[f.name] = f.kind; }); } catch (e) {}
     const fontNames = Object.keys(catalog).sort((a, b) => (a.startsWith('MZ ') - b.startsWith('MZ ')) || a.localeCompare(b));
     const lay = d0.layout || {}; const cx = lay.cx || 540;
 
@@ -267,31 +268,58 @@
     }
 
     // font list: every name written IN its own font, with the line's words, so he can see what each font looks like
+    // FONT PICKER (Moshe Dec 7): 1) the fonts used on this invitation, 2) a row of fonts LIKE the one this line has
+    // (same kind: e.g. all MZ Tall, or the other weights of Frank Ruhl), 3) fonts picked lately; the full list only on request
+    const STYLE = { sefer: ['Frank Ruhl Libre', 'Keter YG', 'Drugulin CLM', 'Frank Sofer', 'Shlomo', 'Hadassah', 'Vilna Sofer', 'Romm Vilna', 'David Libre'],
+      condensed: ['Karantina', 'Horev'], heavy: ['Gladia CLM', 'Aharoni CLM', 'Secular One', 'Suez One', 'Rubik', 'Heebo', 'Assistant'],
+      round: ['Yehuda CLM', 'Ellinia CLM', 'Tnua Libre', 'Varela', 'Miriam Libre'], pen: ['Ozrad CLM', 'Lulav CLM', 'Makabi YG', 'Stam'] };
+    const famOf = f => f.startsWith('MZ ') ? f.replace(/\s+\d+$/, '') : f.replace(/\s+(Regular|Bold|Black|Medium|Light|Thin|Heavy|SemiBold|ExtraBold|ExtraLight|Italic|Title|Heading)$/g, '');
+    const kindOf = f => { if (mzKind[f]) return 'mz:' + mzKind[f]; for (const [k, v] of Object.entries(STYLE)) if (v.some(x => f.startsWith(x))) return k; return 'other:' + famOf(f); };
+    function kin(f) {
+      const k = kindOf(f), fam = famOf(f);
+      const same = fontNames.filter(x => x !== f && famOf(x) === fam);
+      const like = fontNames.filter(x => x !== f && famOf(x) !== fam && kindOf(x) === k);
+      return [f, ...same, ...like].slice(0, 40);
+    }
+    let allOpen = false;
     function fontPicker(box, sample, current, onPick) {
-      // fonts already on this design + the ones he picked lately: one tap to use them on another line (like the poster maker)
       let recent = []; try { recent = JSON.parse(localStorage.getItem('edRecentFonts') || '[]'); } catch (e) {}
-      const used = [...new Set(lines.map(l => l.font))], quick = [...used, ...recent.filter(f => !used.includes(f) && catalog[f])].slice(0, 12);
-      quick.forEach(fontFace);
-      const chips = quick.length ? `<div class="muted" style="margin:8px 0 4px">Fonts on this design${recent.length ? ' + picked lately' : ''} - tap to use:</div>
-        <div class="row" style="gap:6px">${quick.map(f => `<button class="fu" data-f="${esc(f)}" title="${esc(f)}" style="padding:4px 10px;${f === current ? 'background:#e8f0fe;border-color:#1a73e8;' : ''}">
-          <span style="font-family:${familyOf(f).replace(/"/g, '&quot;')};font-weight:${weightOf(f, 400)};font-size:19px" dir="auto">${esc((sample || 'שמחת').replace(/\n/g, ' ').slice(0, 10))}</span>
-          <span style="font-size:10px;color:#6c716b;margin-left:4px">${esc(f)}${used.includes(f) ? '' : ' (lately)'}</span></button>`).join('')}</div>` : '';
+      const used = [...new Set(lines.map(l => l.font))], lately = recent.filter(f => !used.includes(f) && catalog[f]).slice(0, 6), near = kin(current || used[0]);
+      const word = (sample || 'שמחת').replace(/\n/g, ' ').slice(0, 12);
+      const chip = (f, tag) => `<button class="fu" data-f="${esc(f)}" title="${esc(f)}" style="flex:none;padding:4px 10px;${f === current ? 'background:#e8f0fe;border-color:#1a73e8;' : ''}">
+          <span style="font-family:${familyOf(f).replace(/"/g, '&quot;')};font-weight:${weightOf(f, 400)};font-size:19px" dir="auto">${esc(word)}</span>
+          <span style="font-size:10px;color:#6c716b;margin-left:4px">${esc(f)}${tag || ''}</span></button>`;
+      [...used, ...near, ...lately].forEach(fontFace);
+      box.innerHTML = `
+        <div class="muted" style="margin:8px 0 4px">Fonts used on this invitation (${used.length}):</div>
+        <div class="row" style="gap:6px">${used.map(f => chip(f, '')).join('')}</div>
+        <div class="muted" style="margin:10px 0 4px">Fonts like <b>${esc(current || '')}</b> - scroll sideways or use ◀ ▶:
+          <button class="fp" title="Previous" style="padding:2px 8px">◀</button><button class="fn" title="Next" style="padding:2px 8px">▶</button></div>
+        <div class="fk" style="display:flex;gap:6px;overflow-x:auto;padding-bottom:6px">${near.map(f => chip(f, '')).join('')}</div>
+        ${lately.length ? `<div class="muted" style="margin:6px 0 4px">Picked lately:</div><div class="row" style="gap:6px">${lately.map(f => chip(f, '')).join('')}</div>` : ''}
+        <button class="fall" style="margin-top:8px">${allOpen ? 'Hide all fonts ▴' : 'All fonts ▾ (search every font)'}</button>
+        <div class="fwrap" style="display:${allOpen ? 'block' : 'none'}"><input class="fq" placeholder="Search fonts (e.g. MZ Narrow, Tall, Ktav)..." style="width:100%;padding:6px;margin:6px 0 4px">
+        <div class="fl" style="height:230px;overflow:auto;border:1px solid var(--line);border-radius:8px"></div></div>`;
       const pickF = f => { try { const r = [f, ...recent.filter(x => x !== f)].slice(0, 8); localStorage.setItem('edRecentFonts', JSON.stringify(r)); } catch (e) {} onPick(f); };
-      box.innerHTML = chips + `<div class="row" style="margin:8px 0 4px"><input class="fq" placeholder="Search fonts (e.g. MZ Narrow, Tall, Ktav)..." style="flex:1;padding:6px">
-        <button class="fp" title="Previous font">◀</button><button class="fn" title="Next font">▶</button></div>
-        <div class="fl" style="height:230px;overflow:auto;border:1px solid var(--line);border-radius:8px"></div>`;
-      const list = box.querySelector('.fl'), txt = (sample || 'שמחת תנאים').replace(/\n/g, ' ').slice(0, 28);
-      list.innerHTML = fontNames.map(f => `<div class="fi" data-f="${esc(f)}" style="padding:4px 8px;cursor:pointer;border-bottom:1px solid #f0eee9;${f === current ? 'background:#e8f0fe;' : ''}">
-          <div style="font-size:11px;color:#6c716b;font-family:Inter,sans-serif">${esc(f)}${f.startsWith('MZ ') ? ' · ours' : ''}</div>
-          <div class="fs" dir="auto" style="font-size:24px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(txt)}</div></div>`).join('');
-      const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const f = e.target.dataset.f; fontFace(f);
-        const t = e.target.querySelector('.fs'); t.style.fontFamily = familyOf(f); t.style.fontWeight = weightOf(f, 400); io.unobserve(e.target); }), { root: list, rootMargin: '120px' });
-      list.querySelectorAll('.fi').forEach(el => { io.observe(el); el.onclick = () => pickF(el.dataset.f); });
       box.querySelectorAll('.fu').forEach(b => b.onclick = () => pickF(b.dataset.f));
-      const on = list.querySelector(`.fi[data-f="${CSS.escape(current || '')}"]`); if (on) setTimeout(() => { list.scrollTop = on.offsetTop - 60; }, 0);
-      box.querySelector('.fq').oninput = e => { const q = e.target.value.toLowerCase(); list.querySelectorAll('.fi').forEach(el => el.style.display = !q || el.dataset.f.toLowerCase().includes(q) ? '' : 'none'); };
-      const step = k => { const vis = [...list.querySelectorAll('.fi')].filter(el => el.style.display !== 'none').map(el => el.dataset.f); const i = vis.indexOf(current); pickF(vis[(i + k + vis.length) % vis.length]); };
+      const onK = box.querySelector(`.fk .fu[data-f="${CSS.escape(current || '')}"]`); if (onK) setTimeout(() => onK.scrollIntoView({ block: 'nearest', inline: 'center' }), 0);
+      const step = k => { const i = near.indexOf(current); pickF(near[(i + k + near.length) % near.length]); };
       box.querySelector('.fp').onclick = () => step(-1); box.querySelector('.fn').onclick = () => step(1);
+      let filled = false;
+      const fill = () => {
+        if (filled) return; filled = true;
+        const list = box.querySelector('.fl'), txt = (sample || 'שמחת תנאים').replace(/\n/g, ' ').slice(0, 28);
+        list.innerHTML = fontNames.map(f => `<div class="fi" data-f="${esc(f)}" style="padding:4px 8px;cursor:pointer;border-bottom:1px solid #f0eee9;${f === current ? 'background:#e8f0fe;' : ''}">
+            <div style="font-size:11px;color:#6c716b;font-family:Inter,sans-serif">${esc(f)}${f.startsWith('MZ ') ? ' · ours' : ''}</div>
+            <div class="fs" dir="auto" style="font-size:24px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(txt)}</div></div>`).join('');
+        const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const f = e.target.dataset.f; fontFace(f);
+          const t = e.target.querySelector('.fs'); t.style.fontFamily = familyOf(f); t.style.fontWeight = weightOf(f, 400); io.unobserve(e.target); }), { root: list, rootMargin: '120px' });
+        list.querySelectorAll('.fi').forEach(el => { io.observe(el); el.onclick = () => pickF(el.dataset.f); });
+        const on = list.querySelector(`.fi[data-f="${CSS.escape(current || '')}"]`); if (on) setTimeout(() => { list.scrollTop = on.offsetTop - 60; }, 0);
+        box.querySelector('.fq').oninput = e => { const q = e.target.value.toLowerCase(); list.querySelectorAll('.fi').forEach(el => el.style.display = !q || el.dataset.f.toLowerCase().includes(q) ? '' : 'none'); };
+      };
+      if (allOpen) fill();
+      box.querySelector('.fall').onclick = () => { allOpen = !allOpen; box.querySelector('.fwrap').style.display = allOpen ? 'block' : 'none'; box.querySelector('.fall').textContent = allOpen ? 'Hide all fonts ▴' : 'All fonts ▾ (search every font)'; if (allOpen) fill(); };
     }
     const multiBar = () => `<div class="row" style="margin-bottom:8px"><button id="eMulti" style="${multi ? 'background:#34a853;color:#fff;border-color:#34a853' : ''}">${multi ? '☑ Picking several: ON' : '☐ Pick several lines'}</button>
         <button id="eAll">All lines</button><button id="eNone">None</button></div>
@@ -345,7 +373,7 @@
       const eff = effectOf(L);
       box.innerHTML = multiBar() + `<h3>Line: ${esc(L.id)} <span class="muted">(${esc(L.role || '')})</span></h3>
         <textarea id="lText" dir="auto" style="min-height:54px">${esc(L.text)}</textarea>
-        <div class="muted" style="margin-top:6px">Font now: <b>${esc(L.font)}</b> - tap a font below:</div><div id="lFonts"></div>
+        <div class="muted" style="margin-top:6px">Font now: <b>${esc(L.font)}</b></div><div id="lFonts"></div>
         <div class="row" style="margin-top:8px">Size <button id="lSm">A−</button><input id="lSize" type="number" step="1" value="${L.size}" style="width:76px;padding:5px"><button id="lBg">A+</button>
           <span id="lMin" class="muted"></span></div>
         <input id="lSizeR" type="range" min="14" max="320" value="${L.size}" style="width:100%">
