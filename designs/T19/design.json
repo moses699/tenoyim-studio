@@ -1,0 +1,606 @@
+{
+  "id": "T19",
+  "title": "T19 Tenoyim - The First Bud Opens",
+  "status": "new",
+  "category": "tenoyim",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/T19/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/tbs-054",
+  "idea": "The tenoyim is the first, quiet beginning of the shidduch's bloom: a slim stone-grey vase of seven peony buds, all still closed but the top one, whose first petals have just begun to loosen - the chasunah's full bloom is still ahead. A tall ivory paper card with cut corners and a printed fine gold double rule stands in a slim brass stand on an ivory mantel shelf; a short stem of three closed buds lies lower right as the echo; cool pale sage-grey wall. ORIGINAL: peonies shown almost all closed, with only the highest bud just opening - none of his 87 tenoyim cards and none of ours shows the flowers before they open. Text dusty plum-rose taken from the buds. Main look (L115): MZ Mix 063 heavy display headline with heavy narrow names.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "בשבח והודיה להשי״ת הננו מתכבדים",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#4a2e34",
+      "y": 262,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "להזמין את קרובינו ומכירינו להשתתף",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#4a2e34",
+      "y": 294,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-a",
+      "role": "small",
+      "text": "בשמחת אירוסי בננו החתן",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#4a2e34",
+      "y": 341,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "big",
+      "text": "שמואל נ״י",
+      "font": "MZ Narrow 03",
+      "size": 59,
+      "color": "#5b3940",
+      "letter_spacing": 0,
+      "y": 404,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-b",
+      "role": "small",
+      "text": "עב״ג הכלה",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#4a2e34",
+      "y": 448,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "big",
+      "text": "רבקה תחי׳",
+      "font": "MZ Narrow 03",
+      "size": 59,
+      "color": "#5b3940",
+      "letter_spacing": 0,
+      "y": 491,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-0",
+      "role": "script",
+      "text": "שמחת",
+      "font": "MZ Mix 063",
+      "size": 100,
+      "color": "#5b3940",
+      "y": 591,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "תנאים",
+      "font": "MZ Mix 063",
+      "size": 173,
+      "color": "#5b3940",
+      "line_height": 0.95,
+      "y": 692,
+      "x": 683,
+      "align": "center"
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "David Libre Bold",
+      "size": 48,
+      "color": "#4a2e34",
+      "y": 795,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז  ·  בשעה 8:30 בערב",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#4a2e34",
+      "y": 833,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3, 2026",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#4a2e34",
+      "dir": "ltr",
+      "y": 870,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "באולם שערי שמחה",
+      "font": "David Libre Bold",
+      "size": 48,
+      "color": "#4a2e34",
+      "y": 933,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "5300 13th Ave | Brooklyn, NY",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#4a2e34",
+      "dir": "ltr",
+      "y": 977,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-8",
+      "role": "small",
+      "text": "משפחות",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#4a2e34",
+      "y": 1026,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "script",
+      "text": "הורוויץ ולנדאו",
+      "font": "MZ Narrow 03",
+      "size": 44,
+      "color": "#5b3940",
+      "letter_spacing": 0,
+      "y": 1076,
+      "x": 683,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "MZ Mix 063 (heavy display)",
+      "note": "Heavy display headline, heavy narrow names",
+      "swatch": "#5b3940",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "MZ Light 05 (thin)",
+      "note": "Thin light headline, display names",
+      "swatch": "#5b3940",
+      "set": {
+        "small-a": {
+          "y": 343
+        },
+        "name-1": {
+          "font": "MZ Display 09",
+          "size": 64,
+          "y": 406
+        },
+        "small-b": {
+          "y": 451
+        },
+        "name-2": {
+          "font": "MZ Display 09",
+          "size": 64,
+          "y": 494
+        },
+        "script-0": {
+          "font": "MZ Light 05",
+          "size": 109,
+          "y": 590
+        },
+        "headline": {
+          "font": "MZ Light 05",
+          "size": 188,
+          "y": 688
+        },
+        "big-3": {
+          "y": 794
+        },
+        "small-5": {
+          "y": 832
+        },
+        "english-1": {
+          "y": 869
+        },
+        "small-8": {
+          "y": 1028
+        },
+        "script-1": {
+          "font": "MZ Display 09"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "MZ Narrow 08 (heavy narrow)",
+      "note": "Heavy narrow headline, sefer names",
+      "swatch": "#5b3940",
+      "set": {
+        "small-a": {
+          "y": 343
+        },
+        "name-1": {
+          "font": "MZ Mix 051",
+          "size": 64,
+          "y": 401
+        },
+        "small-b": {
+          "y": 446
+        },
+        "name-2": {
+          "font": "MZ Mix 051",
+          "size": 64,
+          "y": 488
+        },
+        "script-0": {
+          "font": "MZ Narrow 08",
+          "size": 109,
+          "y": 584
+        },
+        "headline": {
+          "font": "MZ Narrow 08",
+          "size": 188,
+          "y": 691
+        },
+        "big-3": {
+          "y": 797
+        },
+        "small-5": {
+          "y": 835
+        },
+        "english-1": {
+          "y": 872
+        },
+        "big-4": {
+          "y": 937
+        },
+        "english-2": {
+          "y": 981
+        },
+        "small-8": {
+          "y": 1032
+        },
+        "script-1": {
+          "font": "MZ Mix 051"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "MZ Mix 051 (tall sefer)",
+      "note": "Tall sefer headline, heavy block names",
+      "swatch": "#5b3940",
+      "set": {
+        "small-a": {
+          "y": 340
+        },
+        "name-1": {
+          "font": "MZ Heavy 03",
+          "size": 64,
+          "y": 407
+        },
+        "small-b": {
+          "y": 452
+        },
+        "name-2": {
+          "font": "MZ Heavy 03",
+          "size": 64,
+          "y": 495
+        },
+        "script-0": {
+          "font": "MZ Mix 051",
+          "size": 109,
+          "y": 593
+        },
+        "headline": {
+          "font": "MZ Mix 051",
+          "size": 188
+        },
+        "big-3": {
+          "y": 797
+        },
+        "small-5": {
+          "y": 835
+        },
+        "english-1": {
+          "y": 872
+        },
+        "big-4": {
+          "y": 934
+        },
+        "english-2": {
+          "y": 978
+        },
+        "script-1": {
+          "font": "MZ Heavy 03"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "MZ Brush 05 (brush)",
+      "note": "Brush headline, heavy names",
+      "swatch": "#5b3940",
+      "set": {
+        "small-a": {
+          "y": 350
+        },
+        "name-1": {
+          "font": "MZ Heavy 03",
+          "size": 64,
+          "y": 417
+        },
+        "small-b": {
+          "y": 462
+        },
+        "name-2": {
+          "font": "MZ Heavy 03",
+          "size": 64,
+          "y": 505
+        },
+        "script-0": {
+          "font": "MZ Brush 05",
+          "size": 109,
+          "y": 596
+        },
+        "headline": {
+          "font": "MZ Brush 05",
+          "size": 188,
+          "y": 665
+        },
+        "big-3": {
+          "y": 777
+        },
+        "small-5": {
+          "y": 815
+        },
+        "english-1": {
+          "y": 852
+        },
+        "big-4": {
+          "y": 924
+        },
+        "english-2": {
+          "y": 968
+        },
+        "script-1": {
+          "font": "MZ Heavy 03"
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "MZ Sefer 09 (heavy sefer)",
+      "note": "Heavy sefer headline, display names",
+      "swatch": "#5b3940",
+      "set": {
+        "small-a": {
+          "y": 345
+        },
+        "name-1": {
+          "font": "MZ Display 08",
+          "size": 64,
+          "y": 411
+        },
+        "small-b": {
+          "y": 457
+        },
+        "name-2": {
+          "font": "MZ Display 08",
+          "size": 64,
+          "y": 504
+        },
+        "script-0": {
+          "font": "MZ Sefer 09",
+          "size": 109,
+          "y": 595
+        },
+        "headline": {
+          "font": "MZ Sefer 09",
+          "size": 188,
+          "y": 680
+        },
+        "big-3": {
+          "y": 788
+        },
+        "small-5": {
+          "y": 826
+        },
+        "english-1": {
+          "y": 863
+        },
+        "big-4": {
+          "y": 930
+        },
+        "english-2": {
+          "y": 974
+        },
+        "small-8": {
+          "y": 1027
+        },
+        "script-1": {
+          "font": "MZ Display 08"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Deep sage",
+      "note": "all text deep sage-green from the wall and leaves, one hue",
+      "swatch": "#3e4a40",
+      "set": {
+        "headline": {
+          "color": "#3e4a40"
+        },
+        "script-1": {
+          "color": "#3e4a40"
+        },
+        "small-2": {
+          "color": "#3e4a40"
+        },
+        "small-3": {
+          "color": "#3e4a40"
+        },
+        "small-a": {
+          "color": "#3e4a40"
+        },
+        "name-1": {
+          "color": "#3e4a40"
+        },
+        "small-b": {
+          "color": "#3e4a40"
+        },
+        "name-2": {
+          "color": "#3e4a40"
+        },
+        "script-0": {
+          "color": "#3e4a40"
+        },
+        "big-3": {
+          "color": "#3e4a40"
+        },
+        "small-5": {
+          "color": "#3e4a40"
+        },
+        "english-1": {
+          "color": "#3e4a40"
+        },
+        "big-4": {
+          "color": "#3e4a40"
+        },
+        "english-2": {
+          "color": "#3e4a40"
+        },
+        "small-8": {
+          "color": "#3e4a40"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Warm black",
+      "note": "all text warm near-black, one hue",
+      "swatch": "#2a2224",
+      "set": {
+        "headline": {
+          "color": "#2a2224"
+        },
+        "script-1": {
+          "color": "#2a2224"
+        },
+        "small-2": {
+          "color": "#2a2224"
+        },
+        "small-3": {
+          "color": "#2a2224"
+        },
+        "small-a": {
+          "color": "#2a2224"
+        },
+        "name-1": {
+          "color": "#2a2224"
+        },
+        "small-b": {
+          "color": "#2a2224"
+        },
+        "name-2": {
+          "color": "#2a2224"
+        },
+        "script-0": {
+          "color": "#2a2224"
+        },
+        "big-3": {
+          "color": "#2a2224"
+        },
+        "small-5": {
+          "color": "#2a2224"
+        },
+        "english-1": {
+          "color": "#2a2224"
+        },
+        "big-4": {
+          "color": "#2a2224"
+        },
+        "english-2": {
+          "color": "#2a2224"
+        },
+        "small-8": {
+          "color": "#2a2224"
+        }
+      }
+    }
+  ],
+  "card_size": [
+    0.629,
+    0.702
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      411,
+      245,
+      955,
+      1106
+    ],
+    "block": [
+      [
+        0,
+        450,
+        345,
+        1440
+      ],
+      [
+        600,
+        1180,
+        1080,
+        1440
+      ]
+    ],
+    "cx": 683
+  }
+}
