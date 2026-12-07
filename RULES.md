@@ -462,3 +462,8 @@ L97 (Dec 7 05:20, W12 re-check 85 - my fixes broke other rules): preflight.py no
   STYLE CLASS from the headline (sefer / condensed / round-sans / pen / light-serif - Yehuda CLM is round-sans); (3) no stripes
   (L96.5); (4) the real card size measured on the picture (tools/cardsize.py -> spec 'card_size'): >= 58% wide and 70% tall.
   Wedding headline 'חתונה' in one of HIS wedding types (heavy sefer / heavy block; brush when the font chat delivers it).
+
+L98 (Dec 7 05:40, picture gate on T16: a hand = X6 hard fail, and I had L40 'no people, no hands' all along): every image prompt
+  goes through `python3 tools/promptlint.py "<prompt>"` before it is sent - it catches X6 (hands, people, faces), L30 rejected
+  ideas, L92 ogee/mihrab, L94 Gothic/indoor chuppah, known repeats, and requires 'no people, no hands, no text', card thickness,
+  contact shadow and low saturation in the prompt. The T16 kinyan idea is only allowed WITHOUT a hand.
