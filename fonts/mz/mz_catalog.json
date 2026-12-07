@@ -5316,5 +5316,112 @@
    "אויפרוף": 2.373,
    "תנאים": 1.899
   }
+ },
+ {
+  "name": "MZ Mix 049",
+  "file": "MZ-Mix-049.ttf",
+  "kind": "light-modern",
+  "letters": "block",
+  "like_his_family": "BA-Platforma-Regular-22",
+  "jobs": [
+   "body",
+   "small lines"
+  ],
+  "judge_score": 98.5,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.0,
+   "תנאים": 2.347
+  }
+ },
+ {
+  "name": "MZ Mix 050",
+  "file": "MZ-Mix-050.ttf",
+  "kind": "light-modern",
+  "letters": "block",
+  "like_his_family": "FbMiznefet",
+  "jobs": [
+   "body",
+   "small lines"
+  ],
+  "judge_score": 97.9,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.669,
+   "תנאים": 2.182
+  }
+ },
+ {
+  "name": "MZ Mix 051",
+  "file": "MZ-Mix-051.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "YiddishkeitAlefAlefAlef",
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "judge_score": 96.4,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.8,
+   "תנאים": 2.045
+  }
+ },
+ {
+  "name": "MZ Mix 052",
+  "file": "MZ-Mix-052.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "HKAvigail",
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "judge_score": 91.9,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.608,
+   "תנאים": 2.807
+  }
+ },
+ {
+  "name": "MZ Mix 053",
+  "file": "MZ-Mix-053.ttf",
+  "kind": "light-modern",
+  "letters": "block",
+  "like_his_family": "Fbalbatros",
+  "jobs": [
+   "body",
+   "small lines"
+  ],
+  "judge_score": 94.0,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 3.336,
+   "תנאים": 2.685
+  }
+ },
+ {
+  "name": "MZ Narrow 07",
+  "file": "MZ-Narrow-07.ttf",
+  "kind": "narrow-heavy",
+  "letters": "block",
+  "like_his_family": "STUDIO narrow heavy (his heavy weight, condensed width)",
+  "jobs": [
+   "headline"
+  ],
+  "judge_score": 95.8,
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "width_em": {
+   "אויפרוף": 2.329,
+   "תנאים": 1.888
+  }
  }
 ]
