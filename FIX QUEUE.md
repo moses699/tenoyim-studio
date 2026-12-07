@@ -1,6 +1,7 @@
 # FIX QUEUE - every studio design through PIPELINE.md (Dec 6). Status: done / todo. Order: by category.
 
 ## tenoyim
+- [todo] T4 | T4 Tenoyim (Dec 7: THE NEDAN CHEST tried, 5 pictures, best gate 34.5 - a chest + linens does not read as an engagement; needs another concept)
 - [done] D1 | D1 Tenoyim - The Broken Plate (checker 92 -> fixed -> 95 PASS)
 - [done] E1 | E1 Tenoyim - The Shtar and the Witnesses (FIRST-CHECK 96 PASS)
 - [done] F1 | F1 Jerusalem Dawn
