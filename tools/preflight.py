@@ -77,5 +77,26 @@ for o in d.get('options', []):
     if o['id'].startswith('C'):
         h, s = hue(o['swatch'])
         if bs > 0.25 and s > 0.25 and (bh < 70 or bh > 330) and 180 < h < 280: bad.append(f"L95.6/C7: colour option {o['label']} {o['swatch']} is cool on a warm design")
+# L106.2: every colour option keeps one hue - no option leaves a mix of far-apart colours (stripes)
+def cdist(a, b): return sum(abs(int(a[i:i+2], 16) - int(b[i:i+2], 16)) for i in (1, 3, 5))
+for o in d.get('options', []):
+    if o['id'].startswith('C'):
+        cols = {l['id']: o['set'].get(l['id'], {}).get('color', l['color']) for l in d['lines'] if l.get('dir') != 'ltr'}
+        hc = cols.get('headline'); far = [k for k, c in cols.items() if c and hc and cdist(c, hc) > 60]
+        near = [k for k, c in cols.items() if c and hc and cdist(c, hc) <= 60]
+        if far and len(near) > 1 and any(k.startswith(('name', 'script-0')) for k in near) and any(k.startswith(('big-', 'small-')) for k in far):
+            bad.append(f"L106.2: colour option {o['label']} changes headline + names but leaves {', '.join(far[:3])} in another colour - stripes")
+# L106.3: option spread - at most two heavy-sefer headline options, and one non-heavy (thin / light) option
+fo = [o['set'].get('headline', {}).get('font') for o in d.get('options', []) if o['id'].startswith('F')]
+fo = [f for f in fo if f] + [H]
+hs = [f for f in fo if style(f) == 'sefer' and any(w in f for w in ('Bold', 'Black', 'Heavy'))]
+if len(hs) > 2: bad.append(f"L106.3: {len(hs)} heavy-sefer headline options ({', '.join(hs)}) - at most 2")
+if fo and not any(('Light' in f or 'Regular' in f) for f in fo): bad.append('L106.3: no real thin headline option (Light / Regular)')
+# L106.4: the small headline word must be wider than every name line (measured boxes when the build saved them)
+bx = {b['id']: b['r'] - b['l'] for b in d.get('boxes', [])} if d.get('boxes') else {}
+sw = bx.get('script-0') or bx.get('big-0')
+if sw:
+    for n in names:
+        if n['id'].startswith('name') and bx.get(n['id'], 0) > sw: bad.append(f"L106.4: {n['id']} ({bx[n['id']]}px) is wider than the small headline word ({sw}px)")
 print(ID, 'preflight', 'clean' if not bad else ''); [print('  -', b) for b in bad]
 sys.exit(1 if bad else 0)
