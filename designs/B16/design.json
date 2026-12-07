@@ -16,10 +16,10 @@
       "id": "big-0",
       "role": "big",
       "text": "שבת",
-      "font": "MZ Narrow 08",
-      "size": 142,
+      "font": "MZ Sefer 09",
+      "size": 110,
       "color": "#4a2d1c",
-      "y": 258,
+      "y": 242,
       "x": 378,
       "align": "center",
       "line_height": 1.2
@@ -28,11 +28,11 @@
       "id": "headline",
       "role": "headline",
       "text": "אויפרוף",
-      "font": "MZ Narrow 08",
-      "size": 218,
+      "font": "MZ Sefer 09",
+      "size": 169,
       "color": "#4a2d1c",
       "line_height": 0.92,
-      "y": 384,
+      "y": 324,
       "x": 378,
       "align": "center"
     },
@@ -43,7 +43,7 @@
       "font": "David Libre Medium",
       "size": 26,
       "color": "#3b2617",
-      "y": 577,
+      "y": 511,
       "x": 378,
       "align": "center",
       "line_height": 1.2
@@ -52,11 +52,11 @@
       "id": "name-1",
       "role": "big",
       "text": "דוד נ״י",
-      "font": "MZ Mix 051",
-      "size": 75,
+      "font": "MZ Narrow 03",
+      "size": 71,
       "color": "#4a2d1c",
       "letter_spacing": 0,
-      "y": 621,
+      "y": 559,
       "x": 378,
       "align": "center",
       "line_height": 1.2
@@ -68,7 +68,7 @@
       "font": "David Libre Medium",
       "size": 30,
       "color": "#3b2617",
-      "y": 706,
+      "y": 670,
       "x": 378,
       "align": "center",
       "line_height": 1.2
@@ -78,9 +78,9 @@
       "role": "big",
       "text": "פרשת מקץ",
       "font": "David Libre Bold",
-      "size": 58,
+      "size": 46,
       "color": "#3b2617",
-      "y": 748,
+      "y": 708,
       "x": 378,
       "align": "center",
       "line_height": 1.2
@@ -92,7 +92,7 @@
       "font": "David Libre Medium",
       "size": 28,
       "color": "#3b2617",
-      "y": 796,
+      "y": 748,
       "x": 378,
       "align": "center",
       "line_height": 1.2
@@ -105,7 +105,7 @@
       "size": 27,
       "color": "#3b2617",
       "dir": "ltr",
-      "y": 830,
+      "y": 782,
       "x": 378,
       "align": "center",
       "line_height": 1.2
@@ -115,9 +115,9 @@
       "role": "big",
       "text": "בביהמ״ד אור תורה",
       "font": "David Libre Bold",
-      "size": 58,
+      "size": 46,
       "color": "#4a2d1c",
-      "y": 914,
+      "y": 889,
       "x": 378,
       "align": "center",
       "line_height": 1.2
@@ -130,7 +130,7 @@
       "size": 27,
       "color": "#3b2617",
       "dir": "ltr",
-      "y": 955,
+      "y": 927,
       "x": 378,
       "align": "center",
       "line_height": 1.2
@@ -142,7 +142,7 @@
       "font": "David Libre Medium",
       "size": 30,
       "color": "#3b2617",
-      "y": 994,
+      "y": 966,
       "x": 378,
       "align": "center",
       "line_height": 1.2
@@ -150,8 +150,8 @@
     {
       "id": "script-1",
       "role": "script",
-      "text": "אברהם פריד וב״ב",
-      "font": "MZ Mix 051",
+      "text": "יעקב ברגר וב״ב",
+      "font": "MZ Narrow 03",
       "size": 44,
       "color": "#4a2d1c",
       "letter_spacing": 0,
@@ -164,58 +164,56 @@
   "options": [
     {
       "id": "F1",
-      "label": "MZ Narrow 08 (heavy narrow)",
-      "note": "Heavy narrow headline, sefer names",
+      "label": "MZ Sefer 09 (heavy sefer)",
+      "note": "Heavy sefer headline, heavy narrow names",
       "swatch": "#4a2d1c",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "MZ Sefer 09 (heavy sefer)",
-      "note": "Heavy sefer headline, heavy narrow names",
+      "label": "MZ Narrow 08 (heavy narrow)",
+      "note": "Heavy narrow headline and names",
       "swatch": "#4a2d1c",
       "set": {
         "big-0": {
-          "font": "MZ Sefer 09",
-          "size": 110,
-          "y": 242
+          "font": "MZ Narrow 08",
+          "size": 142,
+          "y": 258
         },
         "headline": {
-          "font": "MZ Sefer 09",
-          "size": 169,
-          "y": 324
+          "font": "MZ Narrow 08",
+          "size": 218,
+          "y": 384
         },
         "small-4": {
-          "y": 509
+          "y": 574
         },
         "name-1": {
-          "font": "MZ Narrow 03",
-          "size": 58,
-          "y": 552
+          "size": 76,
+          "y": 624
         },
         "small-7": {
-          "y": 657
+          "y": 708
         },
         "big-1": {
-          "y": 699
+          "size": 59,
+          "y": 748
         },
         "small-6": {
-          "y": 746
+          "y": 796
         },
         "english-1": {
-          "y": 780
+          "y": 831
         },
         "big-2": {
-          "y": 888
+          "size": 59,
+          "y": 913
         },
         "english-2": {
-          "y": 929
+          "y": 955
         },
         "small-9": {
-          "y": 969
-        },
-        "script-1": {
-          "font": "MZ Narrow 03"
+          "y": 994
         }
       }
     },
@@ -236,33 +234,35 @@
           "y": 365
         },
         "small-4": {
-          "y": 542
+          "y": 540
         },
         "name-1": {
           "font": "MZ Narrow 07",
-          "size": 77,
+          "size": 84,
           "y": 593
         },
         "small-7": {
-          "y": 689
+          "y": 688
         },
         "big-1": {
-          "y": 731
+          "size": 61,
+          "y": 730
         },
         "small-6": {
-          "y": 777
+          "y": 779
         },
         "english-1": {
           "y": 812
         },
         "big-2": {
-          "y": 904
+          "size": 61,
+          "y": 903
         },
         "english-2": {
-          "y": 945
+          "y": 946
         },
         "small-9": {
-          "y": 984
+          "y": 985
         },
         "script-1": {
           "font": "MZ Narrow 07"
@@ -272,7 +272,7 @@
     {
       "id": "F4",
       "label": "MZ Light 17 (thin)",
-      "note": "Thin headline, sefer names",
+      "note": "Thin headline, heavy narrow names",
       "swatch": "#4a2d1c",
       "set": {
         "big-0": {
@@ -289,29 +289,35 @@
           "y": 519
         },
         "name-1": {
-          "size": 61,
-          "y": 559
+          "font": "MZ Narrow 01",
+          "size": 75,
+          "y": 565
         },
         "small-7": {
-          "y": 663
+          "y": 675
         },
         "big-1": {
-          "y": 705
+          "size": 48,
+          "y": 712
         },
         "small-6": {
-          "y": 751
+          "y": 755
         },
         "english-1": {
-          "y": 786
+          "y": 790
         },
         "big-2": {
-          "y": 892
+          "size": 48,
+          "y": 893
         },
         "english-2": {
-          "y": 933
+          "y": 932
         },
         "small-9": {
-          "y": 972
+          "y": 971
+        },
+        "script-1": {
+          "font": "MZ Narrow 01"
         }
       }
     },
@@ -323,8 +329,7 @@
       "set": {
         "big-0": {
           "font": "MZ Brush 05",
-          "size": 109,
-          "y": 242
+          "size": 109
         },
         "headline": {
           "font": "MZ Brush 05",
@@ -332,82 +337,86 @@
           "y": 308
         },
         "small-4": {
-          "y": 485
+          "y": 486
         },
         "name-1": {
-          "font": "MZ Narrow 03",
-          "size": 58,
-          "y": 528
+          "font": "MZ Narrow 07",
+          "y": 535
         },
         "small-7": {
-          "y": 640
+          "y": 654
         },
         "big-1": {
-          "y": 682
+          "size": 45,
+          "y": 690
         },
         "small-6": {
-          "y": 730
+          "y": 733
         },
         "english-1": {
-          "y": 764
+          "y": 766
         },
         "big-2": {
-          "y": 880
+          "size": 45,
+          "y": 879
         },
         "english-2": {
-          "y": 921
+          "y": 918
         },
         "small-9": {
-          "y": 960
+          "y": 957
         },
         "script-1": {
-          "font": "MZ Narrow 03"
+          "font": "MZ Narrow 07"
         }
       }
     },
     {
       "id": "F6",
-      "label": "MZ Tall 11 (thin tall)",
-      "note": "Thin tall headline, heavy narrow names",
+      "label": "MZ Mix 017 (calligraphic sefer)",
+      "note": "Calligraphic sefer headline, heavy narrow names",
       "swatch": "#4a2d1c",
       "set": {
         "big-0": {
-          "font": "MZ Tall 11",
-          "size": 144
+          "font": "MZ Mix 017",
+          "size": 104,
+          "y": 239
         },
         "headline": {
-          "font": "MZ Tall 11",
-          "size": 222,
-          "y": 361
+          "font": "MZ Mix 017",
+          "size": 160,
+          "y": 332
         },
         "small-4": {
-          "y": 541
+          "y": 507
         },
         "name-1": {
           "font": "MZ Narrow 01",
-          "size": 76,
-          "y": 588
+          "size": 67,
+          "y": 550
         },
         "small-7": {
-          "y": 685
+          "y": 664
         },
         "big-1": {
-          "y": 727
+          "size": 44,
+          "y": 701
         },
         "small-6": {
-          "y": 774
+          "y": 742
         },
         "english-1": {
-          "y": 808
+          "y": 776
         },
         "big-2": {
-          "y": 903
+          "size": 44,
+          "y": 886
         },
         "english-2": {
-          "y": 944
+          "y": 924
         },
         "small-9": {
-          "y": 983
+          "y": 963
         },
         "script-1": {
           "font": "MZ Narrow 01"
