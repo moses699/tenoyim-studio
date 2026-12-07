@@ -8,7 +8,7 @@
   ],
   "background": "designs/E1/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/tcs-024",
-  "idea": "The shtar tenoyim and its two witnesses: a tall deckled cream parchment - the shtar itself - stands centred in a slotted walnut block on a walnut writing table; on each side a crystal inkwell with an open brass lid holds one white goose quill leaning outward, the pens of the two witnesses who make the tenoyim binding; a pale plum-grey wall, soft morning light, the back muted evenly. ORIGINAL: the witnesses' two quills as a symmetric pair framing the shtar - his only quill card has one quill lying on torn paper. His tenoyim card, short (like D1): the couple (both names in a second face, Ozrad pen), 'שמחת' small over a big 'תנאים' (T9), day + date + time, hall, the families; groups close inside, wide between (S5). All text one deep walnut brown.",
+  "idea": "The shtar tenoyim and its two witnesses: a tall deckled cream parchment - the shtar itself - stands centred in a slotted walnut block on a walnut writing table; on each side a crystal inkwell with an open brass lid holds one white goose quill leaning outward, the pens of the two witnesses who make the tenoyim binding; a pale plum-grey wall, soft morning light, the back muted evenly. ORIGINAL: the witnesses' two quills as a symmetric pair framing the shtar - his only quill card has one quill lying on torn paper. His tenoyim card, short (like D1): the couple (both names in a second face, Ellinia), 'שמחת' small over a big 'תנאים' (T9), day + date + time, hall, the families; groups close inside, wide between (S5). All text one deep walnut brown.",
   "ornaments": [],
   "lines": [
     {
@@ -27,11 +27,11 @@
       "id": "name-1",
       "role": "big",
       "text": "יוסף נ״י",
-      "font": "Ozrad CLM Bold",
+      "font": "Ellinia CLM Bold",
       "size": 62,
       "color": "#4e3a2a",
       "letter_spacing": 0,
-      "y": 290,
+      "y": 287,
       "x": 530,
       "align": "center",
       "line_height": 1.2
@@ -43,7 +43,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#33281e",
-      "y": 345,
+      "y": 343,
       "x": 530,
       "align": "center",
       "line_height": 1.2
@@ -52,11 +52,11 @@
       "id": "name-2",
       "role": "big",
       "text": "מרים תחי׳",
-      "font": "Ozrad CLM Bold",
+      "font": "Ellinia CLM Bold",
       "size": 62,
       "color": "#4e3a2a",
       "letter_spacing": 0,
-      "y": 400,
+      "y": 391,
       "x": 530,
       "align": "center",
       "line_height": 1.2
@@ -68,7 +68,7 @@
       "font": "Drugulin CLM Bold",
       "size": 113,
       "color": "#4e3a2a",
-      "y": 510,
+      "y": 492,
       "x": 530,
       "align": "center",
       "line_height": 1.2
@@ -81,7 +81,7 @@
       "size": 195,
       "color": "#4e3a2a",
       "line_height": 0.95,
-      "y": 650,
+      "y": 591,
       "x": 530,
       "align": "center"
     },
@@ -92,7 +92,7 @@
       "font": "David Libre Bold",
       "size": 54,
       "color": "#33281e",
-      "y": 774,
+      "y": 716,
       "x": 530,
       "align": "center",
       "line_height": 1.2
@@ -104,7 +104,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#33281e",
-      "y": 821,
+      "y": 757,
       "x": 530,
       "align": "center",
       "line_height": 1.2
@@ -117,7 +117,7 @@
       "size": 27,
       "color": "#33281e",
       "dir": "ltr",
-      "y": 854,
+      "y": 796,
       "x": 530,
       "align": "center",
       "line_height": 1.2
@@ -129,7 +129,7 @@
       "font": "David Libre Bold",
       "size": 54,
       "color": "#33281e",
-      "y": 914,
+      "y": 885,
       "x": 530,
       "align": "center",
       "line_height": 1.2
@@ -142,7 +142,7 @@
       "size": 27,
       "color": "#33281e",
       "dir": "ltr",
-      "y": 960,
+      "y": 940,
       "x": 530,
       "align": "center",
       "line_height": 1.2
@@ -154,7 +154,7 @@
       "font": "David Libre Medium",
       "size": 25,
       "color": "#33281e",
-      "y": 1005,
+      "y": 1013,
       "x": 530,
       "align": "center",
       "line_height": 1.2
@@ -163,7 +163,7 @@
       "id": "script-1",
       "role": "script",
       "text": "כהן ושטערן",
-      "font": "Ozrad CLM Bold",
+      "font": "Ellinia CLM Bold",
       "size": 50,
       "color": "#4e3a2a",
       "letter_spacing": 0,
@@ -193,38 +193,38 @@
           "y": 242
         },
         "name-1": {
-          "y": 296
+          "y": 293
         },
         "small-b": {
-          "y": 351
+          "y": 349
         },
         "name-2": {
-          "y": 405
+          "y": 397
         },
         "script-0": {
           "font": "Frank Ruhl Libre Black",
           "size": 101,
-          "y": 515
+          "y": 495
         },
         "headline": {
           "font": "Frank Ruhl Libre Black",
           "size": 174,
-          "y": 641
+          "y": 593
         },
         "big-3": {
-          "y": 763
+          "y": 718
         },
         "small-5": {
-          "y": 809
+          "y": 760
         },
         "english-1": {
-          "y": 842
+          "y": 799
         },
         "big-4": {
-          "y": 908
+          "y": 886
         },
         "english-2": {
-          "y": 954
+          "y": 942
         }
       }
     },
@@ -238,38 +238,38 @@
           "y": 246
         },
         "name-1": {
-          "y": 301
+          "y": 297
         },
         "small-b": {
-          "y": 355
+          "y": 353
         },
         "name-2": {
-          "y": 410
+          "y": 401
         },
         "script-0": {
           "font": "Hadassah Bold",
           "size": 92,
-          "y": 519
+          "y": 509
         },
         "headline": {
           "font": "Hadassah Bold",
           "size": 158,
-          "y": 634
+          "y": 608
         },
         "big-3": {
-          "y": 754
+          "y": 712
         },
         "small-5": {
-          "y": 801
+          "y": 753
         },
         "english-1": {
-          "y": 834
+          "y": 792
         },
         "big-4": {
-          "y": 903
+          "y": 883
         },
         "english-2": {
-          "y": 950
+          "y": 938
         }
       }
     },
@@ -283,38 +283,38 @@
           "y": 239
         },
         "name-1": {
-          "y": 294
+          "y": 290
         },
         "small-b": {
-          "y": 348
+          "y": 346
         },
         "name-2": {
-          "y": 402
+          "y": 394
         },
         "script-0": {
           "font": "Keter YG Bold",
           "size": 107,
-          "y": 512
+          "y": 496
         },
         "headline": {
           "font": "Keter YG Bold",
           "size": 184,
-          "y": 646
+          "y": 604
         },
         "big-3": {
-          "y": 768
+          "y": 724
         },
         "small-5": {
-          "y": 815
+          "y": 766
         },
         "english-1": {
-          "y": 848
+          "y": 805
         },
         "big-4": {
-          "y": 910
+          "y": 890
         },
         "english-2": {
-          "y": 957
+          "y": 945
         }
       }
     },
@@ -328,38 +328,38 @@
           "y": 238
         },
         "name-1": {
-          "y": 293
+          "y": 289
         },
         "small-b": {
-          "y": 347
+          "y": 345
         },
         "name-2": {
-          "y": 402
+          "y": 393
         },
         "script-0": {
           "font": "Frank Sofer Bold",
           "size": 108,
-          "y": 512
+          "y": 503
         },
         "headline": {
           "font": "Frank Sofer Bold",
           "size": 186,
-          "y": 646
+          "y": 614
         },
         "big-3": {
-          "y": 770
+          "y": 720
         },
         "small-5": {
-          "y": 816
+          "y": 762
         },
         "english-1": {
-          "y": 849
+          "y": 801
         },
         "big-4": {
-          "y": 911
+          "y": 887
         },
         "english-2": {
-          "y": 958
+          "y": 942
         }
       }
     },
@@ -373,38 +373,38 @@
           "y": 239
         },
         "name-1": {
-          "y": 294
+          "y": 290
         },
         "small-b": {
-          "y": 348
+          "y": 346
         },
         "name-2": {
-          "y": 402
+          "y": 394
         },
         "script-0": {
           "font": "Frank Ruhl Libre Light",
           "size": 107,
-          "y": 512
+          "y": 491
         },
         "headline": {
           "font": "Frank Ruhl Libre Light",
           "size": 184,
-          "y": 646
+          "y": 592
         },
         "big-3": {
-          "y": 768
+          "y": 719
         },
         "small-5": {
-          "y": 815
+          "y": 761
         },
         "english-1": {
-          "y": 848
+          "y": 800
         },
         "big-4": {
-          "y": 910
+          "y": 887
         },
         "english-2": {
-          "y": 957
+          "y": 942
         }
       }
     },

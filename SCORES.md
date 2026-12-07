@@ -56,3 +56,5 @@ T17 | PICTURE GATE (living vine from a trunk, pair of clusters, deckled arched c
 T17 | PICTURE GATE (living vine + paper in a walnut easel) | 32/40 NO-GO: V5 now 10/10; spotted lilac grapes + scaly bark (V2 5), paper skewed 4.5 deg and 69% tall (V3 3) | -> fix prompt (grapes, straight card, bark)
 T17 | fix (unblemished grapes, straight card) + RE-GATE | 37/40 GO (V3 half: card 68.8% tall, weak contact/wall shadow) | -> one more fix for height
 T17 | height fix + RE-GATE | picture 40/40 GO | machine 40/40, preflight clean, headline 435 > day line 383 | sent to the checker (FIRST check)
+T17 | CHECKER first check | machine 40 | eye 54.5 (V5 7.5: two clusters together in one corner read as one full vine like his tcs-021, card = E1's; V8 3: 3rd heavy-sefer tenoyim headline in a row, Ozrad names had no ״ ׳ glyphs = fallback) | 94.5 | FAIL by 0.5 -> streak back to 0? NO - the streak counts first checks IN A ROW: E1 pass, T17 fail -> streak 0
+T3 | PICTURE GATE (schnapps in ice + honey cake) | 35/40 NO-GO: reads as water + bread at phone size; AI crackle on frost and crumb | -> fix: two schnapps kosos, flat glossy honey cake

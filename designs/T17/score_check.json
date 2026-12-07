@@ -1,0 +1,57 @@
+{
+ "id": "T17",
+ "machine": 40,
+ "eye": 54.5,
+ "total": 94.5,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Card, walnut easel, both grape clusters and all text are whole inside the picture; only vine leaves and the trunk run off the top/left edge (allowed, P9). Leaves touch the card's top edge only, never the text."
+  ],
+  "V2": [
+   10,
+   "Poster-side balance (P2c): a living vine runs the full height down the left and its canopy crosses the top to the right corner; the two clusters (about 24% of the height, y 370-715) hang beside the card edge and overlap no text. The hero group is well over 30% of the height. Note: at 1:1 the grapes look CG (identical glossy spheres, no bloom) and the bark has a carved, repetitive dash texture - see fixes; not scored here because V2's 'real' only rules out cartoon."
+  ],
+  "V3": [
+   6,
+   "Card measured about 60% wide x 75% tall (P1), a real deckled hand-made paper with thickness and a deckle edge standing in a walnut easel with its back strut and contact shadow (P6, L93.1)."
+  ],
+  "V4": [
+   6,
+   "Calm pale plaster wall, median saturation 0.13 (left) - 0.18 (right strip), whole picture 0.13 vs his tenoyim median 0.12; light overall; the dappled leaf shadows sit on the wall left of the card and on the table, never behind text. Oak table a little warmer (0.24) but below the card."
+  ],
+  "V5": [
+   7.5,
+   "Concept full (5): grapes are his own tenoyim object (tca-004, tcs-021, tks-008, tcs-018), the Pesachim 49a line (ענבי הגפן בענבי הגפן, דבר נאה ומתקבל - a fitting match of two families of the same kind) is apt and dignified, and no other design in the registry has a vine/grape concept (C2-SH1 fruit bowl is another simcha and meaning). Originality half (2.5): put beside his tcs-021 it is the same arrangement - a living vine down the left with a dark purple cluster hanging beside a centred cream card, plum heavy-sefer 'שמחת / תנאים'; the ORIGINAL (a matching PAIR) is visible but both clusters hang together in one corner from one vine, so at phone size they read as ordinary abundance, not a deliberate 'two families' pair; the rest is borrowed from OUR set: T7's warm plaster wall + light wood table + living plant in sunlight, and E1's exact card (deckled cream paper on a walnut base). Not a recolour of his card and not a repeat of ours, but not 'clearly original' either (L88, L89.2)."
+  ],
+  "V6": [
+   8,
+   "Phone (390px): 'תנאים' reads first, then the two names, then 'ביום ה׳ פרשת וישב' and 'באולם ארמון', then the families. Six clear blocks: measured ink gaps 14-16px inside groups and 45-47px between groups (3x, S5, L102); first line 6% below the card top, last line 7% above the bottom (S4)."
+  ],
+  "V7": [
+   6,
+   "One hue: deep plum #4c2a3c (headline, names, family) with near-black plum #33212c for the body - from the grapes, warm enough for the warm cream picture (C1, C3, C7). Measured hue 328 deg vs the grapes 281 deg (C3 asks about 15 deg), but at this darkness it reads as aubergine beside the blue-violet grapes - harmonious, not pasted on."
+  ],
+  "V8": [
+   3,
+   "Heavy sefer (T2, Frank Ruhl Libre Black) fits tenoyim - his own grape card tcs-021 uses it. But (1) T13: it is the same headline SLOT as the design just before it (E1 Drugulin CLM Bold) and D1 (Keter YG Bold) - three heavy-sefer tenoyim in a row, all with Ozrad CLM names + David Libre body (L90.5), so E1/D1/T17 read as one typographic set; his favourite tenoyim type (brush T1, Lulav CLM is in the catalog) is not even an option. (2) L24/T12: the names 'יוסף נ״י' and 'מרים תחי׳' are set in Ozrad CLM Bold, which has NO U+05F3 geresh / U+05F4 gershayim (checked the font's cmap) - the marks are drawn by a fallback font (thinner, a different hand). No T7 signature font exists yet, so no loss for that."
+  ]
+ },
+ "fixes": [
+  "V5 (L88, O1, L89.2): make the ORIGINAL readable without the caption and break tcs-021's arrangement - e.g. two vines, one from each side, whose branches meet and intertwine over the card top with ONE matching cluster hanging on EACH side of the card (a symmetric pair = two families of the same kind, 'ענבי הגפן בענבי הגפן'); and give the card its own shape/material instead of E1's deckled cream paper on a walnut base (e.g. a rounded-shoulder card in a thin gold edge on the easel - on wood, not stone, L103). Re-gate the picture before the next check (L99).",
+  "V8 (T13, L24, T12, L90.5): change the base headline to a different SLOT from E1/D1 - his favourite tenoyim brush (Lulav CLM; 'שמחת / תנאים' needs no gershayim) or a real thin-tall (Karantina Light / Yehuda CLM Light); set the names so no ״ ׳ falls in Ozrad CLM (e.g. 'נ״י' and 'תחי׳' as a small suffix in David Libre Bold, or the names in a face that has U+05F3/U+05F4), and vary the body family from E1/D1. The same Ozrad ״/׳ defect is on E1 and D1 (name-1, name-2) - fix there too.",
+  "Options + realism (L89.6, L90.4, L93.2, P10) [general]: 4 of the 6 font options are heavy sefer (FR Black, Drugulin, Hadassah, Keter) and the 'thin' one is Frank Ruhl Light (thin but not tall) - add a brush T1 and a true thin-tall T4 option. In the picture, the grapes look CG at 1:1 (perfect identical glossy spheres, no dusty bloom) and the trunk has a carved, repetitive dash bark texture - fix prompt: 'natural grapes with a dusty bloom, berries of slightly varied size; shaggy, peeling old-vine bark', keep the card, easel and shadow. Minor [general]: the lower-left quarter is only trunk + dappled wall - the two-sided vine in fix 1 also fills it."
+ ],
+ "rubric_gaps": [
+  "M1/preflight do not check GLYPH COVERAGE: Ozrad CLM Bold (and Lulav CLM) lack ״ ׳ (L24), yet E1, D1 and T17 set 'נ״י' / 'תחי׳' in it and passed M1 8/8 - add a per-line cmap check to check_text.py (every character of a line must be in its font).",
+  "preflight T13 compares only the lead FONT; T13 also forbids the same headline SLOT on two designs in a row - T17 (FR Black), E1 (Drugulin) and D1 (Keter) are three heavy-sefer tenoyim in a row and preflight said 'clean'. Tag each catalog font with its slot and check the slot.",
+  "V2 'real' is read as 'not cartoon': no item scores CG-looking objects at 1:1 (plastic-perfect fruit, carved-looking bark). L93.2/L96.1 cover textures of flat areas only - extend them to the hero object.",
+  "V5 ORIGINAL: add 'the original idea must read at phone size WITHOUT the caption' and 'compare with his card of the SAME object (tcs-021 for grapes), not only his set-ups' - a 'pair' that hangs together in one corner reads as abundance.",
+  "C3 hue rule (about 15 deg from the object) does not fit very dark inks: T17's plum is 47 deg from the grapes yet looks right; state that the tolerance applies at mid lightness and that a warm shift toward the picture's warmth (C7) is allowed."
+ ],
+ "notes": "Render loaded the background and the catalog fonts (no stand-in font seen), except the ״ ׳ in the two Ozrad name lines, which come from a fallback font. Machine 40/40; preflight T17 E1 D1 W12 clean. Dates checked by computation: 1 Tishrei 5787 = Shabbos Sept 12 2026 (5787 = complete leap year, 385 days); Thursday Dec 3 2026 = 23 Kislev 5787; Shabbos Dec 5 = 25 Kislev = parshas Vayeishev (and 1st day of Chanukah), so 'ביום ה׳ פרשת וישב / כ״ג כסלו תשפ״ז / Thursday, December 3, 2026' all agree. Pesachim 49a: 'לעולם ימכור אדם כל מה שיש לו וישא בת תלמיד חכם... ענבי הגפן בענבי הגפן, דבר נאה ומתקבל' - the match of a talmid chacham's family with its like; the idea is apt. Spelling checked line by line (להשי״ת, קרובינו, ומכירינו, בשמחת אירוסי בננו החתן, עב״ג הכלה, נ״י, תחי׳, ביום ה׳ פרשת וישב, תשפ״ז, משפחות כהן ושטערן) - no errors; proper Hebrew geresh/gershayim code points everywhere. Optional lines of his stack (בס״ד, 'שתתקיים אי״ה בשעה טובה ומוצלחת', 'המצפים לבואכם') are left out - allowed, not scored. Second opinion (design:design-critique framework): first read = 'תנאים' (correct), reading order and grouping strong, contrast high, three families; weaknesses = CG-looking grapes/bark at full size, an empty lower-left quarter, and a type set identical to E1/D1. Pivotal call: with originality full the total would be 97 (pass); I scored it half because side by side with his tcs-021 the arrangement, colour and type are the same and the pair does not read as deliberate.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

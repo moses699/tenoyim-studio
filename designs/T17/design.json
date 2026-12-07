@@ -9,7 +9,7 @@
   ],
   "background": "designs/T17/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/tca-004",
-  "idea": "ענבי הגפן בענבי הגפן, דבר נאה ומתקבל (Pesachim 49a) - Chazal's praise of a fitting match: two good families of the same kind. A living old grapevine grows from its trunk at the left and spreads along the top of a pale plaster wall; from it hang two matching clusters of the same deep purple grapes side by side, beside a deckled hand-made paper card in a walnut easel on an oak table; soft side light, wall and table muted evenly. ORIGINAL: a living old vine with a matching PAIR of clusters beside the card - his grape cards have a single cluster or cut grapes. The violin was dropped (a violin is a wedding code). His tenoyim card: opening, the couple (both names in a second face, Ozrad pen), 'שמחת' small over a big 'תנאים' (T9), day + date + time, hall, the families; groups reflowed on the real ink (S5). All text one deep plum from the grapes.",
+  "idea": "ענבי הגפן בענבי הגפן, דבר נאה ומתקבל (Pesachim 49a) - Chazal's praise of a fitting match: two good families of the same kind. A living old grapevine grows from its trunk at the left and spreads along the top of a pale plaster wall; from it hang two matching clusters of the same deep purple grapes side by side, beside a deckled hand-made paper card in a walnut easel on an oak table; soft side light, wall and table muted evenly. ORIGINAL: a living old vine with a matching PAIR of clusters beside the card - his grape cards have a single cluster or cut grapes. The violin was dropped (a violin is a wedding code). His tenoyim card: opening, the couple (both names in a second face, Ellinia), 'שמחת' small over a big 'תנאים' (T9), day + date + time, hall, the families; groups reflowed on the real ink (S5). All text one deep plum from the grapes.",
   "ornaments": [],
   "lines": [
     {
@@ -43,7 +43,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#33212c",
-      "y": 273,
+      "y": 276,
       "x": 668,
       "align": "center",
       "line_height": 1.2
@@ -52,11 +52,11 @@
       "id": "name-1",
       "role": "big",
       "text": "יוסף נ״י",
-      "font": "Ozrad CLM Bold",
+      "font": "Ellinia CLM Bold",
       "size": 64,
       "color": "#4c2a3c",
       "letter_spacing": 0,
-      "y": 323,
+      "y": 326,
       "x": 668,
       "align": "center",
       "line_height": 1.2
@@ -68,7 +68,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#33212c",
-      "y": 385,
+      "y": 380,
       "x": 668,
       "align": "center",
       "line_height": 1.2
@@ -77,11 +77,11 @@
       "id": "name-2",
       "role": "big",
       "text": "מרים תחי׳",
-      "font": "Ozrad CLM Bold",
+      "font": "Ellinia CLM Bold",
       "size": 64,
       "color": "#4c2a3c",
       "letter_spacing": 0,
-      "y": 432,
+      "y": 427,
       "x": 668,
       "align": "center",
       "line_height": 1.2
@@ -93,7 +93,7 @@
       "font": "Frank Ruhl Libre Black",
       "size": 112,
       "color": "#4c2a3c",
-      "y": 526,
+      "y": 523,
       "x": 668,
       "align": "center",
       "line_height": 1.2
@@ -106,7 +106,7 @@
       "size": 193,
       "color": "#4c2a3c",
       "line_height": 0.95,
-      "y": 631,
+      "y": 628,
       "x": 668,
       "align": "center"
     },
@@ -154,7 +154,7 @@
       "font": "David Libre Bold",
       "size": 52,
       "color": "#33212c",
-      "y": 912,
+      "y": 914,
       "x": 668,
       "align": "center",
       "line_height": 1.2
@@ -167,7 +167,7 @@
       "size": 27,
       "color": "#33212c",
       "dir": "ltr",
-      "y": 964,
+      "y": 966,
       "x": 668,
       "align": "center",
       "line_height": 1.2
@@ -179,7 +179,7 @@
       "font": "David Libre Medium",
       "size": 25,
       "color": "#33212c",
-      "y": 1029,
+      "y": 1034,
       "x": 668,
       "align": "center",
       "line_height": 1.2
@@ -188,7 +188,7 @@
       "id": "script-1",
       "role": "script",
       "text": "כהן ושטערן",
-      "font": "Ozrad CLM Bold",
+      "font": "Ellinia CLM Bold",
       "size": 52,
       "color": "#4c2a3c",
       "letter_spacing": 0,
@@ -213,26 +213,26 @@
       "swatch": "#4c2a3c",
       "set": {
         "small-a": {
-          "y": 270
+          "y": 272
         },
         "name-1": {
-          "y": 320
+          "y": 322
         },
         "small-b": {
-          "y": 382
+          "y": 376
         },
         "name-2": {
-          "y": 429
+          "y": 423
         },
         "script-0": {
           "font": "Drugulin CLM Bold",
           "size": 136,
-          "y": 524
+          "y": 521
         },
         "headline": {
           "font": "Drugulin CLM Bold",
           "size": 235,
-          "y": 638
+          "y": 635
         },
         "big-3": {
           "y": 761
@@ -244,10 +244,10 @@
           "y": 838
         },
         "big-4": {
-          "y": 915
+          "y": 918
         },
         "english-2": {
-          "y": 967
+          "y": 970
         }
       }
     },
@@ -258,26 +258,26 @@
       "swatch": "#4c2a3c",
       "set": {
         "small-a": {
-          "y": 278
+          "y": 280
         },
         "name-1": {
-          "y": 328
+          "y": 330
         },
         "small-b": {
-          "y": 390
+          "y": 384
         },
         "name-2": {
-          "y": 437
+          "y": 431
         },
         "script-0": {
           "font": "Hadassah Bold",
           "size": 99,
-          "y": 544
+          "y": 541
         },
         "headline": {
           "font": "Hadassah Bold",
           "size": 170,
-          "y": 646
+          "y": 643
         },
         "big-3": {
           "y": 745
@@ -289,10 +289,10 @@
           "y": 822
         },
         "big-4": {
-          "y": 907
+          "y": 910
         },
         "english-2": {
-          "y": 959
+          "y": 962
         }
       }
     },
@@ -303,26 +303,26 @@
       "swatch": "#4c2a3c",
       "set": {
         "small-a": {
-          "y": 270
+          "y": 272
         },
         "name-1": {
-          "y": 320
+          "y": 322
         },
         "small-b": {
-          "y": 382
+          "y": 376
         },
         "name-2": {
-          "y": 429
+          "y": 423
         },
         "script-0": {
           "font": "Keter YG Bold",
           "size": 118,
-          "y": 528
+          "y": 525
         },
         "headline": {
           "font": "Keter YG Bold",
           "size": 204,
-          "y": 644
+          "y": 641
         },
         "big-3": {
           "y": 761
@@ -334,10 +334,10 @@
           "y": 838
         },
         "big-4": {
-          "y": 915
+          "y": 918
         },
         "english-2": {
-          "y": 967
+          "y": 970
         }
       }
     },
@@ -348,26 +348,26 @@
       "swatch": "#4c2a3c",
       "set": {
         "small-a": {
-          "y": 264
+          "y": 267
         },
         "name-1": {
-          "y": 314
+          "y": 317
         },
         "small-b": {
-          "y": 376
+          "y": 371
         },
         "name-2": {
-          "y": 423
+          "y": 418
         },
         "script-0": {
           "font": "Karantina Bold",
           "size": 139,
-          "y": 512
+          "y": 509
         },
         "headline": {
           "font": "Karantina Bold",
           "size": 240,
-          "y": 635
+          "y": 632
         },
         "big-3": {
           "y": 772
@@ -379,10 +379,10 @@
           "y": 849
         },
         "big-4": {
-          "y": 921
+          "y": 923
         },
         "english-2": {
-          "y": 973
+          "y": 975
         }
       }
     },
@@ -393,26 +393,26 @@
       "swatch": "#4c2a3c",
       "set": {
         "small-a": {
-          "y": 272
+          "y": 274
         },
         "name-1": {
-          "y": 322
+          "y": 324
         },
         "small-b": {
-          "y": 384
+          "y": 378
         },
         "name-2": {
-          "y": 431
+          "y": 425
         },
         "script-0": {
           "font": "Frank Ruhl Libre Light",
           "size": 118,
-          "y": 525
+          "y": 522
         },
         "headline": {
           "font": "Frank Ruhl Libre Light",
           "size": 204,
-          "y": 633
+          "y": 630
         },
         "big-3": {
           "y": 757
@@ -424,10 +424,10 @@
           "y": 834
         },
         "big-4": {
-          "y": 913
+          "y": 916
         },
         "english-2": {
-          "y": 965
+          "y": 968
         }
       }
     },

@@ -39,6 +39,31 @@ for m in mids:
 cs = d.get('card_size')
 if cs and (cs[0] < 0.58 or cs[1] < 0.7): bad.append(f'V3/P1: the card is {cs[0]:.0%} wide x {cs[1]:.0%} tall in the picture (want >= 60% x 70%)')
 if not cs: bad.append('card_size missing - measure the real card in the picture (P1)')
+# L24 / L104: every character must be in the line's own font (no fallback glyphs) - checked on the real font file
+try:
+    from fontTools.ttLib import TTFont
+    CAT = json.load(open(f'{R}/fonts/catalog.json'))
+    try: HEB = json.load(open('/home/claude/b16/heb_fonts.json'))
+    except Exception: HEB = {}
+    def fpath(n):
+        v = CAT.get(n, '')
+        if v and not v.startswith('google:'):
+            p = f"{R}/fonts/{v[6:] if v.startswith('fonts/') else v}"
+            if os.path.exists(p): return p
+        return HEB.get(n)
+    cmaps = {}
+    for o in [None] + d.get('options', []):
+        lines = d['lines'] if o is None else [dict(l, **o['set'].get(l['id'], {})) for l in d['lines']]
+        for l in lines:
+            f = l['font']
+            if f not in cmaps:
+                p = fpath(f); cmaps[f] = TTFont(p, fontNumber=0).getBestCmap() if p else None
+            cm = cmaps[f]
+            if cm is None: continue
+            miss = sorted({ch for ch in l['text'] if not ch.isspace() and ord(ch) not in cm})
+            if miss: bad.append(f"L104: {(o or {}).get('id', 'base')} {l['id']} font {f} has no glyph for {''.join(miss)} (fallback font shows)")
+except ImportError:
+    bad.append('fontTools missing - glyph check skipped')
 heb = {fam(l['font']) for l in d['lines'] if l.get('dir') != 'ltr'}
 if len(heb) == 1: bad.append(f'L95.3: every Hebrew line is {heb}')
 small = next((l for l in d['lines'] if l['id'] in ('big-0', 'script-0')), None)

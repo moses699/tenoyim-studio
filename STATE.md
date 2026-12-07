@@ -7,5 +7,5 @@
 
 ## PROOF GOAL (Moshe, Dec 7 00:52: "It shouldn't stop until u have a proven system of 3 posters with a 95 percent score without redoing it")
 - proof = 3 designs IN A ROW that pass the INDEPENDENT checker at >= 95 on their FIRST check (no redo after the checker saw it)
-- streak: 1 (E1 96 on its first check, Dec 7 08:05 - made with planner + picture gate 40/40 + preflight; before it: W7 + B4 first checks failed; their redos are re-checked but do not count for the streak; B5 89 + B7 88 first checks failed Dec 7 01:07; B8 84 Dec 7 01:35)
+- streak: 0 again (E1 96 PASS Dec 7 08:05, then T17 94.5 FAIL 10:35 - the 3 must be IN A ROW; E1 still counts as 1 pass on record - made with planner + picture gate 40/40 + preflight; before it: W7 + B4 first checks failed; their redos are re-checked but do not count for the streak; B5 89 + B7 88 first checks failed Dec 7 01:07; B8 84 Dec 7 01:35)
 - lessons from the failures go in RULES.md L89 and are built in BEFORE the first check (B8 is the first design made that way)

@@ -488,3 +488,9 @@ L102 (Dec 7 08:10, E1 passed 96 - lost V6 only because the estimated line height
 
 L103 (Dec 7 09:20, T17 gate 32): an upright arched (or round-shouldered) pale card standing on a STONE ledge outdoors reads as a
   matzeiva at phone size - never combine them (promptlint warns). A card outdoors stands on wood, in an easel, as thin paper.
+
+L104 (Dec 7 10:40, T17 checker): every character of every line (base and every option) must exist in that line's own font -
+  Ozrad CLM, Lulav CLM, Gladia CLM and Tnua Libre have NO ״ ׳ (a fallback font drew them in E1, D1, T17). preflight.py now
+  checks every glyph on the real font file. Names now in Ellinia CLM Bold (has the marks).
+L105 (Dec 7 10:40): T13 is about the TYPE, not the font name - three heavy-sefer headlines in a row (D1 Keter, E1 Drugulin, T17
+  Frank Ruhl Black) count as the same slot. Rotate type classes: brush / thin-tall / heavy block / heavy sefer.
