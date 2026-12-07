@@ -54,3 +54,4 @@ T17 | PICTURE GATE (planner: vine with a purple cluster + green echo) | 30/40 NO
 T17 | PICTURE GATE (cane arch over the card, 2 clusters on twine) | 27/40 NO-GO: set-up = our E1 (centred card in a walnut block + symmetric pair); CG spotted grapes; twine/nails = sukkah decoration | -> fresh: living vine from a trunk on a wire, card off-centre on a stone ledge
 T17 | PICTURE GATE (living vine from a trunk, pair of clusters, deckled arched card on a stone ledge) | 32/40 NO-GO: arched slab on a stone ledge outdoors = matzeiva; set-up like our T3; dappled light + AI texture on the wall | -> L103
 T17 | PICTURE GATE (living vine + paper in a walnut easel) | 32/40 NO-GO: V5 now 10/10; spotted lilac grapes + scaly bark (V2 5), paper skewed 4.5 deg and 69% tall (V3 3) | -> fix prompt (grapes, straight card, bark)
+T17 | fix (unblemished grapes, straight card) + RE-GATE | 37/40 GO (V3 half: card 68.8% tall, weak contact/wall shadow) | -> one more fix for height
