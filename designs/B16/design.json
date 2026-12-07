@@ -116,7 +116,7 @@
    "text": "בביהמ״ד אור תורה",
    "font": "David Libre Bold",
    "size": 59,
-   "color": "#4a2d1c",
+   "color": "#3b2617",
    "y": 903,
    "x": 378,
    "align": "center",
@@ -455,58 +455,6 @@
     },
     "small-9": {
      "color": "#2a1d16"
-    }
-   }
-  },
-  {
-   "id": "P0",
-   "label": "Previous main (MZ Narrow 08)",
-   "note": "The main look before it was changed",
-   "swatch": "#4a2d1c",
-   "set": {
-    "big-0": {
-     "font": "MZ Narrow 08",
-     "size": 142,
-     "y": 258
-    },
-    "headline": {
-     "font": "MZ Narrow 08",
-     "size": 218,
-     "y": 384
-    },
-    "small-4": {
-     "y": 574
-    },
-    "name-1": {
-     "font": "MZ Mix 051",
-     "size": 75,
-     "y": 624
-    },
-    "small-7": {
-     "y": 708
-    },
-    "big-1": {
-     "size": 59,
-     "y": 748
-    },
-    "small-6": {
-     "y": 796
-    },
-    "english-1": {
-     "y": 831
-    },
-    "big-2": {
-     "size": 59,
-     "y": 913
-    },
-    "english-2": {
-     "y": 955
-    },
-    "small-9": {
-     "y": 994
-    },
-    "script-1": {
-     "font": "MZ Mix 051"
     }
    }
   }
