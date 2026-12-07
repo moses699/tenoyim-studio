@@ -6,6 +6,7 @@
 - scorecard: RUBRIC.md v1 (Dec 6) - machine half = tools/score.py
 - calibration: 0 of 10 designs approved by Moshe without change since the loop started
 
+- FONTS (Dec 7 11:30): 146 of CLAUDE-2's 155 MZ fonts added (fonts/mz/, names in fonts/catalog.json; 9 held back - fonts/mz/HELD_BACK.md). preflight classes: MZ Heavy/heavy-modern = heavy-sans, Display = mz-display, Sefer = mz-sefer, Light = light-sans, Tall = condensed, Ktav/Brush = pen. Use fonts/mz/USE_GUIDE.md. English lines stay David (C07).
 - FOCUS (Moshe Dec 7 07:22): only the simcha categories - bavarfen/aufruf, tenoyim, sheva brachos, wedding etc. NO holidays (Chanukah ...).
 
 ## PROOF GOAL (Moshe, Dec 7 00:52: "It shouldn't stop until u have a proven system of 3 posters with a 95 percent score without redoing it")
