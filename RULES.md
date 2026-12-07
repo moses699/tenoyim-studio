@@ -555,3 +555,10 @@ L116 (Dec 7, B16 + T19 checkers, 5 checks between them): the names must read SEC
   Black 64-68) under a display/sans headline; heavy narrow names (MZ Narrow 03/07) under a thin or sefer headline. Narrow
   headlines (MZ Narrow 08, Mix 057) need a big headline size, which makes the day/hall lines (0.26 of it) heavy too - prefer a
   wider headline face for the main. After tools/promote.py, re-check every option's names (promote keeps their old fonts).
+L117 (Dec 7, Moshe 16:25 on the T20 plate picture: "its good but look at his photos they all blend the front with the back"):
+  his pictures are ONE composition, never separate items with gaps on a table. The hero and the echo touch the card: they come out
+  from BEHIND the card (blossoms behind a corner, tbs-054/-026), the card sits IN or ON something (in its envelope tbs-041, in a
+  frame tcs-023, on a stand), or a branch/leaf crosses a card corner (tbs-049, tcs-024). The card shares the scene's tone family.
+  Prompts say: "the [hero] lies partly UNDER the card's edge" / "[sprigs] come out from BEHIND the card at its corners, overlapping
+  only the outer corners", and drop "just clear of the card" / "a strip of table shows between them". Overlaps stay on the card's
+  outer corners and edges - the text area stays blank (V4/X2). The picture gate checks it (V2 balance: front and back blend).
