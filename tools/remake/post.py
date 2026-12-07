@@ -15,10 +15,10 @@ if os.path.exists(old) and sp.get('keep_old_bg'):
     while os.path.exists(f'{R}/designs/{ID}/background_v{n}.jpg'): n += 1
     shutil.copy(old, f'{R}/designs/{ID}/background_v{n}.jpg')
 shutil.copy(f'{src}/background.jpg', old)
-P = [json.load(open(f'{src}/design_P{i}.json'))['lines'] for i in range(1, 6)]
+NP = len(sp['labels']); P = [json.load(open(f'{src}/design_P{i}.json'))['lines'] for i in range(1, NP + 1)]
 base = P[0]
 opts = []
-for i in range(5):
+for i in range(NP):
     opts.append({'id': f'F{i+1}', 'label': sp['labels'][i], 'note': sp['notes'][i], 'swatch': next(L['color'] for L in P[i] if L['id'] == 'headline'), 'set': diff(base, P[i])})
 for j, c in enumerate(sp['colours']):
     st = {k: {'color': c['head']} for k in ('headline', 'script-1')}

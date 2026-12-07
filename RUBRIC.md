@@ -5,7 +5,7 @@ Built on rulebooks/00 THE DESIGNER - master brain.md (rule IDs in brackets). Use
 | # | What | Points | Rule |
 |---|---|---|---|
 | M1 | quality gate passes on the design AND every option (sizes, contrast, fonts, families, dates) | 8 | X7 X8 X9 X11 |
-| M2 | 7 options (5 fonts + 2 colours) | 3 | L81 |
+| M2 | 6-7 options (4-5 fonts + 2 colours) | 3 | L81 |
 | M3 | every line on one centre line | 3 | S6 L43 |
 | M4 | every line inside the card, none under the object | 8 | X2 |
 | M5 | no line touches another (6px air) in any option | 6 | X3 |

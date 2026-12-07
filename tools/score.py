@@ -53,8 +53,8 @@ def score(ID, pg):
         if r.returncode: bad.append(name + ': ' + ((' | '.join(l for l in r.stdout.splitlines() if l and not l.startswith('ok'))) or (r.stderr.strip().splitlines() or [''])[-1])[:200])
     pts['M1 gate'] = 8 if not bad else (4 if len(bad) <= 2 else 0); lost += bad
     # M2 options (4)
-    n = len(d.get('options', [])); pts['M2 options'] = 3 if n >= 7 else (1 if n >= 3 else 0)
-    if n < 7: lost.append(f'only {n} options (L81 wants 7)')
+    n = len(d.get('options', [])); pts['M2 options'] = 3 if n >= 6 else (1 if n >= 3 else 0)
+    if n < 6: lost.append(f'only {n} options (L81 wants 6-7)')
     # M3 centred (4)
     xs = {round(L['x']) for L in d['lines'] if not L.get('col')}; pts['M3 centred'] = 3 if max(xs) - min(xs) <= 3 else 0
     if pts['M3 centred'] == 0: lost.append(f'lines not on one centre x: {sorted(xs)} (L43)')

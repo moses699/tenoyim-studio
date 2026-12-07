@@ -4,10 +4,16 @@ from playwright.sync_api import sync_playwright
 from PIL import Image
 cfg = runpy.run_path(sys.argv[1]); D = cfg['D']; os.makedirs(D + '/f', exist_ok=True)
 H = json.load(open('/home/claude/b16/heb_fonts.json'))
+# use the SAME font file the studio uses (repo catalog) whenever it is a file there; google: fonts fall back to the local copy
+_R = '/home/claude/tenoyim-studio'; _CAT = json.load(open(f'{_R}/fonts/catalog.json'))
+for _k, _v in _CAT.items():
+    if not _v.startswith('google:'):
+        _v = _v[6:] if _v.startswith('fonts/') else _v
+        if os.path.exists(f'{_R}/fonts/{_v}'): H[_k] = f'{_R}/fonts/{_v}'
 FONTS = {}
 for k in {f for p in cfg['PAIR'].values() for f in p} | set(cfg.get('EXTRA_FONTS', [])):
     src = H[k]; dst = k.replace(' ', '') + os.path.splitext(src)[1]
-    if not os.path.exists(f'{D}/f/{dst}'): os.system(f'cp "{src}" "{D}/f/{dst}"')
+    os.system(f'cp "{src}" "{D}/f/{dst}"')
     FONTS[k] = dst
 def page(lines, bg=True):
     css = ''.join(f"@font-face{{font-family:'{k}';src:url('f/{f}')}}" for k, f in FONTS.items())

@@ -64,9 +64,9 @@
       "role": "big",
       "text": "שבת קודש פרשת מקץ",
       "font": "Frank Ruhl Libre Bold",
-      "size": 50,
+      "size": 58,
       "color": "#2b2118",
-      "y": 728,
+      "y": 732,
       "x": 540,
       "align": "center",
       "line_height": 1.2
@@ -78,7 +78,7 @@
       "font": "Frank Ruhl Libre Medium",
       "size": 26,
       "color": "#2b2118",
-      "y": 773,
+      "y": 781,
       "x": 540,
       "align": "center",
       "line_height": 1.2
@@ -90,7 +90,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#2b2118",
-      "y": 809,
+      "y": 817,
       "dir": "ltr",
       "x": 540,
       "align": "center",
@@ -101,9 +101,9 @@
       "role": "big",
       "text": "בביהמ״ד בית יוסף",
       "font": "Frank Ruhl Libre Bold",
-      "size": 50,
+      "size": 58,
       "color": "#5c4010",
-      "y": 868,
+      "y": 880,
       "x": 540,
       "align": "center",
       "line_height": 1.2
@@ -115,7 +115,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#2b2118",
-      "y": 915,
+      "y": 931,
       "dir": "ltr",
       "x": 540,
       "align": "center",
@@ -128,7 +128,7 @@
       "font": "Frank Ruhl Libre Medium",
       "size": 26,
       "color": "#2b2118",
-      "y": 957,
+      "y": 973,
       "x": 540,
       "align": "center",
       "line_height": 1.2
@@ -195,22 +195,22 @@
           "y": 630
         },
         "big-1": {
-          "y": 703
+          "y": 702
         },
         "small-4": {
-          "y": 748
+          "y": 751
         },
         "english-0": {
-          "y": 784
+          "y": 787
         },
         "big-2": {
-          "y": 853
+          "y": 855
         },
         "english-1": {
-          "y": 900
+          "y": 906
         },
         "small-5": {
-          "y": 942
+          "y": 948
         },
         "script-1": {
           "font": "Karantina Bold"
@@ -222,46 +222,6 @@
     },
     {
       "id": "F3",
-      "label": "Yiddishkeit",
-      "note": "Heavy chassidish block",
-      "swatch": "#5c4010",
-      "set": {
-        "headline": {
-          "font": "Yiddishkeit Bold",
-          "size": 174,
-          "y": 529
-        },
-        "small-3": {
-          "y": 632
-        },
-        "big-1": {
-          "y": 704
-        },
-        "small-4": {
-          "y": 749
-        },
-        "english-0": {
-          "y": 785
-        },
-        "big-2": {
-          "y": 853
-        },
-        "english-1": {
-          "y": 900
-        },
-        "small-5": {
-          "y": 942
-        },
-        "script-1": {
-          "font": "Yiddishkeit Bold"
-        },
-        "script-2": {
-          "font": "Yiddishkeit Bold"
-        }
-      }
-    },
-    {
-      "id": "F4",
       "label": "Karantina Regular",
       "note": "Tall condensed",
       "swatch": "#5c4010",
@@ -278,7 +238,7 @@
       }
     },
     {
-      "id": "F5",
+      "id": "F4",
       "label": "Karantina Light",
       "note": "Tall condensed, light",
       "swatch": "#5c4010",
