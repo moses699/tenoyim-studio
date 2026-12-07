@@ -10,7 +10,7 @@ for w, why in [('hand', 'X6 hands in the picture'), ('arm', 'X6'), ('finger', 'X
                ('mashrabiya', 'L92.3'), ('gothic', 'L94 church look'), ('lancet', 'L94'), ('jewelry box', 'L30'), ('pearl', 'L30 feminine'),
                ('scissors', 'L30'), ('tallis bag', 'L30'), ('candle', 'repeat (L82)'), ('becher', 'repeat (L82)'), ('candies', 'repeat B1'),
                ('kiddush', 'taken by B11'), ('ballroom', 'L94 indoor chuppah'), ('chandelier', 'check: indoor chuppah? (L94)')]:
-    if re.search(r'\b' + re.escape(w.strip()), low) and not neg(re.escape(w.strip())):
+    if re.search(r'\b' + re.escape(w.strip()) + r'(s|es)?\b', low) and not neg(re.escape(w.strip())):
         bad.append(f'"{w.strip()}" - {why}')
 if 'handkerchief' in low and re.search(r'gold[- ]edged board|on a board', low): bad.append('L30 handkerchief on a gold-edged board')
 for need, why in [('no people', 'every prompt: no people'), ('no hands', 'every prompt: no hands'), ('no text', 'every prompt: no text'),
