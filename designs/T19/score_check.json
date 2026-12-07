@@ -1,58 +1,58 @@
 {
  "id": "T19",
  "machine": 40,
- "eye": 51,
- "total": 91,
- "pass": false,
+ "eye": 55,
+ "total": 95,
+ "pass": true,
  "hard_fails": [],
  "eye_points": {
   "V1": [
    8,
-   "The picture did not change, and I checked it again: the card (x344-1023, y172-1183), the brass stand, the whole vase and the top bud (y~505) are all inside. The lying buds keep about 50px of air at the right edge. Only the mantel runs off the sides."
+   "The picture did not change (same background.jpg). The card (x344-1023, y172-1183), the brass stand, the whole vase, the top bud (y~505) and the three lying buds (about 50px of air at the right edge) are all inside. Only the mantel runs off the sides, which is allowed."
   ],
   "V2": [
    10,
-   "Diagonal balance (P2b). The tall vase of buds is on the left, about 53% of the height, and the three lying buds lower right are the echo, about a third of the hero. Real proportions, and nothing touches the text."
+   "Diagonal balance (P2b). The tall vase of buds stands left, about 53% of the height, and the three lying buds lower right are the echo, about a third of the hero. Real proportions, and nothing touches the text."
   ],
   "V3": [
    6,
-   "The card is 62.9% wide and 70.2% tall. It has a real shape: clipped corners, a printed gold double rule, thickness, a brass ledge stand and a contact shadow."
+   "The card is 62.9% wide and 70.2% tall. It has a real shape: clipped corners, a printed gold double rule, paper thickness, a brass ledge stand and a contact shadow."
   ],
   "V4": [
    6,
-   "The sage-grey wall, ivory card and ivory mantel are calm, light and muted, and the picture is the same one that was checked clean at 1:1."
+   "Unchanged and calm: a sage-grey wall, an ivory card and an ivory mantel, light and muted, already checked clean at 1:1."
   ],
   "V5": [
    5,
-   "HALF, the picture is unchanged. ORIGINALITY 5/5: the peonies are shown as closed buds, which none of his 87 tenoyim cards or ours has, and you can SEE it at phone size. CONCEPT 0/5: a vase of flowers as the hero is a near cousin of T1R, which the registry calls 'the only flower design in tenoyim' (L82: 'a second flower spray'). The picture-without-words test (L107.1) reads home decor or a girl's kiddush, not tenoyim. The 'beginning / bloom ahead' meaning sits in the same family as T18 and T7. Not X4."
+   "HALF, the picture is unchanged. ORIGINALITY 5/5: the peonies are shown as closed buds, which none of his 87 tenoyim cards or ours has, and you can SEE it at phone size. CONCEPT 0/5: a vase of flowers as the hero is a near cousin of T1R (the registry calls T1R 'the only flower design in tenoyim', and L82 names 'a second flower spray'). The picture-without-words test (L107.1) reads home decor or a girl's kiddush, not tenoyim. The 'beginning, bloom still ahead' meaning sits in the same family as T18 and T7. Not X4."
   ],
   "V6": [
-   4,
-   "HALF, measured by ink on the 390px phone view (each render diffed with background.jpg, darkening only). Headline: 'תנאים' 41px tall, weight 1928, 469px of ink = 69% of the card. It reads at a glance, so that part is fine. NAMES: in MZ Mix 051 they are 17-18px tall but carry only 186 / 188 units of ink, against 319 for the day line and 350 for the hall line (0.53-0.59x). Their darkest strokes are also lighter (peak 176 vs 192), because the Mix 051 stems are thin, and they are narrower (69-75px vs 128-131px). On the 1080 canvas: names 2.4k / 2.5k px of ink against 3.8k (day) and 4.2k (hall), with ink heights 49 / 48 vs 30 / 36. Height alone no longer carries them. On the phone the eye goes headline -> 'ביום ה׳ פרשת וישב' -> 'באולם שערי שמחה' -> the names, so the names read 3rd/4th, not 2nd (S1 / L89.4 / L97.1). This got worse than the first check: Narrow 03 names had 0.72-0.89x the day/hall ink, and every font option still has 0.85-0.95x. The blocks are still clear: 13-14px inside a group, 28-34px between groups, 6 blocks, and the text fills the card (S4 / S5 fine)."
+   8,
+   "FULL, measured by ink (each render diffed with background.jpg, line boxes found from the rows of ink). PHONE (390px): 'תנאים' is 43px tall with 2087 units of ink, 177px wide, and reads at a glance. The names (Frank Ruhl Libre Black 68) are 21 / 19px tall with 346 / 327 units of ink, against the day line at 11px tall and 305 units and the hall line at 14px tall and 335 units. So the names are 1.36-1.9x taller and carry 1.07-1.13x the day line's ink and 0.98-1.03x the hall line's. At 2x zoom the eye goes headline -> the two names -> day -> hall -> family. On the 1080 canvas: names 2646 / 2521 ink at 56 / 52px tall, against the day line at 2338 / 30px and the hall line at 2565 / 36px. 'רבקה' is 0.98x the hall line's ink, at the edge of L116's 'ink >= day/hall' because of the lighter plum, but it is 1.44x taller, and visually it clearly reads second. The groups are clear: 13-14px inside a group, 27-29px between groups, 6 blocks. The text runs from 7.7% below the card top to 8.7% above its foot (S4)."
   ],
   "V7": [
    6,
-   "Plum-rose #5b3940 (headline, names, family) and #4a2e34 (body) are one hue: the bud pink taken deep, warm against the cool sage wall, with no stripes and contrast well over 7:1. C1 sage and C2 warm black each recolour every line in one hue."
+   "Plum-rose #5b3940 (headline, names, family) and #4a2e34 (body) are one hue: the bud pink taken deep, warm against the cool sage wall, with no visible stripes and contrast well over 7:1. C1 deep sage and C2 warm near-black recolour every line in one hue."
   ],
   "V8": [
    6,
-   "FULL. The L16 / L97.2 fault is fixed: the headline is MZ Mix 063 (heavy block, his heavy block tenoyim type, never led before), and the names and family are MZ Mix 051 (catalog letters 'sefer', calligraphic sefer with pin feet), a clearly different style class. T9 holds: 'שמחת' 102 / 'תנאים' 176 = 0.58, and 'שמחת' (282px of ink) is wider than both names (192 / 206). There are exactly 3 families (Mix 063, Mix 051, David Libre), every glyph renders, and the names have no stretched spacing. Small note: in Mix 051 the ה's left leg starts only about 1px below the roof at 60px, so at phone size 'רבקה' comes close to 'רבקח'. Readable, so no points lost. The signature T7 part is still not scored (MZ Hand is monoline everyday cursive)."
+   "FULL. The headline is MZ Mix 063 (heavy block, his HEAVY BLOCK tenoyim type, never led before, so T13 / L105 are clean against T18 Frank Sofer and B16 Mix 057). The names and family are Frank Ruhl Libre Black, a heavy sefer serif, so L16 holds and it is the exact pairing L116 recommends. T9: 'שמחת' 107 / 'תנאים' 184 = 0.58. 'שמחת' (296px of ink) is wider than both names (261 / 258) and the family (265) (L106.4). The headline is 490px = 72% of the card (S2). There are exactly 3 families (Mix 063, Frank Ruhl Libre, David Libre), preflight is clean with every glyph found, and letter_spacing is 0. Name face rotation (L106.5): Frank Ruhl Bold was G0's and T16's name face, but Black under a block headline reads differently, so no points lost. T7 signature: still not scored (MZ Hand is monoline cursive)."
   ]
  },
  "fixes": [
-  "V6, 4 pts (S1 / L89.4 / L97.1). The names lost their weight when they moved to the thin-stemmed MZ Mix 051, so on the phone they read after the bold day and hall lines. Do one of these, then re-measure phone ink (names >= the day/hall ink and taller): (a) set name-1 / name-2 in Mix 051 at about 70-72px. Ink widths would be about 225 / 245px, still under 'שמחת' at 282px, and they keep the face that fixed V8. Move the lower lines down and re-check that the text still fits above y1110. (b) Also, or instead, set big-3 / big-4 lighter: about 44px, or a Medium/SemiBold body, keeping >= 42px (X8). (c) Or promote an option whose names already carry 0.85-0.95x the day/hall ink. The only valid one is F4 (Mix 051 headline + Narrow 07 names), and it needs the S2 fix below first. Do NOT go back to Mix 063 + a heavy block name face (L16).",
-  "V5, 5 pts (L82 / L107.1). Text cannot fix this. This is a second flower-vase hero in tenoyim after T1R, and the picture reads as home decor without the words. Either Moshe allows a second flower tenoyim with the closed-bud idea next to T1R, or the concept planner makes a new object or meaning and a new gated picture (L99). If the picture is remade, also move off T3's clipped-corner card + brass ledge stand + left hero / right echo layout.",
-  "Options, 0 pts on the main but they must be fixed before Moshe picks one: (a) S2: by ink on the 679px card, the headline is under 55% in F4 Mix 051 (367px = 54.0%), F5 Light 17 (369 = 54.3%) and F6 Tall 03 (357 = 52.6%). The rebuild measured something else (probably advance width or the 544px text box), so size by INK on the real card width. (b) F3 = MZ Mix 066 (catalog letters 'block', heavy) + MZ Narrow 07 (narrow heavy block) names. That is the same two-heavy-blocky-sans pair (L16) that cost the main V8; give F3 the sefer names (Mix 051) or a light name face. (c) F4: name-2 'רבקה תחי׳' is 204px of ink, the same as 'שמחת' (204), not narrower (L106.4 / L112.2). (d) Preflight L110.4: no brush/pen headline option. Add one brush or pen face (not MZ Brush 05). (e) F2 'MZ Light 05 (light)' is still a regular weight, not a real thin option (L90.4), and F5 Light 17 and F6 Tall 03 look almost the same at phone size (two light modern sans). Make one a real thin-tall face and the other a different type.",
-  "[general] Optional, 0 pts: the family line 'הורוויץ ולנדאו' (Mix 051, 44px) is now the lightest mid line on the card (1.85k px of ink), so the 'life' at the bottom (T10) is weak. Give it about 50px, or the name face's weight, once the names are fixed.",
-  "[general] Optional, 0 pts (carried over): the day line starts 31px under 'תנאים', the same gap as every other group. About 36-40px of air under the headline lets it breathe on the phone."
+  "V5, 5 pts (L82 / L107.1). This is the only open point, and text cannot fix it. A vase of flowers is a second flower hero in tenoyim after T1R, and the picture reads as home decor without the words. Either Moshe allows a second flower tenoyim with the closed-bud idea next to T1R, or the concept planner makes a new object or meaning with a newly gated picture (L99). If the picture is remade, also move off T3's clipped-corner card + brass ledge stand + left hero / right echo layout.",
+  "Options, 0 pts on the main but they must be fixed before Moshe picks one: (a) L116 in F5 (Lulav brush): the names are MZ Narrow 07 at 57px with 1569 / 1774 ink, only 0.61-0.76x the day (2338) and hall (2565) lines, so in this option the names read after the day and hall. Set them at about 66-68px: ink width about 190-215, still under 'שמחת' at 290. (b) L106.4 / L112.2 in F4 (Mix 051): 'רבקה תחי׳' is 216px of ink and 'שמחת' only 214, so the name is wider for the third check running. Set the names at about 62px, or 'שמחת' at about 122px. (c) F1 MZ Mix 063 and F3 MZ Mix 066 are near-twins at phone size (both heavy block with rough edges, the same names, the same size). Replace F3 with a different type: a heavy sefer or a scribe pen (T2 / T5); none of the options is a sefer headline now.",
+  "[general] Optional, 0 pts: the family line 'הורוויץ ולנדאו' (Frank Ruhl Black 48) carries 1739 ink, 0.68x the hall line, so the bottom of the card is the lightest mid group (T10 'life'). About 52-54px would help, and there is room: 88px above the card's foot.",
+  "[general] Optional, 0 pts (carried over): the day line starts 27px under 'תנאים', the same gap as every other group. About 36-40px of air under the headline would let it breathe on the phone.",
+  "[general] Optional, 0 pts: in Frank Ruhl Libre Black, the yud + geresh of 'תחי׳' look like a gershayim (״) at phone size, so the name reads 'רבקה תח״'. A little letter_spacing on the last two letters only, or a smaller geresh, would keep it clear. Readable, so no points lost."
  ],
  "rubric_gaps": [
-  "V6 has no machine twin. score.py M8 checks SIZE ratios only (names 60 = 0.34 H passes), so a light, thin-stemmed name face under bold body lines gets 40/40 while the names read 3rd on the phone. Add an ink check: on the 390px phone render, each name line's ink should be >= the day/hall lines' ink (or names clearly taller AND >= 0.8x their ink).",
-  "The options builder measures the headline against a width other than the card's ink width: F4/F5/F6 were reported '>= 55%' but are 52.6-54.3% by ink on the 679px card. preflight / score.py should measure S2 per option on the render, by ink, against card_size[0] x 1080.",
-  "preflight's L16 check still lets 'high-contrast-display' + 'narrow-heavy' through when both have catalog letters 'block' (F3 Mix 066 + Narrow 07). Use the catalog 'letters' field: block + block = two blocky sans.",
-  "Second opinion (design:design-critique on /tmp/check_T19_base.png + phone): the first read is the headline (correct) and the purpose is clear in 2 seconds. Hierarchy: the bold, wide David day and hall lines out-weigh the thin pin-footed names, so the reading order is headline -> day -> hall -> names. Consistency: three display voices (heavy block, pin-foot sefer, bold serif) work because each has one job. The light family line is the weakest mid line. Accessibility: contrast passes easily, and the 25-27px lines are at the phone minimum. Folded into V6 and fixes 1 and 4."
+  "L116 is now a rule, but neither preflight.py nor score.py measures it per option: F5's names carry 0.61-0.76x the day/hall ink and preflight was still clean, with machine 40/40. Add the ink check (name ink height >= 1.15x and ink >= 1.0x the day/hall lines) on every option's render.",
+  "L106.4 per option, by ink: F4's name-2 (216px) is wider than 'שמחת' (214) and preflight is clean. It measures advance widths or the base only; measure the ink on each option's render.",
+  "There is still no near-twin check between options (raised on B16 and T19): F1 Mix 063 vs F3 Mix 066. Use the catalog 'letters' + weight, or an ink-shape similarity of the headline at phone size.",
+  "Second opinion (design:design-critique on /tmp/check_T19_base.png + phone): the first read is 'תנאים' (correct) and the purpose is clear in 2 seconds; the mood is calm and elegant. Reading flow: headline -> names -> day -> hall -> family, now correct. Weight balance: the top half (heavy black-serif names right over the heavy block headline) is darker than the bottom, where the family line is the lightest mid line. Consistency: three voices, each with one job (block display headline, heavy serif names, David body). Accessibility: contrast passes easily, and the 25-27px small lines are at the phone minimum. Folded into fixes 3-5."
  ],
- "notes": "Independent re-check after the main's V8 fix. The picture is unchanged (same background.jpg). I deleted the old /tmp/check_T19_* files, then ran score.py T19 --render: machine 40/40, base, phone and F1-F6, C1, C2 rendered. Every MZ font loaded from fonts/mz and David Libre loaded, with no stand-in. preflight.py gave one warning: L110.4 no brush/pen option. I looked at the main, the phone view (and a 2x crop of it), every option (contact sheet), and Mix 051 glyphs at 200px. Ink was measured per line by diffing each render with background.jpg, both on the 1080 canvas and on the 390px phone view. The card is 679px wide by ink (x344-1023). No hard fails: 3 families, all sizes at or above the X8 minimums, gaps >= 13px in every option, one hue. Date sample unchanged (כ״ג כסלו תשפ״ז = Thu Dec 3, 2026, Vayeshev).",
+ "notes": "Independent re-check after the V6 fix. The picture is unchanged (same background.jpg). I deleted the old /tmp/check_T19_* files, then ran score.py T19 --render: machine 40/40 (M1-M8 full), with base, phone, F1-F6, C1 and C2 rendered. Every MZ font, Frank Ruhl Libre, Lulav CLM and David Libre loaded, with no stand-in. preflight.py: clean (Lulav has no ״ ׳, but it only sets 'שמחת' / 'תנאים', so that is fine). I looked at the main, the phone view (and a 2x crop of it), every option (contact sheet), and the F1 / F3 / F5 headlines side by side. Ink was measured per line from the rows of ink in the diff with background.jpg, on the 1080 canvas and the 390px phone view; the card is 679px wide by ink. Option headlines by ink: F1 72%, F2 60.4%, F3 71.4%, F4 56.8%, F5 72.3%, F6 57.3%, all within S2. No hard fails: 3 families per option, all sizes at or above the X8 minimums, gaps >= 13px, one hue. Date sample unchanged (כ״ג כסלו תשפ״ז = Thu Dec 3, 2026, Vayeshev). Since the last check, RULES L116 (names read second by ink) was added by [CLAUDE-MAIN]; the main meets it, except that 'רבקה' is at 0.98x the hall line by pixel count while being 1.44x taller.",
  "checked_by": "[CLAUDE-CHECKER]",
  "date": "2026-12-07",
  "previous": [
@@ -114,6 +114,64 @@
     "Second opinion (design:design-critique on /tmp/check_T19_base.png): the first read is the headline (correct). The purpose is clear in 2 seconds, and the mood is calm and elegant. Hierarchy: the bold, wide day line competes with the tall, narrow names, and the names win on height only. Consistency: the display type is all heavy (headline, names, family) over a bold serif body, which reads 'all square'. Accessibility: contrast passes easily; the 25-27px lines are at the phone minimum. The findings are folded into V6, V8 and fix 4."
    ],
    "notes": "Independent first check. The old /tmp/check_T19_* files were deleted first. score.py --render gave machine 40/40 and rendered the base, the phone view and F1-F6, C1 and C2. Every MZ font loaded from fonts/mz and David Libre loaded, with no stand-in. preflight.py: clean. Looked at the main, the phone view, every option, and background.jpg at 1:1 (wall, card top, shelf, vase, buds, echo). Ink per line was measured by diffing each render with background.jpg. Compared with our 17 tenoyim backgrounds (tools/contact.py tenoyim) and the picture gate history (/home/claude/rt19/gate1-5.json, GO 37). Date sample כ״ג כסלו תשפ״ז = Thursday Dec 3, 2026, week of Vayeshev, the same studio sample as D1 and G0. Small note: at 8:30 in the evening it is already the night of כ״ד כסלו, but this is the shared sample text, so no points were taken.",
+   "checked_by": "[CLAUDE-CHECKER]",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "T19",
+   "machine": 40,
+   "eye": 51,
+   "total": 91,
+   "pass": false,
+   "hard_fails": [],
+   "eye_points": {
+    "V1": [
+     8,
+     "The picture did not change, and I checked it again: the card (x344-1023, y172-1183), the brass stand, the whole vase and the top bud (y~505) are all inside. The lying buds keep about 50px of air at the right edge. Only the mantel runs off the sides."
+    ],
+    "V2": [
+     10,
+     "Diagonal balance (P2b). The tall vase of buds is on the left, about 53% of the height, and the three lying buds lower right are the echo, about a third of the hero. Real proportions, and nothing touches the text."
+    ],
+    "V3": [
+     6,
+     "The card is 62.9% wide and 70.2% tall. It has a real shape: clipped corners, a printed gold double rule, thickness, a brass ledge stand and a contact shadow."
+    ],
+    "V4": [
+     6,
+     "The sage-grey wall, ivory card and ivory mantel are calm, light and muted, and the picture is the same one that was checked clean at 1:1."
+    ],
+    "V5": [
+     5,
+     "HALF, the picture is unchanged. ORIGINALITY 5/5: the peonies are shown as closed buds, which none of his 87 tenoyim cards or ours has, and you can SEE it at phone size. CONCEPT 0/5: a vase of flowers as the hero is a near cousin of T1R, which the registry calls 'the only flower design in tenoyim' (L82: 'a second flower spray'). The picture-without-words test (L107.1) reads home decor or a girl's kiddush, not tenoyim. The 'beginning / bloom ahead' meaning sits in the same family as T18 and T7. Not X4."
+    ],
+    "V6": [
+     4,
+     "HALF, measured by ink on the 390px phone view (each render diffed with background.jpg, darkening only). Headline: 'תנאים' 41px tall, weight 1928, 469px of ink = 69% of the card. It reads at a glance, so that part is fine. NAMES: in MZ Mix 051 they are 17-18px tall but carry only 186 / 188 units of ink, against 319 for the day line and 350 for the hall line (0.53-0.59x). Their darkest strokes are also lighter (peak 176 vs 192), because the Mix 051 stems are thin, and they are narrower (69-75px vs 128-131px). On the 1080 canvas: names 2.4k / 2.5k px of ink against 3.8k (day) and 4.2k (hall), with ink heights 49 / 48 vs 30 / 36. Height alone no longer carries them. On the phone the eye goes headline -> 'ביום ה׳ פרשת וישב' -> 'באולם שערי שמחה' -> the names, so the names read 3rd/4th, not 2nd (S1 / L89.4 / L97.1). This got worse than the first check: Narrow 03 names had 0.72-0.89x the day/hall ink, and every font option still has 0.85-0.95x. The blocks are still clear: 13-14px inside a group, 28-34px between groups, 6 blocks, and the text fills the card (S4 / S5 fine)."
+    ],
+    "V7": [
+     6,
+     "Plum-rose #5b3940 (headline, names, family) and #4a2e34 (body) are one hue: the bud pink taken deep, warm against the cool sage wall, with no stripes and contrast well over 7:1. C1 sage and C2 warm black each recolour every line in one hue."
+    ],
+    "V8": [
+     6,
+     "FULL. The L16 / L97.2 fault is fixed: the headline is MZ Mix 063 (heavy block, his heavy block tenoyim type, never led before), and the names and family are MZ Mix 051 (catalog letters 'sefer', calligraphic sefer with pin feet), a clearly different style class. T9 holds: 'שמחת' 102 / 'תנאים' 176 = 0.58, and 'שמחת' (282px of ink) is wider than both names (192 / 206). There are exactly 3 families (Mix 063, Mix 051, David Libre), every glyph renders, and the names have no stretched spacing. Small note: in Mix 051 the ה's left leg starts only about 1px below the roof at 60px, so at phone size 'רבקה' comes close to 'רבקח'. Readable, so no points lost. The signature T7 part is still not scored (MZ Hand is monoline everyday cursive)."
+    ]
+   },
+   "fixes": [
+    "V6, 4 pts (S1 / L89.4 / L97.1). The names lost their weight when they moved to the thin-stemmed MZ Mix 051, so on the phone they read after the bold day and hall lines. Do one of these, then re-measure phone ink (names >= the day/hall ink and taller): (a) set name-1 / name-2 in Mix 051 at about 70-72px. Ink widths would be about 225 / 245px, still under 'שמחת' at 282px, and they keep the face that fixed V8. Move the lower lines down and re-check that the text still fits above y1110. (b) Also, or instead, set big-3 / big-4 lighter: about 44px, or a Medium/SemiBold body, keeping >= 42px (X8). (c) Or promote an option whose names already carry 0.85-0.95x the day/hall ink. The only valid one is F4 (Mix 051 headline + Narrow 07 names), and it needs the S2 fix below first. Do NOT go back to Mix 063 + a heavy block name face (L16).",
+    "V5, 5 pts (L82 / L107.1). Text cannot fix this. This is a second flower-vase hero in tenoyim after T1R, and the picture reads as home decor without the words. Either Moshe allows a second flower tenoyim with the closed-bud idea next to T1R, or the concept planner makes a new object or meaning and a new gated picture (L99). If the picture is remade, also move off T3's clipped-corner card + brass ledge stand + left hero / right echo layout.",
+    "Options, 0 pts on the main but they must be fixed before Moshe picks one: (a) S2: by ink on the 679px card, the headline is under 55% in F4 Mix 051 (367px = 54.0%), F5 Light 17 (369 = 54.3%) and F6 Tall 03 (357 = 52.6%). The rebuild measured something else (probably advance width or the 544px text box), so size by INK on the real card width. (b) F3 = MZ Mix 066 (catalog letters 'block', heavy) + MZ Narrow 07 (narrow heavy block) names. That is the same two-heavy-blocky-sans pair (L16) that cost the main V8; give F3 the sefer names (Mix 051) or a light name face. (c) F4: name-2 'רבקה תחי׳' is 204px of ink, the same as 'שמחת' (204), not narrower (L106.4 / L112.2). (d) Preflight L110.4: no brush/pen headline option. Add one brush or pen face (not MZ Brush 05). (e) F2 'MZ Light 05 (light)' is still a regular weight, not a real thin option (L90.4), and F5 Light 17 and F6 Tall 03 look almost the same at phone size (two light modern sans). Make one a real thin-tall face and the other a different type.",
+    "[general] Optional, 0 pts: the family line 'הורוויץ ולנדאו' (Mix 051, 44px) is now the lightest mid line on the card (1.85k px of ink), so the 'life' at the bottom (T10) is weak. Give it about 50px, or the name face's weight, once the names are fixed.",
+    "[general] Optional, 0 pts (carried over): the day line starts 31px under 'תנאים', the same gap as every other group. About 36-40px of air under the headline lets it breathe on the phone."
+   ],
+   "rubric_gaps": [
+    "V6 has no machine twin. score.py M8 checks SIZE ratios only (names 60 = 0.34 H passes), so a light, thin-stemmed name face under bold body lines gets 40/40 while the names read 3rd on the phone. Add an ink check: on the 390px phone render, each name line's ink should be >= the day/hall lines' ink (or names clearly taller AND >= 0.8x their ink).",
+    "The options builder measures the headline against a width other than the card's ink width: F4/F5/F6 were reported '>= 55%' but are 52.6-54.3% by ink on the 679px card. preflight / score.py should measure S2 per option on the render, by ink, against card_size[0] x 1080.",
+    "preflight's L16 check still lets 'high-contrast-display' + 'narrow-heavy' through when both have catalog letters 'block' (F3 Mix 066 + Narrow 07). Use the catalog 'letters' field: block + block = two blocky sans.",
+    "Second opinion (design:design-critique on /tmp/check_T19_base.png + phone): the first read is the headline (correct) and the purpose is clear in 2 seconds. Hierarchy: the bold, wide David day and hall lines out-weigh the thin pin-footed names, so the reading order is headline -> day -> hall -> names. Consistency: three display voices (heavy block, pin-foot sefer, bold serif) work because each has one job. The light family line is the weakest mid line. Accessibility: contrast passes easily, and the 25-27px lines are at the phone minimum. Folded into V6 and fixes 1 and 4."
+   ],
+   "notes": "Independent re-check after the main's V8 fix. The picture is unchanged (same background.jpg). I deleted the old /tmp/check_T19_* files, then ran score.py T19 --render: machine 40/40, base, phone and F1-F6, C1, C2 rendered. Every MZ font loaded from fonts/mz and David Libre loaded, with no stand-in. preflight.py gave one warning: L110.4 no brush/pen option. I looked at the main, the phone view (and a 2x crop of it), every option (contact sheet), and Mix 051 glyphs at 200px. Ink was measured per line by diffing each render with background.jpg, both on the 1080 canvas and on the 390px phone view. The card is 679px wide by ink (x344-1023). No hard fails: 3 families, all sizes at or above the X8 minimums, gaps >= 13px in every option, one hue. Date sample unchanged (כ״ג כסלו תשפ״ז = Thu Dec 3, 2026, Vayeshev).",
    "checked_by": "[CLAUDE-CHECKER]",
    "date": "2026-12-07"
   }
