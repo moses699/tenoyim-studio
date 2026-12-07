@@ -1,61 +1,38 @@
 {
   "id": "D1",
-  "title": "D1 Broken Plate",
+  "title": "D1 Tenoyim - The Broken Plate",
   "status": "new",
   "size": [
     1080,
     1440
   ],
   "background": "designs/D1/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/tcs-001",
-  "idea": "The tenoyim plate: a white gold-rimmed platter on a stand, and the pieces of the plate the two mothers break, lying in front - remade Dec 6 with the new rules (nothing cut, 3+ pairings, options).",
+  "competitor_link": "https://ihopetoseeyou.com/card/tbs-022",
+  "idea": "The tenoyim plate: a big white porcelain oval platter with a fine gold rim stands on a clear acrylic stand on white linen and IS the card - the invitation is written on the plate itself. In front, at the lower left, the jagged gold-rimmed pieces of a second plate - the plate the two mothers break - one piece leaning up against the stand; one more piece lies at the lower right as a diagonal echo. A light panelled ivory wall, a window and white hydrangeas at the left, soft daylight. ORIGINAL: the plate itself is the card - his tenoyim cards never show the plate. His tenoyim card, short for the oval: the couple (chassan in a second face, Ozrad), 'שמחת' small over a big 'תנאים' (T9), day + date + time, hall, the families; groups close inside and wide between (S5). All text one antique gold-brown from the rim.",
   "ornaments": [],
   "lines": [
     {
-      "id": "small-1",
+      "id": "small-a",
       "role": "small",
-      "text": "בס״ד",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 24,
-      "color": "#2b2a2e",
-      "y": 250,
-      "x": 529,
+      "text": "בשמחת אירוסי בננו החתן",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3d2e18",
+      "y": 295,
+      "x": 540,
       "align": "center",
       "line_height": 1.2
     },
     {
-      "id": "small-2",
-      "role": "small",
-      "text": "בשבח והודיה להשי״ת הננו מתכבדים",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#2b2a2e",
-      "y": 294,
-      "x": 529,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-3",
-      "role": "small",
-      "text": "להזמין את קרובינו ומכירינו להשתתף",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#2b2a2e",
-      "y": 328,
-      "x": 529,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-1",
+      "id": "name-1",
       "role": "big",
-      "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 35,
-      "color": "#2b2a2e",
-      "y": 386,
-      "x": 529,
+      "text": "יוסף נ״י",
+      "font": "Ozrad CLM Bold",
+      "size": 60,
+      "color": "#6a4c18",
+      "letter_spacing": 0,
+      "y": 349,
+      "x": 540,
       "align": "center",
       "line_height": 1.2
     },
@@ -63,59 +40,59 @@
       "id": "big-2",
       "role": "big",
       "text": "עב״ג הכלה מרים תחי׳",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 35,
-      "color": "#2b2a2e",
-      "y": 430,
-      "x": 529,
+      "font": "David Libre Bold",
+      "size": 36,
+      "color": "#3d2e18",
+      "y": 407,
+      "x": 540,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-0",
+      "role": "script",
+      "text": "שמחת",
+      "font": "Keter YG Bold",
+      "size": 97,
+      "color": "#6a4c18",
+      "y": 493,
+      "x": 540,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
-      "text": "שמחת\nתנאים",
+      "text": "תנאים",
       "font": "Keter YG Bold",
-      "size": 190,
-      "color": "#1f2a44",
-      "y": 612,
+      "size": 176,
+      "color": "#6a4c18",
       "line_height": 0.95,
-      "x": 529,
+      "y": 618,
+      "x": 540,
       "align": "center"
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#2b2a2e",
-      "y": 800,
-      "x": 529,
-      "align": "center",
-      "line_height": 1.2
     },
     {
       "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 42,
-      "color": "#735521",
-      "y": 848,
-      "x": 529,
+      "font": "David Libre Bold",
+      "size": 46,
+      "color": "#3d2e18",
+      "y": 733,
+      "x": 540,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "small-5",
       "role": "small",
-      "text": "כ״ג כסלו תשפ״ז",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#2b2a2e",
-      "y": 890,
-      "x": 529,
+      "text": "כ״ג כסלו תשפ״ז  ·  בשעה 8:30 בערב",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3d2e18",
+      "y": 775,
+      "x": 540,
       "align": "center",
       "line_height": 1.2
     },
@@ -123,12 +100,12 @@
       "id": "english-1",
       "role": "english",
       "text": "Thursday, December 3, 2026",
-      "font": "Frank Ruhl Libre Medium",
+      "font": "David Libre Medium",
       "size": 27,
-      "color": "#2b2a2e",
-      "y": 924,
+      "color": "#3d2e18",
       "dir": "ltr",
-      "x": 529,
+      "y": 808,
+      "x": 540,
       "align": "center",
       "line_height": 1.2
     },
@@ -136,11 +113,11 @@
       "id": "big-4",
       "role": "big",
       "text": "באולם ארמון",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 42,
-      "color": "#735521",
-      "y": 978,
-      "x": 529,
+      "font": "David Libre Bold",
+      "size": 46,
+      "color": "#6a4c18",
+      "y": 865,
+      "x": 540,
       "align": "center",
       "line_height": 1.2
     },
@@ -148,24 +125,12 @@
       "id": "english-2",
       "role": "english",
       "text": "1250 Ocean Ave | Brooklyn, NY",
-      "font": "Frank Ruhl Libre Medium",
+      "font": "David Libre Medium",
       "size": 27,
-      "color": "#2b2a2e",
-      "y": 1018,
+      "color": "#3d2e18",
       "dir": "ltr",
-      "x": 529,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "בשעה 8:30 בערב",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#2b2a2e",
-      "y": 1052,
-      "x": 529,
+      "y": 908,
+      "x": 540,
       "align": "center",
       "line_height": 1.2
     },
@@ -173,11 +138,11 @@
       "id": "small-8",
       "role": "small",
       "text": "משפחות",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 24,
-      "color": "#2b2a2e",
-      "y": 1088,
-      "x": 529,
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#3d2e18",
+      "y": 954,
+      "x": 540,
       "align": "center",
       "line_height": 1.2
     },
@@ -185,112 +150,211 @@
       "id": "script-1",
       "role": "script",
       "text": "כהן ושטערן",
-      "font": "Keter YG Bold",
-      "size": 46,
-      "color": "#1f2a44",
-      "y": 1128,
-      "x": 529,
+      "font": "Ozrad CLM Bold",
+      "size": 44,
+      "color": "#6a4c18",
+      "letter_spacing": 0,
+      "y": 997,
+      "x": 540,
       "align": "center",
       "line_height": 1.2
     }
   ],
   "category": "tenoyim",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/tcs-001-thumb-wm-1789762506571.jpg?width=480&quality=72&resize=contain",
   "options": [
     {
       "id": "F1",
-      "label": "Keter YG Bold",
-      "note": "His thin-classic stone type (tcs-001): elegant like fine china, navy like classic porcelain. (Claude's pick)",
-      "swatch": "#1f2a44",
+      "label": "Keter (square sefer)",
+      "note": "Square sefer letters",
+      "swatch": "#6a4c18",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "Frank Ruhl Libre Black",
-      "note": "His heavy black type (tbs-047): strongest, a bit heavy for porcelain.",
-      "swatch": "#1f2a44",
+      "label": "Frank Ruhl Black (sefer)",
+      "note": "Heavy sefer letters",
+      "swatch": "#6a4c18",
       "set": {
-        "headline": {
-          "font": "Frank Ruhl Libre Black"
+        "small-a": {
+          "y": 297
         },
-        "script-1": {
-          "font": "Frank Ruhl Libre Black"
+        "name-1": {
+          "y": 351
+        },
+        "big-2": {
+          "y": 409
+        },
+        "script-0": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 93,
+          "y": 495
+        },
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 169,
+          "y": 615
+        },
+        "big-3": {
+          "y": 729
+        },
+        "small-5": {
+          "y": 771
+        },
+        "english-1": {
+          "y": 804
+        },
+        "big-4": {
+          "y": 863
+        },
+        "english-2": {
+          "y": 906
         }
       }
     },
     {
       "id": "F3",
-      "label": "Hadassah Bold",
-      "note": "Heavy block (tbs-051): rounder and more modern.",
-      "swatch": "#1f2a44",
+      "label": "Drugulin (old sefer-print)",
+      "note": "Old sefer-print letters",
+      "swatch": "#6a4c18",
       "set": {
-        "headline": {
-          "font": "Hadassah Bold",
-          "size": 176
+        "script-0": {
+          "font": "Drugulin CLM Bold"
         },
-        "script-1": {
-          "font": "Hadassah Bold"
+        "headline": {
+          "font": "Drugulin CLM Bold"
         }
       }
     },
     {
       "id": "F4",
-      "label": "Lulav CLM",
-      "note": "His brush thick-thin type (tbs-055): softer, more festive.",
-      "swatch": "#1f2a44",
+      "label": "Karantina Bold (tall)",
+      "note": "Tall condensed bold",
+      "swatch": "#6a4c18",
       "set": {
-        "headline": {
-          "font": "Lulav CLM",
-          "size": 158
+        "script-0": {
+          "font": "Karantina Bold"
         },
-        "script-1": {
-          "font": "Lulav CLM",
-          "size": 40
+        "headline": {
+          "font": "Karantina Bold"
         }
       }
     },
     {
       "id": "F5",
-      "label": "Romm Vilna Title",
-      "note": "Old sefer title letters: very classic.",
-      "swatch": "#1f2a44",
+      "label": "Yehuda (classic sefer)",
+      "note": "Classic sefer letters",
+      "swatch": "#6a4c18",
       "set": {
+        "small-a": {
+          "y": 300
+        },
+        "name-1": {
+          "y": 353
+        },
+        "big-2": {
+          "y": 411
+        },
+        "script-0": {
+          "font": "Yehuda CLM Bold",
+          "size": 88,
+          "y": 498
+        },
         "headline": {
-          "font": "Romm Vilna Title"
+          "font": "Yehuda CLM Bold",
+          "size": 160,
+          "y": 612
+        },
+        "big-3": {
+          "y": 724
+        },
+        "small-5": {
+          "y": 766
+        },
+        "english-1": {
+          "y": 799
+        },
+        "big-4": {
+          "y": 861
+        },
+        "english-2": {
+          "y": 903
         },
         "script-1": {
-          "font": "Romm Vilna Title"
+          "y": 998
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "Karantina Light (thin tall)",
+      "note": "Tall thin condensed",
+      "swatch": "#6a4c18",
+      "set": {
+        "script-0": {
+          "font": "Karantina Light"
+        },
+        "headline": {
+          "font": "Karantina Light"
         }
       }
     },
     {
       "id": "C1",
-      "label": "Keter YG Bold - deep wine",
-      "note": "Same font, deep wine red.",
-      "swatch": "#5a1f2a",
+      "label": "Black",
+      "note": "all text black",
+      "swatch": "#1d1b1c",
       "set": {
         "headline": {
-          "color": "#5a1f2a"
+          "color": "#1d1b1c"
         },
         "script-1": {
-          "color": "#5a1f2a"
+          "color": "#1d1b1c"
+        },
+        "big-4": {
+          "color": "#1d1b1c"
+        },
+        "script-0": {
+          "color": "#1d1b1c"
+        },
+        "name-1": {
+          "color": "#1d1b1c"
         }
       }
     },
     {
       "id": "C2",
-      "label": "Keter YG Bold - black",
-      "note": "Same font, near-black.",
-      "swatch": "#1c1714",
+      "label": "Wine",
+      "note": "all text deep wine",
+      "swatch": "#5a1a22",
       "set": {
         "headline": {
-          "color": "#1c1714"
+          "color": "#5a1a22"
         },
         "script-1": {
-          "color": "#1c1714"
+          "color": "#5a1a22"
+        },
+        "big-4": {
+          "color": "#5a1a22"
+        },
+        "script-0": {
+          "color": "#5a1a22"
+        },
+        "name-1": {
+          "color": "#5a1a22"
         }
       }
     }
-  ]
+  ],
+  "layout": {
+    "shape": [
+      "ellipse",
+      540,
+      655,
+      345,
+      470
+    ],
+    "block": [],
+    "cx": 540
+  }
 }

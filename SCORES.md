@@ -36,3 +36,4 @@ W12 | PICTURE GATE picture 1 (chuppah pole + canopy corner in a chandelier hall)
 W12 | picture 2 (fix: outdoors, pale open sky) + even muting 0.10 | machine 40/40 | sent to the checker (FIRST check)
 W12 | CHECKER first check | machine 40 | eye 52 (V5 5: pole stands on the card's plinth = table-high column, not a real chuppah; chuppah cousin C2-H1 unresolved; V8 3: Frank Ruhl Black led B8 too (T13), all Hebrew Frank Ruhl, name face another heavy sefer, 'שמחת' 0.50, no brush option) | 92 | FAIL -> streak 0
 D1 | PICTURE GATE new plate picture | 35/40 NO-GO: shards flat (17% of height), thick tile-like, echo a crumb; platter/room/light full marks | -> shard-only fix prompt
+D1 | picture 2 (shard fix: jagged thin shards, one leaning up, ~30% height; medium echo shard) | machine 40/40, preflight clean | sent to the checker (FIRST check)

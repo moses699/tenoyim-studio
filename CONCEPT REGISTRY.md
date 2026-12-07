@@ -3,7 +3,7 @@ Read before every new design or remake. One line per design: ID | category | MAI
 "REPEAT" = shares its main object / meaning with another design - fix it the next time that design is remade.
 
 ## Tenoyim (checked Dec 6)
-D1 | tenoyim | broken plate on a platter stand | the mothers break the plate
+D1 | tenoyim | THE PLATE IS THE CARD: gold-rimmed oval platter on a stand + jagged shards of the mothers' plate | the mothers break the plate (Dec 7 remade)
 E1 | tenoyim | shtar on a writing slope + wax seal stamp | the written conditions
 F1 | tenoyim | Jerusalem Old City at dawn through a stone window (almond twig) | remember Jerusalem
 G0 | tenoyim | TWO PORCELAIN DOVES facing each other on a marble mantel | the pair, 'yonasi' (Dec 6, new)
