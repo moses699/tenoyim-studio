@@ -24,6 +24,8 @@ W1 | wedding | -> THE BADEKEN VEIL: small fold of lace veil only (pearls/jewelry
 W2 | wedding | THE KALLAH'S CHAIR: navy velvet gilded chair (bouquet removed) | the kallah like a queen at kabbalas panim (Dec 6)
 W3 | wedding | THE RING: plain gold band in an emerald box (glass for breaking removed = D1) | kiddushin, הרי את מקודשת לי (Dec 6)
 W7 | wedding | -> A GOOD NAME: crystal perfume bottle | טוב שם משמן טוב / לריח שמניך טובים (Dec 6; scroll ~ shtar, roses repeat)
+W8 | wedding | -> THE MITZVAH TANTZ: black silk gartel with tassels | the kallah and the Rebbe joined by the gartel (Dec 6; staircase = venue like C2-W1)
+W11 | wedding | -> THE GARDEN GATE: small wrought-iron gate | גן נעול אחותי כלה (Dec 6; luchos card + lantern + hydrangeas removed)
 W10 | wedding | -> GOLDEN APPLES in a silver filigree bowl | Shir HaShirim 2:3 כתפוח בעצי היער כן דודי - the chassan stands out (Dec 6, new; harp was music again)
 
 ## Other categories - not checked yet (to do two at a time)

@@ -23,11 +23,11 @@
 - [todo] C2-W1 | C2-W1 Wedding - The Hall
 - [done] W6 | W6 Wedding - The Chassan's Crown
 - [done] W7 | W7 Wedding - A Good Name
-- [todo] W8 | W8 The Staircase
+- [done] W8 | W8 Wedding - The Mitzvah Tantz
 - [todo] C2-W2 | C2-W2 Wedding - Purple and Gold
 - [todo] C2-W3 | C2-W3 Wedding - Chuppah Candles
 - [done] W10 | W10 Wedding - Golden Apples
-- [todo] W11 | W11 Twilight Garden
+- [done] W11 | W11 Wedding - The Garden Gate
 
 ## bavarfen
 - [todo] B1 | B1 Candies at the Aufruf
