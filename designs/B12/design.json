@@ -1,100 +1,100 @@
 {
   "id": "B12",
-  "title": "B12 Bavarfen - Challos under the Cover",
+  "title": "B12 Bavarfen - Lechem Mishneh",
   "status": "new",
   "size": [
     1080,
     1440
   ],
   "background": "designs/B12/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/bfm-014",
-  "idea": "Challos under the Cover",
+  "competitor_link": "https://ihopetoseeyou.com/card/bfm-009",
+  "idea": "The chassan's aufruf Shabbos at the table: לחם משנה - two braided challos side by side on a walnut board under one deep-navy velvet challah cover with a gold vine-scroll border (no letters), the braided ends of both loaves showing, in front of the lower part of a tall ivory card with a shallow round-arch top, on a white linen Shabbos tablecloth; pale warm wall, muted evenly. ORIGINAL: the Shabbos seudah itself - the two covered challos at table height; his bavarfen cards show whisky, frames, the shtreimel or silver candlesticks, never the bread or the table. His bavarfen stack (bfm-001/005/009): 'שבת' small over a big 'אויפרוף' (Karantina, condensed), 'של בננו החתן', the chassan's name in a second face (Keter Bold), 'שבת קודש' small over the parsha big and the date, the shul and 'קידושא רבא אחר התפילה', the family. All text one deep navy taken from the challah cover.",
   "ornaments": [],
   "lines": [
     {
-      "id": "headline",
-      "role": "headline",
-      "text": "באווארפן",
-      "font": "Frank Sofer Bold",
-      "size": 185,
-      "color": "#000000",
-      "x": 668,
-      "y": 378,
+      "id": "big-0",
+      "role": "big",
+      "text": "שבת",
+      "font": "Karantina Bold",
+      "size": 122,
+      "color": "#22304d",
+      "y": 212,
+      "x": 535,
       "align": "center",
-      "line_height": 1.0,
-      "letter_spacing": "3.7px",
-      "gradient": "linear-gradient(rgb(251, 233, 181), rgb(201, 154, 69))",
-      "filter": "drop-shadow(rgba(0, 0, 0, 0.6) 0px 2px 6px)"
+      "line_height": 1.2
     },
     {
-      "id": "small-1",
+      "id": "headline",
+      "role": "headline",
+      "text": "אויפרוף",
+      "font": "Karantina Bold",
+      "size": 190,
+      "color": "#22304d",
+      "line_height": 0.92,
+      "y": 316,
+      "x": 535,
+      "align": "center"
+    },
+    {
+      "id": "small-4",
       "role": "small",
       "text": "של בננו החתן",
       "font": "David Libre Medium",
       "size": 26,
-      "color": "#efe1c2",
-      "x": 668,
-      "y": 524,
+      "color": "#2a3346",
+      "y": 442,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.52px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
       "id": "name-1",
-      "role": "name",
+      "role": "big",
       "text": "יוסף נ״י",
-      "font": "Frank Sofer Bold",
-      "size": 52,
-      "color": "#e3c278",
-      "x": 668,
-      "y": 579,
+      "font": "Keter YG Bold",
+      "size": 58,
+      "color": "#22304d",
+      "letter_spacing": 0,
+      "y": 485,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "1.04px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
-      "id": "small-2",
+      "id": "small-7",
       "role": "small",
-      "text": "לרגל נישואיו בשעטו״מ",
+      "text": "שבת קודש",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#efe1c2",
-      "x": 668,
-      "y": 635,
+      "size": 28,
+      "color": "#2a3346",
+      "y": 547,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.52px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
-      "text": "שבת קודש פרשת מקץ",
+      "text": "פרשת מקץ",
       "font": "David Libre Bold",
-      "size": 44,
-      "color": "#f6ead0",
-      "x": 668,
-      "y": 723,
+      "size": 50,
+      "color": "#2a3346",
+      "y": 587,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.88px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
-      "id": "small-3",
+      "id": "small-6",
       "role": "small",
       "text": "ב׳ טבת תשפ״ז",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#efe1c2",
-      "x": 668,
-      "y": 773,
+      "size": 28,
+      "color": "#2a3346",
+      "y": 633,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.52px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
@@ -102,28 +102,24 @@
       "text": "Shabbos, December 12, 2026",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#f6ead0",
-      "x": 668,
-      "y": 813,
+      "color": "#2a3346",
+      "dir": "ltr",
+      "y": 669,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.54px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "big-2",
       "role": "big",
       "text": "בביהמ״ד בית יוסף",
       "font": "David Libre Bold",
-      "size": 44,
-      "color": "#f6ead0",
-      "x": 828,
-      "y": 895,
+      "size": 50,
+      "color": "#22304d",
+      "y": 725,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.88px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
       "id": "english-2",
@@ -131,45 +127,380 @@
       "text": "1250 Ocean Ave  |  Brooklyn, NY",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#f6ead0",
-      "x": 828,
-      "y": 946,
+      "color": "#2a3346",
+      "dir": "ltr",
+      "y": 777,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.54px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
       "id": "big-3",
-      "role": "big",
-      "text": "קידושא רבה אחר התפילה",
+      "role": "small",
+      "text": "קידושא רבא אחר התפילה",
       "font": "David Libre Bold",
-      "size": 36,
-      "color": "#f6ead0",
-      "x": 828,
-      "y": 1009,
+      "size": 34,
+      "color": "#2a3346",
+      "y": 818,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.72px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     },
     {
       "id": "script-1",
       "role": "script",
       "text": "משה כהן וב״ב",
-      "font": "Frank Sofer Bold",
-      "size": 50,
-      "color": "#e3c278",
-      "x": 828,
-      "y": 1114,
+      "font": "Keter YG Bold",
+      "size": 46,
+      "color": "#22304d",
+      "letter_spacing": 0,
+      "y": 879,
+      "x": 535,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "1px",
-      "shadow": "rgba(0, 0, 0, 0.8) 0px 2px 10px"
+      "line_height": 1.2
     }
   ],
   "category": "bavarfen",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/bfm-014-thumb-wm-1787255485035.jpg?width=480&quality=72&resize=contain"
+  "options": [
+    {
+      "id": "F1",
+      "label": "Karantina Bold (tall, condensed)",
+      "note": "Tall condensed letters",
+      "swatch": "#22304d",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Makabi (pen)",
+      "note": "Pen letters",
+      "swatch": "#22304d",
+      "set": {
+        "big-0": {
+          "font": "Makabi YG",
+          "size": 101,
+          "y": 202
+        },
+        "headline": {
+          "font": "Makabi YG",
+          "size": 158,
+          "y": 295
+        },
+        "small-4": {
+          "y": 438
+        },
+        "name-1": {
+          "y": 482
+        },
+        "small-7": {
+          "y": 545
+        },
+        "big-1": {
+          "y": 585
+        },
+        "small-6": {
+          "y": 631
+        },
+        "english-1": {
+          "y": 667
+        },
+        "big-2": {
+          "y": 724
+        },
+        "english-2": {
+          "y": 776
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Yehuda Light (thin)",
+      "note": "Thin round letters",
+      "swatch": "#22304d",
+      "set": {
+        "big-0": {
+          "font": "Yehuda CLM Light",
+          "size": 101,
+          "y": 202
+        },
+        "headline": {
+          "font": "Yehuda CLM Light",
+          "size": 158,
+          "y": 294
+        },
+        "small-4": {
+          "y": 424
+        },
+        "name-1": {
+          "y": 468
+        },
+        "small-7": {
+          "y": 536
+        },
+        "big-1": {
+          "y": 576
+        },
+        "small-6": {
+          "y": 622
+        },
+        "english-1": {
+          "y": 658
+        },
+        "big-2": {
+          "y": 720
+        },
+        "english-2": {
+          "y": 771
+        },
+        "big-3": {
+          "y": 813
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Frank Sofer (sefer)",
+      "note": "Sefer letters",
+      "swatch": "#22304d",
+      "set": {
+        "big-0": {
+          "font": "Frank Sofer Bold",
+          "size": 106,
+          "y": 204
+        },
+        "headline": {
+          "font": "Frank Sofer Bold",
+          "size": 165,
+          "y": 303
+        },
+        "small-4": {
+          "y": 412
+        },
+        "name-1": {
+          "y": 456
+        },
+        "small-7": {
+          "y": 527
+        },
+        "big-1": {
+          "y": 567
+        },
+        "small-6": {
+          "y": 613
+        },
+        "english-1": {
+          "y": 649
+        },
+        "big-2": {
+          "y": 716
+        },
+        "english-2": {
+          "y": 767
+        },
+        "big-3": {
+          "y": 808
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Aharoni (heavy block)",
+      "note": "Heavy block letters",
+      "swatch": "#22304d",
+      "set": {
+        "big-0": {
+          "font": "Aharoni CLM Bold",
+          "size": 101,
+          "y": 202
+        },
+        "headline": {
+          "font": "Aharoni CLM Bold",
+          "size": 158,
+          "y": 287
+        },
+        "small-4": {
+          "y": 414
+        },
+        "name-1": {
+          "y": 458
+        },
+        "small-7": {
+          "y": 528
+        },
+        "big-1": {
+          "y": 568
+        },
+        "small-6": {
+          "y": 614
+        },
+        "english-1": {
+          "y": 650
+        },
+        "big-2": {
+          "y": 716
+        },
+        "english-2": {
+          "y": 767
+        },
+        "big-3": {
+          "y": 809
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "Keter (square sefer)",
+      "note": "Square sefer letters",
+      "swatch": "#22304d",
+      "set": {
+        "big-0": {
+          "font": "Keter YG Bold",
+          "size": 104,
+          "y": 210
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 162,
+          "y": 308
+        },
+        "small-4": {
+          "y": 426
+        },
+        "name-1": {
+          "y": 470
+        },
+        "small-7": {
+          "y": 536
+        },
+        "big-1": {
+          "y": 576
+        },
+        "small-6": {
+          "y": 622
+        },
+        "english-1": {
+          "y": 658
+        },
+        "big-2": {
+          "y": 720
+        },
+        "english-2": {
+          "y": 771
+        },
+        "big-3": {
+          "y": 813
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Black",
+      "note": "all text near-black, one hue",
+      "swatch": "#1d1b1c",
+      "set": {
+        "headline": {
+          "color": "#1d1b1c"
+        },
+        "script-1": {
+          "color": "#1d1b1c"
+        },
+        "big-0": {
+          "color": "#1d1b1c"
+        },
+        "small-4": {
+          "color": "#2a2220"
+        },
+        "name-1": {
+          "color": "#2a2220"
+        },
+        "small-7": {
+          "color": "#2a2220"
+        },
+        "big-1": {
+          "color": "#2a2220"
+        },
+        "small-6": {
+          "color": "#2a2220"
+        },
+        "english-1": {
+          "color": "#2a2220"
+        },
+        "big-2": {
+          "color": "#2a2220"
+        },
+        "english-2": {
+          "color": "#2a2220"
+        },
+        "big-3": {
+          "color": "#2a2220"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Antique gold",
+      "note": "all text antique gold from the embroidery, one hue",
+      "swatch": "#6e5a2c",
+      "set": {
+        "headline": {
+          "color": "#6e5a2c"
+        },
+        "script-1": {
+          "color": "#6e5a2c"
+        },
+        "big-0": {
+          "color": "#6e5a2c"
+        },
+        "small-4": {
+          "color": "#5a4a26"
+        },
+        "name-1": {
+          "color": "#5a4a26"
+        },
+        "small-7": {
+          "color": "#5a4a26"
+        },
+        "big-1": {
+          "color": "#5a4a26"
+        },
+        "small-6": {
+          "color": "#5a4a26"
+        },
+        "english-1": {
+          "color": "#5a4a26"
+        },
+        "big-2": {
+          "color": "#5a4a26"
+        },
+        "english-2": {
+          "color": "#5a4a26"
+        },
+        "big-3": {
+          "color": "#5a4a26"
+        }
+      }
+    }
+  ],
+  "card_size": [
+    0.66,
+    0.66
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      228,
+      150,
+      842,
+      905
+    ],
+    "block": [
+      [
+        0,
+        922,
+        1080,
+        1440
+      ]
+    ],
+    "cx": 535
+  }
 }

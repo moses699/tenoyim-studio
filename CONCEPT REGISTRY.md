@@ -93,7 +93,7 @@ G2 | its-a-girl | G2 Kiddush - Ranunculus | Ranunculus [auto - check]
 BM1 | bar-mitzvah | BM1 Bar Mitzvah - The Shtender | The Shtender [auto - check]
 BM2 | bar-mitzvah | BM2 Bar Mitzvah - Seforim and Becher | Seforim and Becher [auto - check]
 B11 | bavarfen | THE WINE FOUNTAIN AT THE KIDDUSH: silver kiddush fountain beside a shield card on white damask, arched shul windows | the aufruf KIDDUSH (picture checker Dec 7: the kiddush meaning is TAKEN - B9 kiddush stand rejected)
-B12 | bavarfen | B12 Bavarfen - Challos under the Cover | Challos under the Cover [auto - check]
+B12 | bavarfen | LECHEM MISHNEH: two braided challos under one navy velvet cover (gold vine border, no letters) on a walnut board, centred in front of a round-arch card on a white Shabbos tablecloth | the chassan's aufruf Shabbos table (Dec 7 remake)
 SB1 | sheva-brachos | SB1 Sheva Brachos - Seven Candles | Seven Candles [auto - check]
 SB2 | sheva-brachos | SB2 Sheva Brachos - Wine Pitcher | Wine Pitcher [auto - check]
 U1 | upsherin | U1 Upsherin - Tzitzis and Honey | Tzitzis and Honey [auto - check]

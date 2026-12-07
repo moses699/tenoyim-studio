@@ -1,7 +1,7 @@
 """bavarfen MECHITEN stack with real GROUPS (S5): lines inside a group sit close (gap IN), the free room is shared evenly
 BETWEEN the groups, so the between-gap is 2-3x the inside gap. Checker lesson Dec 7 (B7: groups ran together)."""
 ENG = 'David Libre Medium'
-def stack(p, hs, C, top, bottom, mid=50, name=62, fam=56, nf=None, lh=0.92, head_text='שבת\nבאווארפן', gin=12, intro=True, small_word=None, x=None, small_ratio=0.6, drop=()):
+def stack(p, hs, C, top, bottom, mid=50, name=62, fam=56, nf=None, lh=0.92, head_text='שבת\nבאווארפן', gin=12, intro=True, small_word=None, x=None, small_ratio=0.6, drop=(), day=('שבת קודש פרשת מקץ', 'ב׳ טבת תשפ״ז')):
     hf, reg, bold = p
     nf = nf or bold
     L = lambda i, t, f, sz, col, role='small', **k: dict(id=i, role=role, text=t, font=f, size=sz, color=col, **k)
@@ -16,8 +16,9 @@ def stack(p, hs, C, top, bottom, mid=50, name=62, fam=56, nf=None, lh=0.92, head
         [L('small-4', 'של בננו החתן', reg, 26, C['ink']),
          L('name-1', 'יוסף נ״י', nf, name, C['head'], 'big', letter_spacing=0),
          L('small-5', 'לרגל נישואיו בשעטו״מ', reg, 26, C['ink'])],
-        [L('big-1', 'שבת קודש פרשת מקץ', bold, mid, C['ink'], 'big'),
-         L('small-6', 'ב׳ טבת תשפ״ז', reg, 28, C['ink']),
+        [*([L('small-7', day[2], reg, 28, C['ink'])] if len(day) > 2 else []),
+         L('big-1', day[0], bold, mid, C['ink'], 'big'),
+         L('small-6', day[1], reg, 28, C['ink']),
          L('english-1', 'Shabbos, December 12, 2026', ENG, 27, C['ink'], 'english', dir='ltr')],
         [L('big-2', 'בביהמ״ד בית יוסף', bold, mid, C['acc'], 'big'),
          L('english-2', '1250 Ocean Ave  |  Brooklyn, NY', ENG, 27, C['ink'], 'english', dir='ltr'),
