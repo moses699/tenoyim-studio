@@ -27,7 +27,7 @@ def build(v, pg):
     open(f'{D}/_m.html', 'w').write(page([dict(id='m', text=cfg.get('MEASURE','תנאים'), font=hf, size=100, color='#000', x=500, y=100)], bg=False))
     pg.goto(f'file://{D}/_m.html'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(250)
     w = pg.evaluate("() => {const r=document.createRange(); r.selectNodeContents(document.querySelector('[data-id]')); return r.getBoundingClientRect().width}")
-    hs = max(158, min(round(100 * cfg['HW'] / w), cfg['HMAX']))
+    hs = max(cfg.get('HMIN', 158), min(round(100 * cfg['HW'] / w), cfg['HMAX']))
     lines = cfg['LINES'](cfg['PAIR'][v], hs, cfg['COLORS'])
     for l in lines: l.setdefault('x', cfg['CX']); l.setdefault('align', 'center'); l.setdefault('line_height', 1.2)
     open(f'{D}/p_{v}.html', 'w').write(page(lines))

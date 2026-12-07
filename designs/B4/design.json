@@ -1,14 +1,14 @@
 {
   "id": "B4",
-  "title": "B4 Seder HaShabbos",
+  "title": "B4 Bavarfen - Seder HaShabbos in the Walnut Frame",
   "status": "new",
   "size": [
     1080,
     1440
   ],
   "background": "designs/B4/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/sss-002",
-  "idea": "The Shabbos schedule card on the Shabbos table: silver kiddush becher, challah under a navy velvet cover",
+  "competitor_link": "https://ihopetoseeyou.com/card/ss-003",
+  "idea": "His SCHEDULE card in the FRAME kind (no props): a deeply carved dark-walnut frame with a gilded bead on forest-green silk; inside, 'שבת באווארפן' on one line, chassan, parsha, candle time, then TWO columns of the Shabbos (kabbalas Shabbos, seudah, tisch | shachris, kiddush, shalosh seudos) with place and time, motzei Shabbos, family. All text one walnut brown (C1). The becher + challah cover were removed (both repeats).",
   "ornaments": [],
   "lines": [
     {
@@ -16,199 +16,459 @@
       "role": "small",
       "text": "בס״ד",
       "font": "David Libre Medium",
-      "size": 25,
-      "color": "#45403a",
-      "x": 582,
-      "y": 186,
+      "size": 22,
+      "color": "#2e2014",
+      "y": 225,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
-    },
-    {
-      "id": "small-2",
-      "role": "small",
-      "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
-      "font": "David Libre Medium",
-      "size": 26,
-      "color": "#45403a",
-      "x": 582,
-      "y": 224,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
-    },
-    {
-      "id": "small-3",
-      "role": "small",
-      "text": "להשתתף בשמחתינו",
-      "font": "David Libre Medium",
-      "size": 26,
-      "color": "#45403a",
-      "x": 582,
-      "y": 257,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
-      "text": "שבת\nאויפרוף",
-      "font": "Hillel CLM Medium",
-      "size": 171.6,
-      "color": "#4a443e",
-      "x": 582,
-      "y": 451,
-      "align": "center",
-      "line_height": 0.98
+      "text": "שבת באווארפן",
+      "font": "Keter YG Bold",
+      "size": 111,
+      "color": "#3d2616",
+      "y": 290,
+      "line_height": 0.95,
+      "x": 540,
+      "align": "center"
     },
     {
-      "id": "small-4",
+      "id": "small-2",
       "role": "small",
-      "text": "של בננו החתן",
+      "text": "של בננו החתן יוסף נ״י",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#45403a",
-      "x": 582,
-      "y": 646,
+      "size": 28,
+      "color": "#2e2014",
+      "y": 379,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
-    },
-    {
-      "id": "name-1",
-      "role": "name",
-      "text": "יוסף נ״י",
-      "font": "David Libre Bold",
-      "size": 52,
-      "color": "#4a443e",
-      "x": 582,
-      "y": 696,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.52px"
-    },
-    {
-      "id": "small-5",
-      "role": "small",
-      "text": "לרגל נישואיו בשעטו״מ",
-      "font": "David Libre Medium",
-      "size": 26,
-      "color": "#45403a",
-      "x": 582,
-      "y": 747,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
       "id": "big-1",
       "role": "big",
       "text": "שבת קודש פרשת מקץ",
-      "font": "David Libre Bold",
-      "size": 41.6,
-      "color": "#2a2622",
-      "x": 582,
-      "y": 801,
+      "font": "Frank Ruhl Libre Bold",
+      "size": 44,
+      "color": "#3d2616",
+      "y": 435,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.416px"
+      "line_height": 1.2
     },
     {
-      "id": "small-6",
+      "id": "small-3",
       "role": "small",
       "text": "ב׳ טבת תשפ״ז",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#45403a",
-      "x": 582,
-      "y": 845,
+      "size": 25,
+      "color": "#2e2014",
+      "y": 479,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
     },
     {
       "id": "english-1",
       "role": "english",
       "text": "Shabbos, December 12, 2026",
       "font": "David Libre Medium",
-      "size": 28.1,
-      "color": "#2a2622",
-      "x": 582,
-      "y": 881,
+      "size": 27,
+      "color": "#2e2014",
+      "y": 515,
+      "dir": "ltr",
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.281px",
-      "dir": "ltr"
+      "line_height": 1.2
     },
     {
-      "id": "big-2",
-      "role": "big",
-      "text": "בביהמ״ד בית יוסף",
-      "font": "David Libre Bold",
-      "size": 41.6,
-      "color": "#2a2622",
-      "x": 582,
-      "y": 935,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.416px"
-    },
-    {
-      "id": "english-2",
-      "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
-      "font": "David Libre Medium",
-      "size": 28.1,
-      "color": "#2a2622",
-      "x": 582,
-      "y": 980,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.281px",
-      "dir": "ltr"
-    },
-    {
-      "id": "big-3",
-      "role": "big",
-      "text": "קידושא רבה אחר התפילה",
-      "font": "David Libre Bold",
-      "size": 33.3,
-      "color": "#2a2622",
-      "x": 582,
-      "y": 1026,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.333px"
-    },
-    {
-      "id": "small-7",
+      "id": "small-4",
       "role": "small",
-      "text": "המצפים לראותכם",
+      "text": "הדלקת נרות ⁦4:12⁩",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#2e2014",
+      "y": 553,
+      "x": 540,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evr0-a",
+      "role": "small",
+      "text": "קבלת שבת",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#2e2014",
+      "y": 627,
+      "x": 705,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evr0-b",
+      "role": "small",
+      "text": "בביהמ״ד בית יוסף",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#2e2014",
+      "y": 663,
+      "x": 705,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evr0-c",
+      "role": "small",
+      "text": "⁦4:15⁩",
       "font": "David Libre Medium",
       "size": 26,
-      "color": "#45403a",
-      "x": 582,
-      "y": 1074,
+      "color": "#2e2014",
+      "y": 699,
+      "x": 705,
+      "col": true,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.26px"
+      "line_height": 1.2
+    },
+    {
+      "id": "evr1-a",
+      "role": "small",
+      "text": "סעודת ליל שבת",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#2e2014",
+      "y": 772,
+      "x": 705,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evr1-b",
+      "role": "small",
+      "text": "בבית ההורים",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#2e2014",
+      "y": 808,
+      "x": 705,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evr1-c",
+      "role": "small",
+      "text": "⁦8:00⁩",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#2e2014",
+      "y": 844,
+      "x": 705,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evr2-a",
+      "role": "small",
+      "text": "טיש",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#2e2014",
+      "y": 917,
+      "x": 705,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evr2-b",
+      "role": "small",
+      "text": "בביהמ״ד בית יוסף",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#2e2014",
+      "y": 953,
+      "x": 705,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evr2-c",
+      "role": "small",
+      "text": "⁦10:30⁩",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#2e2014",
+      "y": 989,
+      "x": 705,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evl0-a",
+      "role": "small",
+      "text": "שחרית",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#2e2014",
+      "y": 627,
+      "x": 375,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evl0-b",
+      "role": "small",
+      "text": "בביהמ״ד בית יוסף",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#2e2014",
+      "y": 663,
+      "x": 375,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evl0-c",
+      "role": "small",
+      "text": "⁦9:00⁩",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#2e2014",
+      "y": 699,
+      "x": 375,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evl1-a",
+      "role": "small",
+      "text": "קידושא רבה",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#2e2014",
+      "y": 772,
+      "x": 375,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evl1-b",
+      "role": "small",
+      "text": "אולם בית יוסף",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#2e2014",
+      "y": 808,
+      "x": 375,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evl1-c",
+      "role": "small",
+      "text": "⁦12:00⁩",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#2e2014",
+      "y": 844,
+      "x": 375,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evl2-a",
+      "role": "small",
+      "text": "סעודה שלישית",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#2e2014",
+      "y": 917,
+      "x": 375,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evl2-b",
+      "role": "small",
+      "text": "בבית ההורים",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#2e2014",
+      "y": 953,
+      "x": 375,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "evl2-c",
+      "role": "small",
+      "text": "⁦3:30⁩",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#2e2014",
+      "y": 989,
+      "x": 375,
+      "col": true,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "מוצאי שבת קודש ⁦5:20⁩",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#2e2014",
+      "y": 1071,
+      "x": 540,
+      "align": "center",
+      "line_height": 1.2
     },
     {
       "id": "script-1",
       "role": "script",
       "text": "משה כהן וב״ב",
-      "font": "David Libre Bold",
-      "size": 45.8,
-      "color": "#4a443e",
-      "x": 582,
-      "y": 1121,
+      "font": "Keter YG Bold",
+      "size": 50,
+      "color": "#3d2616",
+      "y": 1127,
+      "x": 540,
       "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.458px"
+      "line_height": 1.2
     }
   ],
   "category": "bavarfen",
   "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/sss-002-thumb-wm-1792116409419.jpg?width=480&quality=72&resize=contain"
+  "options": [
+    {
+      "id": "F1",
+      "label": "Keter (sefer)",
+      "note": "Square sefer-style letters",
+      "swatch": "#3d2616",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Frank Ruhl Black",
+      "note": "Heavy sefer letters",
+      "swatch": "#3d2616",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 110
+        },
+        "script-1": {
+          "font": "Frank Ruhl Libre Black"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Hadassah",
+      "note": "Classic heavy Hebrew",
+      "swatch": "#3d2616",
+      "set": {
+        "headline": {
+          "font": "Hadassah Bold",
+          "size": 110
+        },
+        "script-1": {
+          "font": "Hadassah Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Drugulin",
+      "note": "Old book serif",
+      "swatch": "#3d2616",
+      "set": {
+        "headline": {
+          "font": "Drugulin CLM Bold",
+          "size": 129
+        },
+        "script-1": {
+          "font": "Drugulin CLM Bold"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Romm Vilna",
+      "note": "Classic Vilna title letters",
+      "swatch": "#3d2616",
+      "set": {
+        "headline": {
+          "font": "Romm Vilna Title",
+          "size": 126
+        },
+        "script-1": {
+          "font": "Romm Vilna Title"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Black",
+      "note": "all text black",
+      "swatch": "#1d1b1c",
+      "set": {
+        "headline": {
+          "color": "#1d1b1c"
+        },
+        "script-1": {
+          "color": "#1d1b1c"
+        },
+        "big-1": {
+          "color": "#1d1b1c"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Forest green",
+      "note": "headline, parsha + family in the silk's green",
+      "swatch": "#1f3d2b",
+      "set": {
+        "headline": {
+          "color": "#1f3d2b"
+        },
+        "script-1": {
+          "color": "#1f3d2b"
+        },
+        "big-1": {
+          "color": "#1f3d2b"
+        }
+      }
+    }
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      205,
+      210,
+      875,
+      1170
+    ],
+    "block": [],
+    "cx": 540
+  }
 }

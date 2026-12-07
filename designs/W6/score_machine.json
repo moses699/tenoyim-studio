@@ -1,6 +1,6 @@
 {
  "id": "W6",
- "machine": 36,
+ "machine": 34,
  "of": 40,
  "points": {
   "M1 gate": 8,
@@ -10,9 +10,10 @@
   "M5 no overlaps": 6,
   "M6 fills the card": 4,
   "M7 colour discipline": 0,
-  "M8 size tiers": 4
+  "M8 size tiers": 2
  },
  "lost": [
-  "text colours: {'neutral': 7, 0: 4, 1: 1} - want one hue + at most one accent on <= 4 lines (C1/C2)"
+  "text colours: {'neutral': 7, 0: 4, 1: 1} - want one hue + at most one accent on <= 4 lines (C1/C2)",
+  "mid lines are 0.24 of the headline (want 0.26-0.40, S1)"
  ]
 }

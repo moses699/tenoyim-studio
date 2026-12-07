@@ -23,7 +23,7 @@ W6 | wedding | -> THE CHASSAN'S CROWN: small gold crown with pearls on a burgund
 W1 | wedding | -> THE BADEKEN VEIL: small fold of lace veil only (pearls/jewelry removed) | Rivka covering herself (Bereishis 24:65) (Dec 6)
 W2 | wedding | THE KALLAH'S CHAIR: navy velvet gilded chair (bouquet removed) | the kallah like a queen at kabbalas panim (Dec 6)
 W3 | wedding | THE RING: plain gold band in an emerald box (glass for breaking removed = D1) | kiddushin, הרי את מקודשת לי (Dec 6)
-W7 | wedding | -> A GOOD NAME: crystal perfume bottle | טוב שם משמן טוב / לריח שמניך טובים (Dec 6; scroll ~ shtar, roses repeat)
+W7 | wedding | -> THE WEDDING BENTCHERS: stack of white leather bentchers, gilded edges, navy ribbons | the seudas mitzvah (Dec 7; perfume = feminine, L84)
 W8 | wedding | -> THE MITZVAH TANTZ: black silk gartel with tassels | the kallah and the Rebbe joined by the gartel (Dec 6; staircase = venue like C2-W1)
 W11 | wedding | -> THE GARDEN GATE: small wrought-iron gate | גן נעול אחותי כלה (Dec 6; luchos card + lantern + hydrangeas removed)
 C2-W1 | wedding | THE HALL: frosted gold-framed panel in the lit hall, his classic text card (giant ח) | the venue itself (Dec 6; plates removed, text centred)
@@ -35,6 +35,7 @@ W10 | wedding | -> GOLDEN APPLES in a silver filigree bowl | Shir HaShirim 2:3 �
 B1 | bavarfen | CANDIES AT THE AUFRUF: silver bowl of wrapped candies on the bimah cover | the sweet life thrown at the chassan (Dec 6; KEEPS candies - C2-B3 must get a new concept)
 B2 | bavarfen | THE SHTREIMEL AT THE TISCH: fur shtreimel beside the card on the tisch table (becher removed) | the chassan's aufruf Shabbos at the tisch (Dec 7; low wide shtreimel - Moshe: some wear it, keep; ours from now = his tall kind, L86; B5 Shabbos hat stays its own concept)
 B3 | bavarfen | L'CHAIM IN THE MORNING LIGHT: crystal whisky decanter, light poster | the l'chaim after the aliyah (Dec 7; B8 whisky barrel must get a new concept)
+B4 | bavarfen | SEDER HASHABBOS IN THE WALNUT FRAME: FRAME kind, carved walnut on green silk, 2-column schedule | the whole Shabbos in order (Dec 7; becher + challah cover removed)
 
 ## Other categories - not checked yet (to do two at a time)
 Known repeats to fix: silver becher (B2, B4, BM2, B14, C2-S4, C2-G2) - whisky (B3, B8) - candles / candlesticks (SB1, C2-W3,

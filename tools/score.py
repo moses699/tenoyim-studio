@@ -11,6 +11,7 @@ LOCAL = json.load(open('/home/claude/b16/heb_fonts.json')) if os.path.exists('/h
 def font_url(f):
     v = CAT.get(f, '')
     if v.startswith('google:'): return 'file://' + LOCAL[f] if f in LOCAL else None
+    v = v[6:] if v.startswith('fonts/') else v
     return f'file://{R}/fonts/{v}' if v else None
 def variants(d):
     out = [('base', d)]
@@ -55,7 +56,7 @@ def score(ID, pg):
     n = len(d.get('options', [])); pts['M2 options'] = 3 if n >= 7 else (1 if n >= 3 else 0)
     if n < 7: lost.append(f'only {n} options (L81 wants 7)')
     # M3 centred (4)
-    xs = {round(L['x']) for L in d['lines']}; pts['M3 centred'] = 3 if max(xs) - min(xs) <= 3 else 0
+    xs = {round(L['x']) for L in d['lines'] if not L.get('col')}; pts['M3 centred'] = 3 if max(xs) - min(xs) <= 3 else 0
     if pts['M3 centred'] == 0: lost.append(f'lines not on one centre x: {sorted(xs)} (L43)')
     lay = d.get('layout')
     ins = ovl = fill = 0; worst_fill = None

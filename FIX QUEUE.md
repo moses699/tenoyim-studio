@@ -22,7 +22,7 @@
 - [done] W3 | W3 Wedding - The Ring
 - [done] C2-W1 | C2-W1 Wedding - The Hall
 - [done] W6 | W6 Wedding - The Chassan's Crown
-- [done] W7 | W7 Wedding - A Good Name
+- [done] W7 | W7 Wedding - The Wedding Bentchers (loop 96)
 - [done] W8 | W8 Wedding - The Mitzvah Tantz
 - [done] C2-W2 | C2-W2 Wedding - Di Goldene Yoich
 - [done] C2-W3 | C2-W3 Wedding - The First Mitzvah
@@ -33,7 +33,7 @@
 - [done] B1 | B1 Bavarfen - Candies at the Aufruf
 - [done] B2 | B2 Bavarfen - The Shtreimel at the Tisch (loop 93, needs Moshe)
 - [done] B3 | B3 Bavarfen - L'chaim in the Morning Light (loop 96)
-- [todo] B4 | B4 Seder HaShabbos
+- [done] B4 | B4 Bavarfen - Seder HaShabbos in the Walnut Frame (loop 95)
 - [todo] B5 | B5 The New Hat
 - [todo] C2-B1 | C2-B1 Bavarfen - The Torah Mantel
 - [todo] B7 | B7 The Gold Frame
