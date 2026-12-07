@@ -100,7 +100,7 @@ U1 | upsherin | U1 Upsherin - Tzitzis and Honey | Tzitzis and Honey [auto - chec
 U2 | upsherin | U2 Upsherin - Little Chumash | Little Chumash [auto - check]
 SI1 | siyum | SI1 Siyum - The Reading Lamp | The Reading Lamp [auto - check]
 SI2 | siyum | SI2 Siyum - The Open Gemara | The Open Gemara [auto - check]
-CH1 | chanukah | CH1 Chanukah - The Oil Menorah | The Oil Menorah [auto - check]
+CH1 | chanukah | THE SEALED JUG OF OIL: silver oil menorah (not lit) + the clay pach shemen sealed with red wax, stepped card on a brass easel, cream-greige wall | the one sealed jug of pure oil - the miracle (Shabbos 21b) (Dec 7 remake)
 CH2 | chanukah | CH2 Chanukah - Sufganiyot | Sufganiyot [auto - check]
 B13 | bavarfen | B13 The Silver Siddur | silver-bound siddur in front of a capsule card; his one-word navy headline on a filigree frame (bfc-005) [auto - check]
 B14 | bavarfen | B14 The Overflowing Becher | one silver becher overflowing with wine on black; his poster set-up (bfm-008): text column on the free side, "שבת / אויפרוף" [auto - check]
