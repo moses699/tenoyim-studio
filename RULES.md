@@ -471,3 +471,8 @@ L98 (Dec 7 05:40, picture gate on T16: a hand = X6 hard fail, and I had L40 'no 
 L99 (Dec 7 06:30): NEVER send a design to its first check on a picture that has not had a GO from the picture gate in its
   FINAL form - every fix prompt or retouch after a gate gets a new gate. W12 and D1 skipped the re-gate after their fixes and
   both failed the first check at 92; B9 had a GO and got 94 -> 100. Send to the first check only with picture >= 37/40.
+
+L100 (Dec 7 07:00, W1 badeken: 4 pictures, gate 27 / 24 / 35 / 32): an object that stands for a PERSON (a veil, a crown, a hat on a
+  stand) easily turns into a figure, ghost or tombstone. Never put a cloth over an upright arched card. Before a new picture, a
+  separate CONCEPT PLANNER agent (knows all rules, SCORES and both contact sheets) proposes the concept and the exact prompt;
+  the maker generates, then the picture gate judges. The maker no longer invents concepts alone.
