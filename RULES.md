@@ -419,3 +419,9 @@ L90 (Dec 7 01:40, checker on B8 84): I broke my own L89.1 (a plaque is a card ki
      bigger than the day line.
   4. A "thin tall" option must really be thin (Karantina Light, Yehuda CLM Light) - not a medium weight.
   5. Do not set every Hebrew line in one family across designs (B2 and B8 were all Frank Ruhl): vary the body family too.
+
+L91 (Dec 7 01:55, picture gate on B9): before writing a picture prompt, run `python3 tools/contact.py <category>` and LOOK at
+  the sheet of our own backgrounds, and read the registry incl. retired designs. Our bavarfen set is full of 'card + silver/brass
+  object in a dark wood shul room' and of kiddush/sweets/drink - a new bavarfen picture needs a meaning that says AUFRUF by
+  itself and a set-up none of ours uses (light palette, new place, new angle). Card 60-80% wide, 70-88% tall, a real shape,
+  with thickness / a stand / a contact shadow.

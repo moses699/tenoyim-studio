@@ -37,6 +37,8 @@ B2 | bavarfen | THE SHTREIMEL AT THE TISCH: fur shtreimel beside the card on the
 B3 | bavarfen | L'CHAIM IN THE MORNING LIGHT: crystal whisky decanter, light poster | the l'chaim after the aliyah (Dec 7; B8 whisky barrel must get a new concept)
 B4 | bavarfen | SEDER HASHABBOS IN THE WALNUT FRAME: FRAME kind, carved walnut on green silk, 2-column schedule | the whole Shabbos in order (Dec 7; becher + challah cover removed)
 
+B6 | bavarfen | RETIRED - KUGEL KIDDUSH: lukshen kugel on a silver platter, l'chaim glasses | kiddush after the aufruf (retired; the kiddush meaning stays taken)
+
 ## Other categories - not checked yet (to do two at a time)
 Known repeats to fix: silver becher (B2, B4, BM2, B14, C2-S4, C2-G2) - whisky (B3, B8) - candles / candlesticks (SB1, C2-W3,
 C2-S5, EN2) - pocket watch (C2-BM2, T2R) - challah cover (B4, B12) - candies (B1, C2-B3) - Shabbos schedule cards (B4, C2-B2,
@@ -88,7 +90,7 @@ G1 | its-a-girl | G1 Kiddush - Paper Lace | Paper Lace [auto - check]
 G2 | its-a-girl | G2 Kiddush - Ranunculus | Ranunculus [auto - check]
 BM1 | bar-mitzvah | BM1 Bar Mitzvah - The Shtender | The Shtender [auto - check]
 BM2 | bar-mitzvah | BM2 Bar Mitzvah - Seforim and Becher | Seforim and Becher [auto - check]
-B11 | bavarfen | B11 Bavarfen - The Wine Fountain | The Wine Fountain [auto - check]
+B11 | bavarfen | THE WINE FOUNTAIN AT THE KIDDUSH: silver kiddush fountain beside a shield card on white damask, arched shul windows | the aufruf KIDDUSH (picture checker Dec 7: the kiddush meaning is TAKEN - B9 kiddush stand rejected)
 B12 | bavarfen | B12 Bavarfen - Challos under the Cover | Challos under the Cover [auto - check]
 SB1 | sheva-brachos | SB1 Sheva Brachos - Seven Candles | Seven Candles [auto - check]
 SB2 | sheva-brachos | SB2 Sheva Brachos - Wine Pitcher | Wine Pitcher [auto - check]
