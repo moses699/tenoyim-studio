@@ -55,12 +55,22 @@ def build(v, pg, pre=None):
         for l in order:
             if not grps or grps[-1][0]['grp'] != l['grp']: grps.append([l])
             else: grps[-1].append(l)
-        ink = sum(bx[l['id']]['b'] - bx[l['id']]['t'] for l in order) + gv * sum(len(g) - 1 for g in grps)
+        def units(g):   # lines that share a 'row' (two columns of a schedule) move together
+            u = []
+            for l in g:
+                if u and l.get('row') is not None and u[-1][0].get('row') == l.get('row'): u[-1].append(l)
+                else: u.append([l])
+            return u
+        def uh(u): return max(bx[l['id']]['b'] for l in u) - min(bx[l['id']]['t'] for l in u)
+        ink = sum(uh(u) for g in grps for u in units(g)) + gv * sum(len(units(g)) - 1 for g in grps)
         gap = (bot - top - ink) / max(1, len(grps) - 1)
         cur = top
         for g in grps:
-            for i, l in enumerate(g):
-                b = bx[l['id']]; l['y'] += round(cur - b['t']); cur += (b['b'] - b['t']) + (gv if i < len(g) - 1 else 0)
+            us = units(g)
+            for i, u in enumerate(us):
+                t0 = min(bx[l['id']]['t'] for l in u)
+                for l in u: l['y'] += round(cur - t0)
+                cur += uh(u) + (gv if i < len(us) - 1 else 0)
             cur += gap
         build._reflowed = True; build._gap = round(gap)
         r = build(v, pg, lines); build._reflowed = False
@@ -80,7 +90,7 @@ def build(v, pg, pre=None):
     if hw and not 0.55 <= hw <= 0.78: warn.append(f'headline {hw:.0%} of the card (S2 55-75%)')
     for nid in ('script-1', 'name-1'):
         if nid in bx and 'headline' in bx and (bx[nid]['r'] - bx[nid]['l']) > (bx['headline']['r'] - bx['headline']['l']) * 1.02: warn.append(f'{nid} wider than the headline')
-    json.dump(dict(lines=[{k: x for k, x in l.items() if k != 'grp'} for l in lines], hs=hs, boxes=boxes, headline_w=round(hw, 3)), open(f'{D}/design_{v}.json', 'w'), ensure_ascii=False, indent=1)
+    json.dump(dict(lines=[{k: x for k, x in l.items() if k not in ('grp', 'row')} for l in lines], hs=hs, boxes=boxes, headline_w=round(hw, 3)), open(f'{D}/design_{v}.json', 'w'), ensure_ascii=False, indent=1)
     print(v, hf, hs, 'clean' if not probs else probs, ('| WARN ' + '; '.join(warn)) if warn else '', f'| group gap {getattr(build, "_gap", "-")}')
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1440})

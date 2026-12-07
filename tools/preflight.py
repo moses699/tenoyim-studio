@@ -74,7 +74,7 @@ try:
                 p = fpath(f); cmaps[f] = TTFont(p, fontNumber=0).getBestCmap() if p else None
             cm = cmaps[f]
             if cm is None: continue
-            miss = sorted({ch for ch in l['text'] if not ch.isspace() and ord(ch) not in cm})
+            miss = sorted({ch for ch in l['text'] if not ch.isspace() and ord(ch) not in cm and not 0x2066 <= ord(ch) <= 0x2069 and ord(ch) not in (0x200e, 0x200f)})
             if miss: bad.append(f"L104: {(o or {}).get('id', 'base')} {l['id']} font {f} has no glyph for {''.join(miss)} (fallback font shows)")
 except ImportError:
     bad.append('fontTools missing - glyph check skipped')
@@ -109,7 +109,7 @@ for o in d.get('options', []):
 for n in [l for l in d['lines'] if l['id'].startswith('name')]:
     if n['size'] < 0.34 * L['headline']['size']: bad.append(f"L112.2: {n['id']} {n['size']}px is {n['size']/L['headline']['size']:.2f} of the headline - must be >= 0.34 so the name reads second")
 # L112.3: at most 4 bold lines under the headline (bold everywhere flattens the hierarchy)
-nb = sum(1 for l in d['lines'] if l['id'] not in ('headline', 'big-0', 'script-0') and any(w in l['font'] for w in ('Bold', 'Black')))
+nb = sum(1 for l in d['lines'] if l['id'] not in ('headline', 'big-0', 'script-0') and not l['id'].startswith('ev') and any(w in l['font'] for w in ('Bold', 'Black')))  # schedule places (ev*) are bold in his ss cards
 if nb > 5: bad.append(f'L112.3: {nb} bold lines under the headline - keep it to 5 or fewer (name, day, hall, family)')
 # L106.3: option spread - at most two heavy-sefer headline options, and one non-heavy (thin / light) option
 fo = [o['set'].get('headline', {}).get('font') for o in d.get('options', []) if o['id'].startswith('F')]

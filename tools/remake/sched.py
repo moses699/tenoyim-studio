@@ -1,28 +1,40 @@
-"""bavarfen SCHEDULE card (his ss- cards): 'שבת באווארפן' one line, chassan (mid size), parsha, candle time, TWO columns of
-events (label, place bold, time), motzei Shabbos, family. Column lines carry col=True (centred in their column, L43 ok)."""
-EV_R = [('קבלת שבת', 'בביהמ״ד בית יוסף', '4:15'), ('סעודת ליל שבת', 'בבית ההורים', '8:00'), ('טיש', 'בביהמ״ד בית יוסף', '10:30')]
-EV_L = [('שחרית', 'בביהמ״ד בית יוסף', '9:00'), ('קידושא רבא', 'אולם בית יוסף', '12:00'), ('סעודה שלישית', 'בבית ההורים', '3:30')]
-def stack(p, hs, C, top, bottom, cx, colw, place=32, lab=25, nf=None):
-    hf, reg, bold = p; nf = nf or bold
-    H = bottom - top; f = lambda r: round(top + r * H)
-    s = lambda i, t, y, sz=26, x=None, **k: dict(id=i, role='small', text=t, font=reg, size=sz, color=C['ink'], y=y, **({'x': x} if x else {}), **k)
-    hy = f(0.0) + 34 + round(hs * 0.5); s2 = hy + round(hs * 0.5) + 24; nm = s2 + 46; b1 = nm + 62
-    out = [
-        s('small-1', 'בס״ד', f(0.0), 22),
-        dict(id='headline', role='headline', text='שבת באווארפן', font=hf, size=hs, color=C['head'], y=hy, line_height=0.95),
-        s('small-2', 'של בננו החתן', s2, 26),
-        dict(id='name-1', role='big', text='יוסף נ״י', font=nf, size=46, color=C['head'], y=nm),
-        dict(id='big-1', role='big', text='שבת קודש פרשת מקץ', font=bold, size=42, color=C['ink'], y=b1),
-        s('small-3', 'ב׳ טבת תשפ״ז  ·  הדלקת נרות \u20664:12\u2069', b1 + 44, 25),
-        dict(id='english-1', role='english', text='Shabbos, December 12, 2026', font='David Libre Medium', size=27, color=C['ink'], y=b1 + 82, dir='ltr'),
-    ]
-    y0 = max(f(0.47), b1 + 150); step = round((f(0.85) - 96 - y0) / 2)
-    for side, ev, x in (('r', EV_R, cx + colw // 2), ('l', EV_L, cx - colw // 2)):
-        for k, (a, b, t) in enumerate(ev):
-            y = y0 + k * step
-            out += [s(f'ev{side}{k}-a', a, y, lab, x=x, col=True),
-                    dict(id=f'ev{side}{k}-b', role='small', text=b, font=bold, size=place, color=C['ink'], y=y + 36, x=x, col=True),
-                    s(f'ev{side}{k}-c', '⁦' + t + '⁩', y + 72, 26, x=x, col=True)]
-    out += [s('small-5', 'מוצאי שבת קודש ⁦5:20⁩', f(0.90), 25),
-            dict(id='script-1', role='script', text='משה כהן וב״ב', font=nf, size=48, color=C['head'], y=f(0.96))]
+"""BAVARFEN SCHEDULE stack (his ss-002..008: 'שבת באווארפן' on top, the chassan, the parsha + candle time, then TWO columns of
+events - Friday night on the right, Shabbos day on the left - each a gold label, the place bold, the time; motzei; the family).
+Rows of the two columns share a 'row' key so buildr moves them together."""
+def stack(p, hs, C, top, bottom, cx, colgap, mid=46, name=52, fam=46, nf=None, gin=8, small_ratio=0.64,
+          head_text='אויפרוף', small_word='שבת', chassan='שמואל נ״י', family='יצחק לוי וב״ב',
+          right=(('קבלת שבת', 'בביהמ״ד אהל משה', '4:15'), ('סעודת ליל שבת', 'בבית ההורים', '7:30'), ('טיש', 'בביהמ״ד אהל משה', '10:00')),
+          left=(('שחרית', 'בביהמ״ד אהל משה', '9:00'), ('קידושא רבא', 'אולם אהל משה', '12:00'), ('סעודה שלישית', 'בבית ההורים', '3:30')),
+          place=30, label=24, tsize=24):
+    hf, reg, bold = p
+    nf = nf or bold
+    L = lambda i, t, f, sz, colr, role='small', **k: dict(id=i, role=role, text=t, font=f, size=sz, color=colr, **k)
+    rows = []
+    for i, ((ra, rb, rc), (la, lb, lc)) in enumerate(zip(right, left)):
+        xr, xl = cx + colgap, cx - colgap
+        for part, (rt, lt, f, sz, col) in enumerate(((f'{ra}  \u2066{rc}\u2069', f'{la}  \u2066{lc}\u2069', reg, label, C['head']), (rb, lb, bold, place, C['ink']))):
+            k = 'ab'[part]
+            rows += [L(f'evr{i}-{k}', rt, f, sz, col, x=xr, row=f'{i}{k}', col='r'), L(f'evl{i}-{k}', lt, f, sz, col, x=xl, row=f'{i}{k}', col='l')]
+    groups = [
+        [L('big-0', small_word, hf, round(small_ratio * hs), C['head'], 'script'),
+         L('headline', head_text, hf, hs, C['head'], 'headline', line_height=0.95)],
+        [L('name-1', 'של החתן ' + chassan, nf, name, C['head'], 'big', letter_spacing=0)],
+        [L('big-1', 'שבת קודש פרשת מקץ', bold, mid, C['ink'], 'big'),
+         L('small-6', 'ב׳ טבת תשפ״ז  ·  הדלקת נרות \u20664:12\u2069  ·  מוצש״ק \u20665:20\u2069', reg, 25, C['ink']),
+         L('english-1', 'Shabbos, December 12, 2026', reg, 27, C['ink'], 'english', dir='ltr')],
+        rows,
+        [L('script-1', family, nf, fam, C['head'], 'script', letter_spacing=0)]]
+    def h(l):
+        if l['role'] == 'headline': return round(l['size'] * 0.8)
+        return round(l['size'] * (1.12 if l['font'] == nf else 0.98))
+    out = []; y = top
+    for gi, g in enumerate(groups):
+        seen = set()
+        for l in g:
+            l['grp'] = gi
+            if l.get('row') in seen: l['y'] = out[-1]['y']; out.append(l); continue
+            if l.get('row') is not None: seen.add(l['row'])
+            l['y'] = round(y + h(l) / 2); y += h(l) + gin; out.append(l)
+        y += 16
+    stack.gap = 0
     return out
