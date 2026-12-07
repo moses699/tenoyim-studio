@@ -8,7 +8,7 @@
   ],
   "background": "designs/CH1/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/ch-030",
-  "idea": "The Chanukah miracle began with one small jug of pure oil, still sealed with the Kohen Gadol's seal (Shabbos 21b). A silver oil menorah - eight glass cups in a row and a raised shamash, filled with olive oil and wicks, ready to be lit - stands on a walnut sideboard at the left; on the other side, at the card's lower-right corner, the small clay jug of oil sealed with a big disc of dark red wax. A tall ivory card with a stepped top and a fine gold edge on a brass easel; pale warm cream-greige wall, muted evenly. ORIGINAL: the sealed pach shemen as the echo of the menorah - the source of the miracle beside its lights; his Chanukah cards show only the lit menorah, sufganiyot or dreidels. His Chanukah stack (ch-030): בס״ד and the invitation, a small 'מסיבת' over a big heavy rounded 'חנוכה' (Gladia), the night and time, the home, the hosts ('משפחת כהן' in Hadassah). All text one deep walnut brown taken from the sideboard.",
+  "idea": "The Chanukah miracle began with one small jug of pure oil, still sealed with the Kohen Gadol's seal (Shabbos 21b). A silver oil menorah - eight glass cups in a row and a raised shamash, filled with olive oil and wicks, ready to be lit - stands on a walnut sideboard at the left; on the other side, at the card's lower-right corner, the small clay jug of oil sealed with a big disc of dark red wax. A tall ivory card with a stepped top and a fine gold edge on a brass easel; pale warm cream-greige wall, muted evenly. ORIGINAL: the sealed pach shemen as the echo of the menorah - the source of the miracle beside its lights; his Chanukah cards show the lit menorah, sufganiyot, dreidels or an open olive-oil jug - never the sealed pach. His Chanukah stack (ch-030): בס״ד and the invitation, a small 'מסיבת' over a big heavy rounded 'חנוכה' (Gladia), the night and time, the home, the hosts ('משפחת כהן' in Hadassah). All text one deep walnut brown taken from the sideboard.",
   "ornaments": [],
   "lines": [
     {
@@ -243,37 +243,37 @@
     },
     {
       "id": "F4",
-      "label": "Aharoni (heavy block)",
-      "note": "Heavy block letters",
+      "label": "Lulav (brush)",
+      "note": "Brush letters",
       "swatch": "#3b2618",
       "set": {
         "script-0": {
-          "font": "Aharoni CLM Bold",
-          "size": 126,
-          "y": 365
+          "font": "Lulav CLM",
+          "size": 97,
+          "y": 367
         },
         "headline": {
-          "font": "Aharoni CLM Bold",
-          "size": 210,
-          "y": 475
+          "font": "Lulav CLM",
+          "size": 162,
+          "y": 479
         },
         "small-0": {
-          "y": 596
+          "y": 598
         },
         "big-1": {
-          "y": 654
+          "y": 656
         },
         "small-3": {
-          "y": 704
+          "y": 706
         },
         "english-1": {
-          "y": 747
+          "y": 749
         },
         "big-2": {
-          "y": 835
+          "y": 836
         },
         "english-2": {
-          "y": 888
+          "y": 889
         }
       }
     },
@@ -367,7 +367,7 @@
           "color": "#2a2220"
         },
         "script-0": {
-          "color": "#2a2220"
+          "color": "#1d1b1c"
         },
         "small-0": {
           "color": "#2a2220"
@@ -411,7 +411,7 @@
           "color": "#4a1c18"
         },
         "script-0": {
-          "color": "#4a1c18"
+          "color": "#5c1f1b"
         },
         "small-0": {
           "color": "#4a1c18"

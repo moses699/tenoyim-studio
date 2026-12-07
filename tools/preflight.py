@@ -8,7 +8,8 @@ fam = lambda f: ' '.join(w for w in f.split() if w not in ('Bold', 'Black', 'Lig
 STYLE = {  # font style classes (L97) - the name face must be a different class from the headline face
     'sefer': ('Frank Ruhl Libre Black', 'Frank Ruhl Libre Bold', 'Keter YG', 'Drugulin CLM', 'Frank Sofer', 'Shlomo', 'Hadassah', 'Vilna Sofer', 'Romm Vilna'),
     'condensed': ('Karantina', 'Horev'),
-    'round-sans': ('Yehuda CLM', 'Gladia CLM', 'Ellinia CLM', 'Tnua Libre', 'Varela', 'Rubik', 'Heebo', 'Assistant', 'Miriam Libre', 'Secular One', 'Suez One'),
+    'heavy-sans': ('Gladia CLM', 'Aharoni CLM', 'Secular One', 'Suez One', 'Rubik Black', 'Rubik Bold', 'Heebo ExtraBold', 'Assistant ExtraBold'),
+    'round-sans': ('Yehuda CLM', 'Ellinia CLM', 'Tnua Libre', 'Varela', 'Rubik', 'Heebo', 'Assistant', 'Miriam Libre'),
     'pen': ('Ozrad CLM', 'Lulav CLM', 'Makabi YG', 'Stam', 'Shlomo Stam', 'Shlomo Semi Stam'),
     'light-serif': ('Frank Ruhl Libre Light', 'Frank Ruhl Libre Medium', 'David Libre', 'Bellefair', 'Bona Nova'),
 }
@@ -22,6 +23,7 @@ for r in recent:
         rh = json.load(open(f'{R}/designs/{r}/design.json'))
         rl = next(l for l in rh['lines'] if l['id'] == 'headline')['font']
         if fam(rl) == fam(H): bad.append(f'T13: headline font {H} is also the lead of {r} ({rl})')
+        elif r == recent[0] and style(rl) == style(H) and style(H) != '?': bad.append(f'T13/L105: headline {H} is the same TYPE ({style(H)}) as the previous design {r} ({rl})')
     except Exception as e: bad.append(f'cannot read {r}: {e}')
 names = [l for l in d['lines'] if l['id'].startswith(('name', 'script-1', 'script-2'))]
 for n in names:
@@ -86,12 +88,19 @@ for o in d.get('options', []):
         near = [k for k, c in cols.items() if c and hc and cdist(c, hc) <= 60]
         if far and len(near) > 1 and any(k.startswith(('name', 'script-0')) for k in near) and any(k.startswith(('big-', 'small-')) for k in far):
             bad.append(f"L106.2: colour option {o['label']} changes headline + names but leaves {', '.join(far[:3])} in another colour - stripes")
+# L110.3: in every colour option both headline words have the same colour (no two-tone headline)
+for o in d.get('options', []):
+    if o['id'].startswith('C'):
+        cc = {k: o['set'].get(k, {}).get('color', L[k]['color']) for k in ('headline', 'script-0', 'big-0') if k in L}
+        if len(set(cc.values())) > 1: bad.append(f"L110.3: colour option {o['label']} makes the headline two-tone {cc}")
 # L106.3: option spread - at most two heavy-sefer headline options, and one non-heavy (thin / light) option
 fo = [o['set'].get('headline', {}).get('font') for o in d.get('options', []) if o['id'].startswith('F')]
 fo = [f for f in fo if f] + [H]
 hs = [f for f in fo if style(f) == 'sefer' and any(w in f for w in ('Bold', 'Black', 'Heavy'))]
 if len(hs) > 2: bad.append(f"L106.3: {len(hs)} heavy-sefer headline options ({', '.join(hs)}) - at most 2")
 if fo and not any(('Light' in f or 'Regular' in f) for f in fo): bad.append('L106.3: no real thin headline option (Light / Regular)')
+if fo and not any(style(f) == 'pen' for f in fo): bad.append('L110.4: no brush / pen headline option (Lulav, Ozrad, Makabi)')
+if sum(style(f) == 'heavy-sans' for f in fo) > 2: bad.append('L110.4: more than two heavy-sans headline options')
 # L106.4: the small headline word must be wider than every name line (measured boxes when the build saved them)
 bx = {b['id']: b['r'] - b['l'] for b in d.get('boxes', [])} if d.get('boxes') else {}
 sw = bx.get('script-0') or bx.get('big-0')

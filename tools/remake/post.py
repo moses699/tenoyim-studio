@@ -24,6 +24,8 @@ for i in range(NP):
 for j, c in enumerate(sp['colours']):
     st = {k: {'color': c['head']} for k in ('headline', 'script-1')}
     for k in c.get('acc_ids', []): st[k] = {'color': c['acc']}
+    for k in ('script-0', 'big-0'):  # L110.3: the small headline word always takes the headline colour (no two-tone headline)
+        if k in st or k in c.get('acc_ids', []): st[k] = {'color': c['head']}
     opts.append({'id': f'C{j+1}', 'label': c['label'], 'note': c['note'], 'swatch': c['head'], 'set': st})
 d = {}
 if os.path.exists(f'{R}/designs/{ID}/design.json'): d = json.load(open(f'{R}/designs/{ID}/design.json'))

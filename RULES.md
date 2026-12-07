@@ -510,3 +510,9 @@ L108 (Dec 7, W2 picture gate): never put a sefer (Tehillim, siddur, bentcher, ch
 L109 (Dec 7, W2 gate): compare a new picture with EVERY category's backgrounds, not only its own: `python3 tools/contact.py all new.jpg`
   (the kallah's chair repeated the other chat's C2-BO1 Kisei shel Eliyahu). Also: when a concept fails the gate twice on the same
   picture KIND, drop the concept - do not spend a 3rd picture on it.
+L110 (Dec 7, CH1 checker 92): (1) our own SET-UPS count as taken, like concepts: 'card on a low brass/wood easel + tall object
+  left + small echo lower-right on a table' is now used by T3, T7 (mirrored) and CH1 - do NOT use it again; CONCEPT REGISTRY.md has a
+  SET-UPS list - add every new design's set-up there and pick one that is not on it; (2) T13 is by TYPE CLASS against the previous
+  design: heavy-sans (Gladia, Aharoni, Secular...) after heavy-sans is a repeat - preflight checks it; (3) in every colour option both
+  headline words take the same colour - post.py now does it; (4) options include one brush/pen face and at most two heavy sans;
+  (5) an ORIGINAL claim is checked against the category book's list of HIS objects before it is written.

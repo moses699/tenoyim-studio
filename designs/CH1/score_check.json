@@ -1,0 +1,61 @@
+{
+ "id": "CH1",
+ "machine": 40,
+ "eye": 52,
+ "total": 92,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Nothing that matters is cut. The card's stepped top is 75px below the picture top. The menorah is whole from its shamash wick at y 650 down to its base at y 1165, with about 55px of air on the left. The jug's right side is at x 1046, which leaves 34px (3.1%) to the edge, just enough for L107.4. Only the sideboard runs off the sides, and that is allowed."
+  ],
+  "V2": [
+   10,
+   "The hero is real and big: a silver oil menorah, 8 level glass cups plus a raised shamash, 36% of the picture height, standing BESIDE the card on the left. Its echo on the other side is the sealed clay jug at the card's lower-right corner, about half the hero group (L96.3). Both keep real proportions. A small note: the jug covers about 149px of the card (23% of its width; P3 says 5-15%), and its handle comes within about 21px of the 'משפחת כהן' ink."
+  ],
+  "V3": [
+   6,
+   "The card has a real shape: a stepped art-deco top with a fine gold edge, on a brass easel, with a soft cast shadow on the wall to its right (wall 105 next to the card, rising to 140 further out). It is 59% wide (x 383-1022) and 72% tall: right at the bottom of P1's width range, but inside preflight's 58%."
+  ],
+  "V4": [
+   6,
+   "Calm, light and warm: a smooth cream-greige wall (saturation 0.14), the card at 0.05, and a walnut sideboard. Soft side light from the left falls off evenly. A 1:1 crop of the wall shows no seams and no AI texture."
+  ],
+  "V5": [
+   5,
+   "CONCEPT full: the pach shemen sealed with the Kohen Gadol's seal (Shabbos 21b) belongs to Chanukah, has a one-line meaning and is dignified. No other design in the registry has an oil jug. ORIGINALITY lost: the picture SET-UP repeats our own T3 almost one for one (L88, L89.2): a greige wall, an ivory gold-edged card on the same low brass easel, a tall object on the left, and a small object at the card's lower-right corner on a wood top. T7 (Dec 7) is the same set-up mirrored. The stepped top is the old CH1's card and W6's. Also, the idea says 'his Chanukah cards show only the lit menorah, sufganiyot or dreidels', but rulebook 10 lists 'an olive-oil jug with olive branch' among HIS Chanukah objects. So only the red wax SEAL is ours, and at phone size it reads as a red lid."
+  ],
+  "V6": [
+   8,
+   "Phone (390px): 'חנוכה' reads first, then 'ליל ז׳ דחנוכה', then the home and the family. There are 5 clear blocks: opening | מסיבת/חנוכה | night+time+date | home+address | hosts. Ink gaps are about 16px inside the groups and 58-64px between them (S5). The text runs from y 211 to 1040 inside a card from y 145 (shoulders) to 1115, filling it top to bottom (S4). 'חנוכה' is 452px, 71% of the card and the widest line. The smallest lines (30-31px) read."
+  ],
+  "V7": [
+   6,
+   "Walnut brown #3b2618 / #3b2a1e is taken from the sideboard. It is one hue with no visible stripes in the base, and warm ink agrees with a warm picture. Contrast is about 11:1 on the ivory card. The text sits straight on a straight-on card, and nothing looks pasted on."
+  ],
+  "V8": [
+   3,
+   "The type fits the simcha: heavy rounded Gladia CLM Bold is his ch-030 Chanukah type (rulebook 10). It breaks T13 / L105, though, because the TYPE repeats the previous design. T7's headline is Aharoni CLM Bold, a heavy block modern sans in the same T3 slot, so two heavy-sans headlines come in a row. Preflight passed only because it compares font NAMES. Hadassah for the name is a different style class (sefer vs round sans, L97.2). There are exactly 3 families, the English is in the body face, and no T7 signature font exists yet."
+  ]
+ },
+ "fixes": [
+  "V5 / L88 / L89.2 (biggest): the picture repeats our T3 set-up (and T7 mirrored): greige wall + ivory gold-edged card on a low brass easel + tall object left + small object at the card's lower-right on wood. Keep the sealed-jug MEANING but make a new picture with a set-up none of ours uses (other place, light or angle: e.g. the menorah at a window or doorway for pirsumei nisa, an evening warm light, or a FRAME / POSTER kind), and make the SEAL read as a seal at phone size (a stamped impression on the wax, a clay flask stoppered and sealed), since the jug itself is one of HIS objects (rulebook 10: 'olive-oil jug with olive branch'). Correct the idea text, which says his cards have no jug. Picture gate again before the next check (L99).",
+  "V8 / T13 / L105: Gladia (heavy rounded sans) right after T7's Aharoni (heavy block sans) is the same headline slot twice in a row. Either ask Moshe whether his Chanukah type (ch-030 heavy rounded) may override the rotation for this category, or make the base headline another class: F3 Keter YG Bold (heavy sefer; then move the name off Hadassah to a non-sefer face, L95.2/L97.2) or a brush.",
+  "Options / L106.3: there is no brush option, and F2 Yehuda Bold and F4 Aharoni Bold are both heavy-sans cousins of the base Gladia (three heavy sans out of six). Replace F4 Aharoni with a brush (e.g. Lulav CLM; 'מסיבת' / 'חנוכה' have no ״ ׳, so L104 is fine). Keep F5 Frank Ruhl Light as the real thin option.",
+  "Option C2 (wax red) / L96.5 / L106.2: 'מסיבת' is #4a1c18 and 'חנוכה' is #5c1f1b, so the headline pair is visibly two-tone. Give script-0 the headline colour (same in C1: #2a2220 -> #1d1b1c).",
+  "P3 (only if the picture is kept): the jug covers 23% of the card width and its handle is about 21px from the 'משפחת כהן' ink. In a new picture, keep the echo's overlap at 15% or less, with at least 20px from the text and 3% from the picture edge.",
+  "[general] Tone: an UNLIT menorah on a bare greige wall reads like a Judaica product shot more than a festive party. His ch-031 / ch-032 glow with lit lights. If the picture is redone, consider lighting exactly 7 cups + the shamash: it ties the picture to 'ליל ז׳ דחנוכה' on the card and keeps the sealed jug as the source.",
+  "[general] P1 / V3: the card is 59% wide, a hair under the 60% target. Aim for 62-65% in the next picture.",
+  "Record: the text and dates are right. The 1st candle of Chanukah 5787 is the evening of Friday Dec 4, 2026, so the 7th night ('ליל ז׳ דחנוכה') is Thursday Dec 10, 2026, and Dec 10, 2026 is a Thursday."
+ ],
+ "rubric_gaps": [
+  "Preflight's T13 check compares font NAMES, so Gladia after Aharoni passed. L105 says the rule is about TYPE. Tag every catalog headline font with its class (brush / thin-tall / heavy sans-block / heavy sefer / round sans / calligraphic) and compare classes over the last 3 designs.",
+  "Nothing checks the idea's 'ORIGINAL:' claim against the category book's list of HIS objects (rulebook 10 lists his olive-oil jug; the idea says he has none). The concept planner should search the category book for the hero and echo objects.",
+  "The SET-UP repeat (L89.2) is not in the registry or any machine check. Add a set-up line per design (wall, card kind + stand, which side the hero is, where the echo is), so 'easel card on a pale wall, tall object left, small object lower-right' (T3, T7, CH1) is caught before the picture is made.",
+  "Colour options: check that both headline words (small word + big word) get the same colour. L106.2 only checks headline vs body."
+ ],
+ "notes": "First check of the Dec 7 remake. Machine 40/40 on the base and all 8 options, and preflight is clean. The render used the real fonts: Gladia CLM Bold and Hadassah Bold from the repo, Frank Ruhl Libre Medium/Bold from the local copy of the same Google font. L104 glyph check with fontTools on each line's own font file, base and every option: every character exists. בס״ד and אי״ה are drawn by Frank Ruhl Libre Medium's own ״, and ליל ז׳ by Frank Ruhl Libre Bold's own ׳. The Gladia, Yehuda, Keter, Aharoni, Frank Ruhl Light and Hadassah headline and name lines contain no marks. Measured: card 383-1022 x 75-1115 (59% x 72%), text centre x 702 = card centre, headline 452px (71% of the card), 'מסיבת' 104/174 = 0.60 and 314px, wider than the name (299px). Mid lines 56 = 0.32 H, name 60. Menorah 36% of the height. Jug x 873-1046 (34px from the edge), wax seal x 920-1012. Wall saturation 0.14, card 0.05. Compared with his ch-030 (sufganiyot + dreidels, navy heavy rounded + orange), ch-031 (arched columned card, small lit gold menorah) and ch-032 (two-column bris/shalom zachar card, lit gold oil menorah). It is not his picture recoloured. Compared with our CH2 (sufganiyot poster on navy), the old CH1 (background_v1: lit menorah, stepped card, dark library) and the whole contact sheet (contact.py all): the set-up matches T3 and T7 (see V5). Looked at the base, phone, F2 Yehuda, F3 Keter, F5 Frank Ruhl Light, F6 Hadassah and C2 wax red. Second opinion (design:design-critique framework): the first look goes correctly to 'חנוכה'. The card is clean and readable with high contrast. Its weak points: the unlit, mockup-like scene is weak on festive tone, the upper-left wall is a large empty area, and the C2 headline pair is two-tone. Date verified against an outside source (chabad.org: first candle Friday Dec 4, 2026).",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

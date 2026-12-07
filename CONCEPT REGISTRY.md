@@ -108,3 +108,11 @@ B15 | bavarfen | B15 The Open Chumash | open Chumash with a red ribbon lying lef
 EN1 | sheva-brachos | EN1 Sheva Brachos (English) - Sugared Almonds | English sheva brachos (his sb-025 set-up): ogee-arch ivory card, crystal bowl of sugared almonds + stephanotis, gold-rimmed table [auto - check]
 EN3 | bavarfen | EN3 Aufruf (English) - The Ner Tamid | English aufruf (his bfm-015 set-up): banner card with a swallowtail bottom on a walnut stand, brass ner tamid, aron kodesh behind [auto - check]
 EN2 | its-a-boy | EN2 Vach Nacht (English) - Hurricane Candle | English vach nacht (his vn-115 set-up): white card with a top tab, glass hurricane candle + white siddur, powder-blue night room [auto - check]
+
+## SET-UPS used (L110 - pick one that is NOT here)
+- card on a low easel/stand on a table + tall hero LEFT + small echo lower-RIGHT: T3, CH1; mirrored (hero right, echo lower-left): T7
+- card on a floor easel + furniture hero beside it: W2 (parked, = C2-BO1 chair), T4 (parked)
+- symmetric pair either side of a card in a block: E1, C2-CB2
+- card in a walnut/wood easel + plant growing over it: T17
+- the object IS the card (platter): D1
+- card standing ON the hero object: T4 set-up 2 (parked)
