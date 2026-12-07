@@ -1,0 +1,61 @@
+{
+ "id": "T19",
+ "machine": 40,
+ "eye": 52,
+ "total": 92,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Nothing that matters is cut. Card x344-1023 y172-1183, brass stand whole, top bud at y~505, the vase base sits fully on the shelf, and the rightmost lying bud keeps about 50px of air at the right edge. Only the mantel runs off the sides, which is allowed."
+  ],
+  "V2": [
+   10,
+   "Diagonal balance (P2b). The tall vase of buds is on the left: bouquet top y~505 to vase foot y~1270, about 53% of the height. The three lying buds lower right are the echo, about a third of the hero. The leaves touch the card edge only a little and never the text. Real objects in real proportions."
+  ],
+  "V3": [
+   6,
+   "The card is 62.9% wide and 70.2% tall (at the L112.5 floor). It has a real shape: clipped corners, a printed gold double rule, thickness, a brass ledge stand and a contact shadow."
+  ],
+  "V4": [
+   6,
+   "The sage-grey wall, ivory card and ivory mantel are calm, light and muted. 1:1 crops of the wall, the card top, the shelf, the vase and the echo are clean, with no scaly AI texture, seams or boxes. The gate-4 greyed bud is fixed: it reads pink at 1:1 and at phone size."
+  ],
+  "V5": [
+   5,
+   "HALF. ORIGINALITY is full (5): peonies shown as closed buds are SEEN at 1:1 and at phone size, and none of his 87 tenoyim cards or ours has them. The 'only the top one opening' part is subtle (the top bud is a little larger and pinker). CONCEPT is 0 of 5: (1) a flower vase is the hero, so this is a near cousin of T1R. The registry says T1R calla lilies is 'the only flower design in tenoyim', and L82 names 'a second flower spray' as a near cousin. (2) The picture-without-words test (L107.1) fails: a vase of peony buds on a mantel reads as home decor or a girl's kiddush (our G2 ranunculus), not tenoyim. The picture gate said this too. (3) 'The first quiet beginning, the bloom still ahead' is in the same 'beginning / time ahead' family as T18 ('the count to the chuppah begins') and T7 (planting). Not X4: the object and picture differ, only the kind and meaning overlap. Note, no points lost under L111: T19 has T3's clipped-corner card, T3's brass ledge stand and T3's layout (tall hero left, lying echo lower right). The object and palette differ, so it is not a repeat, but at phone size the two sit close."
+  ],
+  "V6": [
+   8,
+   "FULL, measured by ink (render diffed with background.jpg). 'תנאים' is 111px tall and 460px wide (68% of the card, 73% of the gold rule). It is the widest and by far the heaviest line (22.7k px of ink) and reads at a glance. The names (MZ Narrow 03, 59px) have 56/59px of ink and a letter body of 37/38px. The day line has 30px of ink with a 24px body, and the hall line 36px of ink with a 24px body. So the names are 1.55x the body and 1.6-1.9x the ink height, and they read second on the 390px phone view, then day, then hall, then family. Caveat: the names are narrow (170/182px against 354/362px), with the same 6px stems as David Bold, so their TOTAL ink is 0.72-0.89x the day and hall lines. Height carries them, not weight. The blocks are clear: 13-15px inside a group, 28-30px between groups (about 2.1x, S5), giving 6 blocks: opening | couple | headline | day+dates | hall+address | family. The text runs 7.7% below the card top to 7.9% above its foot (S4)."
+  ],
+  "V7": [
+   6,
+   "Plum-rose #5b3940 (headline, names, family) and #4a2e34 (body) are one hue. It is the bud pink taken deep (hue about 347 degrees), so the warm ink agrees with the buds and the brass, against the cool sage wall. There are no visible stripes, and contrast is well over 7:1. C1 deep sage and C2 warm near-black recolour every line, keeping one hue."
+  ],
+  "V8": [
+   3,
+   "HALF. The headline is MZ Mix 063, a heavy block display (letters 'block', stems about 17px, low stroke contrast, slightly hand-cut edges, not a marker). That is his HEAVY BLOCK tenoyim type (tbs-051 / tbs-047). T13 / L105 are clean: T18 was a heavy-sefer Frank Sofer, B16 is the light condensed Mix 057, and Mix 063 has never led before. T9 is right: 'שמחת' 100 / 'תנאים' 173 = 0.58, and 'שמחת' at 277px is wider than both names (L106.4). Half lost: the names AND the family are MZ Narrow 03, a heavy narrow block. So the card's whole display set is two heavy blocky sans faces, which differ only in width. That breaks L16 ('never two blocky sans fonts together', Moshe's 'it's all square') and the intent of L95.2 / L97.2 ('not two heavy square faces'). Preflight passed it only because the catalog tags Mix 063 'high-contrast-display'. At phone size the names read as narrow copies of the headline. There are exactly 3 families (Mix 063, Narrow 03, David Libre), and every glyph was found. Signature (T10/T7): MZ Hand 01-14 are now in the catalog, but at 52px they are everyday monoline cursive notes, not his refined signature script, so this part is not scored."
+  ]
+ },
+ "fixes": [
+  "V5 concept, 5 pts (L82 / L107.1 / L106.1). This is the only open picture point, and text cannot fix it. A vase of flowers as the hero is a second flower design in tenoyim (T1R calla lilies is registered as 'the only flower design in tenoyim'), and without the words the picture reads as home decor or a girl's kiddush. Either ask Moshe whether a second flower tenoyim with the closed-bud idea may stand beside T1R, or have the concept planner give it a new tenoyim meaning or object. If a new picture is made, also move off T3's clipped-corner card + brass ledge stand + left-hero / right-echo layout, then re-gate (L99).",
+  "V8, 3 pts (L16 / L95.2 / L97.2). Set name-1, name-2 and script-1 (the family) in a face of a different STYLE from the heavy block headline: a sefer or calligraphic face for names, for example MZ Mix 051 (catalog jobs: names), or a high-contrast display such as MZ Display 09. Keep the names at >= 0.34 H (59px+), narrower than 'שמחת' (277px of ink), and with a letter body clearly taller than the day / hall lines (now 24px); re-measure the ink and re-run preflight and check_text on the main and every option. Do not use MZ Hand for the family (monoline everyday cursive).",
+  "Options, 0 pts on the main but they must be fixed before Moshe picks one (L106.3 / L106.4 / L112.2 / S2 / L90.4): (a) EVERY font option breaks 'names never wider than the small headline word'. Measured name / 'שמחת' ink widths: F2 290-340 / 220, F3 206-220 / 164, F4 326-364 / 204, F5 326-364 / 210, F6 306-352 / 213. Narrow the names or set 'שמחת' bigger per option. (b) In F3 (MZ Narrow 08) 'תנאים' is only 321px = 47% of the card (S2 55-75%). (c) In F5 (MZ Brush 05) the 'א' reads as an X / strike-out at phone size. B16's check flagged the same face, so swap the brush. (d) F2 is labelled 'thin', but MZ Light 05 is a regular weight (about 15px stems at 109px of ink), so there is no real thin option. Use a really thin-tall face (L90.4). (e) F4 MZ Mix 051 and F6 MZ Sefer 09 look almost the same at phone size (drippy calligraphic sefer with a boxy 'ם'). Replace one with another type.",
+  "[general] Optional, 0 pts (hierarchy): the day line sits 29px under 'תנאים', the same gap as every other group. A little more air under the headline (about 36-40px, taken from the opening group) lets the headline breathe and stops the bold day line from reading as part of it at phone size.",
+  "[general] Optional picture polish from gate 5 (0 pts, re-gate if done): restore the right bud's yellow-olive sepals and the 0.97 green on the leaf toward the card (x270-355, y600-900)."
+ ],
+ "rubric_gaps": [
+  "preflight.py L97.2 / L16 class map: MZ Mix 063 has catalog kind 'high-contrast-display' but letters 'block' and visibly low stroke contrast. So a heavy block headline over heavy narrow block names (MZ Narrow 03) passes as 'mz-display' vs 'condensed'. Use the catalog 'letters' field or the measured stem ratio, and flag heavy + heavy blocky sans pairs (L16) whatever the width.",
+  "Neither score.py nor preflight.py checks, PER OPTION, that the names are narrower than the small headline word (L106.4 / L112.2) or that the headline is 55-75% of the card (S2). All five T19 font options break the first, F3 breaks the second, and the machine still gives 40/40 (M1 checks sizes only).",
+  "Still no near-twin check between options (raised on B16): here F4 Mix 051 and F6 Sefer 09.",
+  "Bad option faces are not remembered: MZ Brush 05's X-like 'א' was flagged on B16 and is back on T19. Keep a per-font 'do not offer' note (for example in fonts/mz/HELD_BACK.md) that mkopts.py reads.",
+  "V8 'a signature name if a T7 font exists': MZ Hand 01-14 are now catalog fonts with kind 'script', but they are monoline everyday cursive, not his refined signature. Write down that they do NOT count as a T7 signature face, so the rule stays unscored until a real one exists.",
+  "The concept planner and the registry should treat 'a flower vase / flower spray as the hero' as TAKEN in tenoyim (T1R). T19's idea checked only the visual twist (closed buds), not the meaning class.",
+  "Second opinion (design:design-critique on /tmp/check_T19_base.png): the first read is the headline (correct). The purpose is clear in 2 seconds, and the mood is calm and elegant. Hierarchy: the bold, wide day line competes with the tall, narrow names, and the names win on height only. Consistency: the display type is all heavy (headline, names, family) over a bold serif body, which reads 'all square'. Accessibility: contrast passes easily; the 25-27px lines are at the phone minimum. The findings are folded into V6, V8 and fix 4."
+ ],
+ "notes": "Independent first check. The old /tmp/check_T19_* files were deleted first. score.py --render gave machine 40/40 and rendered the base, the phone view and F1-F6, C1 and C2. Every MZ font loaded from fonts/mz and David Libre loaded, with no stand-in. preflight.py: clean. Looked at the main, the phone view, every option, and background.jpg at 1:1 (wall, card top, shelf, vase, buds, echo). Ink per line was measured by diffing each render with background.jpg. Compared with our 17 tenoyim backgrounds (tools/contact.py tenoyim) and the picture gate history (/home/claude/rt19/gate1-5.json, GO 37). Date sample כ״ג כסלו תשפ״ז = Thursday Dec 3, 2026, week of Vayeshev, the same studio sample as D1 and G0. Small note: at 8:30 in the evening it is already the night of כ״ד כסלו, but this is the shared sample text, so no points were taken.",
+ "checked_by": "[CLAUDE-CHECKER]",
+ "date": "2026-12-07"
+}
