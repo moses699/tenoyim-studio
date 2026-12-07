@@ -301,7 +301,12 @@
         <div class="fwrap" style="display:${allOpen ? 'block' : 'none'}"><input class="fq" placeholder="Search fonts (e.g. MZ Narrow, Tall, Ktav)..." style="width:100%;padding:6px;margin:6px 0 4px">
         <div class="fl" style="height:230px;overflow:auto;border:1px solid var(--line);border-radius:8px"></div></div>`;
       const pickF = f => { try { const r = [f, ...recent.filter(x => x !== f)].slice(0, 8); localStorage.setItem('edRecentFonts', JSON.stringify(r)); } catch (e) {} onPick(f); };
-      box.querySelectorAll('.fu').forEach(b => b.onclick = () => pickF(b.dataset.f));
+      // a swipe to scroll the font rows must NOT pick a font (phone): only a real tap does
+      const tapOnly = (el, fn) => { let x0 = 0, y0 = 0, moved = false;
+        el.addEventListener('pointerdown', e => { x0 = e.clientX; y0 = e.clientY; moved = false; });
+        el.addEventListener('pointermove', e => { if (Math.hypot(e.clientX - x0, e.clientY - y0) > 8) moved = true; });
+        el.onclick = e => { if (moved) { e.preventDefault(); return; } fn(); }; };
+      box.querySelectorAll('.fu').forEach(b => tapOnly(b, () => pickF(b.dataset.f)));
       const onK = box.querySelector(`.fk .fu[data-f="${CSS.escape(current || '')}"]`); if (onK) setTimeout(() => onK.scrollIntoView({ block: 'nearest', inline: 'center' }), 0);
       const step = k => { const i = near.indexOf(current); pickF(near[(i + k + near.length) % near.length]); };
       box.querySelector('.fp').onclick = () => step(-1); box.querySelector('.fn').onclick = () => step(1);
@@ -314,7 +319,7 @@
             <div class="fs" dir="auto" style="font-size:24px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(txt)}</div></div>`).join('');
         const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const f = e.target.dataset.f; fontFace(f);
           const t = e.target.querySelector('.fs'); t.style.fontFamily = familyOf(f); t.style.fontWeight = weightOf(f, 400); io.unobserve(e.target); }), { root: list, rootMargin: '120px' });
-        list.querySelectorAll('.fi').forEach(el => { io.observe(el); el.onclick = () => pickF(el.dataset.f); });
+        list.querySelectorAll('.fi').forEach(el => { io.observe(el); tapOnly(el, () => pickF(el.dataset.f)); });
         const on = list.querySelector(`.fi[data-f="${CSS.escape(current || '')}"]`); if (on) setTimeout(() => { list.scrollTop = on.offsetTop - 60; }, 0);
         box.querySelector('.fq').oninput = e => { const q = e.target.value.toLowerCase(); list.querySelectorAll('.fi').forEach(el => el.style.display = !q || el.dataset.f.toLowerCase().includes(q) ? '' : 'none'); };
       };
