@@ -23,9 +23,13 @@ later rejects is worse than a fail. Never change the design yourself - report.
 3. Eye half: open the full picture, the phone picture and at least 2 options. Score V1-V8 of RUBRIC.md (full / half / zero
    each) with one line of reason each. Check every X hard fail. Compare with his cards: would a frum family see ours as the same
    quality and the same "language" as his, while the picture is clearly not his?
+3b. SECOND OPINION from a general design skill (they know design, not his style): if the Design plugin is installed run its
+   design-critique skill on /tmp/check_<ID>_base.png (hierarchy, spacing, typography, consistency); if CoDesign is installed,
+   use its judge skill's axes as a cross-check. Anything they find that RUBRIC.md missed goes into "fixes" with the tag
+   [general], and into "rubric_gaps" so the scorecard can learn it. Their opinion never overrides his style (master brain).
 4. Write the result to designs/<ID>/score_check.json:
    {"id","machine","eye","total","pass":total>=95 and no X,"hard_fails":[],"eye_points":{"V1":[8,"reason"],...},
-    "fixes":[most important first, each: what to change + which rule], "checked_by":"[CHECKER]","date"}
+    "fixes":[most important first, each: what to change + which rule], "rubric_gaps":[], "checked_by":"[CHECKER]","date"}
 5. Reply with: total, pass or fail, the 3 most important fixes. Nothing else.
 
 ## Strictness notes (learned)

@@ -1,0 +1,52 @@
+{
+ "id": "B4",
+ "machine": 40,
+ "eye": 40,
+ "total": 80,
+ "pass": false,
+ "hard_fails": [
+  "X4: the picture is our own B7 'The Gold Frame' recoloured (carved baroque frame with a shell crest top and bottom, filling the picture, on green fabric - gold on emerald damask -> walnut on forest-green silk), and it is the 7th Shabbos schedule card (C2-B2, C2-B4 walnut notice board 'סדר השבת', C2-B5 walnut mantel, C2-B6, C2-S5) - a near cousin (L82); the frame-fills-the-picture set-up is also his bfm-001."
+ ],
+ "eye_points": {
+  "V1": [
+   8,
+   "Frame, top crest and bottom ornament all whole inside the picture."
+  ],
+  "V2": [
+   10,
+   "FRAME kind: the carved frame is symmetric, big and real - the frame is the decoration (P7)."
+  ],
+  "V3": [
+   6,
+   "Framed cream panel about 66% wide x 67% tall; a real framed shape."
+  ],
+  "V4": [
+   3,
+   "Calm silk texture, but very dark and saturated forest green (back value 0.17, saturation 0.77) - green is not in the bavarfen code (black+gold, amber, cream, fur brown); the whole picture reads heavy and dark (P4/P5/C8)."
+  ],
+  "V5": [
+   0,
+   "Not new: same frame picture as our B7 (gold baroque frame on emerald), schedule card no. 7, and his bfm-001 set-up; 'the whole Shabbos in order' is the card type, not an object with a meaning (X4, L82, O2)."
+  ],
+  "V6": [
+   4,
+   "Phone: headline reads, the 2x3 grid is tidy, but 'בס״ד' sits on the gold bead and against the headline (first line about 1% below the panel top, S4), the headline is 84% of the panel (S7 max 80%), and the chassan's name is buried in a 28px small line - the grid reads as one mass of small text."
+  ],
+  "V7": [
+   6,
+   "All text one walnut brown taken from the frame; warm picture, warm ink."
+  ],
+  "V8": [
+   3,
+   "Keter YG Bold is heavy sefer (T2) - the same slot as B2 just before it (Frank Ruhl Black), T13; and C2-B2's schedule already uses Keter. His schedule headlines lean to brush/lighter calligraphy (ss-004, ss-006, ss-008)."
+  ]
+ },
+ "fixes": [
+  "X4/V5 (L82, O2, L80): new concept - drop the baroque-frame-on-green picture (it is B7 recoloured and his bfm-001) and the 'schedule as concept'; give this schedule card a NEW bavarfen object with a one-line meaning, check it against B7, C2-B2/B4/B5/B6 and C2-S5, and add it to CONCEPT REGISTRY.md (B7 is missing from the registry too).",
+  "V8 (T13): change the headline slot - not T2 heavy sefer right after B2 (and not Keter, already on C2-B2's schedule); use his schedule type: a brush (T1) or thin tall (T4) 'שבת באווארפן', body stays Frank Ruhl / David.",
+  "V6 (S4/S7/S1): give the top air - move 'בס״ד' and the whole stack down about 30-40px so the first line is 6-8% below the panel top, size the headline to <= 80% of the panel (F3 Hadassah option is 94%), and lift the chassan's name to a mid line (about 0.3 H). Also V4: calm the back toward the bavarfen code (cream / amber / brown), not dark forest green."
+ ],
+ "notes": "tools/score.py --render shows NO background picture (page() nests single quotes: style='...background:url('file://...')...' breaks the attribute), so /tmp/check_B4_*.png are text on white; the eye half was scored on a fixed render with the background embedded. Machine 40 + eye 40 = 80; X4 caps it at 80 anyway.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

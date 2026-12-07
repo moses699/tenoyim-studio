@@ -1,0 +1,50 @@
+{
+ "id": "W7",
+ "machine": 40,
+ "eye": 47,
+ "total": 87,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Nothing cut: the deckled card and the whole bentcher stack are inside the picture."
+  ],
+  "V2": [
+   5,
+   "One object cluster bottom-right, only about 27-29% of the height; the chandelier glow is on the SAME right side (not a diagonal echo); left and top-left are empty navy (P2/P3)."
+  ],
+  "V3": [
+   6,
+   "Deckled ivory card, the biggest thing in the picture (about 58% wide x 73% tall); width just under the 60% target."
+  ],
+  "V4": [
+   3,
+   "Blurred hall, but the deep navy curtain + bright gold chandelier bokeh are loud (back saturation 0.36 vs his wedding median 0.07) and cool against the warm cream card (P4)."
+  ],
+  "V5": [
+   5,
+   "Bentchers belong to the wedding seudah and are new, but they read as thick generic white leather books/sefarim, not bentchers; and the set-up (upright card on the table, one object beside it, lit blurred hall) is his wc-014/wc-024 arrangement with the object swapped (L80)."
+  ],
+  "V6": [
+   8,
+   "Phone: huge two-word headline reads first, then the name, then day and hall; 4-5 clear blocks; mid lines 0.29 of H."
+  ],
+  "V7": [
+   6,
+   "All text one navy taken from the ribbons and the curtain; nothing looks pasted on."
+  ],
+  "V8": [
+   6,
+   "Lulav CLM heavy calligraphic headline fits his wedding type and is not in the last 3 designs (B3 Secular One, B2 Frank Ruhl Black, B4 Keter). No approved T7 signature font yet, so no loss (names in the headline face)."
+  ]
+ },
+ "fixes": [
+  "V2 (P2/P3): make the bentchers bigger (30-45% of the picture height) and balance them - a diagonal echo top-left (e.g. a soft fold of the white tablecloth/ivory ribbon or a second small group) or a symmetric pair; now both decorations sit on the right.",
+  "V5 (O2/L80): make the object read as WEDDING BENTCHERS (thin small booklets, fanned or in an open gift box, a blind-embossed cover) not thick leather books, and leave his wc-014 set-up (upright card + object beside + blurred lit hall) - our own composition.",
+  "V4 (P4): calm the back - softer, lower-saturation hall in the card's warm family; tone down the navy curtain and the bright chandelier bokeh. Also widen the card to >= 60% of the picture width (P1)."
+ ],
+ "notes": "tools/score.py --render shows NO background picture (page() nests single quotes: style='...background:url('file://...')...' breaks the attribute), so /tmp/check_W7_*.png are text on white; the eye half was scored on a fixed render with the background embedded.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}
