@@ -29,6 +29,7 @@ W11 | wedding | -> THE GARDEN GATE: small wrought-iron gate | גן נעול אח
 C2-W1 | wedding | THE HALL: frosted gold-framed panel in the lit hall, his classic text card (giant ח) | the venue itself (Dec 6; plates removed, text centred)
 C2-W2 | wedding | -> DI GOLDENE YOICH: gold-rimmed porcelain soup cup | the couple's first meal - a golden life (Dec 6; grapes = wine repeat)
 C2-W3 | wedding | -> THE FIRST MITZVAH: silver tzedakah box + two coins | their first mitzvah together, the wedding day like Yom Kippur (Dec 6; candles = repeat)
+W12 | wedding | UNDER THE CHUPPAH: gilded chuppah pole + ivory velvet canopy corner beside a bowed-top card, outdoors under the open sky | the chuppah - בית נאמן בישראל (Dec 7, new; C2-H1 Torah-procession chuppah is a cousin - ask Moshe which keeps it)
 W10 | wedding | -> GOLDEN APPLES in a silver filigree bowl | Shir HaShirim 2:3 כתפוח בעצי היער כן דודי - the chassan stands out (Dec 6, new; harp was music again)
 
 ## Bavarfen

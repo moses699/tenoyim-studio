@@ -32,3 +32,5 @@ B9 | CHECKER first check | machine 40 | eye 54 (V3 3 card flat - no thickness/st
 B3 | CHECKER first check (built Dec 7 before the checker) | machine 40 | eye 49 (V4 3 peach wall 0.24; V5 5 second l'chaim drink = T3, no ORIGINAL; V8 3 name in headline face, Horev option, fake thin, all Frank Ruhl) | 89 | FAIL
 W11 | CHECKER first check (built Dec 6 before the checker) | machine 34 (M7 3 colours, M8 0.24) | eye 34 (V4 0 loud dark dusk sky; V2 5 toy gate; V5 5 gate half open = not 'locked', repeats W10 set-up) | 68 | FAIL
 B9 | CHECKER re-check after fixes | machine 40 | eye 60 | 100 | PASS (redo - does not count for the streak; shows the loop + gate + L93 reach 95+)
+W12 | PICTURE GATE picture 1 (chuppah pole + canopy corner in a chandelier hall) | 32/40 NO-GO: indoor hall chuppah reads modern - chassidim hold the chuppah under the open sky; hall + gold-rim card repeats our C2-W1; back 0.15 vs his wedding 0.07; chuppah also in our C2-H1 (Torah procession) | -> fix: outdoors, pale open sky
+W12 | picture 2 (fix: outdoors, pale open sky) + even muting 0.10 | machine 40/40 | sent to the checker (FIRST check)

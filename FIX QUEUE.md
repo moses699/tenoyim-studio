@@ -27,7 +27,8 @@
 - [done] C2-W2 | C2-W2 Wedding - Di Goldene Yoich
 - [done] C2-W3 | C2-W3 Wedding - The First Mitzvah
 - [done] W10 | W10 Wedding - Golden Apples
-- [done] W11 | W11 Wedding - The Garden Gate
+- [todo] W11 | W11 Wedding - The Garden Gate (checker 68: new picture, real-size closed gate, one hue, groups)
+- [done] W12 | W12 Wedding - Under the Chuppah (new; waiting for the checker)
 
 ## bavarfen
 - [done] B1 | B1 Bavarfen - Candies at the Aufruf

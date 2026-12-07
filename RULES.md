@@ -439,3 +439,7 @@ L93 (Dec 7 02:50, checker on B9 94 / B3 89 / W11 68): designs made before L89-L9
   2. AI TEXTURE: look at full-size crops (rail, wood, fabric, sky) for scaly/crackled/repeating texture and broken patterns -
      edits and upscales add it. Any found -> fix prompt "smooth plain ... remove the texture" or an even retouch.
   3. Headline width (S2): the big headline word fills 55-75% of the card width - builder HW = 0.65 x the card's inner width.
+
+L94 (Dec 7 03:20, picture gate on W12): know the minhag behind the picture - a chassidish chuppah is under the OPEN SKY (Rema EH
+  61:1), never in a ballroom. Before a picture, ask: would a chassidish family see anything 'not ours' (indoor chuppah, Gothic
+  church, Moorish mihrab, women shown, modern-orthodox style)? Wedding backs are very light: his median saturation 0.07.
