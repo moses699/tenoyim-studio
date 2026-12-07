@@ -8,7 +8,7 @@
   ],
   "background": "designs/T7/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/tca-004",
-  "idea": "כי היכי דשתלי לי אבהתי שתלי נמי לבראי (Taanis 23a) - Choni haMe'agel saw a man planting a carob tree that gives fruit only after seventy years: 'as my fathers planted for me, so I plant for my children.' At the tenoyim the parents take on the conditions for their children - they plant for the next generation. A young carob tree, lifted with its root ball wrapped in burlap and tied with jute, waits to be planted beside a tall scooped-corner ivory card with a gilt edge, leaning on the wall on a limed-oak potting bench; a wooden trug of ripe carob pods - the fruit of what the fathers planted - at the lower left; pale sage wall, muted evenly. ORIGINAL: the tree shown NOT YET PLANTED, its root ball in burlap - the planting still to come, as the tenoyim are the promise before the wedding; and a garden-room bench, which none of his cards uses. His tenoyim card: opening, the couple (both names in a second face, Frank Sofer), 'שמחת' small over a big 'תנאים' (T9), day + date + time, hall, the families; groups reflowed on the real ink (S5). All text one carob brown.",
+  "idea": "כי היכי דשתלי לי אבהתי שתלי נמי לבראי (Taanis 23a) - Choni haMe'agel saw a man planting a carob tree that gives fruit only after seventy years: 'as my fathers planted for me, so I plant for my children.' At the tenoyim the parents take on the conditions for their children - they plant for the next generation. A young carob tree, lifted with its root ball wrapped in burlap and tied with jute, waits to be planted beside a tall scooped-corner ivory card with a gilt edge, leaning on the wall on a limed-oak potting bench; a shallow wooden bowl of ripe carob pods - the fruit of what the fathers planted - at the lower left; pale sage wall, muted evenly. ORIGINAL: the tree shown NOT YET PLANTED, its root ball in burlap - the planting still to come, as the tenoyim are the promise before the wedding; and a garden-room bench, which none of his cards uses. His tenoyim card: opening, the couple (both names in a second face, Frank Sofer), 'שמחת' small over a big 'תנאים' (T9), day + date + time, hall, the families; groups reflowed on the real ink (S5). All text one carob brown.",
   "ornaments": [],
   "lines": [
     {
@@ -42,7 +42,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#3b2716",
-      "y": 320,
+      "y": 319,
       "x": 382,
       "align": "center",
       "line_height": 1.2
@@ -55,7 +55,7 @@
       "size": 60,
       "color": "#4a2f18",
       "letter_spacing": 0,
-      "y": 371,
+      "y": 370,
       "x": 382,
       "align": "center",
       "line_height": 1.2
@@ -67,7 +67,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#3b2716",
-      "y": 420,
+      "y": 419,
       "x": 382,
       "align": "center",
       "line_height": 1.2
@@ -80,7 +80,7 @@
       "size": 60,
       "color": "#4a2f18",
       "letter_spacing": 0,
-      "y": 468,
+      "y": 467,
       "x": 382,
       "align": "center",
       "line_height": 1.2
@@ -92,7 +92,7 @@
       "font": "Aharoni CLM Bold",
       "size": 112,
       "color": "#4a2f18",
-      "y": 563,
+      "y": 561,
       "x": 382,
       "align": "center",
       "line_height": 1.2
@@ -105,7 +105,7 @@
       "size": 186,
       "color": "#4a2f18",
       "line_height": 0.95,
-      "y": 661,
+      "y": 659,
       "x": 382,
       "align": "center"
     },
@@ -114,9 +114,9 @@
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
       "font": "David Libre Bold",
-      "size": 50,
+      "size": 54,
       "color": "#3b2716",
-      "y": 779,
+      "y": 777,
       "x": 382,
       "align": "center",
       "line_height": 1.2
@@ -128,7 +128,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#3b2716",
-      "y": 820,
+      "y": 819,
       "x": 382,
       "align": "center",
       "line_height": 1.2
@@ -141,7 +141,7 @@
       "size": 27,
       "color": "#3b2716",
       "dir": "ltr",
-      "y": 859,
+      "y": 858,
       "x": 382,
       "align": "center",
       "line_height": 1.2
@@ -151,9 +151,9 @@
       "role": "big",
       "text": "באולם ארמון",
       "font": "David Libre Bold",
-      "size": 50,
+      "size": 54,
       "color": "#3b2716",
-      "y": 944,
+      "y": 943,
       "x": 382,
       "align": "center",
       "line_height": 1.2
@@ -166,7 +166,7 @@
       "size": 27,
       "color": "#3b2716",
       "dir": "ltr",
-      "y": 997,
+      "y": 998,
       "x": 382,
       "align": "center",
       "line_height": 1.2
@@ -214,41 +214,41 @@
       "swatch": "#4a2f18",
       "set": {
         "small-a": {
-          "y": 322
+          "y": 321
         },
         "name-1": {
-          "y": 373
+          "y": 372
         },
         "small-b": {
-          "y": 422
+          "y": 421
         },
         "name-2": {
-          "y": 470
+          "y": 469
         },
         "script-0": {
           "font": "Yehuda CLM Light",
           "size": 103,
-          "y": 570
+          "y": 568
         },
         "headline": {
           "font": "Yehuda CLM Light",
           "size": 171,
-          "y": 666
+          "y": 664
         },
         "big-3": {
-          "y": 775
+          "y": 773
         },
         "small-5": {
-          "y": 816
+          "y": 815
         },
         "english-1": {
-          "y": 855
+          "y": 854
         },
         "big-4": {
-          "y": 942
+          "y": 941
         },
         "english-2": {
-          "y": 995
+          "y": 996
         }
       }
     },
@@ -259,41 +259,41 @@
       "swatch": "#4a2f18",
       "set": {
         "small-a": {
-          "y": 315
+          "y": 314
         },
         "name-1": {
-          "y": 366
+          "y": 365
         },
         "small-b": {
-          "y": 415
+          "y": 414
         },
         "name-2": {
-          "y": 463
+          "y": 462
         },
         "script-0": {
           "font": "Keter YG Bold",
           "size": 115,
-          "y": 559
+          "y": 557
         },
         "headline": {
           "font": "Keter YG Bold",
           "size": 191,
-          "y": 673
+          "y": 671
         },
         "big-3": {
-          "y": 790
+          "y": 788
         },
         "small-5": {
-          "y": 831
+          "y": 830
         },
         "english-1": {
-          "y": 870
+          "y": 869
         },
         "big-4": {
-          "y": 949
+          "y": 948
         },
         "english-2": {
-          "y": 1002
+          "y": 1003
         }
       }
     },
@@ -304,41 +304,41 @@
       "swatch": "#4a2f18",
       "set": {
         "small-a": {
-          "y": 317
+          "y": 316
         },
         "name-1": {
-          "y": 368
+          "y": 367
         },
         "small-b": {
-          "y": 417
+          "y": 416
         },
         "name-2": {
-          "y": 465
+          "y": 464
         },
         "script-0": {
           "font": "Frank Ruhl Libre Light",
           "size": 115,
-          "y": 556
+          "y": 554
         },
         "headline": {
           "font": "Frank Ruhl Libre Light",
           "size": 191,
-          "y": 662
+          "y": 660
         },
         "big-3": {
-          "y": 785
+          "y": 783
         },
         "small-5": {
-          "y": 826
+          "y": 825
         },
         "english-1": {
-          "y": 865
+          "y": 864
         },
         "big-4": {
-          "y": 947
+          "y": 946
         },
         "english-2": {
-          "y": 1000
+          "y": 1001
         }
       }
     },
@@ -349,86 +349,85 @@
       "swatch": "#4a2f18",
       "set": {
         "small-a": {
-          "y": 322
+          "y": 321
         },
         "name-1": {
-          "y": 373
+          "y": 372
         },
         "small-b": {
-          "y": 422
+          "y": 421
         },
         "name-2": {
-          "y": 470
+          "y": 469
         },
         "script-0": {
           "font": "Hadassah Bold",
           "size": 97,
-          "y": 574
+          "y": 572
         },
         "headline": {
           "font": "Hadassah Bold",
           "size": 162,
-          "y": 674
+          "y": 672
         },
         "big-3": {
-          "y": 775
+          "y": 773
         },
         "small-5": {
-          "y": 816
+          "y": 815
         },
         "english-1": {
-          "y": 855
+          "y": 854
         },
         "big-4": {
-          "y": 942
+          "y": 941
         },
         "english-2": {
-          "y": 995
+          "y": 996
         }
       }
     },
     {
       "id": "F6",
-      "label": "Lulav (brush)",
-      "note": "Brush letters",
+      "label": "Karantina Bold (tall)",
+      "note": "Tall condensed bold",
       "swatch": "#4a2f18",
       "set": {
         "small-a": {
-          "y": 315
+          "y": 311
         },
         "name-1": {
-          "y": 366
+          "y": 362
         },
         "small-b": {
-          "y": 415
+          "y": 411
         },
         "name-2": {
-          "y": 463
+          "y": 459
         },
         "script-0": {
-          "font": "Lulav CLM",
-          "size": 97,
-          "y": 559
+          "font": "Karantina Bold",
+          "size": 129,
+          "y": 545
         },
         "headline": {
-          "font": "Lulav CLM",
-          "size": 162,
-          "y": 670
+          "font": "Karantina Bold",
+          "size": 215
         },
         "big-3": {
-          "y": 789
+          "y": 794
         },
         "small-5": {
-          "y": 830
+          "y": 836
         },
         "english-1": {
-          "y": 869
+          "y": 875
         },
         "big-4": {
-          "y": 949
+          "y": 951
         },
         "english-2": {
-          "y": 1002
+          "y": 1006
         }
       }
     },

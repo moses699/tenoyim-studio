@@ -500,3 +500,8 @@ L106 (Dec 7, T3 checker 95 - gaps in our own checks): (1) the concept planner an
   (3) options must spread: one brush, one real thin option, at most two heavy-sefer faces; (4) 'שמחת' / the small headline word
   must be wider than every name line - names about 0.35 of H, never above the small word; (5) rotate the name face too
   (Ellinia was on D1, E1, T17, T3).
+L107 (Dec 7, T7 checker 95): (1) the 'picture without the words' test - cover the card: the objects alone must say THIS simcha;
+  seasonal symbols (bokser, apples+honey, menorah...) read as the holiday, keep them out of the hero AND the echo; (2) the concept
+  search compares the KIND of picture too (a fruit plant + its fruit = T17), not only objects and meaning words; (3) every option's
+  headline keeps 20px of air from the real object pixels (leaves over the card), not only from the prop box; (4) no object may
+  touch the picture edge even when it is not cut - 3% air.
