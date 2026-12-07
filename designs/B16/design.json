@@ -16,10 +16,10 @@
    "id": "big-0",
    "role": "big",
    "text": "שבת",
-   "font": "MZ Narrow 08",
-   "size": 142,
+   "font": "MZ Mix 057",
+   "size": 147,
    "color": "#4a2d1c",
-   "y": 258,
+   "y": 260,
    "x": 378,
    "align": "center",
    "line_height": 1.2
@@ -28,11 +28,11 @@
    "id": "headline",
    "role": "headline",
    "text": "אויפרוף",
-   "font": "MZ Narrow 08",
-   "size": 218,
+   "font": "MZ Mix 057",
+   "size": 226,
    "color": "#4a2d1c",
    "line_height": 0.92,
-   "y": 384,
+   "y": 365,
    "x": 378,
    "align": "center"
   },
@@ -43,7 +43,7 @@
    "font": "David Libre Medium",
    "size": 26,
    "color": "#3b2617",
-   "y": 574,
+   "y": 540,
    "x": 378,
    "align": "center",
    "line_height": 1.2
@@ -52,11 +52,11 @@
    "id": "name-1",
    "role": "big",
    "text": "דוד נ״י",
-   "font": "MZ Mix 051",
-   "size": 75,
+   "font": "MZ Narrow 07",
+   "size": 84,
    "color": "#4a2d1c",
    "letter_spacing": 0,
-   "y": 624,
+   "y": 593,
    "x": 378,
    "align": "center",
    "line_height": 1.2
@@ -68,7 +68,7 @@
    "font": "David Libre Medium",
    "size": 30,
    "color": "#3b2617",
-   "y": 708,
+   "y": 688,
    "x": 378,
    "align": "center",
    "line_height": 1.2
@@ -80,7 +80,7 @@
    "font": "David Libre Bold",
    "size": 59,
    "color": "#3b2617",
-   "y": 748,
+   "y": 730,
    "x": 378,
    "align": "center",
    "line_height": 1.2
@@ -92,7 +92,7 @@
    "font": "David Libre Medium",
    "size": 28,
    "color": "#3b2617",
-   "y": 796,
+   "y": 779,
    "x": 378,
    "align": "center",
    "line_height": 1.2
@@ -105,7 +105,7 @@
    "size": 27,
    "color": "#3b2617",
    "dir": "ltr",
-   "y": 831,
+   "y": 812,
    "x": 378,
    "align": "center",
    "line_height": 1.2
@@ -117,7 +117,7 @@
    "font": "David Libre Bold",
    "size": 59,
    "color": "#4a2d1c",
-   "y": 913,
+   "y": 903,
    "x": 378,
    "align": "center",
    "line_height": 1.2
@@ -130,7 +130,7 @@
    "size": 27,
    "color": "#3b2617",
    "dir": "ltr",
-   "y": 955,
+   "y": 946,
    "x": 378,
    "align": "center",
    "line_height": 1.2
@@ -142,7 +142,7 @@
    "font": "David Libre Medium",
    "size": 30,
    "color": "#3b2617",
-   "y": 994,
+   "y": 985,
    "x": 378,
    "align": "center",
    "line_height": 1.2
@@ -151,7 +151,7 @@
    "id": "script-1",
    "role": "script",
    "text": "יעקב ברגר וב״ב",
-   "font": "MZ Mix 051",
+   "font": "MZ Narrow 07",
    "size": 44,
    "color": "#4a2d1c",
    "letter_spacing": 0,
@@ -183,7 +183,8 @@
     },
     "name-1": {
      "size": 71,
-     "y": 559
+     "y": 559,
+     "font": "MZ Narrow 03"
     },
     "small-7": {
      "y": 670
@@ -207,58 +208,9 @@
     },
     "small-9": {
      "y": 966
-    }
-   }
-  },
-  {
-   "id": "F3",
-   "label": "MZ Mix 057 (light narrow)",
-   "note": "Light narrow headline, heavy narrow names",
-   "swatch": "#4a2d1c",
-   "set": {
-    "big-0": {
-     "font": "MZ Mix 057",
-     "size": 147,
-     "y": 260
-    },
-    "headline": {
-     "font": "MZ Mix 057",
-     "size": 226,
-     "y": 365
-    },
-    "small-4": {
-     "y": 540
-    },
-    "name-1": {
-     "font": "MZ Narrow 07",
-     "size": 84,
-     "y": 593
-    },
-    "small-7": {
-     "y": 688
-    },
-    "big-1": {
-     "size": 61,
-     "y": 730
-    },
-    "small-6": {
-     "y": 779
-    },
-    "english-1": {
-     "y": 812
-    },
-    "big-2": {
-     "size": 61,
-     "y": 903
-    },
-    "english-2": {
-     "y": 946
-    },
-    "small-9": {
-     "y": 985
     },
     "script-1": {
-     "font": "MZ Narrow 07"
+     "font": "MZ Narrow 03"
     }
    }
   },
@@ -425,58 +377,40 @@
    "swatch": "#4d4038",
    "set": {
     "headline": {
-     "color": "#4d4038",
-     "font": "MZ Sefer 09",
-     "size": 169,
-     "y": 324
+     "color": "#4d4038"
     },
     "script-1": {
      "color": "#4d4038"
     },
     "big-0": {
-     "color": "#4d4038",
-     "font": "MZ Sefer 09",
-     "size": 110,
-     "y": 242
+     "color": "#4d4038"
     },
     "small-4": {
-     "color": "#4d4038",
-     "y": 511
+     "color": "#4d4038"
     },
     "name-1": {
-     "color": "#4d4038",
-     "size": 71,
-     "y": 559
+     "color": "#4d4038"
     },
     "small-7": {
-     "color": "#4d4038",
-     "y": 670
+     "color": "#4d4038"
     },
     "big-1": {
-     "color": "#4d4038",
-     "size": 46,
-     "y": 708
+     "color": "#4d4038"
     },
     "small-6": {
-     "color": "#4d4038",
-     "y": 748
+     "color": "#4d4038"
     },
     "english-1": {
-     "color": "#4d4038",
-     "y": 782
+     "color": "#4d4038"
     },
     "big-2": {
-     "color": "#4d4038",
-     "size": 46,
-     "y": 889
+     "color": "#4d4038"
     },
     "english-2": {
-     "color": "#4d4038",
-     "y": 927
+     "color": "#4d4038"
     },
     "small-9": {
-     "color": "#4d4038",
-     "y": 966
+     "color": "#4d4038"
     }
    }
   },
@@ -487,58 +421,92 @@
    "swatch": "#2a1d16",
    "set": {
     "headline": {
-     "color": "#2a1d16",
-     "font": "MZ Sefer 09",
-     "size": 169,
-     "y": 324
+     "color": "#2a1d16"
     },
     "script-1": {
      "color": "#2a1d16"
     },
     "big-0": {
-     "color": "#2a1d16",
-     "font": "MZ Sefer 09",
-     "size": 110,
-     "y": 242
+     "color": "#2a1d16"
     },
     "small-4": {
-     "color": "#2a1d16",
-     "y": 511
+     "color": "#2a1d16"
     },
     "name-1": {
-     "color": "#2a1d16",
-     "size": 71,
-     "y": 559
+     "color": "#2a1d16"
     },
     "small-7": {
-     "color": "#2a1d16",
-     "y": 670
+     "color": "#2a1d16"
     },
     "big-1": {
-     "color": "#2a1d16",
-     "size": 46,
-     "y": 708
+     "color": "#2a1d16"
     },
     "small-6": {
-     "color": "#2a1d16",
-     "y": 748
+     "color": "#2a1d16"
     },
     "english-1": {
-     "color": "#2a1d16",
-     "y": 782
+     "color": "#2a1d16"
     },
     "big-2": {
-     "color": "#2a1d16",
-     "size": 46,
-     "y": 889
+     "color": "#2a1d16"
     },
     "english-2": {
-     "color": "#2a1d16",
-     "y": 927
+     "color": "#2a1d16"
     },
     "small-9": {
-     "color": "#2a1d16",
-     "y": 966
+     "color": "#2a1d16"
+    }
+   }
+  },
+  {
+   "id": "P0",
+   "label": "Previous main (MZ Narrow 08)",
+   "note": "The main look before it was changed",
+   "swatch": "#4a2d1c",
+   "set": {
+    "big-0": {
+     "font": "MZ Narrow 08",
+     "size": 142,
+     "y": 258
+    },
+    "headline": {
+     "font": "MZ Narrow 08",
+     "size": 218,
+     "y": 384
+    },
+    "small-4": {
+     "y": 574
+    },
+    "name-1": {
+     "font": "MZ Mix 051",
+     "size": 75,
+     "y": 624
+    },
+    "small-7": {
+     "y": 708
+    },
+    "big-1": {
+     "size": 59,
+     "y": 748
+    },
+    "small-6": {
+     "y": 796
+    },
+    "english-1": {
+     "y": 831
+    },
+    "big-2": {
+     "size": 59,
+     "y": 913
+    },
+    "english-2": {
+     "y": 955
+    },
+    "small-9": {
+     "y": 994
+    },
+    "script-1": {
+     "font": "MZ Mix 051"
     }
    }
   }

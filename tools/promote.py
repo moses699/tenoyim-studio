@@ -22,6 +22,8 @@ opts = []
 for x in d['options']:
     if x['id'] == OPT: continue
     x = copy.deepcopy(x)
+    if x['id'].startswith('C'):            # colour options only recolour whatever the main is
+        opts.append(x); continue
     for lid, props in ch.items():
         for k, (ov, nv) in props.items():
             if k not in x['set'].get(lid, {}):   # an empty option was the old main: it keeps showing the old main
