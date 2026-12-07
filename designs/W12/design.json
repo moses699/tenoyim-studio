@@ -9,18 +9,18 @@
   ],
   "background": "designs/W12/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/wc-014",
-  "idea": "The chuppah, seen at its corner, real size: a tall carved gilded chuppah pole with the corner of the ivory velvet canopy and its deep gold bullion fringe on the right; beside it on a white marble plinth stands a big ivory card with a gently bowed, canopy-like top, paper thickness and a slim brass base; behind, OUTDOORS under the open sky as chassidim hold the chuppah (L94): a softly blurred pale limestone courtyard, a pearl evening sky and white flowers, evenly muted (saturation 0.10). Meaning: the chuppah - the home they build under it, בית נאמן בישראל. ORIGINAL: the chuppah itself at real size - none of his wedding cards shows the chuppah, and our wedding set is all small objects at a card's corner. His wedding card: the parents' opening, thin 'שמחת' over a heavy 'חתונה' (T9), day, hall, the chassan's name in a second face (Frank Sofer scribe), body Frank Ruhl; groups close inside and wide between (S5). All text one antique gold-brown from the pole.",
+  "idea": "The chuppah, real size, outdoors under the open sky as chassidim hold it (L94): one tall carved gilded pole stands on the stone ground at the right and the flat ivory velvet canopy roof with its deep gold bullion fringe runs across the top; under the canopy edge a big ivory card with a gently bowed top, paper thickness and a slim brass base stands on a low marble pedestal; behind, a softly blurred pale limestone courtyard with arches, white flowers and a pearl evening sky, evenly muted (saturation 0.10). Meaning: the chuppah - the home they build under it, בית נאמן בישראל. ORIGINAL: the chuppah itself at real size, seen at its corner from underneath its canopy - none of his wedding cards shows the chuppah. His wedding card: the parents' opening, thin 'שמחת' over a heavy 'חתונה' (T9, 0.6), day, hall, the chassan's name in a second face (Gladia), body David Libre; groups close inside and wide between (S5). All text one antique gold-brown from the pole.",
   "ornaments": [],
   "lines": [
     {
       "id": "small-1",
       "role": "small",
       "text": "ברוב שבח והודיה להשי״ת",
-      "font": "Frank Ruhl Libre Medium",
+      "font": "David Libre Medium",
       "size": 27,
       "color": "#3b2f1a",
-      "y": 285,
-      "x": 372,
+      "y": 358,
+      "x": 398,
       "align": "center",
       "line_height": 1.2
     },
@@ -28,11 +28,11 @@
       "id": "small-2",
       "role": "small",
       "text": "וויל איך דיר פערזענליך איינלאדענען צו מיין",
-      "font": "Frank Ruhl Libre Medium",
+      "font": "David Libre Medium",
       "size": 28,
       "color": "#3b2f1a",
-      "y": 328,
-      "x": 372,
+      "y": 398,
+      "x": 398,
       "align": "center",
       "line_height": 1.2
     },
@@ -40,11 +40,11 @@
       "id": "script-0",
       "role": "script",
       "text": "שמחת",
-      "font": "Frank Ruhl Libre Light",
-      "size": 81,
+      "font": "Yehuda CLM Light",
+      "size": 95,
       "color": "#5a4214",
-      "y": 434,
-      "x": 372,
+      "y": 507,
+      "x": 398,
       "align": "center",
       "line_height": 1.2
     },
@@ -52,23 +52,23 @@
       "id": "headline",
       "role": "headline",
       "text": "חתונה",
-      "font": "Frank Ruhl Libre Black",
-      "size": 162,
+      "font": "Yehuda CLM Bold",
+      "size": 158,
       "color": "#5a4214",
       "line_height": 0.95,
-      "y": 561,
-      "x": 372,
+      "y": 637,
+      "x": 398,
       "align": "center"
     },
     {
       "id": "small-3",
       "role": "small",
       "text": "וואס וועט פארקומען בשעטו״מ",
-      "font": "Frank Ruhl Libre Medium",
+      "font": "David Libre Medium",
       "size": 28,
       "color": "#3b2f1a",
-      "y": 687,
-      "x": 372,
+      "y": 755,
+      "x": 398,
       "align": "center",
       "line_height": 1.2
     },
@@ -76,11 +76,11 @@
       "id": "big-1",
       "role": "big",
       "text": "דינסטאג נאכט",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 60,
+      "font": "David Libre Bold",
+      "size": 58,
       "color": "#3b2f1a",
-      "y": 746,
-      "x": 372,
+      "y": 811,
+      "x": 398,
       "align": "center",
       "line_height": 1.2
     },
@@ -88,11 +88,11 @@
       "id": "small-4",
       "role": "small",
       "text": "ה׳ טבת תשפ״ז לפ״ק",
-      "font": "Frank Ruhl Libre Medium",
+      "font": "David Libre Medium",
       "size": 28,
       "color": "#3b2f1a",
-      "y": 805,
-      "x": 372,
+      "y": 867,
+      "x": 398,
       "align": "center",
       "line_height": 1.2
     },
@@ -100,11 +100,11 @@
       "id": "big-2",
       "role": "big",
       "text": "אולם ארמון",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 60,
+      "font": "David Libre Bold",
+      "size": 58,
       "color": "#5a4214",
-      "y": 896,
-      "x": 372,
+      "y": 951,
+      "x": 398,
       "align": "center",
       "line_height": 1.2
     },
@@ -112,12 +112,12 @@
       "id": "english-1",
       "role": "english",
       "text": "1250 Ocean Ave, Brooklyn NY",
-      "font": "Frank Ruhl Libre Medium",
+      "font": "David Libre Medium",
       "size": 28,
       "color": "#3b2f1a",
       "dir": "ltr",
-      "y": 955,
-      "x": 372,
+      "y": 1007,
+      "x": 398,
       "align": "center",
       "line_height": 1.2
     },
@@ -125,11 +125,11 @@
       "id": "small-5",
       "role": "small",
       "text": "החתן",
-      "font": "Frank Ruhl Libre Medium",
+      "font": "David Libre Medium",
       "size": 27,
       "color": "#3b2f1a",
-      "y": 1029,
-      "x": 372,
+      "y": 1075,
+      "x": 398,
       "align": "center",
       "line_height": 1.2
     },
@@ -137,12 +137,12 @@
       "id": "script-1",
       "role": "script",
       "text": "יוסף יצחק כהן",
-      "font": "Frank Sofer Bold",
-      "size": 80,
+      "font": "Gladia CLM Bold",
+      "size": 56,
       "color": "#5a4214",
       "letter_spacing": 0,
-      "y": 1103,
-      "x": 372,
+      "y": 1134,
+      "x": 398,
       "align": "center",
       "line_height": 1.2
     }
@@ -150,8 +150,8 @@
   "options": [
     {
       "id": "F1",
-      "label": "Frank Ruhl Black + Light",
-      "note": "Heavy sefer under a thin sefer",
+      "label": "Yehuda Bold + Light",
+      "note": "Classic sefer, heavy under thin",
       "swatch": "#5a4214",
       "set": {}
     },
@@ -163,155 +163,89 @@
       "set": {
         "script-0": {
           "font": "Keter YG Medium",
-          "size": 86
+          "size": 98,
+          "y": 506
         },
         "headline": {
           "font": "Keter YG Bold",
-          "size": 173,
-          "y": 566
+          "size": 164,
+          "y": 641
         },
         "small-3": {
-          "y": 694
+          "y": 760
         },
         "big-1": {
-          "y": 752
+          "y": 816
         },
         "small-4": {
-          "y": 812
+          "y": 872
         },
         "big-2": {
-          "y": 899
+          "y": 953
         },
         "english-1": {
-          "y": 958
+          "y": 1009
         }
       }
     },
     {
       "id": "F3",
-      "label": "Drugulin + thin Frank Ruhl",
-      "note": "Old sefer-print under a thin sefer",
-      "swatch": "#5a4214",
-      "set": {
-        "script-0": {
-          "size": 99,
-          "y": 432
-        },
-        "headline": {
-          "font": "Drugulin CLM Bold",
-          "size": 198,
-          "y": 583
-        },
-        "small-3": {
-          "y": 711
-        },
-        "big-1": {
-          "y": 770
-        },
-        "small-4": {
-          "y": 829
-        },
-        "big-2": {
-          "y": 908
-        },
-        "english-1": {
-          "y": 967
-        }
-      }
-    },
-    {
-      "id": "F4",
-      "label": "Hadassah + thin Frank Ruhl",
-      "note": "Classic heavy under a thin sefer",
-      "swatch": "#5a4214",
-      "set": {
-        "script-0": {
-          "size": 79
-        },
-        "headline": {
-          "font": "Hadassah Bold",
-          "size": 158,
-          "y": 558
-        },
-        "small-3": {
-          "y": 684
-        },
-        "big-1": {
-          "y": 742
-        },
-        "small-4": {
-          "y": 802
-        },
-        "big-2": {
-          "y": 894
-        },
-        "english-1": {
-          "y": 953
-        }
-      }
-    },
-    {
-      "id": "F5",
       "label": "Karantina Bold + Light (tall)",
       "note": "Tall condensed, heavy under thin",
       "swatch": "#5a4214",
       "set": {
         "script-0": {
           "font": "Karantina Light",
-          "size": 110,
-          "y": 431
+          "size": 136,
+          "y": 504
         },
         "headline": {
           "font": "Karantina Bold",
-          "size": 220,
-          "y": 596
+          "size": 226,
+          "y": 685
         },
         "small-3": {
-          "y": 726
+          "y": 806
         },
         "big-1": {
-          "y": 785
+          "y": 862
         },
         "small-4": {
-          "y": 844
+          "y": 918
         },
         "big-2": {
-          "y": 915
+          "y": 976
         },
         "english-1": {
-          "y": 974
+          "y": 1032
         }
       }
     },
     {
-      "id": "F6",
-      "label": "Yehuda Bold + Light",
-      "note": "Classic sefer, heavy under thin",
+      "id": "F4",
+      "label": "Frank Ruhl Black + Light",
+      "note": "Heavy sefer under a thin sefer",
       "swatch": "#5a4214",
       "set": {
         "script-0": {
-          "font": "Yehuda CLM Light",
-          "size": 79
+          "font": "Frank Ruhl Libre Light"
         },
         "headline": {
-          "font": "Yehuda CLM Bold",
-          "size": 158,
-          "y": 558
+          "font": "Frank Ruhl Libre Black"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Ellinia Bold + Light",
+      "note": "Rounded calligraphic, heavy under thin",
+      "swatch": "#5a4214",
+      "set": {
+        "script-0": {
+          "font": "Ellinia CLM Light"
         },
-        "small-3": {
-          "y": 684
-        },
-        "big-1": {
-          "y": 742
-        },
-        "small-4": {
-          "y": 802
-        },
-        "big-2": {
-          "y": 894
-        },
-        "english-1": {
-          "y": 953
+        "headline": {
+          "font": "Ellinia CLM Bold"
         }
       }
     },
@@ -337,21 +271,21 @@
     },
     {
       "id": "C2",
-      "label": "Navy",
-      "note": "all text deep navy",
-      "swatch": "#1c2e4a",
+      "label": "Wine",
+      "note": "all text deep wine",
+      "swatch": "#5a1a22",
       "set": {
         "headline": {
-          "color": "#1c2e4a"
+          "color": "#5a1a22"
         },
         "script-1": {
-          "color": "#1c2e4a"
+          "color": "#5a1a22"
         },
         "big-2": {
-          "color": "#1c2e4a"
+          "color": "#5a1a22"
         },
         "script-0": {
-          "color": "#1c2e4a"
+          "color": "#5a1a22"
         }
       }
     }
@@ -359,19 +293,19 @@
   "layout": {
     "shape": [
       "rect",
-      112,
-      262,
-      631,
-      1160
+      135,
+      335,
+      662,
+      1178
     ],
     "block": [
       [
-        700,
+        820,
         0,
         1080,
-        1240
+        1440
       ]
     ],
-    "cx": 372
+    "cx": 398
   }
 }
