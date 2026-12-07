@@ -1,0 +1,30 @@
+{
+ "id": "B9",
+ "machine": 40,
+ "eye": 60,
+ "total": 100,
+ "pass": true,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [8, "Card (arch tops at y~55, brass base), all text, the Torah on the bimah and the aron's top with its Luchos are whole; only chandelier chains, the curtain and the aron's right cornice run off the edge (architecture, not important)."],
+  "V2": [10, "Card-one-side / shul-other-side balance (P2c): Luchos card on the left, the aron over the bimah with the open Torah fills the right column (about 58% of the height), curtain top-left, rail across the bottom; everything real and in proportion."],
+  "V3": [6, "61% wide, 75% tall, a real twin-arch Luchos shape with a gold edge - and now a real object: a visible light paper edge along the right side, a slim brass base sitting on the rail with its reflection in the polished wood (L91/L93.1 fixed)."],
+  "V4": [6, "Light, warm, soft-focus shul; the rail is now plain polished walnut with long grain and soft reflections - the crackled snakeskin texture is gone (checked at 1:1, no seams); the curtain's damask weave reads as real fabric. Whole-picture chroma 0.13 is above his bavarfen median (0.08) but inside his range (bfc-008/bfm-008 0.14) and the shul side is blurred, not behind the text."],
+  "V5": [10, "Concept: bavarfen-only - the aron, bimah and open Sefer Torah say AUFRUF by themselves; one-line meaning (seen from where the mothers watch the aliyah); in the registry once (B9). Originality: the elevated view over the ezras nashim rail and the Luchos-shaped card are in none of his 32 cards and none of our 20 bavarfen pictures (contact sheet: C2-B6/EN3/B8 are dark wood shuls at eye level)."],
+  "V6": [8, "Phone: 'אויפרוף' reads first (now 64% of the card width, S2), then 'יוסף נ״י', then the day line and the shul line; 5 clear blocks (headline / chassan / Shabbos / shul + kiddush / family), group gaps 33-40px vs 11-16px inside (S5)."],
+  "V7": [6, "One hue: deep slate-navy taken from the paroches and the bimah cover, echoed twice in the picture (C1, C3); high contrast on ivory (C4); the card no longer looks pasted on."],
+  "V8": [6, "Karantina Bold = his tall heavy block/condensed type for 'שבת / אויפרוף' (bfc-006/-007, bfm-006/-009); not the lead font of B5/B7/B8 (Frank Sofer, Horev, Frank Ruhl Black); T9 two sizes (96 = 0.5 x 192); name + family in a second face (Shlomo Bold), body David Libre; 3 families; options 5 families incl. a really thin Karantina Light (L89.6/L90.4). No T7 signature font exists yet."]
+ },
+ "fixes": [
+  "[general] optional polish, not needed to pass - S4 vertical balance: the last line (family) ends about 38px (3.6% of the card) above the brass base while the text starts about 87px below the arch notch; move the whole stack up about 15-20px so the bottom margin is nearer 5-6%.",
+  "[general] optional - S1: the day and shul lines are 50px = 0.26 of the headline (lowest end of the 0.26-0.40 machine band, under the 0.28-0.33 target); 54px (0.28) would read a little stronger on the phone if the bottom margin allows after the move above.",
+  "[general] optional - option F6 (Karantina Light) headline is only about 42% of the card width and options F2-F5 sit near 158px with a larger empty band under the arches; resize the option headlines to about 0.65 of the card's inner width (L93.3) so every option a picker chooses also meets S2."
+ ],
+ "rubric_gaps": [
+  "S2 headline width and S4 top/bottom margins are still not measured per option by score.py - the base passes, but options F2-F6 would not all meet S2; add the width check to M8 for every option.",
+  "Saturation/chroma method still not fixed in score.py: HSV median of B9 is 0.20 (dark wood reads saturated) while RGB chroma is 0.13 vs his 0.08 median; pick one measure and his matching threshold so V4 numbers agree between maker and checker."
+ ],
+ "notes": "Re-check after the maker's fixes to the first check (94). All three first-check fixes are done: card thickness + brass base (V3 3 -> 6), rail texture removed (V4 3 -> 6), headline 160 -> 192 (64% of the card, S2), family 56 -> 50. Render loaded the real fonts (Karantina Bold/Light, Shlomo, David Libre - no stand-in). Machine 40/40. Measured on the render: text block centred on the card centre (386 vs 386), groups 33-40 vs 11-16px. Full-size crops checked: rail, balusters, card edge, base, curtain, bimah/Torah/rimonim, aron Luchos (blank, no letters - X6 OK). Dates as in the first check (Shabbos Dec 12, 2026 = 2 Teves 5787, Miketz). Second opinion (design:design-critique): first look 'אויפרוף' correct, purpose clear, contrast high; only minor points - slightly tight bottom margin vs the band under the arches, mid lines at the low end of the tier, and 'של בננו החתן' sitting almost equally between headline and name. Watch-item, not a fault: the twin-arch Luchos outline is the standard Luchos shape (L92 asks for it), but its deep central V could be read as a heart at a glance by some - if Moshe reacts to that, make the notch shallower.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-07"
+}

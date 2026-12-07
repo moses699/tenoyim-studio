@@ -31,3 +31,4 @@ B9 | PICTURE GATE picture 3 (balcony over the rail, bimah + Torah + aron, Luchos
 B9 | CHECKER first check | machine 40 | eye 54 (V3 3 card flat - no thickness/stand/shadow; V4 3 snakeskin AI texture on the rail; headline only 53% of the card width) | 94 | FAIL by 1 -> streak 0 (closest yet: the picture gate works; the losses are picture REALISM)
 B3 | CHECKER first check (built Dec 7 before the checker) | machine 40 | eye 49 (V4 3 peach wall 0.24; V5 5 second l'chaim drink = T3, no ORIGINAL; V8 3 name in headline face, Horev option, fake thin, all Frank Ruhl) | 89 | FAIL
 W11 | CHECKER first check (built Dec 6 before the checker) | machine 34 (M7 3 colours, M8 0.24) | eye 34 (V4 0 loud dark dusk sky; V2 5 toy gate; V5 5 gate half open = not 'locked', repeats W10 set-up) | 68 | FAIL
+B9 | CHECKER re-check after fixes | machine 40 | eye 60 | 100 | PASS (redo - does not count for the streak; shows the loop + gate + L93 reach 95+)
