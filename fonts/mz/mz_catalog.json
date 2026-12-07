@@ -13997,5 +13997,324 @@
    "script"
   ],
   "characters": "Hebrew 27 + ׳ ״ + 0-9 + A-Z a-z + marks (120)"
+ },
+ {
+  "no": 30,
+  "name": "MZ Mix 030",
+  "file": "MZ-Mix-030.ttf",
+  "kind": "high-contrast-display",
+  "letters": "block",
+  "like_his_family": "FbAdrenalin",
+  "judge_score": 91.5,
+  "jobs": [
+   "headline"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_2/fonts/MZ-high-contrast-display-028.ttf"
+ },
+ {
+  "no": 31,
+  "name": "MZ Mix 031",
+  "file": "MZ-Mix-031.ttf",
+  "kind": "heavy-modern",
+  "letters": "block",
+  "like_his_family": "FbAstrobol-Mediun",
+  "judge_score": 90.9,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_2/fonts/MZ-heavy-modern-026.ttf"
+ },
+ {
+  "no": 32,
+  "name": "MZ Mix 032",
+  "file": "MZ-Mix-032.ttf",
+  "kind": "light-modern",
+  "letters": "block",
+  "like_his_family": "FbKtifa",
+  "judge_score": 91.0,
+  "jobs": [
+   "body",
+   "small lines"
+  ],
+  "pairs_with_kinds": [
+   "calligraphic-sefer",
+   "high-contrast-display",
+   "heavy-modern"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_2/fonts/MZ-light-modern-027.ttf"
+ },
+ {
+  "no": 33,
+  "name": "MZ Mix 033",
+  "file": "MZ-Mix-033.ttf",
+  "kind": "condensed",
+  "letters": "round",
+  "like_his_family": "FbEfrat",
+  "judge_score": 91.7,
+  "jobs": [
+   "tall headline",
+   "date/time line"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_1/fonts/MZ-condensed-016.ttf"
+ },
+ {
+  "no": 34,
+  "name": "MZ Mix 034",
+  "file": "MZ-Mix-034.ttf",
+  "kind": "high-contrast-display",
+  "letters": "sefer",
+  "like_his_family": "BAFranknatan",
+  "judge_score": 90.8,
+  "jobs": [
+   "headline"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_1/fonts/MZ-high-contrast-display-021.ttf"
+ },
+ {
+  "no": 35,
+  "name": "MZ Mix 035",
+  "file": "MZ-Mix-035.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "BAZiporenPlus",
+  "judge_score": 93.9,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_2/fonts/MZ-calligraphic-sefer-022.ttf"
+ },
+ {
+  "no": 36,
+  "name": "MZ Mix 036",
+  "file": "MZ-Mix-036.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "Goli",
+  "judge_score": 95.1,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_1/fonts/MZ-calligraphic-sefer-023.ttf"
+ },
+ {
+  "no": 37,
+  "name": "MZ Mix 037",
+  "file": "MZ-Mix-037.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "LiaBatkol",
+  "judge_score": 97.0,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_1/fonts/MZ-calligraphic-sefer-022.ttf"
+ },
+ {
+  "no": 38,
+  "name": "MZ Mix 038",
+  "file": "MZ-Mix-038.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "LiaBatkol",
+  "judge_score": 91.5,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_2/fonts/MZ-calligraphic-sefer-025.ttf"
+ },
+ {
+  "no": 39,
+  "name": "MZ Mix 039",
+  "file": "MZ-Mix-039.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "LiaRozeta",
+  "judge_score": 93.3,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_1/fonts/MZ-calligraphic-sefer-019.ttf"
+ },
+ {
+  "no": 40,
+  "name": "MZ Mix 040",
+  "file": "MZ-Mix-040.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "LiaRozeta",
+  "judge_score": 97.2,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_2/fonts/MZ-calligraphic-sefer-024.ttf"
+ },
+ {
+  "no": 41,
+  "name": "MZ Mix 041",
+  "file": "MZ-Mix-041.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "LiaSgula",
+  "judge_score": 94.0,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_2/fonts/MZ-calligraphic-sefer-023.ttf"
+ },
+ {
+  "no": 42,
+  "name": "MZ Mix 042",
+  "file": "MZ-Mix-042.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "LiaShaharit",
+  "judge_score": 98.4,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_1/fonts/MZ-calligraphic-sefer-020.ttf"
+ },
+ {
+  "no": 43,
+  "name": "MZ Mix 043",
+  "file": "MZ-Mix-043.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "Liamizmor",
+  "judge_score": 91.0,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_1/fonts/MZ-calligraphic-sefer-017.ttf"
+ },
+ {
+  "no": 44,
+  "name": "MZ Mix 044",
+  "file": "MZ-Mix-044.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "sefer",
+  "like_his_family": "Nbmtchelet",
+  "judge_score": 90.4,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_1/fonts/MZ-calligraphic-sefer-018.ttf"
+ },
+ {
+  "no": 45,
+  "name": "MZ Mix 045",
+  "file": "MZ-Mix-045.ttf",
+  "kind": "calligraphic-sefer",
+  "letters": "flourish",
+  "like_his_family": "buBezalel",
+  "judge_score": 93.8,
+  "jobs": [
+   "headline",
+   "names"
+  ],
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "hebrew_copy_check": "CLEAR",
+  "numbers_english_copy_check": "CLEAR",
+  "made_from": "lab_mix_2/fonts/MZ-calligraphic-sefer-029.ttf"
  }
 ]
