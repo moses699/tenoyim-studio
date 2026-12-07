@@ -42,7 +42,7 @@
       "font": "Frank Ruhl Libre Medium",
       "size": 27,
       "color": "#3a2414",
-      "y": 274,
+      "y": 276,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -52,10 +52,10 @@
       "role": "big",
       "text": "יוסף נ״י",
       "font": "Ellinia CLM Bold",
-      "size": 62,
+      "size": 55,
       "color": "#5a3416",
       "letter_spacing": 0,
-      "y": 325,
+      "y": 324,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -67,7 +67,7 @@
       "font": "Frank Ruhl Libre Medium",
       "size": 27,
       "color": "#3a2414",
-      "y": 383,
+      "y": 378,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -77,10 +77,10 @@
       "role": "big",
       "text": "מרים תחי׳",
       "font": "Ellinia CLM Bold",
-      "size": 62,
+      "size": 55,
       "color": "#5a3416",
       "letter_spacing": 0,
-      "y": 433,
+      "y": 425,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -92,7 +92,7 @@
       "font": "Lulav CLM",
       "size": 92,
       "color": "#5a3416",
-      "y": 526,
+      "y": 519,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -105,7 +105,7 @@
       "size": 158,
       "color": "#5a3416",
       "line_height": 0.95,
-      "y": 633,
+      "y": 626,
       "x": 648,
       "align": "center"
     },
@@ -116,7 +116,7 @@
       "font": "Frank Ruhl Libre Bold",
       "size": 52,
       "color": "#3a2414",
-      "y": 743,
+      "y": 738,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -128,7 +128,7 @@
       "font": "Frank Ruhl Libre Medium",
       "size": 27,
       "color": "#3a2414",
-      "y": 788,
+      "y": 783,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -141,7 +141,7 @@
       "size": 27,
       "color": "#3a2414",
       "dir": "ltr",
-      "y": 826,
+      "y": 821,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -153,7 +153,7 @@
       "font": "Frank Ruhl Libre Bold",
       "size": 52,
       "color": "#3a2414",
-      "y": 905,
+      "y": 903,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -166,7 +166,7 @@
       "size": 27,
       "color": "#3a2414",
       "dir": "ltr",
-      "y": 957,
+      "y": 955,
       "x": 648,
       "align": "center",
       "line_height": 1.2
@@ -202,8 +202,8 @@
   "options": [
     {
       "id": "F1",
-      "label": "Lulav (round heavy)",
-      "note": "Round heavy letters",
+      "label": "Lulav (brush)",
+      "note": "Brush letters",
       "swatch": "#5a3416",
       "set": {}
     },
@@ -214,41 +214,41 @@
       "swatch": "#5a3416",
       "set": {
         "small-a": {
-          "y": 267
+          "y": 269
         },
         "name-1": {
-          "y": 318
+          "y": 317
         },
         "small-b": {
-          "y": 376
+          "y": 371
         },
         "name-2": {
-          "y": 426
+          "y": 418
         },
         "script-0": {
           "font": "Karantina Bold",
           "size": 133,
-          "y": 509
+          "y": 502
         },
         "headline": {
           "font": "Karantina Bold",
           "size": 230,
-          "y": 628
+          "y": 621
         },
         "big-3": {
-          "y": 757
+          "y": 752
         },
         "small-5": {
-          "y": 802
+          "y": 797
         },
         "english-1": {
-          "y": 840
+          "y": 835
         },
         "big-4": {
-          "y": 912
+          "y": 910
         },
         "english-2": {
-          "y": 964
+          "y": 962
         }
       }
     },
@@ -259,85 +259,85 @@
       "swatch": "#5a3416",
       "set": {
         "small-a": {
-          "y": 279
+          "y": 282
         },
         "name-1": {
           "y": 330
         },
         "small-b": {
-          "y": 388
+          "y": 384
         },
         "name-2": {
-          "y": 438
+          "y": 431
         },
         "script-0": {
           "font": "Yehuda CLM Bold",
           "size": 100,
-          "y": 535
+          "y": 528
         },
         "headline": {
           "font": "Yehuda CLM Bold",
           "size": 172
         },
         "big-3": {
-          "y": 731
+          "y": 726
         },
         "small-5": {
-          "y": 776
+          "y": 771
         },
         "english-1": {
-          "y": 814
+          "y": 809
         },
         "big-4": {
-          "y": 900
+          "y": 897
         },
         "english-2": {
-          "y": 952
+          "y": 949
         }
       }
     },
     {
       "id": "F4",
-      "label": "Hadassah (classic heavy)",
-      "note": "Classic heavy Hebrew",
+      "label": "Yehuda Light (thin round)",
+      "note": "Thin round letters",
       "swatch": "#5a3416",
       "set": {
         "small-a": {
-          "y": 280
+          "y": 282
         },
         "name-1": {
-          "y": 331
+          "y": 330
         },
         "small-b": {
-          "y": 389
+          "y": 384
         },
         "name-2": {
-          "y": 439
+          "y": 431
         },
         "script-0": {
-          "font": "Hadassah Bold",
-          "size": 93,
-          "y": 539
+          "font": "Yehuda CLM Light",
+          "size": 100,
+          "y": 528
         },
         "headline": {
-          "font": "Hadassah Bold",
-          "size": 161,
-          "y": 637
+          "font": "Yehuda CLM Light",
+          "size": 173,
+          "y": 625
         },
         "big-3": {
-          "y": 730
+          "y": 726
         },
         "small-5": {
-          "y": 775
+          "y": 771
         },
         "english-1": {
-          "y": 813
+          "y": 809
         },
         "big-4": {
-          "y": 899
+          "y": 897
         },
         "english-2": {
-          "y": 951
+          "y": 949
         }
       }
     },
@@ -348,80 +348,35 @@
       "swatch": "#5a3416",
       "set": {
         "small-a": {
-          "y": 272
+          "y": 275
         },
         "name-1": {
           "y": 323
         },
         "small-b": {
-          "y": 381
+          "y": 377
         },
         "name-2": {
-          "y": 431
+          "y": 424
         },
         "script-0": {
           "font": "Keter YG Bold",
           "size": 112,
-          "y": 524
+          "y": 517
         },
         "headline": {
           "font": "Keter YG Bold",
           "size": 193,
-          "y": 636
+          "y": 629
         },
         "big-3": {
-          "y": 746
+          "y": 741
         },
         "small-5": {
-          "y": 791
+          "y": 786
         },
         "english-1": {
-          "y": 829
-        },
-        "big-4": {
-          "y": 907
-        },
-        "english-2": {
-          "y": 959
-        }
-      }
-    },
-    {
-      "id": "F6",
-      "label": "Frank Ruhl Black (sefer)",
-      "note": "Heavy sefer letters",
-      "swatch": "#5a3416",
-      "set": {
-        "small-a": {
-          "y": 275
-        },
-        "name-1": {
-          "y": 326
-        },
-        "small-b": {
-          "y": 384
-        },
-        "name-2": {
-          "y": 434
-        },
-        "script-0": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 106,
-          "y": 523
-        },
-        "headline": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 182,
-          "y": 625
-        },
-        "big-3": {
-          "y": 740
-        },
-        "small-5": {
-          "y": 785
-        },
-        "english-1": {
-          "y": 823
+          "y": 824
         },
         "big-4": {
           "y": 904
@@ -432,9 +387,54 @@
       }
     },
     {
+      "id": "F6",
+      "label": "Frank Ruhl Black (sefer)",
+      "note": "Heavy sefer letters",
+      "swatch": "#5a3416",
+      "set": {
+        "small-a": {
+          "y": 278
+        },
+        "name-1": {
+          "y": 326
+        },
+        "small-b": {
+          "y": 380
+        },
+        "name-2": {
+          "y": 427
+        },
+        "script-0": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 106,
+          "y": 516
+        },
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 182,
+          "y": 618
+        },
+        "big-3": {
+          "y": 735
+        },
+        "small-5": {
+          "y": 780
+        },
+        "english-1": {
+          "y": 818
+        },
+        "big-4": {
+          "y": 901
+        },
+        "english-2": {
+          "y": 953
+        }
+      }
+    },
+    {
       "id": "C1",
       "label": "Black",
-      "note": "headline and names black",
+      "note": "all text near-black, one hue",
       "swatch": "#1d1b1c",
       "set": {
         "headline": {
@@ -443,14 +443,44 @@
         "script-1": {
           "color": "#1d1b1c"
         },
-        "script-0": {
+        "small-2": {
+          "color": "#2a2220"
+        },
+        "small-3": {
+          "color": "#2a2220"
+        },
+        "small-a": {
           "color": "#2a2220"
         },
         "name-1": {
-          "color": "#1d1b1c"
+          "color": "#2a2220"
+        },
+        "small-b": {
+          "color": "#2a2220"
         },
         "name-2": {
-          "color": "#1d1b1c"
+          "color": "#2a2220"
+        },
+        "script-0": {
+          "color": "#2a2220"
+        },
+        "big-3": {
+          "color": "#2a2220"
+        },
+        "small-5": {
+          "color": "#2a2220"
+        },
+        "english-1": {
+          "color": "#2a2220"
+        },
+        "big-4": {
+          "color": "#2a2220"
+        },
+        "english-2": {
+          "color": "#2a2220"
+        },
+        "small-8": {
+          "color": "#2a2220"
         }
       }
     },

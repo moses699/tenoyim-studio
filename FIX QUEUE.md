@@ -33,7 +33,7 @@
 ## bavarfen
 - [done] B1 | B1 Bavarfen - Candies at the Aufruf
 - [done] B2 | B2 Bavarfen - The Shtreimel at the Tisch (loop 93, needs Moshe)
-- [done] B3 | B3 Bavarfen - L'chaim in the Morning Light (loop 96)
+- [todo] B3 | B3 Bavarfen - L'chaim in the Morning Light (T3 checker Dec 7, L82/L106: 'a second l'chaim drink' - tenoyim keeps the l'chaim (lekach un bronfen), B3 needs a NEW bavarfen concept)
 - [todo] B4 | B4 Bavarfen - Seder HaShabbos (checker 80: repeats B7 frame - new picture idea)
 - [todo] B5 | B5 The New Hat (checker 89: new set-up, not our B3; fill the object side; mute the wall)
 - [todo] C2-B1 | C2-B1 Bavarfen - The Torah Mantel

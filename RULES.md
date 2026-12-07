@@ -494,3 +494,9 @@ L104 (Dec 7 10:40, T17 checker): every character of every line (base and every o
   checks every glyph on the real font file. Names now in Ellinia CLM Bold (has the marks).
 L105 (Dec 7 10:40): T13 is about the TYPE, not the font name - three heavy-sefer headlines in a row (D1 Keter, E1 Drugulin, T17
   Frank Ruhl Black) count as the same slot. Rotate type classes: brush / thin-tall / heavy block / heavy sefer.
+L106 (Dec 7, T3 checker 95 - gaps in our own checks): (1) the concept planner and V5 search the WHOLE registry for the
+  MEANING word (l'chaim, kiddush, sweets, music, flowers, gift), across all categories, not only the object; (2) every colour
+  option keeps one hue - an option that changes only the headline + names makes stripes; set every line or only the headline;
+  (3) options must spread: one brush, one real thin option, at most two heavy-sefer faces; (4) 'שמחת' / the small headline word
+  must be wider than every name line - names about 0.35 of H, never above the small word; (5) rotate the name face too
+  (Ellinia was on D1, E1, T17, T3).
