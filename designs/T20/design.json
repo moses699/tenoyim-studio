@@ -9,7 +9,7 @@
   ],
   "background": "designs/T20/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/tbs-041",
-  "idea": "Mazel tov: the tenoyim plate has just been broken in its napkin. Its gold-rimmed pieces lie in the opened dusty-sage napkin on a long silver tray, waiting for the girls who each take a piece for a quick shidduch of their own - one tenoyim brings the next. Seen from above on pale stone-grey linen; the tray and napkin slip under the tall arched ivory card, and gypsophila with silver-sage eucalyptus comes out from behind its two right corners, so the front and the back are one picture (L117). ORIGINAL: the plate the moment AFTER mazel tov, its pieces still in the napkin on a tray - none of his 87 cards shows the plate, and our D1 shows a whole platter that is the card, in the act of breaking. Text deep sage-grey from the napkin. Main look (L115): MZ Mix 060 heavy modern block headline (his heavy-black type; T3 already leads with the Lulav brush, T13) with heavy serif names.",
+  "idea": "Mazel tov: the tenoyim plate has just been broken in its napkin. Its gold-rimmed pieces lie in the opened dusty-sage napkin on a long silver tray, waiting for the girls who each take a piece for a quick shidduch of their own - one tenoyim brings the next. Seen from above on pale stone-grey linen; the tray and napkin slip under the tall arched ivory card, and gypsophila with silver-sage eucalyptus comes out from behind its two right corners, so the front and the back are one picture (L117). ORIGINAL: the plate the moment AFTER mazel tov, its pieces still in the napkin on a tray - none of his 87 cards shows the plate, and our D1 shows a whole platter that is the card, in the act of breaking. Text deep sage-grey from the napkin. Main look (L115): Lulav CLM brush headline (his main tenoyim type; not on T18, B16 or T19) with heavy narrow names (MZ Narrow 03), which carry more ink than the day and hall lines (L116).",
   "ornaments": [],
   "lines": [
     {
@@ -17,10 +17,10 @@
       "role": "small",
       "text": "בשבח והודיה להשי״ת הננו מתכבדים",
       "font": "David Libre Medium",
-      "size": 26,
+      "size": 24,
       "color": "#3e443b",
-      "y": 356,
-      "x": 652,
+      "y": 354,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -29,10 +29,10 @@
       "role": "small",
       "text": "להזמין את קרובינו ומכירינו להשתתף",
       "font": "David Libre Medium",
-      "size": 26,
+      "size": 24,
       "color": "#3e443b",
-      "y": 388,
-      "x": 652,
+      "y": 384,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -41,10 +41,10 @@
       "role": "small",
       "text": "בשמחת אירוסי בננו החתן",
       "font": "David Libre Medium",
-      "size": 27,
+      "size": 25,
       "color": "#3e443b",
-      "y": 429,
-      "x": 652,
+      "y": 421,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -52,12 +52,12 @@
       "id": "name-1",
       "role": "big",
       "text": "שמעון נ״י",
-      "font": "Frank Ruhl Libre Black",
-      "size": 62,
+      "font": "MZ Narrow 03",
+      "size": 64,
       "color": "#4a5146",
       "letter_spacing": 0,
-      "y": 473,
-      "x": 652,
+      "y": 469,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -66,10 +66,10 @@
       "role": "small",
       "text": "עב״ג הכלה",
       "font": "David Libre Medium",
-      "size": 27,
+      "size": 25,
       "color": "#3e443b",
-      "y": 527,
-      "x": 652,
+      "y": 537,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -77,12 +77,12 @@
       "id": "name-2",
       "role": "big",
       "text": "חנה תחי׳",
-      "font": "Frank Ruhl Libre Black",
-      "size": 62,
+      "font": "MZ Narrow 03",
+      "size": 64,
       "color": "#4a5146",
       "letter_spacing": 0,
-      "y": 568,
-      "x": 652,
+      "y": 582,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -90,11 +90,11 @@
       "id": "script-0",
       "role": "script",
       "text": "שמחת",
-      "font": "MZ Mix 060",
-      "size": 92,
+      "font": "Lulav CLM",
+      "size": 80,
       "color": "#4a5146",
-      "y": 637,
-      "x": 652,
+      "y": 655,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -102,12 +102,12 @@
       "id": "headline",
       "role": "headline",
       "text": "תנאים",
-      "font": "MZ Mix 060",
-      "size": 158,
+      "font": "Lulav CLM",
+      "size": 160,
       "color": "#4a5146",
       "line_height": 0.95,
-      "y": 728,
-      "x": 652,
+      "y": 759,
+      "x": 668,
       "align": "center"
     },
     {
@@ -115,10 +115,10 @@
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
       "font": "David Libre Bold",
-      "size": 44,
+      "size": 42,
       "color": "#3e443b",
-      "y": 818,
-      "x": 652,
+      "y": 848,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -127,10 +127,10 @@
       "role": "small",
       "text": "כ״ג כסלו תשפ״ז  ·  בשעה 8:30 בערב",
       "font": "David Libre Medium",
-      "size": 27,
+      "size": 25,
       "color": "#3e443b",
-      "y": 855,
-      "x": 652,
+      "y": 884,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -142,8 +142,8 @@
       "size": 27,
       "color": "#3e443b",
       "dir": "ltr",
-      "y": 892,
-      "x": 652,
+      "y": 921,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -152,10 +152,10 @@
       "role": "big",
       "text": "באולם ארמון חן",
       "font": "David Libre Bold",
-      "size": 44,
+      "size": 42,
       "color": "#3e443b",
-      "y": 948,
-      "x": 652,
+      "y": 973,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -167,20 +167,8 @@
       "size": 27,
       "color": "#3e443b",
       "dir": "ltr",
-      "y": 996,
-      "x": 652,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-8",
-      "role": "small",
-      "text": "משפחות",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#3e443b",
-      "y": 1039,
-      "x": 652,
+      "y": 1020,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     },
@@ -188,12 +176,12 @@
       "id": "script-1",
       "role": "script",
       "text": "גרינפעלד ושטיין",
-      "font": "Frank Ruhl Libre Black",
+      "font": "MZ Narrow 03",
       "size": 46,
       "color": "#4a5146",
       "letter_spacing": 0,
       "y": 1084,
-      "x": 652,
+      "x": 668,
       "align": "center",
       "line_height": 1.2
     }
@@ -201,51 +189,55 @@
   "options": [
     {
       "id": "F1",
-      "label": "MZ Mix 060 (heavy modern)",
-      "note": "Heavy modern headline, heavy serif names",
+      "label": "Lulav CLM (brush)",
+      "note": "Brush thick-thin headline, heavy narrow names",
       "swatch": "#4a5146",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "Lulav CLM (brush)",
-      "note": "Brush thick-thin headline, heavy serif names",
+      "label": "MZ Mix 060 (heavy modern)",
+      "note": "Heavy modern headline, heavy serif names",
       "swatch": "#4a5146",
       "set": {
         "small-a": {
-          "y": 424
+          "y": 430
         },
         "name-1": {
-          "y": 468
+          "font": "Frank Ruhl Libre Black",
+          "size": 70,
+          "y": 476
         },
         "small-b": {
-          "y": 522
+          "y": 533
         },
         "name-2": {
-          "y": 563
+          "font": "Frank Ruhl Libre Black",
+          "size": 70,
+          "y": 576
         },
         "script-0": {
-          "font": "Lulav CLM",
-          "y": 636
+          "font": "MZ Mix 060",
+          "size": 92,
+          "y": 654
         },
         "headline": {
-          "font": "Lulav CLM",
-          "y": 741
+          "font": "MZ Mix 060",
+          "size": 158,
+          "y": 745
         },
         "big-3": {
-          "y": 829
+          "y": 840
         },
         "small-5": {
-          "y": 866
+          "y": 876
         },
         "english-1": {
-          "y": 903
+          "y": 913
         },
-        "big-4": {
-          "y": 953
-        },
-        "english-2": {
-          "y": 1001
+        "script-1": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 43
         }
       }
     },
@@ -256,108 +248,100 @@
       "swatch": "#4a5146",
       "set": {
         "small-a": {
-          "y": 423
+          "y": 420
         },
         "name-1": {
-          "font": "MZ Narrow 03",
-          "size": 66,
-          "y": 471
+          "size": 75,
+          "y": 472
         },
         "small-b": {
-          "y": 542
+          "y": 547
         },
         "name-2": {
-          "font": "MZ Narrow 03",
-          "size": 66,
-          "y": 587
+          "size": 75,
+          "y": 596
         },
         "script-0": {
           "font": "MZ Sefer 09",
-          "size": 106,
-          "y": 646
+          "size": 108,
+          "y": 659
         },
         "headline": {
           "font": "MZ Sefer 09",
-          "size": 182,
-          "y": 729
+          "size": 186,
+          "y": 742
         },
         "big-3": {
-          "size": 48,
-          "y": 819
+          "size": 44,
+          "y": 835
         },
         "small-5": {
-          "y": 857
+          "y": 871
         },
         "english-1": {
-          "y": 894
+          "y": 908
         },
         "big-4": {
-          "size": 48,
-          "y": 945
+          "size": 44,
+          "y": 959
         },
         "english-2": {
-          "y": 995
-        },
-        "small-8": {
-          "y": 1032
+          "y": 1007
         },
         "script-1": {
-          "font": "MZ Narrow 03"
+          "y": 1070
         }
       }
     },
     {
       "id": "F4",
-      "label": "MZ Mix 066 (high-contrast heavy)",
-      "note": "High-contrast heavy headline, heavy narrow names",
+      "label": "MZ Light 05 (light)",
+      "note": "Light headline, heavy narrow names",
       "swatch": "#4a5146",
       "set": {
         "small-a": {
-          "y": 424
+          "y": 416
         },
         "name-1": {
-          "font": "MZ Narrow 07",
-          "size": 59,
-          "y": 471
+          "size": 75,
+          "y": 468
         },
         "small-b": {
-          "y": 533
+          "y": 543
         },
         "name-2": {
-          "font": "MZ Narrow 07",
-          "size": 59,
-          "y": 577
+          "size": 75,
+          "y": 592
         },
         "script-0": {
-          "font": "MZ Mix 066",
-          "size": 95,
-          "y": 642
+          "font": "MZ Light 05",
+          "size": 108,
+          "y": 659
         },
         "headline": {
-          "font": "MZ Mix 066",
-          "size": 163,
-          "y": 736
+          "font": "MZ Light 05",
+          "size": 186,
+          "y": 754
         },
         "big-3": {
-          "y": 825
+          "size": 44,
+          "y": 842
         },
         "small-5": {
-          "y": 862
+          "y": 878
         },
         "english-1": {
-          "y": 899
+          "y": 915
         },
         "big-4": {
-          "y": 949
+          "size": 44,
+          "y": 963
         },
         "english-2": {
-          "y": 997
-        },
-        "small-8": {
-          "y": 1035
+          "y": 1011
         },
         "script-1": {
-          "font": "MZ Narrow 07"
+          "y": 1070
         }
       }
     },
@@ -368,53 +352,51 @@
       "swatch": "#4a5146",
       "set": {
         "small-a": {
-          "y": 421
+          "y": 418
         },
         "name-1": {
           "font": "MZ Narrow 07",
-          "size": 66,
-          "y": 470
+          "size": 75,
+          "y": 471
         },
         "small-b": {
-          "y": 536
+          "y": 541
         },
         "name-2": {
           "font": "MZ Narrow 07",
-          "size": 66,
-          "y": 582
+          "size": 75,
+          "y": 591
         },
         "script-0": {
           "font": "MZ Light 17",
-          "size": 106,
-          "y": 646
+          "size": 108,
+          "y": 659
         },
         "headline": {
           "font": "MZ Light 17",
-          "size": 182,
-          "y": 738
+          "size": 186,
+          "y": 752
         },
         "big-3": {
-          "size": 48,
-          "y": 826
+          "size": 44,
+          "y": 842
         },
         "small-5": {
-          "y": 864
+          "y": 878
         },
         "english-1": {
-          "y": 901
+          "y": 915
         },
         "big-4": {
-          "size": 48,
-          "y": 950
+          "size": 44,
+          "y": 964
         },
         "english-2": {
-          "y": 1000
-        },
-        "small-8": {
-          "y": 1035
+          "y": 1012
         },
         "script-1": {
-          "font": "MZ Narrow 07"
+          "font": "MZ Narrow 07",
+          "y": 1070
         }
       }
     },
@@ -425,53 +407,50 @@
       "swatch": "#4a5146",
       "set": {
         "small-a": {
-          "y": 420
+          "y": 416
         },
         "name-1": {
           "font": "MZ Narrow 07",
-          "size": 66,
-          "y": 469
+          "size": 75
         },
         "small-b": {
-          "y": 535
+          "y": 539
         },
         "name-2": {
           "font": "MZ Narrow 07",
-          "size": 66,
-          "y": 581
+          "size": 75,
+          "y": 589
         },
         "script-0": {
           "font": "MZ Mix 051",
-          "size": 106,
-          "y": 645
+          "size": 108,
+          "y": 658
         },
         "headline": {
           "font": "MZ Mix 051",
-          "size": 182,
-          "y": 742
+          "size": 186,
+          "y": 755
         },
         "big-3": {
-          "size": 48,
-          "y": 829
+          "size": 44,
+          "y": 845
         },
         "small-5": {
-          "y": 867
+          "y": 881
         },
         "english-1": {
-          "y": 904
+          "y": 918
         },
         "big-4": {
-          "size": 48,
-          "y": 951
+          "size": 44,
+          "y": 966
         },
         "english-2": {
-          "y": 1001
-        },
-        "small-8": {
-          "y": 1035
+          "y": 1014
         },
         "script-1": {
-          "font": "MZ Narrow 07"
+          "font": "MZ Narrow 07",
+          "y": 1070
         }
       }
     },
@@ -620,6 +599,6 @@
         1360
       ]
     ],
-    "cx": 652
+    "cx": 668
   }
 }
