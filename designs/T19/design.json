@@ -9,7 +9,7 @@
   ],
   "background": "designs/T19/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/tbs-054",
-  "idea": "The tenoyim is the first, quiet beginning of the shidduch's bloom: a slim stone-grey vase of seven peony buds, all still closed but the top one, whose first petals have just begun to loosen - the chasunah's full bloom is still ahead. A tall ivory paper card with cut corners and a printed fine gold double rule stands in a slim brass stand on an ivory mantel shelf; a short stem of three closed buds lies lower right as the echo; cool pale sage-grey wall. ORIGINAL: peonies shown almost all closed, with only the highest bud just opening - none of his 87 tenoyim cards and none of ours shows the flowers before they open. Text dusty plum-rose taken from the buds. Main look (L115): MZ Mix 063 heavy display headline with tall sefer names (MZ Mix 051), so headline and names are two different styles (L16).",
+  "idea": "The tenoyim is the first, quiet beginning of the shidduch's bloom: a slim stone-grey vase of seven peony buds, all still closed but the top one, whose first petals have just begun to loosen - the chasunah's full bloom is still ahead. A tall ivory paper card with cut corners and a printed fine gold double rule stands in a slim brass stand on an ivory mantel shelf; a short stem of three closed buds lies lower right as the echo; cool pale sage-grey wall. ORIGINAL: peonies shown almost all closed, with only the highest bud just opening - none of his 87 tenoyim cards and none of ours shows the flowers before they open. Text dusty plum-rose taken from the buds. Main look (L115): MZ Mix 063 heavy display headline with heavy serif names (Frank Ruhl Libre Black 68), so headline and names are two styles (L16) and the names read second.",
   "ornaments": [],
   "lines": [
     {
@@ -43,7 +43,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#4a2e34",
-      "y": 345,
+      "y": 340,
       "x": 683,
       "align": "center",
       "line_height": 1.2
@@ -52,8 +52,8 @@
       "id": "name-1",
       "role": "big",
       "text": "שמואל נ״י",
-      "font": "MZ Mix 051",
-      "size": 60,
+      "font": "Frank Ruhl Libre Black",
+      "size": 68,
       "color": "#5b3940",
       "letter_spacing": 0,
       "y": 401,
@@ -68,7 +68,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#4a2e34",
-      "y": 445,
+      "y": 447,
       "x": 683,
       "align": "center",
       "line_height": 1.2
@@ -77,11 +77,11 @@
       "id": "name-2",
       "role": "big",
       "text": "רבקה תחי׳",
-      "font": "MZ Mix 051",
-      "size": 60,
+      "font": "Frank Ruhl Libre Black",
+      "size": 68,
       "color": "#5b3940",
       "letter_spacing": 0,
-      "y": 485,
+      "y": 491,
       "x": 683,
       "align": "center",
       "line_height": 1.2
@@ -91,9 +91,9 @@
       "role": "script",
       "text": "שמחת",
       "font": "MZ Mix 063",
-      "size": 102,
+      "size": 107,
       "color": "#5b3940",
-      "y": 583,
+      "y": 585,
       "x": 683,
       "align": "center",
       "line_height": 1.2
@@ -103,10 +103,10 @@
       "role": "headline",
       "text": "תנאים",
       "font": "MZ Mix 063",
-      "size": 176,
+      "size": 184,
       "color": "#5b3940",
       "line_height": 0.95,
-      "y": 685,
+      "y": 691,
       "x": 683,
       "align": "center"
     },
@@ -117,7 +117,7 @@
       "font": "David Libre Bold",
       "size": 48,
       "color": "#4a2e34",
-      "y": 792,
+      "y": 797,
       "x": 683,
       "align": "center",
       "line_height": 1.2
@@ -129,7 +129,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#4a2e34",
-      "y": 830,
+      "y": 835,
       "x": 683,
       "align": "center",
       "line_height": 1.2
@@ -142,7 +142,7 @@
       "size": 27,
       "color": "#4a2e34",
       "dir": "ltr",
-      "y": 867,
+      "y": 872,
       "x": 683,
       "align": "center",
       "line_height": 1.2
@@ -179,7 +179,7 @@
       "font": "David Libre Medium",
       "size": 25,
       "color": "#4a2e34",
-      "y": 1032,
+      "y": 1027,
       "x": 683,
       "align": "center",
       "line_height": 1.2
@@ -188,11 +188,11 @@
       "id": "script-1",
       "role": "script",
       "text": "הורוויץ ולנדאו",
-      "font": "MZ Mix 051",
-      "size": 44,
+      "font": "Frank Ruhl Libre Black",
+      "size": 48,
       "color": "#5b3940",
       "letter_spacing": 0,
-      "y": 1076,
+      "y": 1073,
       "x": 683,
       "align": "center",
       "line_height": 1.2
@@ -202,59 +202,57 @@
     {
       "id": "F1",
       "label": "MZ Mix 063 (heavy display)",
-      "note": "Heavy display headline, sefer names",
+      "note": "Heavy display headline, heavy serif names",
       "swatch": "#5b3940",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "MZ Light 05 (light)",
-      "note": "Light headline, heavy narrow names",
+      "label": "MZ Light 05 (regular)",
+      "note": "Regular headline, heavy narrow names",
       "swatch": "#5b3940",
       "set": {
         "small-a": {
-          "y": 340
+          "y": 335
         },
         "name-1": {
           "font": "MZ Narrow 03",
-          "size": 64,
-          "y": 407
+          "y": 405
         },
         "small-b": {
-          "y": 452
+          "y": 451
         },
         "name-2": {
           "font": "MZ Narrow 03",
-          "size": 64,
-          "y": 497
+          "y": 498
         },
         "script-0": {
           "font": "MZ Light 05",
-          "size": 109,
+          "size": 115,
           "y": 596
         },
         "headline": {
           "font": "MZ Light 05",
-          "size": 188,
-          "y": 694
+          "size": 198,
+          "y": 699
         },
         "big-3": {
-          "y": 797
+          "y": 800
         },
         "small-5": {
-          "y": 835
+          "y": 838
         },
         "english-1": {
-          "y": 872
+          "y": 875
         },
         "big-4": {
-          "y": 934
+          "y": 933
         },
         "english-2": {
-          "y": 978
+          "y": 977
         },
         "small-8": {
-          "y": 1026
+          "y": 1020
         },
         "script-1": {
           "font": "MZ Narrow 03"
@@ -264,52 +262,46 @@
     {
       "id": "F3",
       "label": "MZ Mix 066 (high-contrast heavy)",
-      "note": "High-contrast heavy headline, heavy narrow names",
+      "note": "High-contrast heavy headline, heavy serif names",
       "swatch": "#5b3940",
       "set": {
+        "small-a": {
+          "y": 344
+        },
         "name-1": {
-          "font": "MZ Narrow 07",
-          "size": 57,
-          "y": 404
+          "size": 66,
+          "y": 403
         },
         "small-b": {
-          "y": 447
+          "y": 449
         },
         "name-2": {
-          "font": "MZ Narrow 07",
-          "size": 57,
-          "y": 491
+          "size": 66,
+          "y": 492
         },
         "script-0": {
           "font": "MZ Mix 066",
-          "size": 96,
-          "y": 588
+          "size": 100
         },
         "headline": {
           "font": "MZ Mix 066",
-          "size": 166,
-          "y": 683
+          "size": 173,
+          "y": 684
         },
         "big-3": {
-          "y": 789
+          "y": 790
         },
         "small-5": {
-          "y": 827
+          "y": 828
         },
         "english-1": {
-          "y": 864
+          "y": 865
         },
         "big-4": {
-          "y": 932
+          "y": 931
         },
         "english-2": {
-          "y": 976
-        },
-        "small-8": {
-          "y": 1029
-        },
-        "script-1": {
-          "font": "MZ Narrow 07"
+          "y": 975
         }
       }
     },
@@ -320,94 +312,37 @@
       "swatch": "#5b3940",
       "set": {
         "small-a": {
-          "y": 341
+          "y": 337
         },
         "name-1": {
           "font": "MZ Narrow 07",
-          "size": 64,
-          "y": 404
+          "y": 403
         },
         "small-b": {
           "y": 450
         },
         "name-2": {
           "font": "MZ Narrow 07",
-          "size": 64,
-          "y": 497
+          "y": 498
         },
         "script-0": {
           "font": "MZ Mix 051",
-          "size": 109,
+          "size": 115,
           "y": 593
         },
         "headline": {
           "font": "MZ Mix 051",
-          "size": 188,
-          "y": 692
+          "size": 198,
+          "y": 697
         },
         "big-3": {
-          "y": 798
+          "y": 800
         },
         "small-5": {
-          "y": 836
+          "y": 838
         },
         "english-1": {
-          "y": 873
-        },
-        "big-4": {
-          "y": 936
-        },
-        "english-2": {
-          "y": 980
-        },
-        "small-8": {
-          "y": 1029
-        },
-        "script-1": {
-          "font": "MZ Narrow 07"
-        }
-      }
-    },
-    {
-      "id": "F5",
-      "label": "MZ Light 17 (thin)",
-      "note": "Thin headline, heavy narrow names",
-      "swatch": "#5b3940",
-      "set": {
-        "small-a": {
-          "y": 343
-        },
-        "name-1": {
-          "font": "MZ Narrow 07",
-          "size": 64,
-          "y": 406
-        },
-        "small-b": {
-          "y": 452
-        },
-        "name-2": {
-          "font": "MZ Narrow 07",
-          "size": 64,
-          "y": 499
-        },
-        "script-0": {
-          "font": "MZ Light 17",
-          "size": 109,
-          "y": 594
-        },
-        "headline": {
-          "font": "MZ Light 17",
-          "size": 188,
-          "y": 689
-        },
-        "big-3": {
-          "y": 794
-        },
-        "small-5": {
-          "y": 832
-        },
-        "english-1": {
-          "y": 869
+          "y": 875
         },
         "big-4": {
           "y": 934
@@ -416,7 +351,62 @@
           "y": 978
         },
         "small-8": {
-          "y": 1029
+          "y": 1023
+        },
+        "script-1": {
+          "font": "MZ Narrow 07"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Lulav CLM (brush)",
+      "note": "Brush thick-thin headline, heavy narrow names",
+      "swatch": "#5b3940",
+      "set": {
+        "small-a": {
+          "y": 339
+        },
+        "name-1": {
+          "font": "MZ Narrow 07",
+          "size": 57,
+          "y": 398
+        },
+        "small-b": {
+          "y": 441
+        },
+        "name-2": {
+          "font": "MZ Narrow 07",
+          "size": 57,
+          "y": 485
+        },
+        "script-0": {
+          "font": "Lulav CLM",
+          "size": 97,
+          "y": 583
+        },
+        "headline": {
+          "font": "Lulav CLM",
+          "size": 167,
+          "y": 695
+        },
+        "big-3": {
+          "y": 796
+        },
+        "small-5": {
+          "y": 834
+        },
+        "english-1": {
+          "y": 871
+        },
+        "big-4": {
+          "y": 932
+        },
+        "english-2": {
+          "y": 976
+        },
+        "small-8": {
+          "y": 1023
         },
         "script-1": {
           "font": "MZ Narrow 07"
@@ -425,56 +415,54 @@
     },
     {
       "id": "F6",
-      "label": "MZ Tall 03 (thin tall)",
-      "note": "Thin tall headline, heavy narrow names",
+      "label": "MZ Light 17 (thin)",
+      "note": "Thin headline, heavy narrow names",
       "swatch": "#5b3940",
       "set": {
         "small-a": {
-          "y": 346
+          "y": 339
         },
         "name-1": {
-          "font": "MZ Narrow 01",
-          "size": 64,
-          "y": 409
+          "font": "MZ Narrow 07",
+          "y": 405
         },
         "small-b": {
-          "y": 454
+          "y": 452
         },
         "name-2": {
-          "font": "MZ Narrow 01",
-          "size": 64,
-          "y": 497
+          "font": "MZ Narrow 07",
+          "y": 500
         },
         "script-0": {
-          "font": "MZ Tall 03",
-          "size": 109,
-          "y": 590
+          "font": "MZ Light 17",
+          "size": 115,
+          "y": 594
         },
         "headline": {
-          "font": "MZ Tall 03",
-          "size": 188,
-          "y": 679
+          "font": "MZ Light 17",
+          "size": 198,
+          "y": 693
         },
         "big-3": {
-          "y": 788
+          "y": 796
         },
         "small-5": {
-          "y": 826
+          "y": 834
         },
         "english-1": {
-          "y": 863
+          "y": 871
         },
         "big-4": {
-          "y": 930
+          "y": 932
         },
         "english-2": {
-          "y": 974
+          "y": 976
         },
         "small-8": {
-          "y": 1028
+          "y": 1023
         },
         "script-1": {
-          "font": "MZ Narrow 01"
+          "font": "MZ Narrow 07"
         }
       }
     },
