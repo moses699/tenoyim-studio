@@ -104,6 +104,7 @@ arched wood frame, stepped art-deco.
 B13 silver-bound siddur in front of a capsule card, navy velvet; one-word "אויפרוף" navy (his bfc-005) - Frank Sofer Bold + Frank Ruhl Libre Bold
 B14 poster: one silver becher overflowing with red wine on plain black, text column on the left (his bfm-008) - Shlomo Bold + David Libre Bold
 B15 open Chumash with a red ribbon lying left, leaf-shaped card on the right (his bfm-012); one-word "באווארפן", black + wine red - Romm Vilna Title + David Libre Medium
+B16 silver tas (Torah breastplate) with crown and bells on a walnut stand at the right, segmental-arch ivory card in a walnut easel, gypsophila echo, cream silk; "שבת" over "אויפרוף", walnut text - MZ Narrow 08 / Tall 11 / Mix 057 / Light 17 / Ktav 05 / Mix 033 + David Libre
 Shapes used now also: capsule, leaf.
 
 ## English cards - 2026-12-04 (by [CLAUDE-MAIN]) - his English set-up: script hero word + serif/sans caps details, script hosts
