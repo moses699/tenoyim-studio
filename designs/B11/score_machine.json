@@ -1,0 +1,21 @@
+{
+ "id": "B11",
+ "machine": 22,
+ "of": 40,
+ "points": {
+  "M1 gate": 8,
+  "M2 options": 1,
+  "M3 centred": 3,
+  "M4 inside + clear of prop": 0,
+  "M5 no overlaps": 6,
+  "M6 fills the card": 0,
+  "M7 colour discipline": 2,
+  "M8 size tiers": 2
+ },
+ "lost": [
+  "only 3 options (L81 wants 6-7)",
+  "no layout in design.json (card + prop boxes) - cannot check inside/under",
+  "text colours: {'neutral': 7, 0: 8} - want one hue + at most one accent on <= 4 lines (C1/C2)",
+  "mid lines are 0.24 of the headline (want 0.26-0.40, S1)"
+ ]
+}

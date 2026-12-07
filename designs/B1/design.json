@@ -1,336 +1,396 @@
 {
-  "id": "B1",
-  "title": "B1 Bavarfen - Candies at the Aufruf",
-  "status": "new",
-  "size": [
-    1080,
-    1440
-  ],
-  "background": "designs/B1/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/bfm-005",
-  "idea": "The aufruf: when the chassan finishes his aliyah the women throw candies - a sweet life. A silver bowl heaped with wrapped candies at the lower-left corner of a cream card with a navy edge on the navy velvet bimah cover; warm wooden shul behind. His MECHITEN card: parents invite, 'שבת / אויפרוף' on two lines in his thin tall type, chassan, Shabbos, shul, kiddush, family at the bottom. Seforim and the yad removed; bowl no longer cut.",
-  "ornaments": [],
-  "lines": [
-    {
-      "id": "small-1",
-      "role": "small",
-      "text": "בס״ד",
-      "font": "Bona Nova Regular",
-      "size": 22,
-      "color": "#2b2a2e",
-      "y": 145,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-2",
-      "role": "small",
-      "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
-      "font": "Bona Nova Regular",
-      "size": 26,
-      "color": "#2b2a2e",
-      "y": 181,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-3",
-      "role": "small",
-      "text": "להשתתף בשמחתינו",
-      "font": "Bona Nova Regular",
-      "size": 26,
-      "color": "#2b2a2e",
-      "y": 215,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "headline",
-      "role": "headline",
-      "text": "שבת\nאויפרוף",
-      "font": "Karantina Bold",
-      "size": 162,
-      "color": "#1c2a4f",
-      "y": 391,
-      "line_height": 0.92,
-      "x": 633,
-      "align": "center"
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "של בננו החתן",
-      "font": "Bona Nova Regular",
-      "size": 26,
-      "color": "#2b2a2e",
-      "y": 580,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "name-1",
-      "role": "big",
-      "text": "יוסף נ״י",
-      "font": "Karantina Bold",
-      "size": 58,
-      "color": "#1c2a4f",
-      "y": 630,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-5",
-      "role": "small",
-      "text": "לרגל נישואיו בשעטו״מ",
-      "font": "Bona Nova Regular",
-      "size": 26,
-      "color": "#2b2a2e",
-      "y": 680,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-1",
-      "role": "big",
-      "text": "שבת קודש פרשת מקץ",
-      "font": "Bona Nova Bold",
-      "size": 44,
-      "color": "#2b2a2e",
-      "y": 731,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "ב׳ טבת תשפ״ז",
-      "font": "Bona Nova Regular",
-      "size": 26,
-      "color": "#2b2a2e",
-      "y": 775,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "english-1",
-      "role": "english",
-      "text": "Shabbos, December 12, 2026",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#2b2a2e",
-      "y": 811,
-      "dir": "ltr",
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-2",
-      "role": "big",
-      "text": "בביהמ״ד בית יוסף",
-      "font": "Bona Nova Bold",
-      "size": 44,
-      "color": "#735720",
-      "y": 873,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "english-2",
-      "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#2b2a2e",
-      "y": 917,
-      "dir": "ltr",
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-3",
-      "role": "small",
-      "text": "קידושא רבה אחר התפילה",
-      "font": "Bona Nova Bold",
-      "size": 36,
-      "color": "#2b2a2e",
-      "y": 965,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-7",
-      "role": "small",
-      "text": "המצפים לראותכם",
-      "font": "Bona Nova Regular",
-      "size": 26,
-      "color": "#2b2a2e",
-      "y": 1012,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "script-1",
-      "role": "script",
-      "text": "משה כהן וב״ב",
-      "font": "Karantina Bold",
-      "size": 50,
-      "color": "#1c2a4f",
-      "y": 1064,
-      "x": 633,
-      "align": "center",
-      "line_height": 1.2
-    }
-  ],
-  "category": "bavarfen",
-  "made_by": "[CLAUDE-MAIN]",
-  "options": [
-    {
-      "id": "F1",
-      "label": "Karantina (tall modern)",
-      "note": "Thin tall modern - his most used aufruf type",
-      "swatch": "#1c2a4f",
-      "set": {}
-    },
-    {
-      "id": "F2",
-      "label": "Frank Ruhl Black (sefer)",
-      "note": "Heavy sefer letters",
-      "swatch": "#1c2a4f",
-      "set": {
-        "headline": {
-          "font": "Frank Ruhl Libre Black"
-        },
-        "name-1": {
-          "font": "Frank Ruhl Libre Black"
-        },
-        "script-1": {
-          "font": "Frank Ruhl Libre Black"
-        }
-      }
-    },
-    {
-      "id": "F3",
-      "label": "Horev (heavy narrow)",
-      "note": "Heavy narrow block",
-      "swatch": "#1c2a4f",
-      "set": {
-        "headline": {
-          "font": "Horev CLM Heavy"
-        },
-        "name-1": {
-          "font": "Horev CLM Heavy"
-        },
-        "script-1": {
-          "font": "Horev CLM Heavy"
-        }
-      }
-    },
-    {
-      "id": "F4",
-      "label": "Secular One (block)",
-      "note": "Round heavy block",
-      "swatch": "#1c2a4f",
-      "set": {
-        "headline": {
-          "font": "Secular One",
-          "size": 158
-        },
-        "name-1": {
-          "font": "Secular One"
-        },
-        "script-1": {
-          "font": "Secular One"
-        }
-      }
-    },
-    {
-      "id": "F5",
-      "label": "Hadassah",
-      "note": "Classic heavy Hebrew",
-      "swatch": "#1c2a4f",
-      "set": {
-        "headline": {
-          "font": "Hadassah Bold",
-          "size": 158
-        },
-        "name-1": {
-          "font": "Hadassah Bold"
-        },
-        "script-1": {
-          "font": "Hadassah Bold"
-        }
-      }
-    },
-    {
-      "id": "C1",
-      "label": "Black + gold",
-      "note": "black type, gold shul line",
-      "swatch": "#1d1b1c",
-      "set": {
-        "headline": {
-          "color": "#1d1b1c"
-        },
-        "script-1": {
-          "color": "#1d1b1c"
-        },
-        "big-2": {
-          "color": "#735720"
-        },
-        "name-1": {
-          "color": "#1d1b1c"
-        }
-      }
-    },
-    {
-      "id": "C2",
-      "label": "Burgundy + gold",
-      "note": "warm",
-      "swatch": "#6b1f2a",
-      "set": {
-        "headline": {
-          "color": "#6b1f2a"
-        },
-        "script-1": {
-          "color": "#6b1f2a"
-        },
-        "big-2": {
-          "color": "#735720"
-        },
-        "name-1": {
-          "color": "#6b1f2a"
-        }
-      }
-    }
-  ],
-  "layout": {
-    "shape": [
-      "rect",
-      315,
-      135,
-      950,
-      1100
-    ],
-    "block": [
-      [
-        0,
-        1010,
-        345,
-        1440
-      ]
-    ],
-    "cx": 633
+ "id": "B1",
+ "title": "B1 Bavarfen - Candies at the Aufruf",
+ "status": "new",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/B1/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/card/bfm-005",
+ "idea": "The aufruf: when the chassan finishes his aliyah the women throw candies - a sweet life. A silver bowl heaped with wrapped candies at the lower-left corner of a cream card with a navy edge on the navy velvet bimah cover; warm wooden shul behind. His MECHITEN card: parents invite, 'שבת / אויפרוף' on two lines in his thin tall type, chassan, Shabbos, shul, kiddush, family at the bottom. Seforim and the yad removed; bowl no longer cut.",
+ "ornaments": [],
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "בס״ד",
+   "font": "Bona Nova Regular",
+   "size": 22,
+   "color": "#2b2a2e",
+   "y": 145,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
+   "font": "Bona Nova Regular",
+   "size": 26,
+   "color": "#2b2a2e",
+   "y": 181,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "להשתתף בשמחתינו",
+   "font": "Bona Nova Regular",
+   "size": 26,
+   "color": "#2b2a2e",
+   "y": 215,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "שבת\nאויפרוף",
+   "font": "Karantina Bold",
+   "size": 162,
+   "color": "#1c2a4f",
+   "y": 391,
+   "line_height": 0.92,
+   "x": 633,
+   "align": "center"
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "של בננו החתן",
+   "font": "Bona Nova Regular",
+   "size": 26,
+   "color": "#2b2a2e",
+   "y": 580,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "name-1",
+   "role": "big",
+   "text": "יוסף נ״י",
+   "font": "Karantina Bold",
+   "size": 58,
+   "color": "#1c2a4f",
+   "y": 630,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "לרגל נישואיו בשעטו״מ",
+   "font": "Bona Nova Regular",
+   "size": 26,
+   "color": "#2b2a2e",
+   "y": 680,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "שבת קודש פרשת מקץ",
+   "font": "Bona Nova Bold",
+   "size": 44,
+   "color": "#2b2a2e",
+   "y": 731,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "ב׳ טבת תשפ״ז",
+   "font": "Bona Nova Regular",
+   "size": 26,
+   "color": "#2b2a2e",
+   "y": 775,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "Shabbos, December 12, 2026",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#2b2a2e",
+   "y": 811,
+   "dir": "ltr",
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "בביהמ״ד בית יוסף",
+   "font": "Bona Nova Bold",
+   "size": 44,
+   "color": "#735720",
+   "y": 873,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "1250 Ocean Ave  |  Brooklyn, NY",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#2b2a2e",
+   "y": 917,
+   "dir": "ltr",
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-3",
+   "role": "small",
+   "text": "קידושא רבה אחר התפילה",
+   "font": "Bona Nova Bold",
+   "size": 36,
+   "color": "#2b2a2e",
+   "y": 965,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-7",
+   "role": "small",
+   "text": "המצפים לראותכם",
+   "font": "Bona Nova Regular",
+   "size": 26,
+   "color": "#2b2a2e",
+   "y": 1012,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "script-1",
+   "role": "script",
+   "text": "משה כהן וב״ב",
+   "font": "Karantina Bold",
+   "size": 50,
+   "color": "#1c2a4f",
+   "y": 1064,
+   "x": 633,
+   "align": "center",
+   "line_height": 1.2
   }
+ ],
+ "category": "bavarfen",
+ "made_by": "[CLAUDE-MAIN]",
+ "options": [
+  {
+   "id": "M1",
+   "label": "MZ Tall 11 (our font)",
+   "note": "Thin tall headline like his mechiten cards; names in the body bold face (second face)",
+   "swatch": "#1c2a4f",
+   "set": {
+    "headline": {
+     "font": "MZ Tall 11",
+     "size": 169.9
+    },
+    "name-1": {
+     "font": "David Libre Bold",
+     "size": 49.3
+    },
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 42.5
+    }
+   }
+  },
+  {
+   "id": "M2",
+   "label": "MZ Tall 09 (our font)",
+   "note": "Thin tall headline like his mechiten cards; names in the body bold face (second face)",
+   "swatch": "#1c2a4f",
+   "set": {
+    "headline": {
+     "font": "MZ Tall 09",
+     "size": 166.2
+    },
+    "name-1": {
+     "font": "David Libre Bold",
+     "size": 49.3
+    },
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 42.5
+    }
+   }
+  },
+  {
+   "id": "M3",
+   "label": "MZ Mix 010 (our font)",
+   "note": "Thin tall headline like his mechiten cards; names in the body bold face (second face)",
+   "swatch": "#1c2a4f",
+   "set": {
+    "headline": {
+     "font": "MZ Mix 010",
+     "size": 166.2
+    },
+    "name-1": {
+     "font": "David Libre Bold",
+     "size": 49.3
+    },
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 42.5
+    }
+   }
+  },
+  {
+   "id": "F1",
+   "label": "Karantina (tall modern)",
+   "note": "Thin tall modern - his most used aufruf type",
+   "swatch": "#1c2a4f",
+   "set": {}
+  },
+  {
+   "id": "F2",
+   "label": "Frank Ruhl Black (sefer)",
+   "note": "Heavy sefer letters",
+   "swatch": "#1c2a4f",
+   "set": {
+    "headline": {
+     "font": "Frank Ruhl Libre Black"
+    },
+    "name-1": {
+     "font": "Frank Ruhl Libre Black"
+    },
+    "script-1": {
+     "font": "Frank Ruhl Libre Black"
+    }
+   }
+  },
+  {
+   "id": "F3",
+   "label": "Horev (heavy narrow)",
+   "note": "Heavy narrow block",
+   "swatch": "#1c2a4f",
+   "set": {
+    "headline": {
+     "font": "Horev CLM Heavy"
+    },
+    "name-1": {
+     "font": "Horev CLM Heavy"
+    },
+    "script-1": {
+     "font": "Horev CLM Heavy"
+    }
+   }
+  },
+  {
+   "id": "F4",
+   "label": "Secular One (block)",
+   "note": "Round heavy block",
+   "swatch": "#1c2a4f",
+   "set": {
+    "headline": {
+     "font": "Secular One",
+     "size": 158
+    },
+    "name-1": {
+     "font": "Secular One"
+    },
+    "script-1": {
+     "font": "Secular One"
+    }
+   }
+  },
+  {
+   "id": "F5",
+   "label": "Hadassah",
+   "note": "Classic heavy Hebrew",
+   "swatch": "#1c2a4f",
+   "set": {
+    "headline": {
+     "font": "Hadassah Bold",
+     "size": 158
+    },
+    "name-1": {
+     "font": "Hadassah Bold"
+    },
+    "script-1": {
+     "font": "Hadassah Bold"
+    }
+   }
+  },
+  {
+   "id": "C1",
+   "label": "Black + gold",
+   "note": "black type, gold shul line",
+   "swatch": "#1d1b1c",
+   "set": {
+    "headline": {
+     "color": "#1d1b1c"
+    },
+    "script-1": {
+     "color": "#1d1b1c"
+    },
+    "big-2": {
+     "color": "#735720"
+    },
+    "name-1": {
+     "color": "#1d1b1c"
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "label": "Burgundy + gold",
+   "note": "warm",
+   "swatch": "#6b1f2a",
+   "set": {
+    "headline": {
+     "color": "#6b1f2a"
+    },
+    "script-1": {
+     "color": "#6b1f2a"
+    },
+    "big-2": {
+     "color": "#735720"
+    },
+    "name-1": {
+     "color": "#6b1f2a"
+    }
+   }
+  }
+ ],
+ "layout": {
+  "shape": [
+   "rect",
+   315,
+   135,
+   950,
+   1100
+  ],
+  "block": [
+   [
+    0,
+    1010,
+    345,
+    1440
+   ]
+  ],
+  "cx": 633
+ }
 }

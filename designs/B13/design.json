@@ -1,188 +1,250 @@
 {
-  "id": "B13",
-  "title": "B13 The Silver Siddur",
-  "status": "new",
-  "size": [
-    1080,
-    1440
-  ],
-  "background": "designs/B13/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/bfc-005",
-  "idea": "silver-bound siddur in front of a capsule card; his one-word navy headline on a filigree frame (bfc-005)",
-  "ornaments": [],
-  "lines": [
-    {
-      "id": "small-1",
-      "role": "small",
-      "text": "בעזהשי״ת",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 27,
-      "color": "#2a3550",
-      "x": 514,
-      "y": 265,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px"
+ "id": "B13",
+ "title": "B13 The Silver Siddur",
+ "status": "new",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/B13/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/card/bfc-005",
+ "idea": "silver-bound siddur in front of a capsule card; his one-word navy headline on a filigree frame (bfc-005)",
+ "ornaments": [],
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "בעזהשי״ת",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 27,
+   "color": "#2a3550",
+   "x": 514,
+   "y": 265,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.27px"
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "אויפרוף",
+   "font": "Frank Sofer Bold",
+   "size": 165.4,
+   "color": "#14234a",
+   "x": 514,
+   "y": 369,
+   "align": "center",
+   "line_height": 0.95
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 29.1,
+   "color": "#2a3550",
+   "x": 514,
+   "y": 476,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.291px"
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "להשתתף בשמחתינו",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 29.1,
+   "color": "#2a3550",
+   "x": 514,
+   "y": 514,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.291px"
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "של בננו החתן",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 29.1,
+   "color": "#2a3550",
+   "x": 514,
+   "y": 563,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.291px"
+  },
+  {
+   "id": "name-1",
+   "role": "name",
+   "text": "יוסף יצחק נ״י",
+   "font": "Frank Sofer Bold",
+   "size": 54.1,
+   "color": "#6a4a12",
+   "x": 514,
+   "y": 617,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.541px"
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "שבת קודש פרשת מקץ",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 41.6,
+   "color": "#14234a",
+   "x": 514,
+   "y": 690,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.416px"
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "ב׳ טבת תשפ״ז",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 27,
+   "color": "#2a3550",
+   "x": 514,
+   "y": 735,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.27px"
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "Shabbos, December 12, 2026",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 28.1,
+   "color": "#14234a",
+   "x": 514,
+   "y": 771,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.281px",
+   "dir": "ltr"
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "בביהמ״ד בית יוסף",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 41.6,
+   "color": "#14234a",
+   "x": 514,
+   "y": 827,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.416px"
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "1250 Ocean Ave  |  Brooklyn, NY",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 28.1,
+   "color": "#14234a",
+   "x": 514,
+   "y": 872,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.281px",
+   "dir": "ltr"
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "קידושא רבה אחר התפילה",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 31.2,
+   "color": "#2a3550",
+   "x": 514,
+   "y": 917,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.312px"
+  },
+  {
+   "id": "script-1",
+   "role": "script",
+   "text": "משה כהן וב״ב",
+   "font": "Frank Sofer Bold",
+   "size": 47.8,
+   "color": "#14234a",
+   "x": 514,
+   "y": 982,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.478px"
+  }
+ ],
+ "category": "bavarfen",
+ "made_by": "[CLAUDE-MAIN]",
+ "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/preview-bfc-005-1779683572680.png?width=480&quality=72&resize=contain",
+ "options": [
+  {
+   "id": "M1",
+   "label": "MZ Tall 08 + MZ Heavy 03 (our font)",
+   "note": "Thin tall headline like his mechiten cards; names in MZ Heavy 03",
+   "swatch": "#14234a",
+   "set": {
+    "headline": {
+     "font": "MZ Tall 08",
+     "size": 191.5
     },
-    {
-      "id": "headline",
-      "role": "headline",
-      "text": "אויפרוף",
-      "font": "Frank Sofer Bold",
-      "size": 165.4,
-      "color": "#14234a",
-      "x": 514,
-      "y": 369,
-      "align": "center",
-      "line_height": 0.95
+    "name-1": {
+     "font": "MZ Heavy 03",
+     "size": 46.0
     },
-    {
-      "id": "small-2",
-      "role": "small",
-      "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 29.1,
-      "color": "#2a3550",
-      "x": 514,
-      "y": 476,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.291px"
-    },
-    {
-      "id": "small-3",
-      "role": "small",
-      "text": "להשתתף בשמחתינו",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 29.1,
-      "color": "#2a3550",
-      "x": 514,
-      "y": 514,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.291px"
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "של בננו החתן",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 29.1,
-      "color": "#2a3550",
-      "x": 514,
-      "y": 563,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.291px"
-    },
-    {
-      "id": "name-1",
-      "role": "name",
-      "text": "יוסף יצחק נ״י",
-      "font": "Frank Sofer Bold",
-      "size": 54.1,
-      "color": "#6a4a12",
-      "x": 514,
-      "y": 617,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.541px"
-    },
-    {
-      "id": "big-1",
-      "role": "big",
-      "text": "שבת קודש פרשת מקץ",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 41.6,
-      "color": "#14234a",
-      "x": 514,
-      "y": 690,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.416px"
-    },
-    {
-      "id": "small-5",
-      "role": "small",
-      "text": "ב׳ טבת תשפ״ז",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 27,
-      "color": "#2a3550",
-      "x": 514,
-      "y": 735,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px"
-    },
-    {
-      "id": "english-1",
-      "role": "english",
-      "text": "Shabbos, December 12, 2026",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 28.1,
-      "color": "#14234a",
-      "x": 514,
-      "y": 771,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.281px",
-      "dir": "ltr"
-    },
-    {
-      "id": "big-2",
-      "role": "big",
-      "text": "בביהמ״ד בית יוסף",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 41.6,
-      "color": "#14234a",
-      "x": 514,
-      "y": 827,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.416px"
-    },
-    {
-      "id": "english-2",
-      "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 28.1,
-      "color": "#14234a",
-      "x": 514,
-      "y": 872,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.281px",
-      "dir": "ltr"
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "קידושא רבה אחר התפילה",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 31.2,
-      "color": "#2a3550",
-      "x": 514,
-      "y": 917,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.312px"
-    },
-    {
-      "id": "script-1",
-      "role": "script",
-      "text": "משה כהן וב״ב",
-      "font": "Frank Sofer Bold",
-      "size": 47.8,
-      "color": "#14234a",
-      "x": 514,
-      "y": 982,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.478px"
+    "script-1": {
+     "font": "MZ Heavy 03",
+     "size": 40.6
     }
-  ],
-  "category": "bavarfen",
-  "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/preview-bfc-005-1779683572680.png?width=480&quality=72&resize=contain"
+   }
+  },
+  {
+   "id": "M2",
+   "label": "MZ Tall 02 + MZ Mix 038 (our font)",
+   "note": "Thin tall headline like his mechiten cards; names in MZ Mix 038",
+   "swatch": "#14234a",
+   "set": {
+    "headline": {
+     "font": "MZ Tall 02",
+     "size": 169.2
+    },
+    "name-1": {
+     "font": "MZ Mix 038",
+     "size": 46.3
+    },
+    "script-1": {
+     "font": "MZ Mix 038",
+     "size": 40.6
+    }
+   }
+  },
+  {
+   "id": "M3",
+   "label": "MZ Tall 03 + MZ Display 09 (our font)",
+   "note": "Thin tall headline like his mechiten cards; names in MZ Display 09",
+   "swatch": "#14234a",
+   "set": {
+    "headline": {
+     "font": "MZ Tall 03",
+     "size": 172.8
+    },
+    "name-1": {
+     "font": "MZ Display 09",
+     "size": 46.0
+    },
+    "script-1": {
+     "font": "MZ Display 09",
+     "size": 40.6
+    }
+   }
+  }
+ ]
 }

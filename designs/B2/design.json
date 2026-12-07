@@ -1,310 +1,370 @@
 {
-  "id": "B2",
-  "title": "B2 Bavarfen - The Shtreimel at the Tisch",
-  "status": "new",
-  "size": [
-    1080,
-    1440
-  ],
-  "background": "designs/B2/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/bfm-003",
-  "idea": "The aufruf Shabbos at the tisch: the chassan's fur shtreimel stands BESIDE the card on a dark carved tisch table, a brass chandelier glows top-left (diagonal balance), calm wood panelling behind. The silver becher was removed (becher = repeat). His MECHITEN card: the parents invite, 'שבת / אויפרוף' in a heavy sefer type, chassan, Shabbos, shul, kiddush, family - all text one dark brown taken from the fur (C1).",
-  "ornaments": [],
-  "lines": [
-    {
-      "id": "small-2",
-      "role": "small",
-      "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#3a2414",
-      "y": 286,
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-3",
-      "role": "small",
-      "text": "להשתתף בשמחתינו",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#3a2414",
-      "y": 320,
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "headline",
-      "role": "headline",
-      "text": "שבת\nאויפרוף",
-      "font": "Frank Ruhl Libre Black",
-      "size": 158,
-      "color": "#4a2a12",
-      "y": 483,
-      "line_height": 0.92,
-      "x": 694,
-      "align": "center"
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "של בננו החתן",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#3a2414",
-      "y": 668,
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "name-1",
-      "role": "big",
-      "text": "יוסף נ״י",
-      "font": "Frank Ruhl Libre Black",
-      "size": 56,
-      "color": "#4a2a12",
-      "y": 718,
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-5",
-      "role": "small",
-      "text": "לרגל נישואיו בשעטו״מ",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#3a2414",
-      "y": 768,
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-1",
-      "role": "big",
-      "text": "שבת קודש פרשת מקץ",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 44,
-      "color": "#3a2414",
-      "y": 797,
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "ב׳ טבת תשפ״ז",
-      "font": "Frank Ruhl Libre Medium",
-      "size": 26,
-      "color": "#3a2414",
-      "y": 841,
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "english-1",
-      "role": "english",
-      "text": "Shabbos, December 12, 2026",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#3a2414",
-      "y": 877,
-      "dir": "ltr",
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-2",
-      "role": "big",
-      "text": "בביהמ״ד בית יוסף",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 44,
-      "color": "#4a2a12",
-      "y": 918,
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "english-2",
-      "role": "english",
-      "text": "1250 Ocean Ave  |  Brooklyn, NY",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#3a2414",
-      "y": 962,
-      "dir": "ltr",
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "big-3",
-      "role": "small",
-      "text": "קידושא רבה אחר התפילה",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 36,
-      "color": "#3a2414",
-      "y": 1010,
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    },
-    {
-      "id": "script-1",
-      "role": "script",
-      "text": "משה כהן וב״ב",
-      "font": "Frank Ruhl Libre Black",
-      "size": 52,
-      "color": "#4a2a12",
-      "y": 1063,
-      "x": 694,
-      "align": "center",
-      "line_height": 1.2
-    }
-  ],
-  "category": "bavarfen",
-  "made_by": "[CLAUDE-MAIN]",
-  "options": [
-    {
-      "id": "F1",
-      "label": "Frank Ruhl Black (sefer)",
-      "note": "Heavy sefer letters - dignified",
-      "swatch": "#4a2a12",
-      "set": {}
-    },
-    {
-      "id": "F2",
-      "label": "Keter",
-      "note": "Square sefer-style letters",
-      "swatch": "#4a2a12",
-      "set": {
-        "headline": {
-          "font": "Keter YG Bold"
-        },
-        "name-1": {
-          "font": "Keter YG Bold"
-        },
-        "script-1": {
-          "font": "Keter YG Bold"
-        }
-      }
-    },
-    {
-      "id": "F3",
-      "label": "Frank Sofer (scribe)",
-      "note": "Scribe pen letters",
-      "swatch": "#4a2a12",
-      "set": {
-        "headline": {
-          "font": "Frank Sofer Bold"
-        },
-        "name-1": {
-          "font": "Frank Sofer Bold"
-        },
-        "script-1": {
-          "font": "Frank Sofer Bold"
-        }
-      }
-    },
-    {
-      "id": "F4",
-      "label": "Suez One (block)",
-      "note": "Round heavy block",
-      "swatch": "#4a2a12",
-      "set": {
-        "headline": {
-          "font": "Suez One"
-        },
-        "name-1": {
-          "font": "Suez One"
-        },
-        "script-1": {
-          "font": "Suez One"
-        }
-      }
-    },
-    {
-      "id": "F5",
-      "label": "Hadassah",
-      "note": "Classic heavy Hebrew",
-      "swatch": "#4a2a12",
-      "set": {
-        "headline": {
-          "font": "Hadassah Bold"
-        },
-        "name-1": {
-          "font": "Hadassah Bold"
-        },
-        "script-1": {
-          "font": "Hadassah Bold"
-        }
-      }
-    },
-    {
-      "id": "C1",
-      "label": "Black",
-      "note": "all text black",
-      "swatch": "#1d1b1c",
-      "set": {
-        "headline": {
-          "color": "#1d1b1c"
-        },
-        "script-1": {
-          "color": "#1d1b1c"
-        },
-        "big-2": {
-          "color": "#1d1b1c"
-        },
-        "name-1": {
-          "color": "#1d1b1c"
-        }
-      }
-    },
-    {
-      "id": "C2",
-      "label": "Navy",
-      "note": "all text deep navy",
-      "swatch": "#1d2a4f",
-      "set": {
-        "headline": {
-          "color": "#1d2a4f"
-        },
-        "script-1": {
-          "color": "#1d2a4f"
-        },
-        "big-2": {
-          "color": "#1d2a4f"
-        },
-        "name-1": {
-          "color": "#1d2a4f"
-        }
-      }
-    }
-  ],
-  "layout": {
-    "shape": [
-      "rect",
-      420,
-      235,
-      968,
-      1100
-    ],
-    "block": [
-      [
-        0,
-        760,
-        405,
-        1440
-      ]
-    ],
-    "cx": 694
+ "id": "B2",
+ "title": "B2 Bavarfen - The Shtreimel at the Tisch",
+ "status": "new",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/B2/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/card/bfm-003",
+ "idea": "The aufruf Shabbos at the tisch: the chassan's fur shtreimel stands BESIDE the card on a dark carved tisch table, a brass chandelier glows top-left (diagonal balance), calm wood panelling behind. The silver becher was removed (becher = repeat). His MECHITEN card: the parents invite, 'שבת / אויפרוף' in a heavy sefer type, chassan, Shabbos, shul, kiddush, family - all text one dark brown taken from the fur (C1).",
+ "ornaments": [],
+ "lines": [
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#3a2414",
+   "y": 286,
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "להשתתף בשמחתינו",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#3a2414",
+   "y": 320,
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "שבת\nאויפרוף",
+   "font": "Frank Ruhl Libre Black",
+   "size": 158,
+   "color": "#4a2a12",
+   "y": 483,
+   "line_height": 0.92,
+   "x": 694,
+   "align": "center"
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "של בננו החתן",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#3a2414",
+   "y": 668,
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "name-1",
+   "role": "big",
+   "text": "יוסף נ״י",
+   "font": "Frank Ruhl Libre Black",
+   "size": 56,
+   "color": "#4a2a12",
+   "y": 718,
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "לרגל נישואיו בשעטו״מ",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#3a2414",
+   "y": 768,
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "שבת קודש פרשת מקץ",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 44,
+   "color": "#3a2414",
+   "y": 797,
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "ב׳ טבת תשפ״ז",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#3a2414",
+   "y": 841,
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "Shabbos, December 12, 2026",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#3a2414",
+   "y": 877,
+   "dir": "ltr",
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "בביהמ״ד בית יוסף",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 44,
+   "color": "#4a2a12",
+   "y": 918,
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "1250 Ocean Ave  |  Brooklyn, NY",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#3a2414",
+   "y": 962,
+   "dir": "ltr",
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-3",
+   "role": "small",
+   "text": "קידושא רבה אחר התפילה",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 36,
+   "color": "#3a2414",
+   "y": 1010,
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "script-1",
+   "role": "script",
+   "text": "משה כהן וב״ב",
+   "font": "Frank Ruhl Libre Black",
+   "size": 52,
+   "color": "#4a2a12",
+   "y": 1063,
+   "x": 694,
+   "align": "center",
+   "line_height": 1.2
   }
+ ],
+ "category": "bavarfen",
+ "made_by": "[CLAUDE-MAIN]",
+ "options": [
+  {
+   "id": "M1",
+   "label": "MZ Tall 02 (our font)",
+   "note": "Thin tall headline like his mechiten cards; names in the body bold face (second face)",
+   "swatch": "#4a2a12",
+   "set": {
+    "headline": {
+     "font": "MZ Tall 02",
+     "size": 168.3
+    },
+    "name-1": {
+     "font": "David Libre Bold",
+     "size": 48.6
+    },
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 46.8
+    }
+   }
+  },
+  {
+   "id": "M2",
+   "label": "MZ Tall 07 (our font)",
+   "note": "Thin tall headline like his mechiten cards; names in the body bold face (second face)",
+   "swatch": "#4a2a12",
+   "set": {
+    "headline": {
+     "font": "MZ Tall 07",
+     "size": 158.0
+    },
+    "name-1": {
+     "font": "David Libre Bold",
+     "size": 51.2
+    },
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 49.3
+    }
+   }
+  },
+  {
+   "id": "M3",
+   "label": "MZ Tall 12 (our font)",
+   "note": "Thin tall headline like his mechiten cards; names in the body bold face (second face)",
+   "swatch": "#4a2a12",
+   "set": {
+    "headline": {
+     "font": "MZ Tall 12",
+     "size": 158.7
+    },
+    "name-1": {
+     "font": "David Libre Bold",
+     "size": 51.2
+    },
+    "script-1": {
+     "font": "David Libre Bold",
+     "size": 49.3
+    }
+   }
+  },
+  {
+   "id": "F1",
+   "label": "Frank Ruhl Black (sefer)",
+   "note": "Heavy sefer letters - dignified",
+   "swatch": "#4a2a12",
+   "set": {}
+  },
+  {
+   "id": "F2",
+   "label": "Keter",
+   "note": "Square sefer-style letters",
+   "swatch": "#4a2a12",
+   "set": {
+    "headline": {
+     "font": "Keter YG Bold"
+    },
+    "name-1": {
+     "font": "Keter YG Bold"
+    },
+    "script-1": {
+     "font": "Keter YG Bold"
+    }
+   }
+  },
+  {
+   "id": "F3",
+   "label": "Frank Sofer (scribe)",
+   "note": "Scribe pen letters",
+   "swatch": "#4a2a12",
+   "set": {
+    "headline": {
+     "font": "Frank Sofer Bold"
+    },
+    "name-1": {
+     "font": "Frank Sofer Bold"
+    },
+    "script-1": {
+     "font": "Frank Sofer Bold"
+    }
+   }
+  },
+  {
+   "id": "F4",
+   "label": "Suez One (block)",
+   "note": "Round heavy block",
+   "swatch": "#4a2a12",
+   "set": {
+    "headline": {
+     "font": "Suez One"
+    },
+    "name-1": {
+     "font": "Suez One"
+    },
+    "script-1": {
+     "font": "Suez One"
+    }
+   }
+  },
+  {
+   "id": "F5",
+   "label": "Hadassah",
+   "note": "Classic heavy Hebrew",
+   "swatch": "#4a2a12",
+   "set": {
+    "headline": {
+     "font": "Hadassah Bold"
+    },
+    "name-1": {
+     "font": "Hadassah Bold"
+    },
+    "script-1": {
+     "font": "Hadassah Bold"
+    }
+   }
+  },
+  {
+   "id": "C1",
+   "label": "Black",
+   "note": "all text black",
+   "swatch": "#1d1b1c",
+   "set": {
+    "headline": {
+     "color": "#1d1b1c"
+    },
+    "script-1": {
+     "color": "#1d1b1c"
+    },
+    "big-2": {
+     "color": "#1d1b1c"
+    },
+    "name-1": {
+     "color": "#1d1b1c"
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "label": "Navy",
+   "note": "all text deep navy",
+   "swatch": "#1d2a4f",
+   "set": {
+    "headline": {
+     "color": "#1d2a4f"
+    },
+    "script-1": {
+     "color": "#1d2a4f"
+    },
+    "big-2": {
+     "color": "#1d2a4f"
+    },
+    "name-1": {
+     "color": "#1d2a4f"
+    }
+   }
+  }
+ ],
+ "layout": {
+  "shape": [
+   "rect",
+   420,
+   235,
+   968,
+   1100
+  ],
+  "block": [
+   [
+    0,
+    760,
+    405,
+    1440
+   ]
+  ],
+  "cx": 694
+ }
 }

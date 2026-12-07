@@ -152,6 +152,173 @@
  "made_by": "[CLAUDE-MAIN]",
  "options": [
   {
+   "id": "M1",
+   "label": "MZ Tall 05 + MZ Heavy 03 (our fonts)",
+   "note": "Thin tall headline, heavy block names - his bfm-006/-008 mix",
+   "swatch": "#1f2c45",
+   "set": {
+    "big-0": {
+     "font": "MZ Tall 05",
+     "size": 84,
+     "y": 291
+    },
+    "headline": {
+     "font": "MZ Tall 05",
+     "size": 169,
+     "y": 381
+    },
+    "small-4": {
+     "y": 527
+    },
+    "name-1": {
+     "font": "MZ Heavy 03",
+     "y": 580
+    },
+    "big-1": {
+     "size": 54,
+     "y": 687
+    },
+    "small-6": {
+     "y": 737
+    },
+    "english-1": {
+     "y": 774
+    },
+    "big-2": {
+     "size": 54,
+     "y": 858
+    },
+    "english-2": {
+     "y": 913
+    },
+    "big-3": {
+     "y": 957
+    },
+    "script-1": {
+     "font": "MZ Heavy 03",
+     "size": 48,
+     "y": 1045
+    }
+   }
+  },
+  {
+   "id": "M2",
+   "label": "MZ Tall 02 + MZ Display 08 (our fonts)",
+   "note": "Tall modern headline, display names - his bfm-001/-005 mix",
+   "swatch": "#1f2c45",
+   "set": {
+    "big-0": {
+     "font": "MZ Tall 02",
+     "size": 89,
+     "y": 294
+    },
+    "headline": {
+     "font": "MZ Tall 02",
+     "size": 178,
+     "y": 387
+    },
+    "small-4": {
+     "y": 528
+    },
+    "name-1": {
+     "font": "MZ Display 08",
+     "y": 585
+    },
+    "big-1": {
+     "size": 54,
+     "y": 690
+    },
+    "small-6": {
+     "y": 740
+    },
+    "english-1": {
+     "y": 778
+    },
+    "big-2": {
+     "size": 54,
+     "y": 858
+    },
+    "english-2": {
+     "y": 913
+    },
+    "big-3": {
+     "y": 957
+    },
+    "script-1": {
+     "font": "MZ Display 08",
+     "size": 48,
+     "y": 1045
+    }
+   }
+  },
+  {
+   "id": "M3",
+   "label": "MZ Tall 09 + MZ Display 09 (our fonts)",
+   "note": "Narrow tall headline, block names",
+   "swatch": "#1f2c45",
+   "set": {
+    "big-0": {
+     "font": "MZ Tall 09",
+     "size": 99,
+     "y": 298
+    },
+    "headline": {
+     "font": "MZ Tall 09",
+     "size": 198,
+     "y": 391
+    },
+    "small-4": {
+     "y": 538
+    },
+    "name-1": {
+     "font": "MZ Display 09",
+     "y": 591
+    },
+    "big-1": {
+     "size": 54,
+     "y": 696
+    },
+    "small-6": {
+     "y": 746
+    },
+    "english-1": {
+     "y": 784
+    },
+    "big-2": {
+     "size": 54,
+     "y": 862
+    },
+    "english-2": {
+     "y": 917
+    },
+    "big-3": {
+     "y": 961
+    },
+    "script-1": {
+     "font": "MZ Display 09",
+     "size": 48,
+     "y": 1045
+    }
+   }
+  },
+  {
+   "id": "M4",
+   "label": "Navy + gold (his two-colour mix)",
+   "note": "name, day and shul lines in dark ochre from the gold rim (C2/C5, his bfm-012)",
+   "swatch": "#74561c",
+   "set": {
+    "name-1": {
+     "color": "#74561c"
+    },
+    "big-1": {
+     "color": "#74561c"
+    },
+    "big-2": {
+     "color": "#74561c"
+    }
+   }
+  },
+  {
    "id": "F1",
    "label": "Karantina Bold (tall)",
    "note": "Tall condensed bold",
@@ -383,173 +550,6 @@
     },
     "big-0": {
      "color": "#4a3016"
-    }
-   }
-  },
-  {
-   "id": "M1",
-   "label": "MZ Tall 05 + MZ Heavy 03 (our fonts)",
-   "note": "Thin tall headline, heavy block names - his bfm-006/-008 mix",
-   "swatch": "#1f2c45",
-   "set": {
-    "big-0": {
-     "font": "MZ Tall 05",
-     "size": 84,
-     "y": 291
-    },
-    "headline": {
-     "font": "MZ Tall 05",
-     "size": 169,
-     "y": 381
-    },
-    "small-4": {
-     "y": 527
-    },
-    "name-1": {
-     "font": "MZ Heavy 03",
-     "y": 580
-    },
-    "big-1": {
-     "size": 54,
-     "y": 687
-    },
-    "small-6": {
-     "y": 737
-    },
-    "english-1": {
-     "y": 774
-    },
-    "big-2": {
-     "size": 54,
-     "y": 858
-    },
-    "english-2": {
-     "y": 913
-    },
-    "big-3": {
-     "y": 957
-    },
-    "script-1": {
-     "font": "MZ Heavy 03",
-     "size": 48,
-     "y": 1045
-    }
-   }
-  },
-  {
-   "id": "M2",
-   "label": "MZ Tall 02 + MZ Display 08 (our fonts)",
-   "note": "Tall modern headline, display names - his bfm-001/-005 mix",
-   "swatch": "#1f2c45",
-   "set": {
-    "big-0": {
-     "font": "MZ Tall 02",
-     "size": 89,
-     "y": 294
-    },
-    "headline": {
-     "font": "MZ Tall 02",
-     "size": 178,
-     "y": 387
-    },
-    "small-4": {
-     "y": 528
-    },
-    "name-1": {
-     "font": "MZ Display 08",
-     "y": 585
-    },
-    "big-1": {
-     "size": 54,
-     "y": 690
-    },
-    "small-6": {
-     "y": 740
-    },
-    "english-1": {
-     "y": 778
-    },
-    "big-2": {
-     "size": 54,
-     "y": 858
-    },
-    "english-2": {
-     "y": 913
-    },
-    "big-3": {
-     "y": 957
-    },
-    "script-1": {
-     "font": "MZ Display 08",
-     "size": 48,
-     "y": 1045
-    }
-   }
-  },
-  {
-   "id": "M3",
-   "label": "MZ Tall 09 + MZ Display 09 (our fonts)",
-   "note": "Narrow tall headline, block names",
-   "swatch": "#1f2c45",
-   "set": {
-    "big-0": {
-     "font": "MZ Tall 09",
-     "size": 99,
-     "y": 298
-    },
-    "headline": {
-     "font": "MZ Tall 09",
-     "size": 198,
-     "y": 391
-    },
-    "small-4": {
-     "y": 538
-    },
-    "name-1": {
-     "font": "MZ Display 09",
-     "y": 591
-    },
-    "big-1": {
-     "size": 54,
-     "y": 696
-    },
-    "small-6": {
-     "y": 746
-    },
-    "english-1": {
-     "y": 784
-    },
-    "big-2": {
-     "size": 54,
-     "y": 862
-    },
-    "english-2": {
-     "y": 917
-    },
-    "big-3": {
-     "y": 961
-    },
-    "script-1": {
-     "font": "MZ Display 09",
-     "size": 48,
-     "y": 1045
-    }
-   }
-  },
-  {
-   "id": "M4",
-   "label": "Navy + gold (his two-colour mix)",
-   "note": "name, day and shul lines in dark ochre from the gold rim (C2/C5, his bfm-012)",
-   "swatch": "#74561c",
-   "set": {
-    "name-1": {
-     "color": "#74561c"
-    },
-    "big-1": {
-     "color": "#74561c"
-    },
-    "big-2": {
-     "color": "#74561c"
     }
    }
   }

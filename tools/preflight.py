@@ -28,7 +28,7 @@ STYLE = {  # font style classes (L97) - the name face must be a different class 
 # MZ fonts (our own, Dec 7): class by the kind in fonts/mz/mz_catalog.json
 try:
     _MZK = {'heavy-modern': 'heavy-sans', 'high-contrast-display': 'mz-display', 'calligraphic-sefer': 'mz-sefer', 'light-modern': 'light-sans',
-            'condensed': 'condensed', 'script': 'pen', 'brush': 'pen'}
+            'condensed': 'condensed', 'narrow-heavy': 'condensed', 'script': 'pen', 'brush': 'pen'}
     for _f in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'fonts', 'mz', 'mz_catalog.json'))):
         _c = _MZK.get(_f['kind'], 'mz-' + _f['kind'])
         STYLE[_c] = tuple(STYLE.get(_c, ())) + (_f['name'],)
