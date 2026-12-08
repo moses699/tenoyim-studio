@@ -1,611 +1,611 @@
 {
- "id": "B17",
- "title": "B17 Bavarfen - The Shtreimel on Its Box at the Tisch",
- "status": "new",
- "category": "bavarfen",
- "size": [
-  1080,
-  1440
- ],
- "background": "designs/B17/background.jpg",
- "competitor_link": "https://ihopetoseeyou.com/card/bfc-008",
- "idea": "The aufruf Shabbos at the tisch: the chassan's shtreimel - his kind, fine upright sable fur with pale tips and a black velvet top - rests on its own closed round black shtreimel box on the polished tisch table beside the card, a brass wall lamp glowing from behind the card's top-right corner (diagonal balance), near-black walnut panelling. A second version of B2's concept made on purpose (Yaakov: B2's hat \"is a spudic\"; \"the same thing just showing a shtreimel\"). ORIGINAL: the shtreimel on its own closed box mirrored in the polished tisch table. His MECHITEN card: the parents invite, 'שבת / אויפרוף' in a heavy sefer type, the chassan in a heavy narrow face, Shabbos, shul, kiddush, family - all text one dark brown taken from the fur (C1).",
- "ornaments": [],
- "lines": [
-  {
-   "id": "small-2",
-   "role": "small",
-   "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
-   "font": "David Libre Medium",
-   "size": 26,
-   "color": "#3a2414",
-   "y": 308,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "small-3",
-   "role": "small",
-   "text": "להשתתף בשמחתינו",
-   "font": "David Libre Medium",
-   "size": 26,
-   "color": "#3a2414",
-   "y": 343,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "big-0",
-   "role": "big",
-   "text": "שבת",
-   "font": "MZ Sefer 09",
-   "size": 103,
-   "color": "#4a2a12",
-   "y": 425,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "headline",
-   "role": "headline",
-   "text": "אויפרוף",
-   "font": "MZ Sefer 09",
-   "size": 158,
-   "color": "#4a2a12",
-   "line_height": 0.92,
-   "y": 502,
-   "x": 692,
-   "align": "center"
-  },
-  {
-   "id": "small-4",
-   "role": "small",
-   "text": "של בננו החתן",
-   "font": "David Libre Medium",
-   "size": 26,
-   "color": "#3a2414",
-   "y": 654,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "name-1",
-   "role": "big",
-   "text": "צבי נ״י",
-   "font": "MZ Narrow 03",
-   "size": 73,
-   "color": "#4a2a12",
-   "letter_spacing": 0,
-   "y": 702,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "small-5",
-   "role": "small",
-   "text": "לרגל נישואיו בשעטו״מ",
-   "font": "David Libre Medium",
-   "size": 26,
-   "color": "#3a2414",
-   "y": 748,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "small-7",
-   "role": "small",
-   "text": "שבת קודש",
-   "font": "David Libre Medium",
-   "size": 28,
-   "color": "#3a2414",
-   "y": 813,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "big-1",
-   "role": "big",
-   "text": "פרשת מקץ",
-   "font": "David Libre Bold",
-   "size": 42,
-   "color": "#3a2414",
-   "y": 848,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "small-6",
-   "role": "small",
-   "text": "ב׳ טבת תשפ״ז",
-   "font": "David Libre Medium",
-   "size": 28,
-   "color": "#3a2414",
-   "y": 890,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "english-1",
-   "role": "english",
-   "text": "Shabbos, December 12, 2026",
-   "font": "David Libre Medium",
-   "size": 27,
-   "color": "#3a2414",
-   "dir": "ltr",
-   "y": 923,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "big-2",
-   "role": "big",
-   "text": "בביהמ״ד בית אל",
-   "font": "David Libre Bold",
-   "size": 42,
-   "color": "#4a2a12",
-   "y": 1000,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "english-2",
-   "role": "english",
-   "text": "1462 56th St  |  Brooklyn, NY",
-   "font": "David Libre Medium",
-   "size": 27,
-   "color": "#3a2414",
-   "dir": "ltr",
-   "y": 1039,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "small-9",
-   "role": "small",
-   "text": "קידושא רבא אחר התפילה",
-   "font": "David Libre Medium",
-   "size": 30,
-   "color": "#3a2414",
-   "y": 1076,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  },
-  {
-   "id": "script-1",
-   "role": "script",
-   "text": "יצחק פרידמאן וב״ב",
-   "font": "MZ Narrow 03",
-   "size": 46,
-   "color": "#4a2a12",
-   "letter_spacing": 0,
-   "y": 1156,
-   "x": 692,
-   "align": "center",
-   "line_height": 1.2
-  }
- ],
- "options": [
-  {
-   "id": "F1",
-   "label": "Frank Ruhl Black (heavy sefer)",
-   "note": "Heavy sefer headline like B2, heavy narrow name",
-   "swatch": "#4a2a12",
-   "set": {
-    "big-0": {
-     "font": "Frank Ruhl Libre Black",
-     "y": 430
-    },
-    "headline": {
-     "font": "Frank Ruhl Libre Black",
-     "y": 521
-    },
-    "small-4": {
-     "y": 652
-    },
-    "name-1": {
-     "font": "MZ Narrow 07",
-     "size": 78,
-     "y": 704
-    },
-    "small-5": {
-     "y": 752
-    },
-    "small-7": {
-     "y": 815
-    },
-    "big-1": {
-     "size": 44,
-     "y": 851
-    },
-    "small-6": {
-     "y": 894
-    },
-    "english-1": {
-     "y": 927
-    },
-    "big-2": {
-     "size": 44,
-     "y": 1002
-    },
-    "english-2": {
-     "y": 1041
-    },
-    "small-9": {
-     "y": 1078
-    },
-    "script-1": {
-     "font": "MZ Narrow 07"
-    }
-   }
-  },
-  {
-   "id": "F3",
-   "label": "Hadassah Bold (heavy block)",
-   "note": "Classic heavy block headline, heavy narrow name",
-   "swatch": "#4a2a12",
-   "set": {
-    "big-0": {
-     "font": "Hadassah Bold",
-     "y": 442
-    },
-    "headline": {
-     "font": "Hadassah Bold",
-     "y": 538
-    },
-    "small-4": {
-     "y": 661
-    },
-    "name-1": {
-     "font": "MZ Narrow 03",
-     "size": 73,
-     "y": 709
-    },
-    "small-5": {
-     "y": 755
-    },
-    "small-7": {
-     "y": 818
-    },
-    "big-1": {
-     "size": 42,
-     "y": 853
-    },
-    "small-6": {
-     "y": 895
-    },
-    "english-1": {
-     "y": 928
-    },
-    "big-2": {
-     "size": 42,
-     "y": 1003
-    },
-    "english-2": {
-     "y": 1042
-    },
-    "small-9": {
-     "y": 1079
-    },
-    "script-1": {
-     "font": "MZ Narrow 03"
-    }
-   }
-  },
-  {
-   "id": "F4",
-   "label": "MZ Light 17 (thin)",
-   "note": "Thin light headline, heavy narrow name",
-   "swatch": "#4a2a12",
-   "set": {
-    "big-0": {
-     "font": "MZ Light 17",
-     "size": 108,
-     "y": 429
-    },
-    "headline": {
-     "font": "MZ Light 17",
-     "size": 166,
-     "y": 515
-    },
-    "small-4": {
-     "y": 663
-    },
-    "name-1": {
-     "font": "MZ Narrow 01",
-     "y": 710,
-     "size": 78
-    },
-    "small-5": {
-     "y": 758
-    },
-    "small-7": {
-     "y": 820
-    },
-    "big-1": {
-     "size": 42,
-     "y": 855
-    },
-    "small-6": {
-     "y": 897
-    },
-    "english-1": {
-     "y": 930
-    },
-    "big-2": {
-     "size": 42,
-     "y": 1004
-    },
-    "english-2": {
-     "y": 1043
-    },
-    "small-9": {
-     "y": 1080
-    },
-    "script-1": {
-     "font": "MZ Narrow 01"
-    }
-   }
-  },
-  {
-   "id": "F5",
-   "label": "MZ Brush 05 (brush)",
-   "note": "Brush headline like his bfc brush cards, heavy narrow name",
-   "swatch": "#4a2a12",
-   "set": {
-    "big-0": {
-     "font": "MZ Brush 05",
-     "y": 413
-    },
-    "headline": {
-     "font": "MZ Brush 05",
-     "y": 487
-    },
-    "small-4": {
-     "y": 629
-    },
-    "name-1": {
-     "size": 73,
-     "y": 679,
-     "font": "MZ Narrow 07"
-    },
-    "small-5": {
-     "y": 725
-    },
-    "small-7": {
-     "y": 798
-    },
-    "big-1": {
-     "size": 42,
-     "y": 833
-    },
-    "small-6": {
-     "y": 875
-    },
-    "english-1": {
-     "y": 908
-    },
-    "big-2": {
-     "size": 42,
-     "y": 991
-    },
-    "english-2": {
-     "y": 1030
-    },
-    "small-9": {
-     "y": 1067
-    },
-    "script-1": {
-     "font": "MZ Narrow 07"
-    }
-   }
-  },
-  {
-   "id": "F6",
-   "label": "MZ Tall 02 (thin tall)",
-   "note": "Thin tall headline like his mechiten cards, heavy narrow name",
-   "swatch": "#4a2a12",
-   "set": {
-    "big-0": {
-     "font": "MZ Tall 02",
-     "size": 119,
-     "y": 428
-    },
-    "headline": {
-     "font": "MZ Tall 02",
-     "size": 183,
-     "y": 523
-    },
-    "small-4": {
-     "y": 671
-    },
-    "name-1": {
-     "font": "MZ Narrow 01",
-     "y": 718,
-     "size": 78
-    },
-    "small-5": {
-     "y": 766
-    },
-    "small-7": {
-     "y": 826
-    },
-    "big-1": {
-     "size": 42,
-     "y": 861
-    },
-    "small-6": {
-     "y": 903
-    },
-    "english-1": {
-     "y": 936
-    },
-    "big-2": {
-     "size": 42,
-     "y": 1007
-    },
-    "english-2": {
-     "y": 1046
-    },
-    "small-9": {
-     "y": 1083
-    },
-    "script-1": {
-     "font": "MZ Narrow 01"
-    }
-   }
-  },
-  {
-   "id": "C1",
-   "label": "Near-black brown",
-   "note": "All the text a shade darker, like the box leather.",
-   "swatch": "#2e1c10",
-   "set": {
-    "headline": {
-     "color": "#2e1c10"
-    },
-    "script-1": {
-     "color": "#2e1c10"
-    },
-    "small-2": {
-     "color": "#2a1a0f"
-    },
-    "small-3": {
-     "color": "#2a1a0f"
-    },
-    "small-4": {
-     "color": "#2a1a0f"
-    },
-    "small-5": {
-     "color": "#2a1a0f"
-    },
-    "small-7": {
-     "color": "#2a1a0f"
-    },
-    "big-1": {
-     "color": "#2a1a0f"
-    },
-    "small-6": {
-     "color": "#2a1a0f"
-    },
-    "english-1": {
-     "color": "#2a1a0f"
-    },
-    "english-2": {
-     "color": "#2a1a0f"
-    },
-    "small-9": {
-     "color": "#2a1a0f"
-    },
-    "big-0": {
-     "color": "#2e1c10"
-    },
-    "name-1": {
-     "color": "#2e1c10"
-    },
-    "big-2": {
-     "color": "#2e1c10"
-    }
-   }
-  },
-  {
-   "id": "C2",
-   "label": "Dark honey brown",
-   "note": "A little warmer and lighter, like the fur tips; still one hue.",
-   "swatch": "#5a3516",
-   "set": {
-    "headline": {
-     "color": "#5a3516"
-    },
-    "script-1": {
-     "color": "#5a3516"
-    },
-    "small-2": {
-     "color": "#4a2c14"
-    },
-    "small-3": {
-     "color": "#4a2c14"
-    },
-    "small-4": {
-     "color": "#4a2c14"
-    },
-    "small-5": {
-     "color": "#4a2c14"
-    },
-    "small-7": {
-     "color": "#4a2c14"
-    },
-    "big-1": {
-     "color": "#4a2c14"
-    },
-    "small-6": {
-     "color": "#4a2c14"
-    },
-    "english-1": {
-     "color": "#4a2c14"
-    },
-    "english-2": {
-     "color": "#4a2c14"
-    },
-    "small-9": {
-     "color": "#4a2c14"
-    },
-    "big-0": {
-     "color": "#5a3516"
-    },
-    "name-1": {
-     "color": "#5a3516"
-    },
-    "big-2": {
-     "color": "#5a3516"
-    }
-   }
-  }
- ],
- "card_size": [
-  0.614,
-  0.713
- ],
- "layout": {
-  "shape": [
-   "rect",
-   419,
-   282,
-   964,
-   1190
+  "id": "B17",
+  "title": "B17 Bavarfen - The Shtreimel on Its Box at the Tisch",
+  "status": "new",
+  "category": "bavarfen",
+  "size": [
+    1080,
+    1440
   ],
-  "block": [
-   [
-    35,
-    820,
-    439,
-    1292
-   ],
-   [
-    742,
-    55,
-    1032,
-    234
-   ],
-   [
-    525,
-    1210,
-    997,
-    1260
-   ]
+  "background": "designs/B17/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/bfc-008",
+  "idea": "The aufruf Shabbos at the tisch: the chassan's shtreimel - his kind, fine upright sable fur with pale tips and a black velvet top - rests on its own closed round black shtreimel box on the polished tisch table beside the card, a brass wall lamp glowing from behind the card's top-right corner (diagonal balance), near-black walnut panelling. A second version of B2's concept made on purpose (Yaakov: B2's hat \"is a spudic\"; \"the same thing just showing a shtreimel\"). ORIGINAL: the shtreimel on its own closed box mirrored in the polished tisch table. His MECHITEN card: the parents invite, 'שבת / אויפרוף' in a heavy sefer type, the chassan in a heavy narrow face, Shabbos, shul, kiddush, family - all text one dark brown taken from the fur (C1).",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "הננו מתכבדים להזמין את קרובינו ומכירינו",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3a2414",
+      "y": 308,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "להשתתף בשמחתינו",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3a2414",
+      "y": 343,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-0",
+      "role": "big",
+      "text": "שבת",
+      "font": "MZ Sefer 09",
+      "size": 103,
+      "color": "#4a2a12",
+      "y": 425,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "אויפרוף",
+      "font": "MZ Sefer 09",
+      "size": 158,
+      "color": "#4a2a12",
+      "line_height": 0.92,
+      "y": 502,
+      "x": 692,
+      "align": "center"
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "של בננו החתן",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3a2414",
+      "y": 654,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "big",
+      "text": "צבי נ״י",
+      "font": "MZ Narrow 03",
+      "size": 73,
+      "color": "#4a2a12",
+      "letter_spacing": 0,
+      "y": 702,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "לרגל נישואיו בשעטו״מ",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3a2414",
+      "y": 748,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "שבת קודש",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3a2414",
+      "y": 813,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "פרשת מקץ",
+      "font": "David Libre Bold",
+      "size": 42,
+      "color": "#3a2414",
+      "y": 848,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "ב׳ טבת תשפ״ז",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3a2414",
+      "y": 890,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Shabbos, December 12, 2026",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3a2414",
+      "dir": "ltr",
+      "y": 923,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "בביהמ״ד בית קל",
+      "font": "David Libre Bold",
+      "size": 42,
+      "color": "#4a2a12",
+      "y": 1000,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1462 56th St  |  Brooklyn, NY",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3a2414",
+      "dir": "ltr",
+      "y": 1039,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-9",
+      "role": "small",
+      "text": "קידושא רבא אחר התפילה",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#3a2414",
+      "y": 1076,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "script",
+      "text": "יצחק פרידמאן וב״ב",
+      "font": "MZ Narrow 03",
+      "size": 42,
+      "color": "#4a2a12",
+      "letter_spacing": 0,
+      "y": 1156,
+      "x": 692,
+      "align": "center",
+      "line_height": 1.2
+    }
   ],
-  "cx": 692
- }
+  "options": [
+    {
+      "id": "F1",
+      "label": "Frank Ruhl Black (heavy sefer)",
+      "note": "Heavy sefer headline like B2, heavy narrow name",
+      "swatch": "#4a2a12",
+      "set": {
+        "big-0": {
+          "font": "Frank Ruhl Libre Black",
+          "y": 430
+        },
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "y": 521
+        },
+        "small-4": {
+          "y": 652
+        },
+        "name-1": {
+          "font": "MZ Narrow 07",
+          "size": 78,
+          "y": 704
+        },
+        "small-5": {
+          "y": 752
+        },
+        "small-7": {
+          "y": 815
+        },
+        "big-1": {
+          "size": 44,
+          "y": 851
+        },
+        "small-6": {
+          "y": 894
+        },
+        "english-1": {
+          "y": 927
+        },
+        "big-2": {
+          "size": 44,
+          "y": 1002
+        },
+        "english-2": {
+          "y": 1041
+        },
+        "small-9": {
+          "y": 1078
+        },
+        "script-1": {
+          "font": "MZ Narrow 07"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Hadassah Bold (classic sefer)",
+      "note": "Classic heavy sefer-style headline, heavy narrow name",
+      "swatch": "#4a2a12",
+      "set": {
+        "big-0": {
+          "font": "Hadassah Bold",
+          "y": 442
+        },
+        "headline": {
+          "font": "Hadassah Bold",
+          "y": 538
+        },
+        "small-4": {
+          "y": 661
+        },
+        "name-1": {
+          "font": "MZ Narrow 03",
+          "size": 73,
+          "y": 709
+        },
+        "small-5": {
+          "y": 755
+        },
+        "small-7": {
+          "y": 818
+        },
+        "big-1": {
+          "size": 42,
+          "y": 853
+        },
+        "small-6": {
+          "y": 895
+        },
+        "english-1": {
+          "y": 928
+        },
+        "big-2": {
+          "size": 42,
+          "y": 1003
+        },
+        "english-2": {
+          "y": 1042
+        },
+        "small-9": {
+          "y": 1079
+        },
+        "script-1": {
+          "font": "MZ Narrow 03"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "MZ Light 17 (thin)",
+      "note": "Thin light headline, heavy narrow name",
+      "swatch": "#4a2a12",
+      "set": {
+        "big-0": {
+          "font": "MZ Light 17",
+          "size": 108,
+          "y": 429
+        },
+        "headline": {
+          "font": "MZ Light 17",
+          "size": 166,
+          "y": 515
+        },
+        "small-4": {
+          "y": 663
+        },
+        "name-1": {
+          "font": "MZ Narrow 01",
+          "y": 710,
+          "size": 78
+        },
+        "small-5": {
+          "y": 758
+        },
+        "small-7": {
+          "y": 820
+        },
+        "big-1": {
+          "size": 42,
+          "y": 855
+        },
+        "small-6": {
+          "y": 897
+        },
+        "english-1": {
+          "y": 930
+        },
+        "big-2": {
+          "size": 42,
+          "y": 1004
+        },
+        "english-2": {
+          "y": 1043
+        },
+        "small-9": {
+          "y": 1080
+        },
+        "script-1": {
+          "font": "MZ Narrow 01"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "MZ Brush 05 (brush)",
+      "note": "Brush headline like his bfc brush cards, heavy narrow name",
+      "swatch": "#4a2a12",
+      "set": {
+        "big-0": {
+          "font": "MZ Brush 05",
+          "y": 413
+        },
+        "headline": {
+          "font": "MZ Brush 05",
+          "y": 487
+        },
+        "small-4": {
+          "y": 629
+        },
+        "name-1": {
+          "size": 73,
+          "y": 679,
+          "font": "MZ Narrow 07"
+        },
+        "small-5": {
+          "y": 725
+        },
+        "small-7": {
+          "y": 798
+        },
+        "big-1": {
+          "size": 42,
+          "y": 833
+        },
+        "small-6": {
+          "y": 875
+        },
+        "english-1": {
+          "y": 908
+        },
+        "big-2": {
+          "size": 42,
+          "y": 991
+        },
+        "english-2": {
+          "y": 1030
+        },
+        "small-9": {
+          "y": 1067
+        },
+        "script-1": {
+          "font": "MZ Narrow 07"
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "MZ Tall 02 (tall)",
+      "note": "Tall headline like his mechiten cards, heavy narrow name",
+      "swatch": "#4a2a12",
+      "set": {
+        "big-0": {
+          "font": "MZ Tall 02",
+          "size": 119,
+          "y": 428
+        },
+        "headline": {
+          "font": "MZ Tall 02",
+          "size": 183,
+          "y": 523
+        },
+        "small-4": {
+          "y": 671
+        },
+        "name-1": {
+          "font": "MZ Narrow 01",
+          "y": 718,
+          "size": 78
+        },
+        "small-5": {
+          "y": 766
+        },
+        "small-7": {
+          "y": 826
+        },
+        "big-1": {
+          "size": 42,
+          "y": 861
+        },
+        "small-6": {
+          "y": 903
+        },
+        "english-1": {
+          "y": 936
+        },
+        "big-2": {
+          "size": 42,
+          "y": 1007
+        },
+        "english-2": {
+          "y": 1046
+        },
+        "small-9": {
+          "y": 1083
+        },
+        "script-1": {
+          "font": "MZ Narrow 01"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Near-black brown",
+      "note": "All the text a shade darker, like the box leather.",
+      "swatch": "#2e1c10",
+      "set": {
+        "headline": {
+          "color": "#2e1c10"
+        },
+        "script-1": {
+          "color": "#2e1c10"
+        },
+        "small-2": {
+          "color": "#2a1a0f"
+        },
+        "small-3": {
+          "color": "#2a1a0f"
+        },
+        "small-4": {
+          "color": "#2a1a0f"
+        },
+        "small-5": {
+          "color": "#2a1a0f"
+        },
+        "small-7": {
+          "color": "#2a1a0f"
+        },
+        "big-1": {
+          "color": "#2a1a0f"
+        },
+        "small-6": {
+          "color": "#2a1a0f"
+        },
+        "english-1": {
+          "color": "#2a1a0f"
+        },
+        "english-2": {
+          "color": "#2a1a0f"
+        },
+        "small-9": {
+          "color": "#2a1a0f"
+        },
+        "big-0": {
+          "color": "#2e1c10"
+        },
+        "name-1": {
+          "color": "#2e1c10"
+        },
+        "big-2": {
+          "color": "#2e1c10"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Dark honey brown",
+      "note": "A little warmer and lighter, like the fur tips; still one hue.",
+      "swatch": "#5a3516",
+      "set": {
+        "headline": {
+          "color": "#5a3516"
+        },
+        "script-1": {
+          "color": "#5a3516"
+        },
+        "small-2": {
+          "color": "#4a2c14"
+        },
+        "small-3": {
+          "color": "#4a2c14"
+        },
+        "small-4": {
+          "color": "#4a2c14"
+        },
+        "small-5": {
+          "color": "#4a2c14"
+        },
+        "small-7": {
+          "color": "#4a2c14"
+        },
+        "big-1": {
+          "color": "#4a2c14"
+        },
+        "small-6": {
+          "color": "#4a2c14"
+        },
+        "english-1": {
+          "color": "#4a2c14"
+        },
+        "english-2": {
+          "color": "#4a2c14"
+        },
+        "small-9": {
+          "color": "#4a2c14"
+        },
+        "big-0": {
+          "color": "#5a3516"
+        },
+        "name-1": {
+          "color": "#5a3516"
+        },
+        "big-2": {
+          "color": "#5a3516"
+        }
+      }
+    }
+  ],
+  "card_size": [
+    0.614,
+    0.713
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      419,
+      282,
+      964,
+      1190
+    ],
+    "block": [
+      [
+        35,
+        820,
+        439,
+        1292
+      ],
+      [
+        742,
+        55,
+        1032,
+        234
+      ],
+      [
+        525,
+        1210,
+        997,
+        1260
+      ]
+    ],
+    "cx": 692
+  }
 }
