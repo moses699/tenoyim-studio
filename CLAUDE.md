@@ -31,7 +31,7 @@ To make NEW designs end to end (picture, gates, text, checker) without Moshe in 
 - `designs/<ID>/notes/*.md`: voice notes saved from the website (Save note button), one file per note. Read them before changing a design; when you carry one out, add a row to changes.md quoting the note.
 - `fonts/catalog.json`: every font that can be used. Use only these names.
 - `RULES.md`: the design rules learned so far. Read it before changing anything, and follow it.
-- `index.html`: the studio page (don't edit it).
+- `index.html` + `editor.js` + `wordsets.json`: the studio page, its editor and standard words. Change them ONLY when Moshe or Yaakov asks for a studio change (a button, a setting, how the page works); test the page before pushing and keep every existing feature working.
 
 ## How to make a change
 1. Find the design (`D1`, `E1`, ...) and the line(s) he means. He may describe a line by its words, by its id
@@ -59,7 +59,7 @@ To make NEW designs end to end (picture, gates, text, checker) without Moshe in 
 - Upload it as `designs/<ID>/designer-version.png`, add a row in `changes.md` saying so, with his notes.
 
 ## Never
-- Never delete a design, a background or a font. Never touch `index.html`.
+- Never delete a design, a background or a font. Never touch `index.html` / `editor.js` unless Moshe or Yaakov asked for a studio change.
 - Never copy the competitor's designs (`competitor_link` is for the concept only: a real object, one thing in front,
   a big two-line headline, text in tiers).
 
