@@ -1,6 +1,6 @@
 """TENOYIM stack with real GROUPS (S5): his order (D1/tenoyim study) - opening, the couple, 'שמחת' small over a big 'תנאים' (T9),
 day + date, hall + time, the families. Names in a second face nf (L90.3). One hue (C1). Free room shared between groups."""
-def stack(p, hs, C, top, bottom, mid=48, name=62, fam=54, nf=None, gin=10, small_ratio=0.45, drop=(), widths=None, time_in_date=False, kallah_name=False, chassan='יוסף נ״י', kallah='מרים תחי׳', families='כהן ושטערן', hall='באולם ארמון'):
+def stack(p, hs, C, top, bottom, mid=48, name=62, fam=54, nf=None, gin=10, small_ratio=0.45, drop=(), widths=None, time_in_date=False, kallah_name=False, chassan='יוסף נ״י', kallah='מרים תחי׳', families='כהן ושטערן', hall='באולם ארמון', mechuten='דוד שטערן'):
     hf, reg, bold = p
     nf = nf or bold
     L = lambda i, t, f, sz, col, role='small', **k: dict(id=i, role=role, text=t, font=f, size=sz, color=col, **k)
@@ -10,7 +10,8 @@ def stack(p, hs, C, top, bottom, mid=48, name=62, fam=54, nf=None, gin=10, small
         [L('small-a', 'בשמחת אירוסי בננו החתן', reg, 27, C['ink']),
          L('name-1', chassan, nf, name, C['head'], 'big', letter_spacing=0),
          *([L('small-b', 'עב״ג הכלה', reg, 27, C['ink']), L('name-2', kallah, nf, name, C['head'], 'big', letter_spacing=0)] if kallah_name else
-           [L('big-2', 'עב״ג הכלה ' + kallah, bold, 36, C['ink'], 'big')])],
+           [L('big-2', 'עב״ג הכלה ' + kallah, bold, 36, C['ink'], 'big')]),
+         L('small-c', 'בת מחותנינו מו״ה ' + mechuten + ' הי״ו', reg, 27, C['ink'])],   # L118: the other side's father; drop=('small-c',) leaves it out
         [L('script-0', 'שמחת', hf, round(small_ratio * hs), C['head'], 'script'),
          L('headline', 'תנאים', hf, hs, C['head'], 'headline', line_height=0.95)],
         [L('small-4', 'שתתקיים אי״ה בשעה טובה ומוצלחת', reg, 26, C['ink']),

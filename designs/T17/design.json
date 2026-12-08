@@ -43,7 +43,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#33212c",
-   "y": 276,
+   "y": 270,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -56,7 +56,7 @@
    "size": 64,
    "color": "#4c2a3c",
    "letter_spacing": 0,
-   "y": 326,
+   "y": 319,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -68,7 +68,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#33212c",
-   "y": 380,
+   "y": 373,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -81,7 +81,19 @@
    "size": 64,
    "color": "#4c2a3c",
    "letter_spacing": 0,
-   "y": 427,
+   "y": 419,
+   "x": 668,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-c",
+   "role": "small",
+   "text": "בת מחותנינו מו״ה דוד שטערן הי״ו",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#33212c",
+   "y": 459,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -93,7 +105,7 @@
    "font": "Frank Ruhl Libre Black",
    "size": 112,
    "color": "#4c2a3c",
-   "y": 523,
+   "y": 543,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -106,7 +118,7 @@
    "size": 193,
    "color": "#4c2a3c",
    "line_height": 0.95,
-   "y": 628,
+   "y": 648,
    "x": 668,
    "align": "center"
   },
@@ -117,7 +129,7 @@
    "font": "David Libre Bold",
    "size": 52,
    "color": "#33212c",
-   "y": 755,
+   "y": 769,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -129,7 +141,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#33212c",
-   "y": 795,
+   "y": 809,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -142,7 +154,7 @@
    "size": 27,
    "color": "#33212c",
    "dir": "ltr",
-   "y": 832,
+   "y": 845,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -154,7 +166,7 @@
    "font": "David Libre Bold",
    "size": 52,
    "color": "#33212c",
-   "y": 914,
+   "y": 921,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -167,7 +179,7 @@
    "size": 27,
    "color": "#33212c",
    "dir": "ltr",
-   "y": 966,
+   "y": 973,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -179,7 +191,7 @@
    "font": "David Libre Medium",
    "size": 25,
    "color": "#33212c",
-   "y": 1034,
+   "y": 1035,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -205,22 +217,49 @@
    "note": "Our new thin tall headline; names in MZ Mix 038",
    "swatch": "#4c2a3c",
    "set": {
+    "small-a": {
+     "y": 268
+    },
     "name-1": {
      "font": "MZ Mix 038",
-     "size": 61.1
+     "size": 61.1,
+     "y": 316
+    },
+    "small-b": {
+     "y": 370
     },
     "name-2": {
      "font": "MZ Mix 038",
-     "size": 61.7
+     "size": 61.7,
+     "y": 416
     },
     "script-0": {
      "font": "MZ Tall 02",
      "size": 147.8,
-     "y": 505.0
+     "y": 527
     },
     "headline": {
      "font": "MZ Tall 02",
-     "size": 248.4
+     "size": 248.4,
+     "y": 650
+    },
+    "big-3": {
+     "y": 772
+    },
+    "small-5": {
+     "y": 812
+    },
+    "english-1": {
+     "y": 849
+    },
+    "big-4": {
+     "y": 922
+    },
+    "english-2": {
+     "y": 974
+    },
+    "small-8": {
+     "y": 1034
     },
     "script-1": {
      "font": "MZ Mix 038",
@@ -234,22 +273,46 @@
    "note": "Our new tall sefer headline; names in MZ Heavy 03",
    "swatch": "#4c2a3c",
    "set": {
+    "small-a": {
+     "y": 269
+    },
     "name-1": {
      "font": "MZ Heavy 03",
-     "size": 55.5
+     "size": 55.5,
+     "y": 317
+    },
+    "small-b": {
+     "y": 371
     },
     "name-2": {
      "font": "MZ Heavy 03",
-     "size": 57.0
+     "size": 57.0,
+     "y": 416
     },
     "script-0": {
      "font": "MZ Mix 051",
      "size": 134.4,
-     "y": 510.0
+     "y": 532
     },
     "headline": {
      "font": "MZ Mix 051",
-     "size": 222.7
+     "size": 222.7,
+     "y": 649
+    },
+    "big-3": {
+     "y": 770
+    },
+    "small-5": {
+     "y": 810
+    },
+    "english-1": {
+     "y": 847
+    },
+    "big-4": {
+     "y": 922
+    },
+    "english-2": {
+     "y": 974
     },
     "script-1": {
      "font": "MZ Heavy 03",
@@ -299,41 +362,44 @@
    "swatch": "#4c2a3c",
    "set": {
     "small-a": {
-     "y": 272
+     "y": 266
     },
     "name-1": {
-     "y": 322
+     "y": 315
     },
     "small-b": {
-     "y": 376
+     "y": 369
     },
     "name-2": {
-     "y": 423
+     "y": 415
+    },
+    "small-c": {
+     "y": 455
     },
     "script-0": {
      "font": "Drugulin CLM Bold",
      "size": 136,
-     "y": 521
+     "y": 541
     },
     "headline": {
      "font": "Drugulin CLM Bold",
      "size": 235,
-     "y": 635
+     "y": 655
     },
     "big-3": {
-     "y": 761
+     "y": 775
     },
     "small-5": {
-     "y": 801
+     "y": 815
     },
     "english-1": {
-     "y": 838
+     "y": 851
     },
     "big-4": {
-     "y": 918
+     "y": 925
     },
     "english-2": {
-     "y": 970
+     "y": 977
     }
    }
   },
@@ -344,41 +410,47 @@
    "swatch": "#4c2a3c",
    "set": {
     "small-a": {
-     "y": 280
+     "y": 274
     },
     "name-1": {
-     "y": 330
+     "y": 323
     },
     "small-b": {
-     "y": 384
+     "y": 377
     },
     "name-2": {
-     "y": 431
+     "y": 424
+    },
+    "small-c": {
+     "y": 463
     },
     "script-0": {
      "font": "Hadassah Bold",
      "size": 99,
-     "y": 541
+     "y": 561
     },
     "headline": {
      "font": "Hadassah Bold",
      "size": 170,
-     "y": 643
+     "y": 663
     },
     "big-3": {
-     "y": 745
+     "y": 759
     },
     "small-5": {
-     "y": 785
+     "y": 799
     },
     "english-1": {
-     "y": 822
+     "y": 835
     },
     "big-4": {
-     "y": 910
+     "y": 917
     },
     "english-2": {
-     "y": 962
+     "y": 969
+    },
+    "small-8": {
+     "y": 1034
     }
    }
   },
@@ -389,41 +461,44 @@
    "swatch": "#4c2a3c",
    "set": {
     "small-a": {
-     "y": 272
+     "y": 266
     },
     "name-1": {
-     "y": 322
+     "y": 315
     },
     "small-b": {
-     "y": 376
+     "y": 369
     },
     "name-2": {
-     "y": 423
+     "y": 416
+    },
+    "small-c": {
+     "y": 455
     },
     "script-0": {
      "font": "Keter YG Bold",
      "size": 118,
-     "y": 525
+     "y": 545
     },
     "headline": {
      "font": "Keter YG Bold",
      "size": 204,
-     "y": 641
+     "y": 661
     },
     "big-3": {
-     "y": 761
+     "y": 775
     },
     "small-5": {
-     "y": 801
+     "y": 815
     },
     "english-1": {
-     "y": 838
+     "y": 851
     },
     "big-4": {
-     "y": 918
+     "y": 925
     },
     "english-2": {
-     "y": 970
+     "y": 977
     }
    }
   },
@@ -434,41 +509,44 @@
    "swatch": "#4c2a3c",
    "set": {
     "small-a": {
-     "y": 267
+     "y": 261
     },
     "name-1": {
-     "y": 317
+     "y": 310
     },
     "small-b": {
-     "y": 371
+     "y": 364
     },
     "name-2": {
-     "y": 418
+     "y": 410
+    },
+    "small-c": {
+     "y": 450
     },
     "script-0": {
      "font": "Karantina Bold",
      "size": 139,
-     "y": 509
+     "y": 529
     },
     "headline": {
      "font": "Karantina Bold",
      "size": 240,
-     "y": 632
+     "y": 652
     },
     "big-3": {
-     "y": 772
+     "y": 786
     },
     "small-5": {
-     "y": 812
+     "y": 826
     },
     "english-1": {
-     "y": 849
+     "y": 862
     },
     "big-4": {
-     "y": 923
+     "y": 930
     },
     "english-2": {
-     "y": 975
+     "y": 982
     }
    }
   },
@@ -479,41 +557,44 @@
    "swatch": "#4c2a3c",
    "set": {
     "small-a": {
-     "y": 274
+     "y": 268
     },
     "name-1": {
-     "y": 324
+     "y": 317
     },
     "small-b": {
-     "y": 378
+     "y": 371
     },
     "name-2": {
-     "y": 425
+     "y": 418
+    },
+    "small-c": {
+     "y": 457
     },
     "script-0": {
      "font": "Frank Ruhl Libre Light",
      "size": 118,
-     "y": 522
+     "y": 542
     },
     "headline": {
      "font": "Frank Ruhl Libre Light",
      "size": 204,
-     "y": 630
+     "y": 650
     },
     "big-3": {
-     "y": 757
+     "y": 770
     },
     "small-5": {
-     "y": 797
+     "y": 810
     },
     "english-1": {
-     "y": 834
+     "y": 847
     },
     "big-4": {
-     "y": 916
+     "y": 923
     },
     "english-2": {
-     "y": 968
+     "y": 974
     }
    }
   },

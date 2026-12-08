@@ -18,7 +18,7 @@
    "font": "David Libre Medium",
    "size": 25,
    "color": "#2e2a24",
-   "y": 228,
+   "y": 213,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -30,7 +30,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#2e2a24",
-   "y": 270,
+   "y": 254,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -42,7 +42,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#2e2a24",
-   "y": 305,
+   "y": 289,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -54,7 +54,7 @@
    "font": "David Libre Bold",
    "size": 38,
    "color": "#2e2a24",
-   "y": 360,
+   "y": 342,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -66,7 +66,19 @@
    "font": "David Libre Bold",
    "size": 38,
    "color": "#2e2a24",
-   "y": 406,
+   "y": 388,
+   "x": 545,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-c",
+   "role": "small",
+   "text": "בת מחותנינו מו״ה דוד שטערן הי״ו",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#2e2a24",
+   "y": 421,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -78,7 +90,7 @@
    "font": "Hadassah Bold",
    "size": 202,
    "color": "#1f4a35",
-   "y": 600,
+   "y": 614,
    "line_height": 0.92,
    "x": 545,
    "align": "center"
@@ -90,7 +102,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#2e2a24",
-   "y": 782,
+   "y": 794,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -102,7 +114,7 @@
    "font": "David Libre Bold",
    "size": 44,
    "color": "#735521",
-   "y": 832,
+   "y": 843,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -114,7 +126,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#2e2a24",
-   "y": 874,
+   "y": 885,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -126,7 +138,7 @@
    "font": "David Libre Medium",
    "size": 28,
    "color": "#2e2a24",
-   "y": 908,
+   "y": 919,
    "dir": "ltr",
    "x": 545,
    "align": "center",
@@ -139,7 +151,7 @@
    "font": "David Libre Bold",
    "size": 44,
    "color": "#735521",
-   "y": 964,
+   "y": 974,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -151,7 +163,7 @@
    "font": "David Libre Medium",
    "size": 28,
    "color": "#2e2a24",
-   "y": 1006,
+   "y": 1016,
    "dir": "ltr",
    "x": 545,
    "align": "center",
@@ -164,7 +176,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#2e2a24",
-   "y": 1042,
+   "y": 1051,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -176,7 +188,7 @@
    "font": "David Libre Medium",
    "size": 25,
    "color": "#2e2a24",
-   "y": 1084,
+   "y": 1092,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -188,7 +200,7 @@
    "font": "Hadassah Bold",
    "size": 54,
    "color": "#1f4a35",
-   "y": 1130,
+   "y": 1138,
    "x": 545,
    "align": "center",
    "line_height": 1.2
@@ -237,7 +249,32 @@
    "set": {
     "headline": {
      "font": "MZ Tall 08",
-     "size": 214.1
+     "size": 214.1,
+     "y": 613
+    },
+    "small-4": {
+     "y": 795
+    },
+    "big-3": {
+     "y": 844
+    },
+    "small-5": {
+     "y": 886
+    },
+    "english-1": {
+     "y": 920
+    },
+    "big-4": {
+     "y": 975
+    },
+    "english-2": {
+     "y": 1017
+    },
+    "small-6": {
+     "y": 1052
+    },
+    "small-7": {
+     "y": 1093
     },
     "script-1": {
      "font": "David Libre Bold",
@@ -288,9 +325,31 @@
    "note": "Round heavy display: friendly.",
    "swatch": "#1f4a35",
    "set": {
+    "big-1": {
+     "y": 343
+    },
+    "big-2": {
+     "y": 389
+    },
+    "small-c": {
+     "y": 422
+    },
     "headline": {
      "font": "Suez One",
-     "size": 205
+     "size": 205,
+     "y": 613
+    },
+    "small-4": {
+     "y": 795
+    },
+    "big-3": {
+     "y": 844
+    },
+    "small-6": {
+     "y": 1052
+    },
+    "small-7": {
+     "y": 1093
     },
     "script-1": {
      "font": "Suez One"

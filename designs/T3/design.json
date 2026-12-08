@@ -30,7 +30,7 @@
    "font": "Frank Ruhl Libre Medium",
    "size": 26,
    "color": "#3a2414",
-   "y": 215,
+   "y": 214,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -42,7 +42,7 @@
    "font": "Frank Ruhl Libre Medium",
    "size": 27,
    "color": "#3a2414",
-   "y": 276,
+   "y": 269,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -55,7 +55,7 @@
    "size": 55,
    "color": "#5a3416",
    "letter_spacing": 0,
-   "y": 324,
+   "y": 317,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -67,7 +67,7 @@
    "font": "Frank Ruhl Libre Medium",
    "size": 27,
    "color": "#3a2414",
-   "y": 378,
+   "y": 370,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -80,7 +80,19 @@
    "size": 55,
    "color": "#5a3416",
    "letter_spacing": 0,
-   "y": 425,
+   "y": 416,
+   "x": 648,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-c",
+   "role": "small",
+   "text": "בת מחותנינו מו״ה דוד שטערן הי״ו",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#3a2414",
+   "y": 455,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -92,7 +104,7 @@
    "font": "Lulav CLM",
    "size": 92,
    "color": "#5a3416",
-   "y": 519,
+   "y": 540,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -105,7 +117,7 @@
    "size": 158,
    "color": "#5a3416",
    "line_height": 0.95,
-   "y": 626,
+   "y": 646,
    "x": 648,
    "align": "center"
   },
@@ -116,7 +128,7 @@
    "font": "Frank Ruhl Libre Bold",
    "size": 52,
    "color": "#3a2414",
-   "y": 738,
+   "y": 753,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -128,7 +140,7 @@
    "font": "Frank Ruhl Libre Medium",
    "size": 27,
    "color": "#3a2414",
-   "y": 783,
+   "y": 797,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -141,7 +153,7 @@
    "size": 27,
    "color": "#3a2414",
    "dir": "ltr",
-   "y": 821,
+   "y": 834,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -153,7 +165,7 @@
    "font": "Frank Ruhl Libre Bold",
    "size": 52,
    "color": "#3a2414",
-   "y": 903,
+   "y": 910,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -166,7 +178,7 @@
    "size": 27,
    "color": "#3a2414",
    "dir": "ltr",
-   "y": 955,
+   "y": 962,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -178,7 +190,7 @@
    "font": "Frank Ruhl Libre Medium",
    "size": 25,
    "color": "#3a2414",
-   "y": 1018,
+   "y": 1019,
    "x": 648,
    "align": "center",
    "line_height": 1.2
@@ -236,20 +248,35 @@
    "set": {
     "name-1": {
      "font": "MZ Mix 038",
-     "size": 46.4
+     "size": 46.4,
+     "y": 316
+    },
+    "small-b": {
+     "y": 369
     },
     "name-2": {
      "font": "MZ Mix 038",
-     "size": 43.1
+     "size": 43.1,
+     "y": 415
+    },
+    "small-c": {
+     "y": 451
     },
     "script-0": {
      "font": "MZ Narrow 01",
      "size": 156.4,
-     "y": 492.0
+     "y": 517
     },
     "headline": {
      "font": "MZ Narrow 01",
-     "size": 174.4
+     "size": 174.4,
+     "y": 647
+    },
+    "english-1": {
+     "y": 835
+    },
+    "big-4": {
+     "y": 911
     },
     "script-1": {
      "font": "MZ Mix 038",
@@ -265,20 +292,37 @@
    "set": {
     "name-1": {
      "font": "MZ Display 09",
-     "size": 52.8
+     "size": 52.8,
+     "y": 315
+    },
+    "small-b": {
+     "y": 369
     },
     "name-2": {
      "font": "MZ Display 09",
-     "size": 52.7
+     "size": 52.7,
+     "y": 415
     },
     "script-0": {
      "font": "MZ Mix 051",
      "size": 142.5,
-     "y": 509.0
+     "y": 530
     },
     "headline": {
      "font": "MZ Mix 051",
      "size": 205.4
+    },
+    "big-3": {
+     "y": 754
+    },
+    "small-5": {
+     "y": 798
+    },
+    "english-1": {
+     "y": 836
+    },
+    "big-4": {
+     "y": 911
     },
     "script-1": {
      "font": "MZ Display 09",
@@ -300,41 +344,44 @@
    "swatch": "#5a3416",
    "set": {
     "small-a": {
-     "y": 269
+     "y": 263
     },
     "name-1": {
-     "y": 317
+     "y": 310
     },
     "small-b": {
-     "y": 371
+     "y": 363
     },
     "name-2": {
-     "y": 418
+     "y": 409
+    },
+    "small-c": {
+     "y": 448
     },
     "script-0": {
      "font": "Karantina Bold",
      "size": 133,
-     "y": 502
+     "y": 523
     },
     "headline": {
      "font": "Karantina Bold",
      "size": 230,
-     "y": 621
+     "y": 641
     },
     "big-3": {
-     "y": 752
+     "y": 767
     },
     "small-5": {
-     "y": 797
+     "y": 811
     },
     "english-1": {
-     "y": 835
+     "y": 848
     },
     "big-4": {
-     "y": 910
+     "y": 917
     },
     "english-2": {
-     "y": 962
+     "y": 968
     }
    }
   },
@@ -345,124 +392,37 @@
    "swatch": "#5a3416",
    "set": {
     "small-a": {
-     "y": 282
-    },
-    "name-1": {
-     "y": 330
-    },
-    "small-b": {
-     "y": 384
-    },
-    "name-2": {
-     "y": 431
-    },
-    "script-0": {
-     "font": "Yehuda CLM Bold",
-     "size": 100,
-     "y": 528
-    },
-    "headline": {
-     "font": "Yehuda CLM Bold",
-     "size": 172
-    },
-    "big-3": {
-     "y": 726
-    },
-    "small-5": {
-     "y": 771
-    },
-    "english-1": {
-     "y": 809
-    },
-    "big-4": {
-     "y": 897
-    },
-    "english-2": {
-     "y": 949
-    }
-   }
-  },
-  {
-   "id": "F4",
-   "label": "Yehuda Light (thin round)",
-   "note": "Thin round letters",
-   "swatch": "#5a3416",
-   "set": {
-    "small-a": {
-     "y": 282
-    },
-    "name-1": {
-     "y": 330
-    },
-    "small-b": {
-     "y": 384
-    },
-    "name-2": {
-     "y": 431
-    },
-    "script-0": {
-     "font": "Yehuda CLM Light",
-     "size": 100,
-     "y": 528
-    },
-    "headline": {
-     "font": "Yehuda CLM Light",
-     "size": 173,
-     "y": 625
-    },
-    "big-3": {
-     "y": 726
-    },
-    "small-5": {
-     "y": 771
-    },
-    "english-1": {
-     "y": 809
-    },
-    "big-4": {
-     "y": 897
-    },
-    "english-2": {
-     "y": 949
-    }
-   }
-  },
-  {
-   "id": "F5",
-   "label": "Keter (square sefer)",
-   "note": "Square sefer letters",
-   "swatch": "#5a3416",
-   "set": {
-    "small-a": {
      "y": 275
     },
     "name-1": {
      "y": 323
     },
     "small-b": {
-     "y": 377
+     "y": 376
     },
     "name-2": {
-     "y": 424
+     "y": 422
+    },
+    "small-c": {
+     "y": 462
     },
     "script-0": {
-     "font": "Keter YG Bold",
-     "size": 112,
-     "y": 517
+     "font": "Yehuda CLM Bold",
+     "size": 100,
+     "y": 549
     },
     "headline": {
-     "font": "Keter YG Bold",
-     "size": 193,
-     "y": 629
+     "font": "Yehuda CLM Bold",
+     "size": 172
     },
     "big-3": {
      "y": 741
     },
     "small-5": {
-     "y": 786
+     "y": 785
     },
     "english-1": {
-     "y": 824
+     "y": 822
     },
     "big-4": {
      "y": 904
@@ -473,47 +433,146 @@
    }
   },
   {
+   "id": "F4",
+   "label": "Yehuda Light (thin round)",
+   "note": "Thin round letters",
+   "swatch": "#5a3416",
+   "set": {
+    "small-a": {
+     "y": 275
+    },
+    "name-1": {
+     "y": 323
+    },
+    "small-b": {
+     "y": 376
+    },
+    "name-2": {
+     "y": 422
+    },
+    "small-c": {
+     "y": 462
+    },
+    "script-0": {
+     "font": "Yehuda CLM Light",
+     "size": 100,
+     "y": 549
+    },
+    "headline": {
+     "font": "Yehuda CLM Light",
+     "size": 173,
+     "y": 645
+    },
+    "big-3": {
+     "y": 741
+    },
+    "small-5": {
+     "y": 785
+    },
+    "english-1": {
+     "y": 822
+    },
+    "big-4": {
+     "y": 904
+    },
+    "english-2": {
+     "y": 956
+    }
+   }
+  },
+  {
+   "id": "F5",
+   "label": "Keter (square sefer)",
+   "note": "Square sefer letters",
+   "swatch": "#5a3416",
+   "set": {
+    "small-a": {
+     "y": 268
+    },
+    "name-1": {
+     "y": 316
+    },
+    "small-b": {
+     "y": 369
+    },
+    "name-2": {
+     "y": 415
+    },
+    "small-c": {
+     "y": 454
+    },
+    "script-0": {
+     "font": "Keter YG Bold",
+     "size": 112,
+     "y": 538
+    },
+    "headline": {
+     "font": "Keter YG Bold",
+     "size": 193,
+     "y": 649
+    },
+    "big-3": {
+     "y": 756
+    },
+    "small-5": {
+     "y": 800
+    },
+    "english-1": {
+     "y": 837
+    },
+    "big-4": {
+     "y": 911
+    },
+    "english-2": {
+     "y": 963
+    }
+   }
+  },
+  {
    "id": "F6",
    "label": "Frank Ruhl Black (sefer)",
    "note": "Heavy sefer letters",
    "swatch": "#5a3416",
    "set": {
     "small-a": {
-     "y": 278
+     "y": 271
     },
     "name-1": {
-     "y": 326
+     "y": 319
     },
     "small-b": {
-     "y": 380
+     "y": 372
     },
     "name-2": {
-     "y": 427
+     "y": 418
+    },
+    "small-c": {
+     "y": 457
     },
     "script-0": {
      "font": "Frank Ruhl Libre Black",
      "size": 106,
-     "y": 516
+     "y": 537
     },
     "headline": {
      "font": "Frank Ruhl Libre Black",
      "size": 182,
-     "y": 618
+     "y": 638
     },
     "big-3": {
-     "y": 735
+     "y": 750
     },
     "small-5": {
-     "y": 780
+     "y": 794
     },
     "english-1": {
-     "y": 818
+     "y": 831
     },
     "big-4": {
-     "y": 901
+     "y": 908
     },
     "english-2": {
-     "y": 953
+     "y": 960
     }
    }
   },
@@ -566,6 +625,9 @@
      "color": "#2a2220"
     },
     "small-8": {
+     "color": "#2a2220"
+    },
+    "small-c": {
      "color": "#2a2220"
     }
    }

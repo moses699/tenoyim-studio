@@ -19,7 +19,7 @@
    "font": "David Libre Medium",
    "size": 24,
    "color": "#3e443b",
-   "y": 354,
+   "y": 320,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -31,7 +31,7 @@
    "font": "David Libre Medium",
    "size": 24,
    "color": "#3e443b",
-   "y": 384,
+   "y": 350,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -43,7 +43,7 @@
    "font": "David Libre Medium",
    "size": 25,
    "color": "#3e443b",
-   "y": 421,
+   "y": 387,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -56,7 +56,7 @@
    "size": 64,
    "color": "#4a5146",
    "letter_spacing": 0,
-   "y": 469,
+   "y": 435,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -68,7 +68,7 @@
    "font": "David Libre Medium",
    "size": 25,
    "color": "#3e443b",
-   "y": 537,
+   "y": 503,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -81,7 +81,19 @@
    "size": 64,
    "color": "#4a5146",
    "letter_spacing": 0,
-   "y": 582,
+   "y": 548,
+   "x": 668,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-c",
+   "role": "small",
+   "text": "בת מחותנינו מו״ה אברהם שטיין הי״ו",
+   "font": "David Libre Medium",
+   "size": 25,
+   "color": "#3e443b",
+   "y": 590,
    "x": 668,
    "align": "center",
    "line_height": 1.2
@@ -201,20 +213,23 @@
    "swatch": "#4a5146",
    "set": {
     "small-a": {
-     "y": 430
+     "y": 396
     },
     "name-1": {
      "font": "Frank Ruhl Libre Black",
      "size": 70,
-     "y": 476
+     "y": 442
     },
     "small-b": {
-     "y": 533
+     "y": 499
     },
     "name-2": {
      "font": "Frank Ruhl Libre Black",
      "size": 70,
-     "y": 576
+     "y": 542
+    },
+    "small-c": {
+     "y": 586
     },
     "script-0": {
      "font": "MZ Mix 060",
@@ -248,18 +263,21 @@
    "swatch": "#4a5146",
    "set": {
     "small-a": {
-     "y": 420
+     "y": 386
     },
     "name-1": {
      "size": 75,
-     "y": 472
+     "y": 438
     },
     "small-b": {
-     "y": 547
+     "y": 513
     },
     "name-2": {
      "size": 75,
-     "y": 596
+     "y": 562
+    },
+    "small-c": {
+     "y": 607
     },
     "script-0": {
      "font": "MZ Sefer 09",
@@ -300,18 +318,21 @@
    "swatch": "#4a5146",
    "set": {
     "small-a": {
-     "y": 416
+     "y": 382
     },
     "name-1": {
      "size": 75,
-     "y": 468
+     "y": 434
     },
     "small-b": {
-     "y": 543
+     "y": 509
     },
     "name-2": {
      "size": 75,
-     "y": 592
+     "y": 558
+    },
+    "small-c": {
+     "y": 603
     },
     "script-0": {
      "font": "MZ Light 05",
@@ -352,20 +373,23 @@
    "swatch": "#4a5146",
    "set": {
     "small-a": {
-     "y": 418
+     "y": 384
     },
     "name-1": {
      "font": "MZ Narrow 07",
      "size": 75,
-     "y": 471
+     "y": 437
     },
     "small-b": {
-     "y": 541
+     "y": 507
     },
     "name-2": {
      "font": "MZ Narrow 07",
      "size": 75,
-     "y": 591
+     "y": 557
+    },
+    "small-c": {
+     "y": 603
     },
     "script-0": {
      "font": "MZ Light 17",
@@ -407,19 +431,22 @@
    "swatch": "#4a5146",
    "set": {
     "small-a": {
-     "y": 416
+     "y": 382
     },
     "name-1": {
      "font": "MZ Narrow 07",
      "size": 75
     },
     "small-b": {
-     "y": 539
+     "y": 505
     },
     "name-2": {
      "font": "MZ Narrow 07",
      "size": 75,
-     "y": 589
+     "y": 555
+    },
+    "small-c": {
+     "y": 601
     },
     "script-0": {
      "font": "MZ Mix 051",
@@ -501,6 +528,9 @@
     },
     "english-2": {
      "color": "#4e4136"
+    },
+    "small-c": {
+     "color": "#4e4136"
     }
    }
   },
@@ -551,6 +581,9 @@
     },
     "english-2": {
      "color": "#26211d"
+    },
+    "small-c": {
+     "color": "#26211d"
     }
    }
   }
@@ -576,12 +609,6 @@
    ],
    [
     800,
-    60,
-    1080,
-    340
-   ],
-   [
-    800,
     1036,
     1080,
     1360
@@ -591,6 +618,18 @@
     1165,
     1080,
     1360
+   ],
+   [
+    780,
+    60,
+    1080,
+    260
+   ],
+   [
+    900,
+    260,
+    1080,
+    380
    ]
   ],
   "cx": 668

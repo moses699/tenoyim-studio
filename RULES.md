@@ -562,3 +562,12 @@ L117 (Dec 7, Moshe 16:25 on the T20 plate picture: "its good but look at his pho
   Prompts say: "the [hero] lies partly UNDER the card's edge" / "[sprigs] come out from BEHIND the card at its corners, overlapping
   only the outer corners", and drop "just clear of the card" / "a strip of table shows between them". Overlaps stay on the card's
   outer corners and edges - the text area stays blank (V4/X2). The picture gate checks it (V2 balance: front and back blend).
+L118 (Dec 8, Yaakov on F1: "the other side name also has to have basically the son or the daughter of ... the customer ... can take it off
+  if they want. And the template has to be there"; "Are you adding the mechuten?"): every TENOYIM design carries the other side's
+  father under the kallah's name, like his cards: 'בת מחותנינו מו״ה <name> הי״ו' - its own small line, id small-c, in the body face
+  and ink (same size as 'עב״ג הכלה'), the surname = the second family in the signature. It is in wordsets.json and in
+  tools/remake/tng.py (mechuten=; drop=('small-c',) leaves it out), so new designs get it. A family may delete the line.
+L119 (Dec 8, Yaakov on B2: "What it shows now is a spudic"; "take inspiration from I hope to see you"): the low, wide, flat fur
+  ring of B2 reads as a SPODIK, not a shtreimel. A shtreimel in our pictures is HIS kind only (bfc-008): wide and round, long
+  upright sable tails all around with lighter tips, black velvet top (L86 wording), and the prompt also says 'wider than it is
+  high, not a narrow tall hat'. Before the picture gate, put the new picture next to his bfc-008 and check the hat.

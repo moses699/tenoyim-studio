@@ -31,7 +31,7 @@
    "size": 58,
    "color": "#6a4c18",
    "letter_spacing": 0,
-   "y": 306,
+   "y": 305,
    "x": 540,
    "align": "center",
    "line_height": 1.2
@@ -43,7 +43,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#3d2e18",
-   "y": 359,
+   "y": 357,
    "x": 540,
    "align": "center",
    "line_height": 1.2
@@ -56,7 +56,19 @@
    "size": 58,
    "color": "#6a4c18",
    "letter_spacing": 0,
-   "y": 406,
+   "y": 404,
+   "x": 540,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-c",
+   "role": "small",
+   "text": "בת מחותנינו מו״ה דוד שטערן הי״ו",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#3d2e18",
+   "y": 443,
    "x": 540,
    "align": "center",
    "line_height": 1.2
@@ -68,7 +80,7 @@
    "font": "Keter YG Bold",
    "size": 119,
    "color": "#6a4c18",
-   "y": 511,
+   "y": 537,
    "x": 540,
    "align": "center",
    "line_height": 1.2
@@ -81,7 +93,7 @@
    "size": 205,
    "color": "#6a4c18",
    "line_height": 0.95,
-   "y": 629,
+   "y": 654,
    "x": 540,
    "align": "center"
   },
@@ -92,7 +104,7 @@
    "font": "David Libre Bold",
    "size": 54,
    "color": "#3d2e18",
-   "y": 757,
+   "y": 775,
    "x": 540,
    "align": "center",
    "line_height": 1.2
@@ -104,7 +116,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#3d2e18",
-   "y": 799,
+   "y": 816,
    "x": 540,
    "align": "center",
    "line_height": 1.2
@@ -117,7 +129,7 @@
    "size": 27,
    "color": "#3d2e18",
    "dir": "ltr",
-   "y": 838,
+   "y": 854,
    "x": 540,
    "align": "center",
    "line_height": 1.2
@@ -129,7 +141,7 @@
    "font": "David Libre Bold",
    "size": 54,
    "color": "#3d2e18",
-   "y": 924,
+   "y": 933,
    "x": 540,
    "align": "center",
    "line_height": 1.2
@@ -142,7 +154,7 @@
    "size": 27,
    "color": "#3d2e18",
    "dir": "ltr",
-   "y": 979,
+   "y": 987,
    "x": 540,
    "align": "center",
    "line_height": 1.2
@@ -154,7 +166,7 @@
    "font": "David Libre Medium",
    "size": 25,
    "color": "#3d2e18",
-   "y": 1049,
+   "y": 1050,
    "x": 540,
    "align": "center",
    "line_height": 1.2
@@ -184,20 +196,44 @@
    "set": {
     "name-1": {
      "font": "MZ Heavy 03",
-     "size": 34.0
+     "size": 34.0,
+     "y": 304
+    },
+    "small-b": {
+     "y": 356
     },
     "name-2": {
      "font": "MZ Heavy 03",
-     "size": 34.0
+     "size": 34.0,
+     "y": 401
+    },
+    "small-c": {
+     "y": 435
     },
     "script-0": {
      "font": "MZ Narrow 01",
      "size": 62.9,
-     "y": 477.0
+     "y": 504
     },
     "headline": {
      "font": "MZ Narrow 01",
-     "size": 158.0
+     "size": 158.0,
+     "y": 647
+    },
+    "big-3": {
+     "y": 769
+    },
+    "small-5": {
+     "y": 810
+    },
+    "english-1": {
+     "y": 849
+    },
+    "big-4": {
+     "y": 930
+    },
+    "english-2": {
+     "y": 985
     },
     "script-1": {
      "font": "MZ Heavy 03",
@@ -278,38 +314,41 @@
      "y": 259
     },
     "name-1": {
-     "y": 309
+     "y": 308
     },
     "small-b": {
-     "y": 362
+     "y": 360
     },
     "name-2": {
-     "y": 409
+     "y": 407
+    },
+    "small-c": {
+     "y": 446
     },
     "script-0": {
      "font": "Frank Ruhl Libre Black",
      "size": 114,
-     "y": 509
+     "y": 535
     },
     "headline": {
      "font": "Frank Ruhl Libre Black",
      "size": 197,
-     "y": 619
+     "y": 644
     },
     "big-3": {
-     "y": 752
+     "y": 770
     },
     "small-5": {
-     "y": 794
+     "y": 811
     },
     "english-1": {
-     "y": 833
+     "y": 849
     },
     "big-4": {
-     "y": 921
+     "y": 930
     },
     "english-2": {
-     "y": 977
+     "y": 985
     }
    }
   },
@@ -321,26 +360,26 @@
    "set": {
     "script-0": {
      "font": "Drugulin CLM Bold",
-     "y": 509
+     "y": 535
     },
     "headline": {
      "font": "Drugulin CLM Bold",
-     "y": 613
+     "y": 638
     },
     "big-3": {
-     "y": 744
+     "y": 762
     },
     "small-5": {
-     "y": 786
+     "y": 803
     },
     "english-1": {
-     "y": 825
+     "y": 842
     },
     "big-4": {
-     "y": 917
+     "y": 926
     },
     "english-2": {
-     "y": 972
+     "y": 980
     }
    }
   },
@@ -354,38 +393,41 @@
      "y": 265
     },
     "name-1": {
-     "y": 315
+     "y": 314
     },
     "small-b": {
-     "y": 368
+     "y": 367
     },
     "name-2": {
-     "y": 415
+     "y": 413
+    },
+    "small-c": {
+     "y": 452
     },
     "script-0": {
      "font": "Hadassah Bold",
      "size": 101,
-     "y": 527
+     "y": 553
     },
     "headline": {
      "font": "Hadassah Bold",
      "size": 174,
-     "y": 633
+     "y": 658
     },
     "big-3": {
-     "y": 742
+     "y": 760
     },
     "small-5": {
-     "y": 785
+     "y": 802
     },
     "english-1": {
-     "y": 824
+     "y": 841
     },
     "big-4": {
-     "y": 917
+     "y": 926
     },
     "english-2": {
-     "y": 972
+     "y": 980
     }
    }
   },
@@ -399,38 +441,41 @@
      "y": 262
     },
     "name-1": {
-     "y": 312
+     "y": 311
     },
     "small-b": {
-     "y": 365
+     "y": 364
     },
     "name-2": {
-     "y": 412
+     "y": 410
+    },
+    "small-c": {
+     "y": 449
     },
     "script-0": {
      "font": "Yehuda CLM Bold",
      "size": 108,
-     "y": 522
+     "y": 548
     },
     "headline": {
      "font": "Yehuda CLM Bold",
      "size": 186,
-     "y": 624
+     "y": 649
     },
     "big-3": {
-     "y": 741
+     "y": 759
     },
     "small-5": {
-     "y": 784
+     "y": 801
     },
     "english-1": {
-     "y": 823
+     "y": 840
     },
     "big-4": {
-     "y": 916
+     "y": 925
     },
     "english-2": {
-     "y": 971
+     "y": 979
     }
    }
   },
@@ -442,26 +487,26 @@
    "set": {
     "script-0": {
      "font": "Frank Ruhl Libre Light",
-     "y": 506
+     "y": 532
     },
     "headline": {
      "font": "Frank Ruhl Libre Light",
-     "y": 616
+     "y": 641
     },
     "big-3": {
-     "y": 752
+     "y": 770
     },
     "small-5": {
-     "y": 794
+     "y": 811
     },
     "english-1": {
-     "y": 833
+     "y": 849
     },
     "big-4": {
-     "y": 921
+     "y": 930
     },
     "english-2": {
-     "y": 976
+     "y": 984
     }
    }
   },

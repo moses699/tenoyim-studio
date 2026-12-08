@@ -30,7 +30,7 @@
    "font": "David Libre Medium",
    "size": 24,
    "color": "#2b2724",
-   "y": 290,
+   "y": 288,
    "x": 468,
    "align": "center",
    "line_height": 1.2
@@ -42,7 +42,7 @@
    "font": "David Libre Medium",
    "size": 24,
    "color": "#2b2724",
-   "y": 322,
+   "y": 320,
    "x": 468,
    "align": "center",
    "line_height": 1.2
@@ -54,7 +54,7 @@
    "font": "David Libre Bold",
    "size": 33,
    "color": "#2b2724",
-   "y": 370,
+   "y": 367,
    "x": 468,
    "align": "center",
    "line_height": 1.2
@@ -66,7 +66,19 @@
    "font": "David Libre Bold",
    "size": 33,
    "color": "#2b2724",
-   "y": 410,
+   "y": 407,
+   "x": 468,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-c",
+   "role": "small",
+   "text": "בת מחותנינו מו״ה דוד שטערן הי״ו",
+   "font": "David Libre Medium",
+   "size": 24,
+   "color": "#2b2724",
+   "y": 437,
    "x": 468,
    "align": "center",
    "line_height": 1.2
@@ -78,7 +90,7 @@
    "font": "Suez One",
    "size": 179,
    "color": "#12403f",
-   "y": 584,
+   "y": 609,
    "line_height": 0.92,
    "x": 468,
    "align": "center"
@@ -90,7 +102,7 @@
    "font": "David Libre Medium",
    "size": 24,
    "color": "#2b2724",
-   "y": 764,
+   "y": 788,
    "x": 468,
    "align": "center",
    "line_height": 1.2
@@ -102,7 +114,7 @@
    "font": "David Libre Bold",
    "size": 42,
    "color": "#735521",
-   "y": 810,
+   "y": 834,
    "x": 468,
    "align": "center",
    "line_height": 1.2
@@ -114,7 +126,7 @@
    "font": "David Libre Medium",
    "size": 24,
    "color": "#2b2724",
-   "y": 850,
+   "y": 873,
    "x": 468,
    "align": "center",
    "line_height": 1.2
@@ -126,7 +138,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#2b2724",
-   "y": 882,
+   "y": 905,
    "dir": "ltr",
    "x": 468,
    "align": "center",
@@ -139,7 +151,7 @@
    "font": "David Libre Bold",
    "size": 42,
    "color": "#735521",
-   "y": 932,
+   "y": 954,
    "x": 468,
    "align": "center",
    "line_height": 1.2
@@ -151,7 +163,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#2b2724",
-   "y": 974,
+   "y": 996,
    "dir": "ltr",
    "x": 468,
    "align": "center",
@@ -164,7 +176,7 @@
    "font": "David Libre Medium",
    "size": 24,
    "color": "#2b2724",
-   "y": 1008,
+   "y": 1030,
    "x": 468,
    "align": "center",
    "line_height": 1.2
@@ -176,7 +188,7 @@
    "font": "David Libre Medium",
    "size": 23,
    "color": "#2b2724",
-   "y": 1052,
+   "y": 1073,
    "x": 468,
    "align": "center",
    "line_height": 1.2
@@ -188,7 +200,7 @@
    "font": "Suez One",
    "size": 50,
    "color": "#12403f",
-   "y": 1100,
+   "y": 1120,
    "x": 468,
    "align": "center",
    "line_height": 1.2
@@ -219,9 +231,43 @@
    "note": "Our new heavy narrow headline; names in the body bold face, David Libre Bold",
    "swatch": "#12403f",
    "set": {
+    "big-1": {
+     "y": 366
+    },
+    "big-2": {
+     "y": 406
+    },
+    "small-c": {
+     "y": 436
+    },
     "headline": {
      "font": "MZ Narrow 07",
-     "size": 189.8
+     "size": 189.8,
+     "y": 610
+    },
+    "small-4": {
+     "y": 789
+    },
+    "big-3": {
+     "y": 835
+    },
+    "small-5": {
+     "y": 874
+    },
+    "english-1": {
+     "y": 906
+    },
+    "big-4": {
+     "y": 955
+    },
+    "english-2": {
+     "y": 997
+    },
+    "small-6": {
+     "y": 1031
+    },
+    "small-7": {
+     "y": 1074
     },
     "script-1": {
      "font": "David Libre Bold",
