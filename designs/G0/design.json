@@ -87,7 +87,7 @@
    "id": "headline",
    "role": "headline",
    "text": "שמחת\nתנאים",
-   "font": "MZ Narrow 01",
+   "font": "Keter YG Bold",
    "size": 190,
    "color": "#3c4655",
    "y": 571,
@@ -209,8 +209,8 @@
    "id": "script-1",
    "role": "script",
    "text": "כהן ושטערן",
-   "font": "Frank Ruhl Libre Bold",
-   "size": 50.0,
+   "font": "Keter YG Bold",
+   "size": 50,
    "color": "#3c4655",
    "y": 1128,
    "x": 630,
@@ -221,6 +221,12 @@
  "category": "tenoyim",
  "made_by": "[CLAUDE-MAIN]",
  "options": [
+  {
+   "id": "E1",
+   "label": "As edited by YAAKOV",
+   "note": "Saved by hand in the studio editor, 2026-12-08",
+   "set": {}
+  },
   {
    "id": "M1",
    "label": "MZ Light 05 (thin light)",
@@ -233,7 +239,7 @@
     },
     "script-1": {
      "font": "Frank Ruhl Libre Bold",
-     "size": 50.0
+     "size": 50
     }
    }
   },
@@ -249,7 +255,7 @@
     },
     "script-1": {
      "font": "Frank Ruhl Libre Bold",
-     "size": 50.0
+     "size": 50
     }
    }
   },
