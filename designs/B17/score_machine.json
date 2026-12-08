@@ -1,25 +1,16 @@
 {
  "id": "B17",
- "machine": 34,
+ "machine": 40,
  "of": 40,
  "points": {
   "M1 gate": 8,
   "M2 options": 3,
   "M3 centred": 3,
   "M4 inside + clear of prop": 8,
-  "M5 no overlaps": 0,
+  "M5 no overlaps": 6,
   "M6 fills the card": 4,
   "M7 colour discipline": 4,
   "M8 size tiers": 4
  },
- "lost": [
-  "base: overlap big-2 / english-2",
-  "F1: overlap big-2 / english-2",
-  "F3: overlap big-2 / english-2",
-  "F4: overlap big-2 / english-2",
-  "F5: overlap big-2 / english-2",
-  "F6: overlap big-2 / english-2",
-  "C1: overlap big-2 / english-2",
-  "C2: overlap big-2 / english-2"
- ]
+ "lost": []
 }
