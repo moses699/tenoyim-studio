@@ -18,6 +18,12 @@ blocks otherwise), commit, push. Read new voice notes in `designs/<ID>/notes/` a
 To make another option the MAIN look: `python3 tools/promote.py <ID> <OPTION> "reason"` (rule L115).
 
 ## 2. A NEW design - the approved loop (LOOP.md is the full version)
+The three independent helpers (concept planner, picture gate, design checker) have ready prompts in
+`tools/examples/AGENT_PROMPTS.md` - run each in a separate agent/session. Example picture prompts that passed:
+`tools/examples/prompt_T20_plate.txt`, `prompt_T19_buds.txt` (tenoyim), `prompt_B16_tas.txt` (bavarfen).
+Pictures: Yaakov's own ChatGPT (image), saved at 1080x1440. Other categories: the builders for wedding (`wed.py`/`wedg.py`),
+sheva brachos (`sbg.py`) and schedules (`sched.py`) are in tools/remake - copy the closest example cfg and swap the import.
+
 1. Concept: one meaning, one object that says the simcha WITHOUT the words (L107), new in CONCEPT REGISTRY (L82),
    one ORIGINAL touch, front and back BLEND (L117: hero/echo come out from behind or tuck under the card edges).
 2. Picture prompt in the house style - copy the shape of `tools/examples/prompt_T20_plate.txt`.
