@@ -10,6 +10,9 @@ The designer is doing the owner a favour. Save his time: he only tells you what 
 Never ask him to edit files, run commands or explain technical things. Ask him at most one short question, only when his
 request really can't be understood.
 
+## Running the whole studio alone
+To make NEW designs end to end (picture, gates, text, checker) without Moshe in the middle, read HANDOFF.md.
+
 ## What is in the repository
 - `designs/index.json`: the list of designs.
 - `designs/<ID>/design.json`: one design. Every text line is an object in `lines`:

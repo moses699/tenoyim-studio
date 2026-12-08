@@ -1,0 +1,75 @@
+{
+ "id": "T20",
+ "src": "/home/claude/rt20b",
+ "category": "tenoyim",
+ "title": "T20 Tenoyim - The Pieces of the Plate",
+ "card_size": [
+  0.594,
+  0.724
+ ],
+ "idea": "Mazel tov: the tenoyim plate has just been broken in its napkin. Its gold-rimmed pieces lie in the opened dusty-sage napkin on a long silver tray, waiting for the girls who each take a piece for a quick shidduch of their own - one tenoyim brings the next. Seen from above on pale stone-grey linen; the tray and napkin slip under the tall arched ivory card, and gypsophila with silver-sage eucalyptus comes out from behind its two right corners, so the front and the back are one picture (L117). ORIGINAL: the plate the moment AFTER mazel tov, its pieces still in the napkin on a tray - none of his 87 cards shows the plate, and our D1 shows a whole platter that is the card, in the act of breaking. Text deep sage-grey from the napkin. Main look (L115): Lulav CLM brush headline (his main tenoyim type; not on T18, B16 or T19) with heavy narrow names (MZ Narrow 03), which carry more ink than the day and hall lines (L116).",
+ "comp": "https://ihopetoseeyou.com/card/tbs-041",
+ "labels": [
+  "Lulav CLM (brush)",
+  "MZ Mix 060 (heavy modern)",
+  "MZ Sefer 09 (heavy sefer)",
+  "MZ Light 05 (light)",
+  "MZ Light 17 (thin)",
+  "MZ Mix 051 (tall sefer)"
+ ],
+ "notes": [
+  "Brush thick-thin headline, heavy narrow names",
+  "Heavy modern headline, heavy serif names",
+  "Heavy sefer headline, heavy narrow names",
+  "Light headline, heavy narrow names",
+  "Thin headline, heavy narrow names",
+  "Tall sefer headline, heavy narrow names"
+ ],
+ "colours": [
+  {
+   "label": "Warm taupe",
+   "head": "#4e4136",
+   "acc": "#4e4136",
+   "note": "all text warm taupe-brown from the linen, one hue",
+   "acc_ids": [
+    "small-2",
+    "small-3",
+    "small-a",
+    "name-1",
+    "small-b",
+    "name-2",
+    "script-0",
+    "big-3",
+    "small-5",
+    "english-1",
+    "big-4",
+    "english-2",
+    "small-8",
+    "script-1"
+   ]
+  },
+  {
+   "label": "Warm black",
+   "head": "#26211d",
+   "acc": "#26211d",
+   "note": "all text warm near-black, one hue",
+   "acc_ids": [
+    "small-2",
+    "small-3",
+    "small-a",
+    "name-1",
+    "small-b",
+    "name-2",
+    "script-0",
+    "big-3",
+    "small-5",
+    "english-1",
+    "big-4",
+    "english-2",
+    "small-8",
+    "script-1"
+   ]
+  }
+ ],
+ "change_row": "| - | 2026-12-07 | all | after checker 93: main headline MZ Mix 060 -> Lulav CLM brush (T19 led with the same heavy block + Frank Ruhl Black names, T13), names Frank Ruhl Libre Black 62 -> MZ Narrow 03 64 (ink 3007-3244 vs day 2863, 42-66px tall vs 26/36, L116), text axis x 652 -> 668 (card centre), 'שמחת' 0.58 -> 0.50 of the brush headline, small Hebrew lines 26-27 -> 24-25 (English stays 27), 'משפחות' label dropped so groups breathe (22px between groups); options: F4 Mix 066 (twin of the old main) -> MZ Light 05, every option passes the ink test, headlines 59-77% of the card | checker T20 93 (score_check.json). By: [CLAUDE-MAIN] |"
+}

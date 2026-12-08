@@ -3,9 +3,10 @@ import json, html, sys, math, runpy, os
 from playwright.sync_api import sync_playwright
 from PIL import Image
 cfg = runpy.run_path(sys.argv[1]); D = cfg['D']; os.makedirs(D + '/f', exist_ok=True)
-H = json.load(open('/home/claude/b16/heb_fonts.json'))
+import os as _os
+H = json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'heb_fonts.json')))
 # use the SAME font file the studio uses (repo catalog) whenever it is a file there; google: fonts fall back to the local copy
-_R = '/home/claude/tenoyim-studio'; _CAT = json.load(open(f'{_R}/fonts/catalog.json'))
+_R = _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..')); _CAT = json.load(open(f'{_R}/fonts/catalog.json'))
 for _k, _v in _CAT.items():
     if not _v.startswith('google:'):
         _v = _v[6:] if _v.startswith('fonts/') else _v
