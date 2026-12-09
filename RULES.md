@@ -604,3 +604,17 @@ L124 (Dec 9, B19/B20/B21 picture gates 29, 26, 32 - all NO-GO; Moshe: "make a fe
   card right, level camera, taupe-oak) was a twin of B19 at phone size. (3) Mute with masks cut to the real shapes; rectangles left
   a peach patch behind B20's arch and a ring around the siddur (L90.1 again). (4) A poster backdrop must be dark enough for cream
   text down to the bottom of the text area: aim for linear L about 0.08 (still brown, L123), measured on edge columns too.
+L125 (Dec 9, Moshe by voice: "You're not using a realistic shtreimel like the pictures [on] I hope to see you. Can we give ChatGPT
+  that actual poster? ... Not one poster, all three ... I don't want to copy that frame. I want to make exact similar, same idea.
+  But exact same shtreimel."): for a shtreimel, ChatGPT gets HIS three shtreimel pictures (bfc-005, bfc-002, bfc-008, the
+  text-free card backgrounds) attached as REFERENCE photos, with the first lines of the prompt saying: use them ONLY for the
+  shtreimel (same shape, tails, colour, proportions); copy nothing else (no frame, slab, pedestal, roses, box, glass, marble,
+  layout, watermark, text). The scene, card and layout stay our own. Attach: load each picture with crossOrigin='anonymous' into
+  a canvas in the ChatGPT tab, make Files, paste them into the composer with a ClipboardEvent, then insert the prompt. Never
+  commit his pictures to the repo.
+L126 (Dec 9, Moshe by voice on bfc-008: "the mix of fonts ... He has the fonts laying one way on the right side, we need to be
+  creative with that"): his bfc-008 puts the top block centred (Yiddish opening, a huge heavy-serif 'באווארפן' in a warm rust
+  ink, the day and the shul in bold serif, the address), and the LOWER block (a small rust brush-script 'החתן' over the
+  chassan's name in heavy serif, two lines) set in a column BESIDE the object, on the free side of the card, not centred under
+  everything. Our shtreimel designs (and later others) carry at least one such layout: the name block beside the hero, its own
+  centre line in the free side, mixed type (a script label + a heavy name), aligned to the hero's height.
