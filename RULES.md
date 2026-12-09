@@ -586,3 +586,11 @@ L121 (Dec 9, Yaakov, shown two planner ideas in words before any picture - L32):
   Yaakov's word make a SECOND, clearly different picture of a held icon (B17 after B2; B18 peklach after B1 / C2-B3). Write his
   words in the idea and the registry so the checker does not score it as a repeat (X4), and make it different from the earlier
   one in object form, set-up, card shape, palette and camera; (3) no exact counts above 2 in a concept (image models miscount).
+L122 (Dec 9, Yaakov on B9: "We need words on the puroches. The sefer torah should not be shown oipen when noone is there, it's not
+  respectful"): (1) a Sefer Torah is never shown lying open in an empty shul - with no people in our pictures (X6) that means
+  never open: the bimah is closed under its cover, the Torah is in the aron. (2) A paroches carries words. The image model
+  cannot write Hebrew, so the picture is made with a plain paroches and WE letter it afterwards with a real font (gold, softly
+  blurred to match the focus), words with no Name: 'כתר תורה'. These words are not an X6 fail (owner's word); any other
+  letters in a picture still are.
+L123 (Dec 9, Yaakov on B8: "This looks like in the middle of the night ... a brown background ... Lit up nicer"): a near-black
+  wall or room reads as night to him. A dark set-up is lit: lamps on, the wall a clearly visible warm brown, not ebony.
