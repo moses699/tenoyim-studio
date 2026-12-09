@@ -7,13 +7,13 @@
   1440
  ],
  "background": "designs/U3/background.jpg",
- "card_rotation_deg": 3.5,
+ "card_rotation_deg": 5.6,
  "ornaments": [],
  "title": "U3 Upsherin - The Scissors and the First Curls",
  "category": "upsherin",
  "competitor_link": "https://ihopetoseeyou.com/category/upsherin",
  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/preview-up-121-1779679560935.png?width=480&quality=72&resize=contain",
- "idea": "A second picture for C2-U1, made on Yaakov's word (voice note on C2-U1, Dec 9 2026: \"Make additional option ... with a scissor cutting ... long hair ... curly\"): the same three layered cards on honey oak with the honey dish and candies, but in front, instead of the yarmulka and tzitzis, the haircut itself - small silver scissors and the boy's first long curls, tied with a sky-blue bow. No child, no hands. Text, fonts and colours are C2-U1's, unchanged (CLAUDE-2's set-up like HIS up-121: 'אפשערן' huge in tall thin Karantina Light). C2-U1 itself is not touched (L35).",
+ "idea": "A second picture for C2-U1, made on Yaakov's word (voice note on C2-U1, Dec 9 2026: \"Make additional option ... with a scissor cutting ... long hair ... curly\"): the same three layered cards on honey oak with the honey dish and candies, but in front, instead of the yarmulka and tzitzis, the haircut itself - small silver scissors and the boy's first long curls, tied with a sky-blue bow. No child, no hands. Text, fonts and colours are C2-U1's, unchanged (CLAUDE-2's set-up like HIS up-121: 'אפשערן' huge in tall thin Karantina Light). C2-U1 itself is not touched (L35). ORIGINAL: the boy's first cut curls tied with a blue bow beside the scissors.",
  "lines": [
   {
    "id": "small-1",
@@ -22,7 +22,7 @@
    "font": "Frank Ruhl Libre Bold",
    "size": 25,
    "color": "#2a1e14",
-   "x": 589,
+   "x": 580,
    "y": 222,
    "align": "center",
    "line_height": 1.15
@@ -34,7 +34,7 @@
    "font": "Frank Ruhl Libre Bold",
    "size": 25,
    "color": "#2a1e14",
-   "x": 587,
+   "x": 577,
    "y": 254,
    "align": "center",
    "line_height": 1.15
@@ -46,7 +46,7 @@
    "font": "Karantina Light",
    "size": 262,
    "color": "#8a4f06",
-   "x": 579,
+   "x": 562,
    "y": 397,
    "align": "center",
    "line_height": 1.0
@@ -58,8 +58,8 @@
    "font": "Frank Ruhl Libre Bold",
    "size": 25,
    "color": "#2a1e14",
-   "x": 570,
-   "y": 534,
+   "x": 550,
+   "y": 544,
    "align": "center",
    "line_height": 1.15
   },
@@ -70,7 +70,7 @@
    "font": "Karantina Bold",
    "size": 74,
    "color": "#2a66a3",
-   "x": 566,
+   "x": 543,
    "y": 606,
    "align": "center",
    "line_height": 1.15
@@ -80,9 +80,9 @@
    "role": "big",
    "text": "ביום א׳ פרשת שמות",
    "font": "Karantina Bold",
-   "size": 63,
+   "size": 69,
    "color": "#8a4f06",
-   "x": 558,
+   "x": 530,
    "y": 730,
    "align": "center",
    "line_height": 1.15
@@ -94,7 +94,7 @@
    "font": "Frank Ruhl Libre Bold",
    "size": 25,
    "color": "#2a1e14",
-   "x": 555,
+   "x": 526,
    "y": 776,
    "align": "center",
    "line_height": 1.15
@@ -106,7 +106,7 @@
    "font": "Frank Ruhl Libre Bold",
    "size": 28,
    "color": "#2a1e14",
-   "x": 554,
+   "x": 524,
    "y": 806,
    "align": "center",
    "line_height": 1.15,
@@ -117,9 +117,9 @@
    "role": "big",
    "text": "בביתנו",
    "font": "Karantina Bold",
-   "size": 63,
+   "size": 69,
    "color": "#8a4f06",
-   "x": 549,
+   "x": 516,
    "y": 883,
    "align": "center",
    "line_height": 1.15
@@ -131,7 +131,7 @@
    "font": "Frank Ruhl Libre Bold",
    "size": 28,
    "color": "#2a1e14",
-   "x": 546,
+   "x": 510,
    "y": 930,
    "align": "center",
    "line_height": 1.15,
@@ -144,7 +144,7 @@
    "font": "Karantina Bold",
    "size": 42,
    "color": "#2a1e14",
-   "x": 542,
+   "x": 505,
    "y": 994,
    "align": "center",
    "line_height": 1.15
@@ -156,7 +156,7 @@
    "font": "Frank Ruhl Libre Bold",
    "size": 25,
    "color": "#2a1e14",
-   "x": 538,
+   "x": 498,
    "y": 1066,
    "align": "center",
    "line_height": 1.15
@@ -168,7 +168,7 @@
    "font": "Karantina Bold",
    "size": 56,
    "color": "#2a1e14",
-   "x": 535,
+   "x": 494,
    "y": 1109,
    "align": "center",
    "line_height": 1.15
