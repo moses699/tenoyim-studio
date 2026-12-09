@@ -625,3 +625,16 @@ L127 (Dec 9, B19/B20/B21 checker 96 / 97 / 97.5 - gaps it found): (1) a MECHUTEN
   faintest line on the card. (4) An ORIGINAL that only shows as a faint effect at 390px (B21's walnut mirror) earns half the
   originality points - ask for it boldly in the prompt. (5) A poster (design.json "kind": "poster") has no card: preflight and
   post.py now accept that; V3 then scores the dark text area's room and contrast.
+L128 (Dec 9, 18:51, Moshe by voice on B19/B20/B21: "You're not following the rules that we have. And I hope to see you the
+  shtreimel is not even close to the picture. That's number one. Number two, you constantly bring me for the center picture
+  ... the arch. Always using the same. He has more like stones of different things. How he sets it up. The font is okay over
+  there. The one on the right is very plain. You need to be more colorful, more in details."): (1) Giving ChatGPT his whole
+  posters as references was not enough - it still drew a sleek fur drum. Give it a CROP OF HIS HAT ONLY and ask for that exact
+  shtreimel (the long glossy tails fanning outward, the black velvet top), then put ours next to his hat before the gate; if it
+  is not close, it does not go on. (2) No more arched cards for a while (B20, T20, W-, many others used it): his cards are
+  STONE and other materials - a chipped marble or limestone slab, a rough stone tablet, torn thick paper, a framed panel -
+  each design a different one (L39 again). Never a stone tablet that reads as luchos or a matzeiva (L103). (3) His pictures are
+  RICHER and more colourful than our muted ones: flowers (cream roses, hydrangea), warm bokeh, gold, layered detail in front,
+  middle and back. Our muting went too far: keep the background around saturation 0.15-0.22 (his bavarfen median 0.15, never
+  our grey 0.10), keep the flowers and gold in colour, and do not grey a whole picture down. (4) A poster may not be a plain
+  backdrop with one object (B21 "very plain"): it needs his richness - a setting, light, a second element, colour.
