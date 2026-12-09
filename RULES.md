@@ -571,3 +571,10 @@ L119 (Dec 8, Yaakov on B2: "What it shows now is a spudic"; "take inspiration fr
   ring of B2 reads as a SPODIK, not a shtreimel. A shtreimel in our pictures is HIS kind only (bfc-008): wide and round, long
   upright sable tails all around with lighter tips, black velvet top (L86 wording), and the prompt also says 'wider than it is
   high, not a narrow tall hat'. Before the picture gate, put the new picture next to his bfc-008 and check the hat.
+L120 (Dec 8-9, Yaakov on B17: "B17 still does not look like a strimal", after two gates had passed that hat): a shtreimel drawn
+  from ABOVE reads as a fur ring with a hole, whatever the fur. The prompt says: seen from the SIDE with the camera almost level
+  (top surface not visible: no opening, no velvet), a round drum of upright sable fur wider than it is high (about 1.2 : 1), flat
+  level top with pale tips on the top quarter, natural brown (ChatGPT makes it ginger: mute the fur to about saturation 0.6).
+  On a box: the hat clearly NARROWER than the lid, its curved lower edge and contact shadow on the lid visible - else it reads
+  as a brush with the box as its handle. Words that went wrong: 'like a shaving brush' gave a make-up brush pinched at the
+  bottom; 'taller' gave a square block. The gate's GO on a hat is not enough: show Yaakov or Moshe the bare hat next to bfc-008.
