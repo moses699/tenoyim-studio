@@ -578,3 +578,11 @@ L120 (Dec 8-9, Yaakov on B17: "B17 still does not look like a strimal", after tw
   On a box: the hat clearly NARROWER than the lid, its curved lower edge and contact shadow on the lid visible - else it reads
   as a brush with the box as its handle. Words that went wrong: 'like a shaving brush' gave a make-up brush pinched at the
   bottom; 'taller' gave a square block. The gate's GO on a hat is not enough: show Yaakov or Moshe the bare hat next to bfc-008.
+L121 (Dec 9, Yaakov, shown two planner ideas in words before any picture - L32): seven envelopes for the seven nights of sheva
+  brachos: "A different idea"; then mayim acharonim, with the planner's note that every object that plainly says one of our
+  simchas is already used: "Peklach for aufruf". Lessons: (1) a planner idea that needs a sentence to explain (a week of
+  invitations, 'the end of a seudah') is not offered - the object must say the simcha by itself with the card covered (L107,
+  L111.3); (2) when every plain icon of a simcha is taken, do not go to a far-out object: tell the owner, and only on Moshe's or
+  Yaakov's word make a SECOND, clearly different picture of a held icon (B17 after B2; B18 peklach after B1 / C2-B3). Write his
+  words in the idea and the registry so the checker does not score it as a repeat (X4), and make it different from the earlier
+  one in object form, set-up, card shape, palette and camera; (3) no exact counts above 2 in a concept (image models miscount).
