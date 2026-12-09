@@ -1,0 +1,60 @@
+{
+ "id": "B21",
+ "machine": 40,
+ "eye": 57.5,
+ "total": 97.5,
+ "pass": true,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Nothing cut: hat x225-830 with 225/250px air at the sides and 182px under it; every text line inside x60-1020, first ink y~70. The vignette corners are background."
+  ],
+  "V2": [
+   10,
+   "POSTER kind: one big real object, the shtreimel 35% of the height and 56% of the width, centred low under the text column (his bavarfen posters put the object at one side OR at the bottom, 06b). His kind of hat (L125), sharp at 1:1, no halo. Symmetric and calm."
+  ],
+  "V3": [
+   6,
+   "Poster, no card (P8): the text column sits on a plain dark area (x60-1020, y40-720) with 5.3-8.3:1 contrast for cream measured by the gate; no card shape to judge. Full."
+  ],
+  "V4": [
+   6,
+   "Smooth cocoa-brown seamless with a soft spot glow, near-black vignette at the corners; the centre stays a clear warm brown at 390px (studio, not night, L123/L124.4). Dark is allowed for a poster (P5)."
+  ],
+  "V5": [
+   7.5,
+   "Concept 5: a portrait of the chassan's new shtreimel for his aufruf - belongs, one line, new for us (no other poster of ours shows the hat), dignified; on Moshe's word. Originality 2.5 of 5: the claimed ORIGINAL (the mirrored walnut top and the spot pool) is barely seen - at 390px the reflection is a few glints, not a mirrored hat, so the picture reads as a plain product shot: his dark-poster set-up (bfc-007) + his object (bfc-005) mixed, which L88 allows, with only a weak touch of its own."
+  ],
+  "V6": [
+   8,
+   "Phone: 'באווארפן' in pale gold first (ink 16.3k px), then the name (6.4k px, ink height 69 vs 36-45 for the day/shul lines = 1.5x), then Shabbos and shul. Short text set (L56/W5). Groups: opening + headline / Shabbos / shul / 'החתן' + name - clear blocks. The name block is centred, not beside the hat - correct for a centred poster (the owner's note sets L126 for B19/B20)."
+  ],
+  "V7": [
+   6,
+   "Cream #efe3cf for the body, pale gold #e8c378 (the fur tips' highlight) on the headline + 'החתן': one hue + one accent on 2 lines, warm on warm brown (C4/C7). Gold keeps ~5:1 at y600 (gate)."
+  ],
+  "V8": [
+   6,
+   "One-word 'באווארפן' like his chusen posters (bfc-006/007), script label 'החתן' over a bold name (bfc-008 mix, L126). Not the lead type of B18/B19/B20. Note, no points: MZ Heavy 14 is labelled heavy block but draws as a medium brush-like weight - lighter than his heavy gold block on bfc-006/007; option F2 (MZ Heavy 02) is the true heavy block and would carry the dark poster better."
+  ]
+ },
+ "fixes": [
+  "[V5, 2.5 pts] Make the ORIGINAL touch visible: a fuller soft mirror of the hat body in the walnut top (a darker, blurred, upside-down hat under it, fading in ~150px) so at phone size it reads as a studio portrait on a mirror, not a plain product shot - then re-gate the picture (L99) before re-check.",
+  "[V8, no points / L115] Consider promoting F2 (MZ Heavy 02, true heavy block) to the main with tools/promote.py: closer to his heavy gold 'באווארפן' on bfc-006/007 and more weight against the dark ground; the base MZ Heavy 14 reads medium.",
+  "[general, no points] The text sits in the top half with almost equal gaps between groups; give the gap above 'החתן' a little more than the others so the name block separates (S5), and 'החתן' a touch bigger/heavier (it is the faintest line, ink 723 px).",
+  "[wording, no points] The idea says 'name block beside the hat like his bfc-008 (L126)', but the name is centred above the hat (correct for this poster). Fix the idea text so the next maker/checker is not misled.",
+  "[housekeeping, no points] C1/C2 options set a 'script-1' id that does not exist - remove."
+ ],
+ "rubric_gaps": [
+  "V3 has no poster wording (P8): for a poster it should score the text column's room and contrast and the object's 40-55% width, not a card.",
+  "V5 cannot tell when a claimed ORIGINAL depends on a picture effect (a reflection) that is invisible at 390px; suggest: the ORIGINAL must be seen in the phone picture, else originality half."
+ ],
+ "notes": [
+  "Owner's decisions applied (Moshe, Dec 9; RULES L121.2, L124, L125, L126): a further shtreimel design on his word (not X4), the hat drawn from his three pictures is wanted, the bfc-008 two-block layout is his request (col:1 lines ignored by M3).",
+  "Compared with his bfc-008, bfc-005, bfc-002, bfc-006, bfc-007, bfm-011 (study pictures on this machine) and with our B2, B16, B17, B18 and each other at 390px.",
+  "Second opinion: design:design-critique framework applied; its findings are tagged [general]."
+ ],
+ "checked_by": "[CLAUDE-CHECKER]",
+ "date": "2026-12-09"
+}
