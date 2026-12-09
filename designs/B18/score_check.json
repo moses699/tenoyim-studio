@@ -1,0 +1,62 @@
+{
+ "id": "B18",
+ "machine": 40,
+ "eye": 60,
+ "total": 100,
+ "pass": true,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Nothing that matters is cut. Card face x 78-731, y 122-1156, whole, 122px of air above and 78px left. Basket whole with its handle: x 735-1041, 39px (3.6%) from the right edge - over the 3% floor, but thin. Two peklach whole, 46px from the left edge and 132px of table under them. Rod, top rail, post and panelling run off the edge as background (P9). Every text line is inside the gold line: first ink y 250, last ink y 1076 (60px above the gold line, 21px clear of the cellophane crowns that come over the card foot)."
+  ],
+  "V2": [
+   10,
+   "Hero = the willow basket heaped with peklach, x 735-1041, y 560-1192 = 44% of the height, real (weave, linen hem, cellophane and bows hold at 1:1; no letters). It comes out from BEHIND the card's right edge and the two peklach lie against the oak block over the card's lower-left corner, so front and back are one picture (L117). Reads balanced at 390px: heavy right, light echo left, card between. Honest limits, no points on the full / half / zero scale: both the hero and the echo sit in the lower half (it is hero right + low echo left, our T7 / T18 set-up, not a true diagonal), the echo is only 15% of the height, and the upper right above the basket is plain curtain (the picture gate said the same)."
+  ],
+  "V3": [
+   6,
+   "Card 60.6% wide x 71.9% tall - both over the 60% / 70% lines by a hair. Real shape: stepped top, one gold line that follows the steps, visible thickness (a second sheet shows at the right edge), standing in a low oak block. At 390px the steps are small (about 18 x 23 px each) but seen; not a plain rectangle."
+  ],
+  "V4": [
+   6,
+   "Light, calm, one honey-taupe family: hue 27-34 everywhere (card 31, curtain 27, panel 30, table 30, ribbons 30-32, rod 34); median saturation of the whole picture 0.145 (his bavarfen median 0.15), card 0.10, curtain 0.13, table 0.25, panel 0.30. Nothing busy behind the text. Same light language as his bfm-016 / bfm-017 / bfc-011 (seen today on the live site). Small, no points: the ivory card stands on a white curtain (lightness 0.88 on 0.78), so the card's upper edge is carried by the gold line and a soft shadow only - the same as his white arch on cream silk (bfm-016)."
+  ],
+  "V5": [
+   10,
+   "Concept 5: the peklach ARE the bavarfen (what is thrown at the chassan after his aliyah) - belongs to this simcha, one-line meaning, dignified. Card covered at 390px: a basket of ribbon-tied peklach waiting on a table at a wooden half-wall with a white curtain on a brass rod = the ezras nashim before the aliyah; a heimish eye reads aufruf. Honest limit, no points: nothing in it is the chassan's own, and peklach at a mechitza can also be a bar mitzvah - the same limit as B1, which keeps the icon. REPEAT question: a second candies picture is on the owner's word (Yaakov, Dec 9: 'Peklach for aufruf', RULES L121; written in the idea and the registry line), so it is not X4. Side by side at 390px with B1, C2-B3, EN1 and B9 it is clearly a different picture: B1 = silver bowl of bright loose candies on a navy bimah cover, plain rectangle card, amber shul; C2-B3 = crystal jar on black, poster, no card; EN1 = crystal bowl of white almonds + stephanotis IN FRONT of an ogee card in a gold ballroom (the nearest: a bowl of sweets low right of a light card - but other object form, other card shape, chandeliers and warm gold against pale oak and curtain, bowl in front against basket behind); B9 = Luchos card on the gallery rail looking down at the bimah. No other of our 97 backgrounds has the same object kind + layout + palette (stepped cards W6 and CH1 are navy / menorah pictures). ORIGINALITY 5: the ORIGINAL line - the peklach in their basket at the mechitza curtain - is SEEN at phone size; none of his 33 bavarfen cards has sweets, a basket or the ezras nashim (06b section 3). Not his picture recoloured: his light mechiten cards are flowers on silk."
+  ],
+  "V6": [
+   8,
+   "Measured by ink on the phone render (390px; render minus the bare background, summed coverage). Headline 'אויפרוף' 34px tall, 153px wide, 1089 - first by far ('שבת' 16px, 324). Chassan 'דב נ״י' 19px tall, 351 - second: 1.7x the height of the parsha line (11px) and 2.1x the shul line (9px); ink 1.20x the shul line (293) and 1.53x the parsha line (229). Then day and shul. Full size: name 53px / 2848 against parsha 32px / 1823 and shul 26px / 2435 (1.17x) - L116 met on height (needs 36.8px) and on ink. Thin margins, no points: the family line at the foot (13px, 332) is within 6% of the name by coverage and is 17% OVER it when faint edge pixels are counted (493 against 423); at full size it has 2930 against 2848. The name is only two letters, so a real name will usually carry more. Groups are clear blocks: 11-12px inside every group, 46-47px between the six groups. Headline 424px = 65% of the card width. Name 150px, narrower than 'שבת' 154px (L112.2) - by 4px. Every option keeps the name over the shul line (F2 3478, F3 3149, F4 2970, F5 3593, F6 2758 against 2435); the family line is over the name in F3 and F6 as well."
+  ],
+  "V7": [
+   6,
+   "One antique-gold bronze: #5a4312 (headline, name, shul, family) and #4a3810 (body) - two depths of one hue, not told apart as two colours. Warm ink on a warm picture, dark ochre well under #735720 (C5), sits on the card as print. C1 brown-black and C2 oak brown recolour every line. Small, no points: the ink's hue is 41 degrees, the ribbons it is taken from are 30-32 and the rod 34 - inside the 15 degrees of C3, but on the phone the text leans a little olive against the pinker taupe of the picture; option C2 (#4a3320, hue 27) sits closer."
+  ],
+  "V8": [
+   6,
+   "Real fonts drawn, no stand-in (MZ Brush 05 dry-brush cuts, MZ Narrow 01, David Libre). Headline = brush, his light-brush mechiten slot (bfm-017, bfm-008, bfm-013); preflight B18 B17 T20 T19 clean (T13 / L105; B17 was heavy sefer, B16 thin tall). 'שבת' 103 = 0.65 of 158 (T9). Name and family in a heavy narrow face of another class (L97.2, L116); 3 families (T11). No T7 signature face is approved in the catalog, so that part is not scored. Honest limit, no points: next to his bfm-017 our brush is lighter and looser - stems about 14px on 94px of ink, wide gaps between the letters, and at 390px the brush texture is gone, so the headline is the lightest of the six font options (ink 8785 against 10229-18623 for F3-F6); his is a thick, close-set brush on two near-equal lines."
+  ]
+ },
+ "fixes": [
+  "No points lost. The items below are margins and risks, most important first; none is needed for the pass.",
+  "Headline weight, no points (V8, T1, L115): MZ Brush 05 is the lightest and loosest headline of the set and loses its brush texture on the phone. If Moshe or Yaakov finds it thin, do not go below the brush slot - tighten the headline's letter spacing a little or take a heavier brush from the catalog at the same width (424-440px); F3 / F5 (heavy sefer) are the strongest options but B17 was heavy sefer (T13).",
+  "Reading order margin, no points (V6, L116): the family line (MZ Narrow 01, 40) carries as much ink as the chassan's name - 6% under it by coverage, 17% over it when faint pixels count, and over it in F3 and F6. The name cannot grow (150px against 'שבת' 154px, L112.2). Safe fix: family line 40 -> 36 in the main and every option (names minimum 34, X8).",
+  "Ink hue, no points (V7, C3): text hue 41 against ribbons 30-32 and rod 34 - a little olive on the phone. Move both inks to hue 32-35 at the same depth (about #5a3a12 / #4a3010) and re-run check_text.py on every option, or promote C2.",
+  "Margins, no points (V1, V3): basket 3.6% from the right edge; card 60.6% x 71.9%; headline day / shul lines at the 42 minimum (0.266 of the headline, his is about 0.30). A future picture of this set-up should give the card 62% x 73% and the hero 5% of air.",
+  "Says AUFRUF with the card covered, no points (V5, L107.1): yes to a heimish eye, with bar mitzvah as the second reading; nothing in the picture is the chassan's own. Not worth a new picture (L99); for the next bavarfen do not lean on a third sweets picture.",
+  "Picture, no points: two pairs of curtain rings sit close together on the rod (about x 432 / 450 and x 510 / 530) and the gate-3 saturation wedge between the upper bags (x 856-906, y 660-712) is still there; neither is seen at 1:1 or on the phone.",
+  "[general] Second opinion (no Design or CoDesign plugin on this machine - done by eye on hierarchy, spacing, typography, consistency): (1) all weight sits in the lower 55% of the picture; the top-right quarter is plain curtain; (2) the ivory card on the white curtain has low edge contrast in its upper half; (3) two display faces with nearly the same stem weight (brush headline about 14px, narrow name about 12px) - the headline wins by size only; (4) the heavy narrow family line is a dense strip at 390px ('וויינשטאק' reads, but as a row of upright strokes). None overrides his style."
+ ],
+ "rubric_gaps": [
+  "L116 still does not say at which coverage a pixel counts as ink (carried over from B17): here name / family flips from 1.06 (summed coverage) to 0.86 (18% threshold). Fix the measure in the rule and in preflight.py.",
+  "L116 measures the name against the day and shul lines only; the family line at the foot is not in the rule and out-inks or ties the chassan's name on B16, B17 and B18.",
+  "V8 scores the lettering TYPE (slot) but has no line for headline WEIGHT against his card of the same slot - a light, loose brush passes as 'brush' beside his thick one. Suggest: headline ink on the phone >= about 3x the name's, or a side-by-side look with the named card of his.",
+  "C3 allows 15 degrees of hue between the ink and its source; on a pale low-saturation picture 10 degrees toward yellow already reads olive. Suggest 8 degrees when the picture's saturation is under 0.2.",
+  "V5 / L121: a second picture of a held icon on the owner's word is scored as new (no X4), but the rubric has no line for 'how many pictures of one icon' - candies now has three (B1, C2-B3, B18)."
+ ],
+ "his_cards_seen": "live site Dec 9: bfm-016, bfm-017, bfc-011, bfm-015 (light mechiten / chusen cards)",
+ "checked_by": "[YAAKOV-AI-CHECKER]",
+ "date": "2026-12-09"
+}
