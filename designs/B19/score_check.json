@@ -40,8 +40,7 @@
   ]
  },
  "fixes": [
-  "[general, no points - new from the fix] 'החתן' in MZ Brush 03: the ה's left leg is a tiny short stroke, about 1-2px at 390px, so the word can read 'ר.חתן'. It is also still the lowest-ink line (885px). Try a brush/script whose ה has a full left leg (check at phone size), or the same face at about 60px.",
-  "[general, no points] The top-left quarter of the picture is bare wall and the echo (comb + tails) is small (~8% of height); in a remake the picture should have no empty quadrant (P2/L96.3).",
+  "[general, no points] The top-left quarter of the picture is bare wall and the echo (comb + tails) is small (~8% of height) - only for a remake (P2/L96.3).",
   "[general, no points] Warm the loose tails toward the hat's brown (they read cool grey).",
   "[housekeeping, no points] C1/C2 colour options set a 'script-1' id that does not exist - harmless."
  ],
@@ -50,14 +49,14 @@
   "Nothing checks the LEGIBILITY of a short script label at 390px (a letter part under 2px, e.g. the leg of ה), only its size; a label can pass X8 and still misread."
  ],
  "notes": [
-  "RE-CHECK of commit 454a441 (fixes after the first check). Re-rendered main, phone view and all 7 options; machine 40/40, preflight clean.",
-  "Owner's decisions applied as before (Moshe, Dec 9; RULES L121.2, L124, L125, L126).",
-  "Compared again with his bfc-008 (study picture) and with B2, B16, B17, B18 and each other; design-critique framework as second opinion, tagged [general]."
+  "FINAL RE-CHECK of commit 56f00ca. Re-rendered main, phone view and all 7 options; machine 40/40, preflight clean; label checked at 390px.",
+  "'החתן' now MZ Brush 02: at 390px the ה keeps a full left leg and reads 'החתן' at a glance; more ink than before (1046px, was 885).",
+  "Owner's decisions applied as before (Moshe, Dec 9; RULES L121.2, L124, L125, L126)."
  ],
  "previous": {
   "machine": 40,
-  "eye": 56,
-  "total": 96,
+  "eye": 60,
+  "total": 100,
   "pass": true,
   "hard_fails": [],
   "eye_points": {
@@ -82,8 +81,8 @@
     "Concept 5: the chassan's new shtreimel just finished at the maker's bench, for his aufruf - belongs, one line, dignified; a further shtreimel design on Moshe's word (L121.2/L124), not X4. Originality 5: the maker's bench is SEEN (brass fur comb + loose sable tails on the workbench) - none of his 33 cards shows the making. Side by side with B2/B17 (dark walnut tisch, box/lamp) it is clearly different. Risk to know, no points: at 390px a cream rough-edged card with the hat in front of its lower-left corner on a round base is close to bfc-008 - this is the layout and hat Moshe asked for (L125/L126); no slab, pedestal, roses or garden are copied."
    ],
    "V6": [
-    4,
-    "HALF. Order by ink is right on the phone: headline 'שבת / אויפרוף' (ink 20.5k px), then the name (8.6k px, ink height 112 vs 37-47 for the day/shul lines = 2.4x), then day and shul (5.3k / 4.4k). Groups are clear. The half is lost on the owner's L126 layout: the name column is centred at x752, only 44px right of the card's centre line (x708). At 390px it does not read as a column set BESIDE the hat (his bfc-008 shifts the name block about a quarter of the card width) - it reads as one centred stack that is slightly off-centre, i.e. like a mistake. The 'החתן' label is also the faintest line on the card (ink 834 px, thin monoline)."
+    8,
+    "Re-check: the L126 column now reads as a column. 'החתן' + name + kiddush are centred at x785, 77px (about 13% of the card's inner width) right of the card centre line (x708), so on the phone the lower block clearly hangs on the free side beside the hat, under a centred top block, like his bfc-008. Ink order is right: headline 20.5k px, name 6.9k px (two lines, ink height 100 vs 37-47; 1.3x the day line's ink), then day 5.3k and shul 4.4k. The name keeps 53px (9%) from the gold line on the right (S7). Groups clear. Limit, no points: see the 'החתן' fix."
    ],
    "V7": [
     6,
@@ -95,14 +94,63 @@
    ]
   },
   "fixes": [
-   "[V6, 4 pts] Make the L126 column read as a column: move the 'החתן' + name + kiddush block clearly to the right of the card centre (e.g. centre x ~790-800, name 66-68px so 'אברהם יצחק' stays inside the gold line with 8% margin), or set it flush to the card's right margin, so on the phone it is plainly a second block beside the hat like bfc-008 - not a stack 44px off-centre (L126, S6).",
-   "[V6/T10, in the same fix] Give 'החתן' more presence: a thick-thin brush/script (his bfc-008 label is a rust brush script), about 52-56px, so the label is not the faintest line on the card (L126).",
-   "[general, no points] The top-left quarter of the picture is bare wall; the echo (comb + tails) is small (~8% of height). In a remake, let the card move a little left / the hat group grow so the picture has no empty quadrant (P2/L96.3).",
-   "[general, no points] Warm the loose tails toward the hat's brown - they read cool grey-raccoon next to the warm hat (picture gate said the same).",
-   "[housekeeping, no points] The C1/C2 colour options set a 'script-1' id that does not exist in this design - harmless, remove for tidiness."
+   "[general, no points - new from the fix] 'החתן' in MZ Brush 03: the ה's left leg is a tiny short stroke, about 1-2px at 390px, so the word can read 'ר.חתן'. It is also still the lowest-ink line (885px). Try a brush/script whose ה has a full left leg (check at phone size), or the same face at about 60px.",
+   "[general, no points] The top-left quarter of the picture is bare wall and the echo (comb + tails) is small (~8% of height); in a remake the picture should have no empty quadrant (P2/L96.3).",
+   "[general, no points] Warm the loose tails toward the hat's brown (they read cool grey).",
+   "[housekeeping, no points] C1/C2 colour options set a 'script-1' id that does not exist - harmless."
   ],
   "date": "2026-12-09",
-  "commit_checked": "5690c1d"
+  "commit_checked": "454a441",
+  "previous": {
+   "machine": 40,
+   "eye": 56,
+   "total": 96,
+   "pass": true,
+   "hard_fails": [],
+   "eye_points": {
+    "V1": [
+     8,
+     "Nothing that matters is cut. Deckled card x380-1033, y63-1130 (4.4% air top, 4.3% right); hat x62-505 (5.7% air left) on its oak disc; comb and loose tails whole; only the bench runs off the bottom (allowed, P9)."
+    ],
+    "V2": [
+     10,
+     "Hero = the shtreimel, y700-1232 = 37% of the height, real, his kind (side view, upright tails with pale tips, darker swirl below; next to his bfc-008 at 390px it is the same hat, as the owner asked, L125). It stands in front of the card's lower-left corner (L117 blend) with the brass comb + loose tails as the low echo lower-right. Honest limits, no points: the echo is small (~8% of the height) and the top-left quarter is bare wall."
+    ],
+    "V3": [
+     6,
+     "Card 60.5% x 74.1%, deckled cream paper with a scooped-corner gold line, thickness, standing in an oak block with a contact shadow. Not a plain rectangle."
+    ],
+    "V4": [
+     6,
+     "Light, calm, one warm oatmeal/honey family: wall sat 0.12 (his bavarfen median 0.15), card 0.07, bench 0.25. Nothing busy behind the text."
+    ],
+    "V5": [
+     10,
+     "Concept 5: the chassan's new shtreimel just finished at the maker's bench, for his aufruf - belongs, one line, dignified; a further shtreimel design on Moshe's word (L121.2/L124), not X4. Originality 5: the maker's bench is SEEN (brass fur comb + loose sable tails on the workbench) - none of his 33 cards shows the making. Side by side with B2/B17 (dark walnut tisch, box/lamp) it is clearly different. Risk to know, no points: at 390px a cream rough-edged card with the hat in front of its lower-left corner on a round base is close to bfc-008 - this is the layout and hat Moshe asked for (L125/L126); no slab, pedestal, roses or garden are copied."
+    ],
+    "V6": [
+     4,
+     "HALF. Order by ink is right on the phone: headline 'שבת / אויפרוף' (ink 20.5k px), then the name (8.6k px, ink height 112 vs 37-47 for the day/shul lines = 2.4x), then day and shul (5.3k / 4.4k). Groups are clear. The half is lost on the owner's L126 layout: the name column is centred at x752, only 44px right of the card's centre line (x708). At 390px it does not read as a column set BESIDE the hat (his bfc-008 shifts the name block about a quarter of the card width) - it reads as one centred stack that is slightly off-centre, i.e. like a mistake. The 'החתן' label is also the faintest line on the card (ink 834 px, thin monoline)."
+    ],
+    "V7": [
+     6,
+     "Rust #7a4426 taken from the fur tips for the headline + 'החתן', deep fur-brown #3a2618 for every other line: one warm hue + one accent on 3 lines (C1/C2), warm on warm (C7). Contrast fine on the cream card."
+    ],
+    "V8": [
+     6,
+     "Heavy narrow 'שבת / אויפרוף' (MZ Narrow 08) fits his bavarfen heavy/condensed types; small word 106/176 = 0.60 (T9). Not the lead font of B16/B17/B18 (preflight notes the same 'condensed' class as B16, three back - not in a row, no points). Script label 'החתן' over a heavy-serif two-line name = his bfc-008 mix (L126). Note, no points: the name is in the body family (David Libre Bold) against L89.4/L90.3, but that is exactly how bfc-008 sets it."
+    ]
+   },
+   "fixes": [
+    "[V6, 4 pts] Make the L126 column read as a column: move the 'החתן' + name + kiddush block clearly to the right of the card centre (e.g. centre x ~790-800, name 66-68px so 'אברהם יצחק' stays inside the gold line with 8% margin), or set it flush to the card's right margin, so on the phone it is plainly a second block beside the hat like bfc-008 - not a stack 44px off-centre (L126, S6).",
+    "[V6/T10, in the same fix] Give 'החתן' more presence: a thick-thin brush/script (his bfc-008 label is a rust brush script), about 52-56px, so the label is not the faintest line on the card (L126).",
+    "[general, no points] The top-left quarter of the picture is bare wall; the echo (comb + tails) is small (~8% of height). In a remake, let the card move a little left / the hat group grow so the picture has no empty quadrant (P2/L96.3).",
+    "[general, no points] Warm the loose tails toward the hat's brown - they read cool grey-raccoon next to the warm hat (picture gate said the same).",
+    "[housekeeping, no points] The C1/C2 colour options set a 'script-1' id that does not exist in this design - harmless, remove for tidiness."
+   ],
+   "date": "2026-12-09",
+   "commit_checked": "5690c1d"
+  }
  },
  "checked_by": "[CLAUDE-CHECKER]",
  "date": "2026-12-09"
