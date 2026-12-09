@@ -56,7 +56,7 @@
       "size": 97,
       "color": "#4a3020",
       "x": 376,
-      "y": 419,
+      "y": 415,
       "align": "center",
       "line_height": 1.2
     },
@@ -69,7 +69,7 @@
       "color": "#4a3020",
       "line_height": 0.92,
       "x": 376,
-      "y": 502,
+      "y": 498,
       "align": "center"
     },
     {
@@ -80,7 +80,7 @@
       "size": 27,
       "color": "#33241b",
       "x": 376,
-      "y": 668,
+      "y": 659,
       "align": "center",
       "line_height": 1.2
     },
@@ -88,11 +88,11 @@
       "id": "name-1",
       "role": "big",
       "text": "שמואל נ״י",
-      "font": "David Libre Bold",
-      "size": 62,
+      "font": "Frank Ruhl Libre Black",
+      "size": 64,
       "color": "#4a3020",
       "x": 376,
-      "y": 718,
+      "y": 714,
       "align": "center",
       "line_height": 1.2
     },
@@ -116,7 +116,7 @@
       "size": 42,
       "color": "#33241b",
       "x": 293,
-      "y": 870,
+      "y": 868,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -129,7 +129,7 @@
       "size": 27,
       "color": "#33241b",
       "x": 293,
-      "y": 913,
+      "y": 909,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -143,7 +143,7 @@
       "color": "#33241b",
       "dir": "ltr",
       "x": 293,
-      "y": 947,
+      "y": 943,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -156,7 +156,7 @@
       "size": 44,
       "color": "#33241b",
       "x": 293,
-      "y": 1005,
+      "y": 999,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -170,7 +170,7 @@
       "color": "#33241b",
       "dir": "ltr",
       "x": 293,
-      "y": 1049,
+      "y": 1041,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -183,7 +183,7 @@
       "size": 28,
       "color": "#33241b",
       "x": 293,
-      "y": 1098,
+      "y": 1090,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -192,11 +192,11 @@
       "id": "script-1",
       "role": "script",
       "text": "שמעון גרינפעלד וב״ב",
-      "font": "MZ Hand 23",
-      "size": 38,
+      "font": "Frank Ruhl Libre Black",
+      "size": 42,
       "color": "#4a3020",
       "x": 293,
-      "y": 1152,
+      "y": 1148,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -219,12 +219,12 @@
         "big-0": {
           "font": "MZ Narrow 03",
           "size": 114,
-          "y": 398
+          "y": 394
         },
         "headline": {
           "font": "MZ Narrow 03",
           "size": 190,
-          "y": 514
+          "y": 510
         }
       }
     },
@@ -237,12 +237,12 @@
         "big-0": {
           "font": "MZ Brush 02",
           "size": 95,
-          "y": 426
+          "y": 422
         },
         "headline": {
           "font": "MZ Brush 02",
           "size": 158,
-          "y": 497
+          "y": 492
         }
       }
     },
@@ -255,12 +255,12 @@
         "big-0": {
           "font": "MZ Tall 02",
           "size": 112,
-          "y": 414
+          "y": 410
         },
         "headline": {
           "font": "MZ Tall 02",
           "size": 187,
-          "y": 507
+          "y": 502
         }
       }
     },
@@ -273,12 +273,12 @@
         "big-0": {
           "font": "MZ Mix 017",
           "size": 95,
-          "y": 423
+          "y": 418
         },
         "headline": {
           "font": "MZ Mix 017",
           "size": 158,
-          "y": 513
+          "y": 508
         }
       }
     },
@@ -291,12 +291,12 @@
         "big-0": {
           "font": "Keter YG Bold",
           "size": 95,
-          "y": 428
+          "y": 423
         },
         "headline": {
           "font": "Keter YG Bold",
           "size": 159,
-          "y": 520
+          "y": 515
         }
       }
     },
