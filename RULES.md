@@ -594,3 +594,13 @@ L122 (Dec 9, Yaakov on B9: "We need words on the puroches. The sefer torah shoul
   letters in a picture still are.
 L123 (Dec 9, Yaakov on B8: "This looks like in the middle of the night ... a brown background ... Lit up nicer"): a near-black
   wall or room reads as night to him. A dark set-up is lit: lamps on, the wall a clearly visible warm brown, not ebony.
+L124 (Dec 9, B19/B20/B21 picture gates 29, 26, 32 - all NO-GO; Moshe: "make a few different ones ... with a shtreimel but a different
+  concept ... a real shtreimel like they have over there" with his bfc-005, bfc-002, bfc-008): (1) ChatGPT does NOT draw his kind of
+  shtreimel from words, even with the L119/L120 wording: 9 pictures gave a shaggy fur ring / Russian hat, a striped fur block, a
+  fur cake, a shaving or paint brush, and a fur muff with a six-panel kippah. What made it worse: a hat block with a neck under the
+  hat (reads as a brush handle), 'vertical tails' (gives stripes), 'flare' (gives a brush), my own size numbers that asked for a
+  2:1 shape. Next try only with the owner's OK: show ChatGPT the shape of his hat as a picture reference, not words. (2) Sister
+  designs of one round must differ in CAMERA, set-up side and PALETTE, not only in the object around the hat: B20 (hat lower-left,
+  card right, level camera, taupe-oak) was a twin of B19 at phone size. (3) Mute with masks cut to the real shapes; rectangles left
+  a peach patch behind B20's arch and a ring around the siddur (L90.1 again). (4) A poster backdrop must be dark enough for cream
+  text down to the bottom of the text area: aim for linear L about 0.08 (still brown, L123), measured on edge columns too.
