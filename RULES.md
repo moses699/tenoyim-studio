@@ -618,3 +618,10 @@ L126 (Dec 9, Moshe by voice on bfc-008: "the mix of fonts ... He has the fonts l
   chassan's name in heavy serif, two lines) set in a column BESIDE the object, on the free side of the card, not centred under
   everything. Our shtreimel designs (and later others) carry at least one such layout: the name block beside the hero, its own
   centre line in the free side, mixed type (a script label + a heavy name), aligned to the hero's height.
+L127 (Dec 9, B19/B20/B21 checker 96 / 97 / 97.5 - gaps it found): (1) a MECHUTEN card (the parents invite: 'הננו מתכבדים')
+  always ends with the parents' family line (B20 had none - 3 points). (2) An L126 side column must read as deliberate: its centre
+  at least 10% of the card width away from the card's centre line, or flush to a margin (B19 at 6% read as a stack slightly off
+  centre - 4 points). (3) A small script label ('החתן', 'בננו החתן') is a thick-thin brush/script at about 50-56px, never the
+  faintest line on the card. (4) An ORIGINAL that only shows as a faint effect at 390px (B21's walnut mirror) earns half the
+  originality points - ask for it boldly in the prompt. (5) A poster (design.json "kind": "poster") has no card: preflight and
+  post.py now accept that; V3 then scores the dark text area's room and contrast.
