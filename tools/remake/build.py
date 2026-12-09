@@ -50,7 +50,7 @@ def build(v, pg, pre=None):
     if any('grp' in l for l in lines) and not getattr(build, '_reflowed', False):
         # S5 reflow on the REAL ink boxes: visible gap inside a group = GIN_VIS, the rest shared evenly between groups
         bx = {x['id']: x for x in boxes}; gv = cfg.get('GIN_VIS', 10)
-        order = [l for l in lines if l['id'] in bx]
+        order = [l for l in lines if l['id'] in bx and 'grp' in l]   # lines without 'grp' (a side block, L126) keep their place
         top = min(bx[l['id']]['t'] for l in order); bot = max(bx[l['id']]['b'] for l in order)
         grps = []
         for l in order:

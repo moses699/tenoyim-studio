@@ -61,7 +61,7 @@ for m in mids:
     if m['color'] == L['headline']['color'] and dist > 45: bad.append(f"L96.5: {m['id']} is in the headline colour - stripes; body lines in the ink")
 cs = d.get('card_size')
 if cs and (cs[0] < 0.58 or cs[1] < 0.7): bad.append(f'V3/P1: the card is {cs[0]:.0%} wide x {cs[1]:.0%} tall in the picture (want >= 60% x 70%)')
-if not cs: bad.append('card_size missing - measure the real card in the picture (P1)')
+if not cs and d.get('kind') != 'poster': bad.append('card_size missing - measure the real card in the picture (P1)')   # a poster (P8) has no card
 # L24 / L104: every character must be in the line's own font (no fallback glyphs) - checked on the real font file
 try:
     from fontTools.ttLib import TTFont

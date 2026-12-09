@@ -33,6 +33,7 @@ d.update({'id': ID, 'title': sp['title'], 'status': 'new', 'category': sp.get('c
           'competitor_link': sp['comp'], 'idea': sp['idea'], 'ornaments': [], 'lines': base, 'options': opts})
 d.pop('competitor_image', None)
 if sp.get('card_size'): d['card_size'] = sp['card_size']
+if sp.get('kind'): d['kind'] = sp['kind']
 if os.path.exists(f'{src}/cfg.py'):
     import runpy; c = runpy.run_path(f'{src}/cfg.py')
     d['layout'] = {'shape': list(c['SHAPE']), 'block': [list(b) for b in c.get('BLOCK', [])], 'cx': c['CX']}

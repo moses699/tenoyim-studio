@@ -1,0 +1,411 @@
+{
+  "id": "B21",
+  "title": "B21 Bavarfen - The Shtreimel Portrait",
+  "status": "new",
+  "category": "bavarfen",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/B21/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/bfc-005",
+  "idea": "A poster: the chassan's new shtreimel alone, photographed like a portrait on a polished dark walnut top that softly mirrors it, under one soft overhead spot, before a deep cocoa-brown backdrop; the text is set straight on the dark upper part. ORIGINAL: the mirrored walnut top and the spot pool - a studio portrait of the hat with no frame, no card and no props (his bfc-005 is a cut-out on a cream page with a gold scroll frame). Moshe, Dec 9: \"make a few different ones ... with a shtreimel but a different concept ... a real shtreimel like they have over there\"; the hat drawn from his three shtreimel pictures as references, on his word (L125); name block beside the hat like his bfc-008 (L126). Chusen card, short text set (L56): Yiddish opening, 'באווארפן' one huge heavy word in pale gold (his bfc-006/007 poster type), Shabbos and shul in cream bold, 'החתן' label over the chassan's name. Main look (L115): MZ Heavy 14 (heavy block).",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "איך וויל אייך הערצליך איינלאדענען צו מיין",
+      "font": "David Libre Medium",
+      "size": 29,
+      "color": "#efe3cf",
+      "x": 540,
+      "y": 84,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "באווארפן",
+      "font": "MZ Heavy 14",
+      "size": 158,
+      "color": "#e8c378",
+      "line_height": 0.92,
+      "x": 540,
+      "y": 172,
+      "align": "center"
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "וואס וועט פארקומען אי״ה",
+      "font": "David Libre Medium",
+      "size": 29,
+      "color": "#efe3cf",
+      "x": 540,
+      "y": 288,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "שבת קודש פרשת מקץ",
+      "font": "David Libre Bold",
+      "size": 48,
+      "color": "#efe3cf",
+      "x": 540,
+      "y": 353,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "ב׳ טבת תשפ״ז",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#efe3cf",
+      "x": 540,
+      "y": 396,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Shabbos, December 12, 2026",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#efe3cf",
+      "dir": "ltr",
+      "x": 540,
+      "y": 430,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "בביהמ״ד בית יהודה",
+      "font": "David Libre Bold",
+      "size": 48,
+      "color": "#efe3cf",
+      "x": 540,
+      "y": 496,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "5308 13th Ave  |  Brooklyn, NY",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#efe3cf",
+      "dir": "ltr",
+      "x": 540,
+      "y": 535,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-l",
+      "role": "script",
+      "text": "החתן",
+      "font": "MZ Hand 23",
+      "size": 44,
+      "color": "#e8c378",
+      "x": 540,
+      "y": 600,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "big",
+      "text": "יעקב יוסף הורוויץ",
+      "font": "David Libre Bold",
+      "size": 64,
+      "color": "#efe3cf",
+      "x": 540,
+      "y": 656,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "MZ Heavy 14 (heavy block)",
+      "note": "Heavy block headline in pale gold, cream text",
+      "swatch": "#e8c378",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "MZ Heavy 02 (heavy modern)",
+      "note": "Heavy modern headline",
+      "swatch": "#e8c378",
+      "set": {
+        "headline": {
+          "font": "MZ Heavy 02",
+          "y": 168
+        },
+        "small-3": {
+          "y": 278
+        },
+        "big-1": {
+          "y": 346
+        },
+        "small-6": {
+          "y": 389
+        },
+        "english-1": {
+          "y": 423
+        },
+        "big-2": {
+          "y": 492
+        },
+        "english-2": {
+          "y": 531
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "MZ Display 18 (high contrast)",
+      "note": "High-contrast display headline",
+      "swatch": "#e8c378",
+      "set": {
+        "headline": {
+          "font": "MZ Display 18",
+          "size": 162,
+          "y": 171
+        },
+        "small-3": {
+          "y": 280
+        },
+        "big-1": {
+          "y": 348
+        },
+        "small-6": {
+          "y": 390
+        },
+        "english-1": {
+          "y": 424
+        },
+        "big-2": {
+          "y": 493
+        },
+        "english-2": {
+          "y": 532
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "MZ Brush 03 (brush)",
+      "note": "Brush headline",
+      "swatch": "#e8c378",
+      "set": {
+        "headline": {
+          "font": "MZ Brush 03",
+          "size": 166,
+          "y": 165
+        },
+        "small-3": {
+          "y": 276
+        },
+        "big-1": {
+          "y": 345
+        },
+        "small-6": {
+          "y": 388
+        },
+        "english-1": {
+          "y": 422
+        },
+        "big-2": {
+          "y": 492
+        },
+        "english-2": {
+          "y": 531
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "MZ Sefer 09 (heavy sefer)",
+      "note": "Heavy sefer headline",
+      "swatch": "#e8c378",
+      "set": {
+        "headline": {
+          "font": "MZ Sefer 09",
+          "size": 190,
+          "y": 168
+        },
+        "small-3": {
+          "y": 299
+        },
+        "big-1": {
+          "size": 51,
+          "y": 359
+        },
+        "small-6": {
+          "y": 402
+        },
+        "english-1": {
+          "y": 436
+        },
+        "big-2": {
+          "size": 51,
+          "y": 497
+        },
+        "english-2": {
+          "y": 537
+        },
+        "small-l": {
+          "y": 596
+        },
+        "name-1": {
+          "size": 68,
+          "y": 654
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "MZ Light 12 (thin light)",
+      "note": "Thin light headline",
+      "swatch": "#e8c378",
+      "set": {
+        "headline": {
+          "font": "MZ Light 12",
+          "size": 175,
+          "y": 177
+        },
+        "small-3": {
+          "y": 295
+        },
+        "big-1": {
+          "y": 357
+        },
+        "small-6": {
+          "y": 400
+        },
+        "english-1": {
+          "y": 434
+        },
+        "big-2": {
+          "y": 498
+        },
+        "english-2": {
+          "y": 537
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "All ivory",
+      "note": "all text ivory, one hue",
+      "swatch": "#f3ead9",
+      "set": {
+        "headline": {
+          "color": "#f3ead9"
+        },
+        "script-1": {
+          "color": "#f3ead9"
+        },
+        "small-2": {
+          "color": "#f3ead9"
+        },
+        "small-3": {
+          "color": "#f3ead9"
+        },
+        "big-1": {
+          "color": "#f3ead9"
+        },
+        "small-6": {
+          "color": "#f3ead9"
+        },
+        "english-1": {
+          "color": "#f3ead9"
+        },
+        "big-2": {
+          "color": "#f3ead9"
+        },
+        "english-2": {
+          "color": "#f3ead9"
+        },
+        "small-l": {
+          "color": "#f3ead9"
+        },
+        "name-1": {
+          "color": "#f3ead9"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Soft gold",
+      "note": "all text pale gold, one hue",
+      "swatch": "#e8c378",
+      "set": {
+        "headline": {
+          "color": "#e8c378"
+        },
+        "script-1": {
+          "color": "#e8c378"
+        },
+        "small-2": {
+          "color": "#e8c378"
+        },
+        "small-3": {
+          "color": "#e8c378"
+        },
+        "big-1": {
+          "color": "#e8c378"
+        },
+        "small-6": {
+          "color": "#e8c378"
+        },
+        "english-1": {
+          "color": "#e8c378"
+        },
+        "big-2": {
+          "color": "#e8c378"
+        },
+        "english-2": {
+          "color": "#e8c378"
+        },
+        "small-l": {
+          "color": "#e8c378"
+        },
+        "name-1": {
+          "color": "#e8c378"
+        }
+      }
+    }
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      80,
+      60,
+      1000,
+      700
+    ],
+    "block": [
+      [
+        200,
+        735,
+        855,
+        1290
+      ]
+    ],
+    "cx": 540
+  },
+  "kind": "poster"
+}
