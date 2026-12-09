@@ -1,0 +1,75 @@
+{
+ "id": "U3",
+ "machine": 32,
+ "eye": 60,
+ "total": 92,
+ "pass": false,
+ "hard_fails": [],
+ "machine_points": {
+  "M1 gate": 8,
+  "M2 options": 0,
+  "M3 centred": 0,
+  "M4 inside + clear of prop": 8,
+  "M5 no overlaps": 6,
+  "M6 fills the card": 4,
+  "M7 colour discipline": 4,
+  "M8 size tiers": 2
+ },
+ "machine_lost": [
+  "M2 0/3: no options at all (L81 wants 6-7: 4-5 fonts + 2 colours).",
+  "M3 0/3: the lines are not on the card's centre line. Their x runs 589 -> 535 (a 3.5-degree line, from C2-U1), but the cream card's axis on the picture is about 5.6 degrees (left edge 6.6, right edge 4.5). Measured ink centre against the card centre at each line: small-1 +9 px, headline +17, name-1 +23, big-1 +28, english-1 +30, big-2 +33, english-2 +36 (left margin 184 px, right 113 px), name-2 +37, name-3 +41. Visible on the long English lines.",
+  "M8 2/4: day and home lines (big-1, big-2) are 63 px = 0.24 of the 262 px headline (band 0.26-0.40)."
+ ],
+ "eye_points": {
+  "V1": [
+   8,
+   "Card, all text, scissors (47 px air on the left) and curls (105 px above the bottom) are whole. Honey dish and the two candies run off the top/right edge as in C2-U1 (echo props, not the hero)."
+  ],
+  "V2": [
+   10,
+   "Diagonal pair: scissors + curls lower-left, honey dish + candies upper-right. Hero group 31% of the height (the floor of the band), real steel and real hair, lying on the card's outer corner and the oak, 90 px clear of the text. Watch item: the curls are a little doll-like."
+  ],
+  "V3": [
+   6,
+   "Cream card about 71% of the width and 75% of the height, rounded corners, on two coloured cards with soft shadows - a real shape."
+  ],
+  "V4": [
+   6,
+   "Bright honey oak, yellow and sky blue (median saturation 0.55) - loud for any other simcha, but it is the upsherin code (bright, playful) and nothing busy is behind the text."
+  ],
+  "V5": [
+   10,
+   "Concept: scissors and the boy's first cut curls = the upsherin itself, read with the card covered; honey and candies = the first cheder day; no child, no hands. Original touch: the cut curls tied with a blue bow (none of the 12 upsherin cards of his seen on the live site shows hair). The C2-U1 set-up is repeated on Yaakov's word and is not scored (L121.2). The idea text has no 'ORIGINAL:' line - add it."
+  ],
+  "V6": [
+   8,
+   "Phone: 'אפשערן' at a glance (58% of the card width), then the blue name, then day / home / time; six clear blocks."
+  ],
+  "V7": [
+   6,
+   "Brown-black ink and dark honey ochre are one warm family taken from the oak and honey; the one accent (blue name) comes from the blue card and the bow. Level lines on a tilted card are Moshe's own word for this card (C2 L39)."
+  ],
+  "V8": [
+   6,
+   "Tall thin 'אפשערן' (Karantina Light) is his upsherin type; names and day in Karantina Bold, small lines and English in Frank Ruhl Libre Bold - 2 families. Not the lead font of the last designs (B17 MZ Sefer 09, B18 MZ Brush 05). Same fonts as C2-U1 on purpose. No T7 signature font exists."
+  ]
+ },
+ "fixes": [
+  "M3 (+3, S6): put every line on the card's real centre line - change only x: small-1 589 -> 580, small-2 587 -> 577, headline-1 579 -> 562, small-3 570 -> 550, name-1 566 -> 543, big-1 558 -> 530, small-4 555 -> 526, english-1 554 -> 524, big-2 549 -> 516, english-2 546 -> 510, name-2 542 -> 505, small-5 538 -> 498, name-3 535 -> 494. After it name-3's ink is x389-599, still 49 px clear of the bow (tip x340). Also set card_rotation_deg 3.5 -> 5.6 (measured).",
+  "M2 (+3, L81): add 6 options, each rendered clean: 4 headline fonts (one really thin-tall, one heavy block like his up-013, one heavy sefer like his up-017, one brush like his up-015 - not Horev) and 2 colours that keep one warm family (for example all-brown: headline-1, big-1, big-2 #8a4f06 -> #5a3410 with the blue name kept; and navy-blue: headline-1, big-1, big-2 #8a4f06 -> #2a66a3 with name-1 #2a66a3 -> #8a4f06). A colour option must set every line it means to change (L106.2).",
+  "M8 (+2, S1): big-1 size 63 -> 69 and big-2 size 63 -> 69 (0.263 of the headline; still under name-1's 74, L97). Re-render and keep 6 px air to small-4 / english-2.",
+  "No points, housekeeping: add \"layout\" to design.json (card + prop boxes; tools/score.py gives M4 0 and M6 0 without it), and an 'ORIGINAL: the boy's first cut curls tied with a blue bow beside the scissors' sentence in \"idea\".",
+  "[general] small-3 'של בננו היקר' sits 12 px under the headline and 37 px above the name it belongs to: move it down about 10 px (y 534 -> 544) so it reads with the name.",
+  "Optional picture polish, only if the owner reacts (gate 2 gave GO 38/40): 'Keep this exact image, only one change: make the cut hair look like a small child's real soft, fine curls - looser, less glossy, a few stray wisps - and replace the satin bow with a thin plain sky-blue ribbon tied in a simple knot. Same place, same size. Everything else unchanged. No people, no hands, no text.'",
+  "Ask Yaakov one question: the voice note reads '...long hair or like bass curly face' - did he mean the cut curls (as made) or curly peyos?"
+ ],
+ "needs_options_to_pass": "Not strictly: 92 now; any one 3-point fix (centre line or options) reaches 95. But L81 asks for 6-7 options on every design, and 95 with nothing to spare is thin - do the centre line, the options and the 69 px mid lines (100).",
+ "rubric_gaps": [
+  "M3 in score.py only compares x values; on a tilted card (card_rotation_deg) it should compare each line's ink centre with the card's centre at that line's height, measured on the picture.",
+  "score.py gives M4 and M6 zero when design.json has no layout - a copied design (U3 from C2-U1) silently loses 12 points; preflight should refuse a design without layout.",
+  "C2-U1 (not edited here, L35) has the same off-centre drift, the same 0.24 mid lines and no options - it would lose the same 8 machine points."
+ ],
+ "notes": "Machine half computed BY HAND from RUBRIC.md on this Windows computer (tools/score.py --render needs a bundled Chromium): rendered with C:/dev/work/render.py --boxes (real fonts loaded, base 'clean'), ink boxes from that render, card edges measured with Pillow on background.jpg; tools/check_text.py on the base = ALL OK. M4 and M6 were scored on the real card and prop pixels (all 13 lines inside the card with >= 113 px side margin, nothing on the hair; text spans 89% of the card height, biggest gap 7.6%), M5 smallest gap 8 px. Picture re-gated first: C:/dev/work/U2/gate2.json = 38/40 GO (V1 8, V2 9, V3 6, V4 6, V5 9) - all three gate-1 faults fixed. Dates checked: 17 Teves 5787 = Sunday December 27, 2026, the week of parshas Shemos. His cards looked at on the live site (ihopetoseeyou.com/category/upsherin: UP-010, -013, -016, -017, -009, -023, -026, -006, -007, -004, -019, -020; his up-121 is no longer on the site). Second opinion: the design-critique plugin is not installed on this computer; the [general] point is the checker's own. The same set-up and text as C2-U1 is on Yaakov's word and was not scored as X4 or as a twin.",
+ "checked_by": "[YAAKOV-AI-CHECKER]",
+ "date": "2026-12-09"
+}
