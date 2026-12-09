@@ -26,7 +26,8 @@ def page(d, only=None):
     h = ''
     for L in d['lines']:
         vis = 'visible' if only in (None, L['id']) else 'hidden'
-        st = (f"position:absolute;left:{L['x']}px;top:{L['y']}px;transform:translate(-50%,-50%);text-align:center;font-family:'{L['font']}';"
+        pos = (f"right:{1080 - L['x']}px;top:{L['y']}px;transform:translateY(-50%);text-align:right;" if L.get('align') == 'right' else f"left:{L['x']}px;top:{L['y']}px;transform:translate(-50%,-50%);text-align:center;")   # flush-right column (his posters, 06c C3)
+        st = (f"position:absolute;{pos}font-family:'{L['font']}';"
               f"font-size:{L['size']}px;color:{L['color']};white-space:pre;line-height:{L.get('line_height', 1.2)};direction:{L.get('dir', 'rtl')};"
               f"letter-spacing:{L.get('letter_spacing', 0)}px;visibility:{vis}")
         h += f"<div data-id='{L['id']}' style=\"{st}\">{html.escape(L['text'])}</div>"

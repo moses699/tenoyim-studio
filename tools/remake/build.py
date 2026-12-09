@@ -20,7 +20,8 @@ def page(lines, bg=True):
     css = ''.join(f"@font-face{{font-family:'{k}';src:url('f/{f}')}}" for k, f in FONTS.items())
     h = ''
     for l in lines:
-        st = (f"position:absolute;left:{l['x']}px;top:{l['y']}px;transform:translate(-50%,-50%);text-align:center;font-family:'{l['font']}';"
+        pos = (f"right:{1080 - l['x']}px;top:{l['y']}px;transform:translateY(-50%);text-align:right;" if l.get('align') == 'right' else f"left:{l['x']}px;top:{l['y']}px;transform:translate(-50%,-50%);text-align:center;")   # flush-right column (his posters, 06c C3)
+        st = (f"position:absolute;{pos}font-family:'{l['font']}';"
               f"font-size:{l['size']}px;color:{l['color']};white-space:pre;line-height:{l.get('line_height', 1.2)};direction:{l.get('dir', 'rtl')}")
         h += f"<div data-id='{l['id']}' style=\"{st}\">{html.escape(l['text'])}</div>"
     b = "background:url(background.jpg) 0 0/1080px 1440px" if bg else ''

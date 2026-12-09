@@ -638,3 +638,9 @@ L128 (Dec 9, 18:51, Moshe by voice on B19/B20/B21: "You're not following the rul
   middle and back. Our muting went too far: keep the background around saturation 0.15-0.22 (his bavarfen median 0.15, never
   our grey 0.10), keep the flowers and gold in colour, and do not grey a whole picture down. (4) A poster may not be a plain
   backdrop with one object (B21 "very plain"): it needs his richness - a setting, light, a second element, colour.
+L129 (Dec 9, 18:52, Moshe: "Go through again all his Shabbos Ofrufs ... the background, which is the real photo looking, and then
+  ... where the words ... the setup and the style ... and the types of fonts. I need you to create all these rules again ...
+  reset the rules ... you're missing it"): the new bavarfen study is rulebooks/06c (all 33 cards, photo layer and words layer).
+  It wins over 06/06b. Headlines may be two EQUAL heavy lines; posters set the text in a FLUSH-RIGHT column beside a big object
+  (design.json "align": "right", x = the right edge - the studio, build.py and score.py all support it); warm, coloured,
+  festive pictures; rich card materials; the chusen card's name big on 2 lines in the headline colour.
