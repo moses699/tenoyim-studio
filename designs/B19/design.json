@@ -123,14 +123,14 @@
       "line_height": 1.2
     },
     {
-      "id": "script-0",
+      "id": "small-l",
       "role": "script",
       "text": "החתן",
-      "font": "MZ Hand 23",
-      "size": 46,
+      "font": "MZ Brush 03",
+      "size": 54,
       "color": "#7a4426",
-      "x": 752,
-      "y": 782,
+      "x": 785,
+      "y": 780,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -140,11 +140,11 @@
       "role": "big",
       "text": "אברהם יצחק\nווייס",
       "font": "David Libre Bold",
-      "size": 72,
+      "size": 64,
       "color": "#3a2618",
       "line_height": 1.0,
-      "x": 752,
-      "y": 914,
+      "x": 785,
+      "y": 916,
       "col": 1,
       "align": "center"
     },
@@ -155,8 +155,8 @@
       "font": "David Libre Medium",
       "size": 30,
       "color": "#3a2618",
-      "x": 752,
-      "y": 1038,
+      "x": 785,
+      "y": 1041,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -376,7 +376,7 @@
         "english-2": {
           "color": "#3a2618"
         },
-        "script-0": {
+        "small-l": {
           "color": "#3a2618"
         },
         "name-1": {
@@ -423,7 +423,7 @@
         "english-2": {
           "color": "#2a1e16"
         },
-        "script-0": {
+        "small-l": {
           "color": "#2a1e16"
         },
         "name-1": {

@@ -9,7 +9,7 @@
   ],
   "background": "designs/B20/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/bfc-002",
-  "idea": "Shabbos morning of the aufruf in an empty shul: an arched ivory card stands on the front dark-oak bench at the left, the chassan's shtreimel already waits at his place on the bench at the right, in front of the card's lower-right corner, and his siddur in a silver cover stands upright on the book ledge behind the card's shoulder; rows of dark benches recede behind. ORIGINAL: the shtreimel waiting at the chassan's seat in shul before his aliyah - none of his 33 bavarfen cards shows the shul seat. Moshe, Dec 9: \"make a few different ones ... with a shtreimel but a different concept ... a real shtreimel like they have over there\"; the hat drawn from his three shtreimel pictures as references, on his word (L125); name block beside the hat like his bfc-008 (L126). Mechuten card: the parents invite; 'שבת / אויפרוף' in a light modern face and the chassan's name in heavy serif under it, the Shabbos, shul and kiddush set in a column beside the hat. Dark chocolate ink from the benches, one hue. Main look (L115): MZ Light 05 (light modern, not B19's heavy narrow).",
+  "idea": "Shabbos morning of the aufruf in an empty shul: an arched ivory card stands on the front dark-oak bench at the left, the chassan's shtreimel already waits at his place on the bench at the right, in front of the card's lower-right corner, and his siddur in a silver cover stands upright on the book ledge behind the card's shoulder; rows of dark benches recede behind. ORIGINAL: the shtreimel waiting at the chassan's seat in shul before his aliyah - none of his 33 bavarfen cards shows the shul seat. Moshe, Dec 9: \"make a few different ones ... with a shtreimel but a different concept ... a real shtreimel like they have over there\"; the hat drawn from his three shtreimel pictures as references, on his word (L125); name block beside the hat like his bfc-008 (L126). Mechuten card: the parents invite; 'שבת / אויפרוף' in a light modern face and the chassan's name in heavy serif under it, the Shabbos, shul, kiddush and the parents' family line set in a column beside the hat. Dark chocolate ink from the benches, one hue. Main look (L115): MZ Light 05 (light modern, not B19's heavy narrow).",
   "ornaments": [],
   "lines": [
     {
@@ -56,7 +56,7 @@
       "size": 97,
       "color": "#4a3020",
       "x": 376,
-      "y": 415,
+      "y": 419,
       "align": "center",
       "line_height": 1.2
     },
@@ -69,7 +69,7 @@
       "color": "#4a3020",
       "line_height": 0.92,
       "x": 376,
-      "y": 498,
+      "y": 502,
       "align": "center"
     },
     {
@@ -80,19 +80,19 @@
       "size": 27,
       "color": "#33241b",
       "x": 376,
-      "y": 658,
+      "y": 668,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "name-1",
       "role": "big",
-      "text": "שמואל גרינפעלד נ״י",
-      "font": "Frank Ruhl Libre Black",
-      "size": 58,
+      "text": "שמואל נ״י",
+      "font": "David Libre Bold",
+      "size": 62,
       "color": "#4a3020",
       "x": 376,
-      "y": 711,
+      "y": 718,
       "align": "center",
       "line_height": 1.2
     },
@@ -116,7 +116,7 @@
       "size": 42,
       "color": "#33241b",
       "x": 293,
-      "y": 875,
+      "y": 870,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -129,7 +129,7 @@
       "size": 27,
       "color": "#33241b",
       "x": 293,
-      "y": 916,
+      "y": 913,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -143,7 +143,7 @@
       "color": "#33241b",
       "dir": "ltr",
       "x": 293,
-      "y": 950,
+      "y": 947,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -156,7 +156,7 @@
       "size": 44,
       "color": "#33241b",
       "x": 293,
-      "y": 1034,
+      "y": 1005,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -170,7 +170,7 @@
       "color": "#33241b",
       "dir": "ltr",
       "x": 293,
-      "y": 1076,
+      "y": 1049,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -183,6 +183,19 @@
       "size": 28,
       "color": "#33241b",
       "x": 293,
+      "y": 1098,
+      "col": 1,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "script",
+      "text": "שמעון גרינפעלד וב״ב",
+      "font": "MZ Hand 23",
+      "size": 38,
+      "color": "#4a3020",
+      "x": 293,
       "y": 1152,
       "col": 1,
       "align": "center",
@@ -193,7 +206,7 @@
     {
       "id": "F1",
       "label": "MZ Light 05 (light modern)",
-      "note": "Light modern headline, heavy serif name, details beside the hat",
+      "note": "Light modern headline, heavy serif name, details + family beside the hat",
       "swatch": "#4a3020",
       "set": {}
     },
@@ -206,12 +219,12 @@
         "big-0": {
           "font": "MZ Narrow 03",
           "size": 114,
-          "y": 393
+          "y": 398
         },
         "headline": {
           "font": "MZ Narrow 03",
           "size": 190,
-          "y": 509
+          "y": 514
         }
       }
     },
@@ -224,12 +237,12 @@
         "big-0": {
           "font": "MZ Brush 02",
           "size": 95,
-          "y": 421
+          "y": 426
         },
         "headline": {
           "font": "MZ Brush 02",
           "size": 158,
-          "y": 492
+          "y": 497
         }
       }
     },
@@ -242,12 +255,12 @@
         "big-0": {
           "font": "MZ Tall 02",
           "size": 112,
-          "y": 409
+          "y": 414
         },
         "headline": {
           "font": "MZ Tall 02",
           "size": 187,
-          "y": 502
+          "y": 507
         }
       }
     },
@@ -260,12 +273,12 @@
         "big-0": {
           "font": "MZ Mix 017",
           "size": 95,
-          "y": 418
+          "y": 423
         },
         "headline": {
           "font": "MZ Mix 017",
           "size": 158,
-          "y": 508
+          "y": 513
         }
       }
     },
@@ -278,12 +291,12 @@
         "big-0": {
           "font": "Keter YG Bold",
           "size": 95,
-          "y": 422
+          "y": 428
         },
         "headline": {
           "font": "Keter YG Bold",
           "size": 159,
-          "y": 514
+          "y": 520
         }
       }
     },

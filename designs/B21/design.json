@@ -9,7 +9,7 @@
   ],
   "background": "designs/B21/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/bfc-005",
-  "idea": "A poster: the chassan's new shtreimel alone, photographed like a portrait on a polished dark walnut top that softly mirrors it, under one soft overhead spot, before a deep cocoa-brown backdrop; the text is set straight on the dark upper part. ORIGINAL: the mirrored walnut top and the spot pool - a studio portrait of the hat with no frame, no card and no props (his bfc-005 is a cut-out on a cream page with a gold scroll frame). Moshe, Dec 9: \"make a few different ones ... with a shtreimel but a different concept ... a real shtreimel like they have over there\"; the hat drawn from his three shtreimel pictures as references, on his word (L125); name block beside the hat like his bfc-008 (L126). Chusen card, short text set (L56): Yiddish opening, 'באווארפן' one huge heavy word in pale gold (his bfc-006/007 poster type), Shabbos and shul in cream bold, 'החתן' label over the chassan's name. Main look (L115): MZ Heavy 14 (heavy block).",
+  "idea": "A poster: the chassan's new shtreimel alone, photographed like a portrait on a polished dark walnut top that softly mirrors it, under one soft overhead spot, before a deep cocoa-brown backdrop; the text is set straight on the dark upper part. ORIGINAL: the mirrored walnut top and the spot pool - a studio portrait of the hat with no frame, no card and no props (his bfc-005 is a cut-out on a cream page with a gold scroll frame). Moshe, Dec 9: \"make a few different ones ... with a shtreimel but a different concept ... a real shtreimel like they have over there\"; the hat drawn from his three shtreimel pictures as references, on his word (L125). The poster keeps every line centred above the hat. Chusen card, short text set (L56): Yiddish opening, 'באווארפן' one huge heavy word in pale gold (his bfc-006/007 poster type), Shabbos and shul in cream bold, 'החתן' label over the chassan's name. Main look (L115): MZ Heavy 02 (a true heavy block, after the checker).",
   "ornaments": [],
   "lines": [
     {
@@ -28,12 +28,12 @@
       "id": "headline",
       "role": "headline",
       "text": "באווארפן",
-      "font": "MZ Heavy 14",
+      "font": "MZ Heavy 02",
       "size": 158,
       "color": "#e8c378",
       "line_height": 0.92,
       "x": 540,
-      "y": 172,
+      "y": 169,
       "align": "center"
     },
     {
@@ -44,7 +44,7 @@
       "size": 29,
       "color": "#efe3cf",
       "x": 540,
-      "y": 288,
+      "y": 279,
       "align": "center",
       "line_height": 1.2
     },
@@ -56,7 +56,7 @@
       "size": 48,
       "color": "#efe3cf",
       "x": 540,
-      "y": 353,
+      "y": 348,
       "align": "center",
       "line_height": 1.2
     },
@@ -68,7 +68,7 @@
       "size": 28,
       "color": "#efe3cf",
       "x": 540,
-      "y": 396,
+      "y": 391,
       "align": "center",
       "line_height": 1.2
     },
@@ -81,7 +81,7 @@
       "color": "#efe3cf",
       "dir": "ltr",
       "x": 540,
-      "y": 430,
+      "y": 426,
       "align": "center",
       "line_height": 1.2
     },
@@ -114,8 +114,8 @@
       "id": "small-l",
       "role": "script",
       "text": "החתן",
-      "font": "MZ Hand 23",
-      "size": 44,
+      "font": "MZ Brush 03",
+      "size": 52,
       "color": "#e8c378",
       "x": 540,
       "y": 600,
@@ -138,38 +138,38 @@
   "options": [
     {
       "id": "F1",
-      "label": "MZ Heavy 14 (heavy block)",
+      "label": "MZ Heavy 02 (heavy block)",
       "note": "Heavy block headline in pale gold, cream text",
       "swatch": "#e8c378",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "MZ Heavy 02 (heavy modern)",
+      "label": "MZ Heavy 14 (heavy modern)",
       "note": "Heavy modern headline",
       "swatch": "#e8c378",
       "set": {
         "headline": {
-          "font": "MZ Heavy 02",
-          "y": 168
+          "font": "MZ Heavy 14",
+          "y": 174
         },
         "small-3": {
-          "y": 278
+          "y": 290
         },
         "big-1": {
-          "y": 346
+          "y": 356
         },
         "small-6": {
-          "y": 389
+          "y": 399
         },
         "english-1": {
-          "y": 423
+          "y": 432
         },
         "big-2": {
-          "y": 492
+          "y": 499
         },
         "english-2": {
-          "y": 531
+          "y": 538
         }
       }
     },
@@ -182,25 +182,19 @@
         "headline": {
           "font": "MZ Display 18",
           "size": 162,
-          "y": 171
+          "y": 173
         },
         "small-3": {
-          "y": 280
+          "y": 282
         },
         "big-1": {
-          "y": 348
+          "y": 350
         },
         "small-6": {
-          "y": 390
+          "y": 393
         },
         "english-1": {
-          "y": 424
-        },
-        "big-2": {
-          "y": 493
-        },
-        "english-2": {
-          "y": 532
+          "y": 427
         }
       }
     },
@@ -213,25 +207,22 @@
         "headline": {
           "font": "MZ Brush 03",
           "size": 166,
-          "y": 165
+          "y": 166
         },
         "small-3": {
-          "y": 276
-        },
-        "big-1": {
-          "y": 345
+          "y": 278
         },
         "small-6": {
-          "y": 388
+          "y": 390
         },
         "english-1": {
-          "y": 422
+          "y": 424
         },
         "big-2": {
-          "y": 492
+          "y": 495
         },
         "english-2": {
-          "y": 531
+          "y": 534
         }
       }
     },
@@ -243,28 +234,27 @@
       "set": {
         "headline": {
           "font": "MZ Sefer 09",
-          "size": 190,
-          "y": 168
+          "size": 190
         },
         "small-3": {
-          "y": 299
+          "y": 301
         },
         "big-1": {
           "size": 51,
-          "y": 359
+          "y": 361
         },
         "small-6": {
-          "y": 402
+          "y": 405
         },
         "english-1": {
-          "y": 436
+          "y": 439
         },
         "big-2": {
           "size": 51,
-          "y": 497
+          "y": 501
         },
         "english-2": {
-          "y": 537
+          "y": 541
         },
         "small-l": {
           "y": 596
@@ -284,25 +274,25 @@
         "headline": {
           "font": "MZ Light 12",
           "size": 175,
-          "y": 177
+          "y": 179
         },
         "small-3": {
-          "y": 295
+          "y": 297
         },
         "big-1": {
-          "y": 357
+          "y": 360
         },
         "small-6": {
-          "y": 400
+          "y": 403
         },
         "english-1": {
-          "y": 434
+          "y": 437
         },
         "big-2": {
-          "y": 498
+          "y": 501
         },
         "english-2": {
-          "y": 537
+          "y": 541
         }
       }
     },

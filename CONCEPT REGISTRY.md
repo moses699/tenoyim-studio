@@ -116,6 +116,9 @@ EN3 | bavarfen | EN3 Aufruf (English) - The Ner Tamid | English aufruf (his bfm-
 EN2 | its-a-boy | EN2 Vach Nacht (English) - Hurricane Candle | English vach nacht (his vn-115 set-up): white card with a top tab, glass hurricane candle + white siddur, powder-blue night room [auto - check]
 
 T18 | tenoyim | THE SAND BEGINS TO RUN: tall brass-and-walnut hourglass, sand running, scallop-topped ivory card hung from a brass wall knob above a bleached-ash console, three blush roses as echo, cream wall | the tenoyim set the time of the chuppah - the count to the chuppah begins (Dec 7, new)
+B19 | bavarfen | FRESH FROM THE SHTREIMEL MAKER: his kind of shtreimel (drawn from his 3 pictures, L125) on a low oak disc on the shtreimel maker's honey-oak workbench, in front of the lower-left of a tall deckled cream card (gold line) in an oak block; brass fur comb + loose sable tails against the block; pale oatmeal wall, warm daylight; chusen card, name block beside the hat (L126) | the making of the chassan's shtreimel for his aufruf (Dec 9; a further shtreimel design on Moshe's word: "make a few different ones ... with a shtreimel but a different concept", L121.2)
+B20 | bavarfen | HIS PLACE IN SHUL: arched ivory card on the front dark-chocolate shul bench at the LEFT, his kind of shtreimel (L125) waiting at the chassan's place at the RIGHT in front of the card's lower-right corner, his silver-covered siddur upright on the book ledge (spine right); rows of dark benches, whitewashed walls, cool morning light; mechuten card, Shabbos/shul column beside the hat (L126) | the aufruf morning before his aliyah (Dec 9; Moshe's word, L121.2)
+B21 | bavarfen | THE SHTREIMEL PORTRAIT (poster, no card): his kind of shtreimel (L125) alone on a polished dark walnut top that mirrors it, one soft overhead spot pool, deep cocoa-brown seamless backdrop; text on the dark upper part, 'באווארפן' one heavy word in pale gold | the chassan's new shtreimel as a portrait (Dec 9; Moshe's word, L121.2)
 
 ## SET-UPS used (information only since L111: a layout may repeat when the object, card shape and palette are clearly different)
 - card on a low easel/stand on a table + tall hero LEFT + small echo lower-RIGHT: T3, CH1; mirrored (hero right, echo lower-left): T7
@@ -124,4 +127,5 @@ T18 | tenoyim | THE SAND BEGINS TO RUN: tall brass-and-walnut hourglass, sand ru
 - card in a walnut/wood easel + plant growing over it: T17
 - the object IS the card (platter): D1
 - card standing ON the hero object: T4 set-up 2 (parked)
+- hero in front of the card's lower corner + the name/details block set BESIDE it in its own column (his bfc-008, L126): B19 (hat lower-left), B20 (hat lower-right)
 - card HUNG on the wall from one knob by a cord, foot just above a console + tall hero standing on the console RIGHT (not covering the card) + low lying echo lower-LEFT: T18
