@@ -1,188 +1,323 @@
 {
-  "id": "BO1",
-  "title": "BO1 Shalom Zachor - Arbes and Beer",
-  "status": "new",
-  "size": [
-    1080,
-    1440
-  ],
-  "background": "designs/BO1/background.jpg",
-  "competitor_link": "https://ihopetoseeyou.com/card/z-105",
-  "idea": "Arbes and Beer",
-  "ornaments": [],
-  "lines": [
-    {
-      "id": "small-1",
-      "role": "small",
-      "text": "בס״ד",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#3e3a34",
-      "x": 511,
-      "y": 161,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
+ "id": "BO1",
+ "title": "BO1 Shalom Zachor - Arbes and Beer",
+ "status": "new",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/BO1/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/card/z-105",
+ "idea": "Arbes and Beer",
+ "ornaments": [],
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "בס״ד",
+   "font": "David Libre Medium",
+   "size": 25,
+   "color": "#3e3a34",
+   "x": 511,
+   "y": 161,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.25px"
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "בשבח והודיה להשי״ת על הולדת בננו נ״י",
+   "font": "David Libre Medium",
+   "size": 25,
+   "color": "#3e3a34",
+   "x": 511,
+   "y": 204,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.25px"
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "הננו מתכבדים להזמינכם",
+   "font": "David Libre Medium",
+   "size": 25,
+   "color": "#3e3a34",
+   "x": 511,
+   "y": 235,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.25px"
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "שלום\nזכר",
+   "font": "Keter YG Bold",
+   "size": 200,
+   "color": "#3a2a1e",
+   "x": 511,
+   "y": 489,
+   "align": "center",
+   "line_height": 0.98
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "שיתקיים אי״ה",
+   "font": "David Libre Medium",
+   "size": 25,
+   "color": "#3e3a34",
+   "x": 511,
+   "y": 716,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.25px"
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "בליל שבת קודש פרשת מקץ",
+   "font": "David Libre Bold",
+   "size": 42,
+   "color": "#22201c",
+   "x": 511,
+   "y": 763,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.42px"
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "ב׳ טבת תשפ״ז",
+   "font": "David Libre Medium",
+   "size": 25,
+   "color": "#3e3a34",
+   "x": 385,
+   "y": 808,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.25px"
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "Friday night, Dec. 11, 2026",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#22201c",
+   "x": 385,
+   "y": 843,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.27px",
+   "dir": "ltr"
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "במעונינו",
+   "font": "David Libre Bold",
+   "size": 42,
+   "color": "#22201c",
+   "x": 385,
+   "y": 906,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.42px"
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "1250 Ocean Ave, Brooklyn",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#22201c",
+   "x": 385,
+   "y": 952,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.27px",
+   "dir": "ltr"
+  },
+  {
+   "id": "big-3",
+   "role": "big",
+   "text": "משעה 9:00 בערב",
+   "font": "David Libre Bold",
+   "size": 32,
+   "color": "#22201c",
+   "x": 385,
+   "y": 1003,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.32px"
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "המזמינים בשמחה",
+   "font": "David Libre Medium",
+   "size": 25,
+   "color": "#3e3a34",
+   "x": 385,
+   "y": 1061,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.25px"
+  },
+  {
+   "id": "script-1",
+   "role": "script",
+   "text": "משה כהן וב״ב",
+   "font": "Keter YG Bold",
+   "size": 48,
+   "color": "#3a2a1e",
+   "x": 385,
+   "y": 1109,
+   "align": "center",
+   "line_height": 1.2,
+   "letter_spacing": "0.48px"
+  }
+ ],
+ "category": "its-a-boy",
+ "made_by": "[CLAUDE-MAIN]",
+ "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/z-105-thumb-wm-1789765618772.jpg?width=480&quality=72&resize=contain",
+ "options": [
+  {
+   "id": "F1",
+   "label": "Frank Ruhl Black (heavy classic)",
+   "note": "Heavy classic headline and name",
+   "swatch": "#3a2a1e",
+   "set": {
+    "headline": {
+     "font": "Frank Ruhl Libre Black",
+     "size": 200
     },
-    {
-      "id": "small-2",
-      "role": "small",
-      "text": "בשבח והודיה להשי״ת על הולדת בננו נ״י",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#3e3a34",
-      "x": 511,
-      "y": 204,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
-    },
-    {
-      "id": "small-3",
-      "role": "small",
-      "text": "הננו מתכבדים להזמינכם",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#3e3a34",
-      "x": 511,
-      "y": 235,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
-    },
-    {
-      "id": "headline",
-      "role": "headline",
-      "text": "שלום\nזכר",
-      "font": "Makabi YG",
-      "size": 195,
-      "color": "#3a2a1e",
-      "x": 511,
-      "y": 489,
-      "align": "center",
-      "line_height": 0.98
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "שיתקיים אי״ה",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#3e3a34",
-      "x": 511,
-      "y": 716,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
-    },
-    {
-      "id": "big-1",
-      "role": "big",
-      "text": "בליל שבת קודש פרשת מקץ",
-      "font": "David Libre Bold",
-      "size": 42,
-      "color": "#22201c",
-      "x": 511,
-      "y": 763,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.42px"
-    },
-    {
-      "id": "small-5",
-      "role": "small",
-      "text": "ב׳ טבת תשפ״ז",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#3e3a34",
-      "x": 385,
-      "y": 808,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
-    },
-    {
-      "id": "english-1",
-      "role": "english",
-      "text": "Friday night, Dec. 11, 2026",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#22201c",
-      "x": 385,
-      "y": 843,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
-    },
-    {
-      "id": "big-2",
-      "role": "big",
-      "text": "במעונינו",
-      "font": "David Libre Bold",
-      "size": 42,
-      "color": "#22201c",
-      "x": 385,
-      "y": 906,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.42px"
-    },
-    {
-      "id": "english-2",
-      "role": "english",
-      "text": "1250 Ocean Ave, Brooklyn",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#22201c",
-      "x": 385,
-      "y": 952,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.27px",
-      "dir": "ltr"
-    },
-    {
-      "id": "big-3",
-      "role": "big",
-      "text": "משעה 9:00 בערב",
-      "font": "David Libre Bold",
-      "size": 32,
-      "color": "#22201c",
-      "x": 385,
-      "y": 1003,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.32px"
-    },
-    {
-      "id": "small-6",
-      "role": "small",
-      "text": "המזמינים בשמחה",
-      "font": "David Libre Medium",
-      "size": 25,
-      "color": "#3e3a34",
-      "x": 385,
-      "y": 1061,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.25px"
-    },
-    {
-      "id": "script-1",
-      "role": "script",
-      "text": "משה כהן וב״ב",
-      "font": "David Libre Bold",
-      "size": 48,
-      "color": "#3a2a1e",
-      "x": 385,
-      "y": 1109,
-      "align": "center",
-      "line_height": 1.2,
-      "letter_spacing": "0.48px"
+    "script-1": {
+     "font": "Frank Ruhl Libre Black"
     }
-  ],
-  "category": "its-a-boy",
-  "made_by": "[CLAUDE-MAIN]",
-  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/z-105-thumb-wm-1789765618772.jpg?width=480&quality=72&resize=contain"
+   }
+  },
+  {
+   "id": "F2",
+   "label": "Hadassah (classic heavy)",
+   "note": "Classic heavy headline and name",
+   "swatch": "#3a2a1e",
+   "set": {
+    "headline": {
+     "font": "Hadassah Bold",
+     "size": 200
+    },
+    "script-1": {
+     "font": "Hadassah Bold"
+    }
+   }
+  },
+  {
+   "id": "F3",
+   "label": "Frank Sofer (scribe)",
+   "note": "Scribe-pen headline and name",
+   "swatch": "#3a2a1e",
+   "set": {
+    "headline": {
+     "font": "Frank Sofer Bold",
+     "size": 200
+    },
+    "script-1": {
+     "font": "Frank Sofer Bold"
+    }
+   }
+  },
+  {
+   "id": "F4",
+   "label": "MZ Sefer 09 (our font, heavy sefer)",
+   "note": "Our heavy sefer headline",
+   "swatch": "#3a2a1e",
+   "set": {
+    "headline": {
+     "font": "MZ Sefer 09",
+     "size": 200
+    },
+    "script-1": {
+     "font": "David Libre Bold"
+    }
+   }
+  },
+  {
+   "id": "F5",
+   "label": "MZ Narrow 03 (our font, heavy narrow)",
+   "note": "Our heavy narrow headline",
+   "swatch": "#3a2a1e",
+   "set": {
+    "headline": {
+     "font": "MZ Narrow 03",
+     "size": 200
+    },
+    "script-1": {
+     "font": "David Libre Bold"
+    }
+   }
+  },
+  {
+   "id": "F6",
+   "label": "MZ Brush 05 (our font, brush)",
+   "note": "Our brush headline",
+   "swatch": "#3a2a1e",
+   "set": {
+    "headline": {
+     "font": "MZ Brush 05",
+     "size": 200
+    },
+    "script-1": {
+     "font": "David Libre Bold"
+    }
+   }
+  },
+  {
+   "id": "P0",
+   "label": "Previous main (Makabi pen)",
+   "note": "The main look before Dec 9",
+   "swatch": "#3a2a1e",
+   "set": {
+    "headline": {
+     "font": "Makabi YG",
+     "size": 195
+    },
+    "script-1": {
+     "font": "David Libre Bold"
+    }
+   }
+  },
+  {
+   "id": "C1",
+   "label": "Deep blue",
+   "note": "Headline and family name in deep blue",
+   "swatch": "#22324f",
+   "set": {
+    "headline": {
+     "color": "#22324f"
+    },
+    "script-1": {
+     "color": "#22324f"
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "label": "Black",
+   "note": "Headline and family name in black",
+   "swatch": "#1d1b1c",
+   "set": {
+    "headline": {
+     "color": "#1d1b1c"
+    },
+    "script-1": {
+     "color": "#1d1b1c"
+    }
+   }
+  }
+ ]
 }
