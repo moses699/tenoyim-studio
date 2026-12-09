@@ -18,7 +18,7 @@
    "font": "David Libre Medium",
    "size": 24,
    "color": "#3a2f28",
-   "y": 270,
+   "y": 268,
    "x": 536,
    "align": "center",
    "line_height": 1.2
@@ -28,9 +28,9 @@
    "role": "small",
    "text": "ברוב שבח והודיה להשי״ת הננו מתכבדים",
    "font": "David Libre Medium",
-   "size": 26,
+   "size": 28,
    "color": "#3a2f28",
-   "y": 310,
+   "y": 308,
    "x": 536,
    "align": "center",
    "line_height": 1.2
@@ -40,7 +40,7 @@
    "role": "small",
    "text": "להזמין את קרובינו ומכירינו להשתתף בשמחתינו",
    "font": "David Libre Medium",
-   "size": 24,
+   "size": 26,
    "color": "#3a2f28",
    "y": 344,
    "x": 536,
@@ -52,9 +52,9 @@
    "role": "big",
    "text": "בשמחת אירוסי בננו החתן יוסף נ״י",
    "font": "David Libre Bold",
-   "size": 35,
+   "size": 38,
    "color": "#3a2f28",
-   "y": 398,
+   "y": 400,
    "x": 536,
    "align": "center",
    "line_height": 1.2
@@ -64,9 +64,9 @@
    "role": "big",
    "text": "עב״ג הכלה מרים תחי׳",
    "font": "David Libre Bold",
-   "size": 35,
+   "size": 38,
    "color": "#3a2f28",
-   "y": 440,
+   "y": 446,
    "x": 536,
    "align": "center",
    "line_height": 1.2
@@ -76,9 +76,9 @@
    "role": "small",
    "text": "בת מחותנינו מו״ה דוד שטערן הי״ו",
    "font": "David Libre Medium",
-   "size": 26,
+   "size": 28,
    "color": "#3a2f28",
-   "y": 476,
+   "y": 486,
    "x": 536,
    "align": "center",
    "line_height": 1.2
@@ -88,9 +88,9 @@
    "role": "headline",
    "text": "שמחת\nתנאים",
    "font": "Frank Ruhl Libre Black",
-   "size": 185,
+   "size": 172,
    "color": "#4a2a1a",
-   "y": 652,
+   "y": 656,
    "line_height": 0.92,
    "x": 536,
    "align": "center"
@@ -211,7 +211,7 @@
    "set": {
     "headline": {
      "font": "MZ Mix 051",
-     "size": 189.3
+     "size": 176.0
     },
     "script-1": {
      "font": "David Libre Bold",
@@ -227,7 +227,7 @@
    "set": {
     "headline": {
      "font": "MZ Narrow 03",
-     "size": 189.3
+     "size": 176.0
     },
     "script-1": {
      "font": "David Libre Bold",
@@ -243,7 +243,7 @@
    "set": {
     "headline": {
      "font": "MZ Brush 05",
-     "size": 189.3
+     "size": 176.0
     },
     "script-1": {
      "font": "David Libre Bold",
@@ -266,7 +266,7 @@
    "set": {
     "headline": {
      "font": "Frank Ruhl Libre Black",
-     "size": 185
+     "size": 172.0
     },
     "script-1": {
      "font": "Frank Ruhl Libre Black",
@@ -282,7 +282,7 @@
    "set": {
     "headline": {
      "font": "Hadassah Bold",
-     "size": 164
+     "size": 158
     },
     "script-1": {
      "font": "Hadassah Bold",
@@ -298,7 +298,7 @@
    "set": {
     "headline": {
      "font": "Romm Vilna Title",
-     "size": 185
+     "size": 172.0
     },
     "script-1": {
      "font": "Romm Vilna Title",
@@ -314,7 +314,7 @@
    "set": {
     "headline": {
      "font": "Hillel CLM Medium",
-     "size": 185
+     "size": 172.0
     },
     "script-1": {
      "font": "Hillel CLM Medium",
