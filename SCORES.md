@@ -99,3 +99,11 @@ B18 | picture 1: right scene, card only 44% x 59% -> one fix prompt (bigger card
 B18 | picture 3 (one fix prompt: voile on brass rings and rod in an oak frame, no window; card edge + shadow) + gentler muting (oak to about 0.30, peklach and rod kept warm by soft masks) | gate 2 (same agent) 37/40 GO: V4 5 (warm patches at the hand masks); the gate's own tightened masks = proposed_retouch | gate 3 (a second independent agent, L99) 38/40 GO: V2 9 (hero narrow and low), V5 9 (only the curtain says shul; bar mitzvah is the second reading); no retouch fault that shows
 B18 | text: tools/remake/build.py, 6 pairings clean, name out-inks the day and shul lines in every option (short sample name 'דב נ״י' and shul 'בית דוד' so the name stays narrower than 'שבת', L106.4 / L116); posted; machine 40/40, preflight clean, check_text ALL OK -> to the independent checker
 B18 | FIRST independent check (Dec 9, d2ba7b8) | 100/100 PASS, no hard fail: machine 40, eye 60, no point lost; the second candies picture judged not a repeat (clearly different from B1, C2-B3, EN1, B9 at phone size; owner's word L121) | no-point risks left as they are, for the owners: MZ Brush 05 headline is the lightest of the six and thinner than his bfm-017 brush; family line within 6% of the name's ink (36 would be safer than 40); ink hue 41 against the ribbons' 30-32 (option C2 is closer); basket 3.6% from the right edge; upper right plain curtain. Nothing changed after the check.
+
+## Dec 9 - B19, B20, B21 (bavarfen, the shtreimel set; Moshe: "a few different ones ... with a shtreimel but a different concept") [CLAUDE-MAIN]
+- Pictures: 9 tries from words all failed (gates B19 29, B20 26, B21 32 - fur ring / brush / block / muff, B20 a twin of B19, L124).
+  With his 3 shtreimel pictures as ChatGPT references (L125): gate 2 = 40 / 40 / 40 GO.
+- Text: L126 side column beside the hat (B19 name block, B20 Shabbos/shul/family column); B21 poster, short set.
+- Checker 1: B19 96 (column only 6% off centre, faint label), B20 97 (no parents' line), B21 97.5 (mirror too faint).
+- Re-check: B19 100, B20 96 (my fix put the name in the day lines' face - lost by ink, L116), B21 97.5.
+- Final: B19 100, B20 100, B21 97.5 (mirror still faint: picture untouched). Lessons in L124-L127.
