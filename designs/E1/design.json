@@ -18,7 +18,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#33281e",
-   "y": 242,
+   "y": 239,
    "x": 530,
    "align": "center",
    "line_height": 1.2
@@ -31,7 +31,7 @@
    "size": 62,
    "color": "#4e3a2a",
    "letter_spacing": 0,
-   "y": 292,
+   "y": 289,
    "x": 530,
    "align": "center",
    "line_height": 1.2
@@ -43,7 +43,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#33281e",
-   "y": 347,
+   "y": 344,
    "x": 530,
    "align": "center",
    "line_height": 1.2
@@ -56,7 +56,7 @@
    "size": 62,
    "color": "#4e3a2a",
    "letter_spacing": 0,
-   "y": 395,
+   "y": 391,
    "x": 530,
    "align": "center",
    "line_height": 1.2
@@ -68,7 +68,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#33281e",
-   "y": 436,
+   "y": 433,
    "x": 530,
    "align": "center",
    "line_height": 1.2
@@ -77,10 +77,10 @@
    "id": "script-0",
    "role": "script",
    "text": "שמחת",
-   "font": "Frank Ruhl Libre Black",
-   "size": 101,
+   "font": "Keter YG Bold",
+   "size": 107,
    "color": "#4e3a2a",
-   "y": 521,
+   "y": 522,
    "x": 530,
    "align": "center",
    "line_height": 1.2
@@ -89,11 +89,11 @@
    "id": "headline",
    "role": "headline",
    "text": "תנאים",
-   "font": "Frank Ruhl Libre Black",
-   "size": 174,
+   "font": "Keter YG Bold",
+   "size": 184,
    "color": "#4e3a2a",
    "line_height": 0.95,
-   "y": 618,
+   "y": 629,
    "x": 530,
    "align": "center"
   },
@@ -104,7 +104,7 @@
    "font": "David Libre Bold",
    "size": 54,
    "color": "#33281e",
-   "y": 736,
+   "y": 742,
    "x": 530,
    "align": "center",
    "line_height": 1.2
@@ -116,7 +116,7 @@
    "font": "David Libre Medium",
    "size": 27,
    "color": "#33281e",
-   "y": 777,
+   "y": 783,
    "x": 530,
    "align": "center",
    "line_height": 1.2
@@ -129,7 +129,7 @@
    "size": 27,
    "color": "#33281e",
    "dir": "ltr",
-   "y": 816,
+   "y": 821,
    "x": 530,
    "align": "center",
    "line_height": 1.2
@@ -141,7 +141,7 @@
    "font": "David Libre Bold",
    "size": 54,
    "color": "#33281e",
-   "y": 895,
+   "y": 899,
    "x": 530,
    "align": "center",
    "line_height": 1.2
@@ -154,7 +154,7 @@
    "size": 27,
    "color": "#33281e",
    "dir": "ltr",
-   "y": 950,
+   "y": 953,
    "x": 530,
    "align": "center",
    "line_height": 1.2
@@ -220,7 +220,8 @@
     },
     "headline": {
      "font": "MZ Narrow 07",
-     "size": 176.5
+     "size": 176.5,
+     "y": 618
     },
     "small-5": {
      "y": 776
@@ -234,6 +235,12 @@
     "script-1": {
      "font": "MZ Mix 038",
      "size": 41.8
+    },
+    "big-3": {
+     "y": 736
+    },
+    "big-4": {
+     "y": 895
     }
    }
   },
@@ -446,54 +453,6 @@
    }
   },
   {
-   "id": "F4",
-   "label": "Keter (square sefer)",
-   "note": "Square sefer letters",
-   "swatch": "#4e3a2a",
-   "set": {
-    "small-a": {
-     "y": 239
-    },
-    "name-1": {
-     "y": 289
-    },
-    "small-b": {
-     "y": 344
-    },
-    "name-2": {
-     "y": 391
-    },
-    "small-c": {
-     "y": 433
-    },
-    "script-0": {
-     "font": "Keter YG Bold",
-     "size": 107,
-     "y": 522
-    },
-    "headline": {
-     "font": "Keter YG Bold",
-     "size": 184,
-     "y": 629
-    },
-    "big-3": {
-     "y": 742
-    },
-    "small-5": {
-     "y": 783
-    },
-    "english-1": {
-     "y": 821
-    },
-    "big-4": {
-     "y": 899
-    },
-    "english-2": {
-     "y": 953
-    }
-   }
-  },
-  {
    "id": "F5",
    "label": "Frank Sofer (scribe)",
    "note": "Scribe pen letters",
@@ -535,6 +494,9 @@
     },
     "big-4": {
      "y": 896
+    },
+    "english-2": {
+     "y": 950
     }
    }
   },
@@ -577,6 +539,12 @@
     },
     "big-4": {
      "y": 896
+    },
+    "english-1": {
+     "y": 816
+    },
+    "english-2": {
+     "y": 950
     }
    }
   },
@@ -687,6 +655,54 @@
     },
     "script-1": {
      "color": "#5a1a22"
+    }
+   }
+  },
+  {
+   "id": "P0",
+   "label": "Previous main (Frank Ruhl Libre Black)",
+   "note": "The main look before it was changed",
+   "swatch": "#4e3a2a",
+   "set": {
+    "small-a": {
+     "y": 242
+    },
+    "name-1": {
+     "y": 292
+    },
+    "small-b": {
+     "y": 347
+    },
+    "name-2": {
+     "y": 395
+    },
+    "small-c": {
+     "y": 436
+    },
+    "script-0": {
+     "font": "Frank Ruhl Libre Black",
+     "size": 101,
+     "y": 521
+    },
+    "headline": {
+     "font": "Frank Ruhl Libre Black",
+     "size": 174,
+     "y": 618
+    },
+    "big-3": {
+     "y": 736
+    },
+    "small-5": {
+     "y": 777
+    },
+    "english-1": {
+     "y": 816
+    },
+    "big-4": {
+     "y": 895
+    },
+    "english-2": {
+     "y": 950
     }
    }
   }
