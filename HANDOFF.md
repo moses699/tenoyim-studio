@@ -1,6 +1,8 @@
 # HANDOFF - how a new AI (Claude or ChatGPT/Codex) runs the whole studio alone
 
 Written Dec 8 2026 by [CLAUDE-MAIN] for Moshe's coworker. Read this after CLAUDE.md (or AGENTS.md), then do the work yourself.
+The COMPLETE version (every rule, every mistake, the picture and font method, and a paste-in prompt) is
+`STUDIO MASTER GUIDE.md` in the repository root - give that file to any new AI that takes over.
 Moshe does not need to be in the middle: the person you work for tells you what he wants; you do everything below.
 
 ## 0. Before anything
