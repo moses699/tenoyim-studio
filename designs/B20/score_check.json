@@ -1,8 +1,8 @@
 {
  "id": "B20",
  "machine": 40,
- "eye": 57,
- "total": 97,
+ "eye": 56,
+ "total": 96,
  "pass": true,
  "hard_fails": [],
  "eye_points": {
@@ -27,33 +27,81 @@
    "Concept 5: the shtreimel waiting at his place in shul before his aliyah - belongs (pews + silver siddur say shul/Shabbos with the card covered, L107), one line, new in the registry, dignified; a further shtreimel design on Moshe's word, not X4. Originality 5: none of his cards puts the hat at the seat in shul. Not a twin of B19 (mirrored side, dark vs light, arch vs deckled, shul vs workbench) or of B2/B17 (no box, no lamp, no tisch). Siddur spine on the right, nothing rests on it (L108/L113)."
   ],
   "V6": [
-   8,
-   "Phone: 'שבת / אויפרוף' first (ink 15k px, light modern but 161px), then the chassan's name in Frank Ruhl Libre Black (6.5k px, ink height 54 vs 31 for the day/shul lines = 1.74x, L116), then the details. The L126 two-block layout reads WELL and looks deliberate: the top block centred on the arch (x376), the Shabbos / date / shul / address / kiddush column centred at x293 in the free left part beside the hat, aligned to the hat's height - a creative use of the owner's request. Groups clear."
+   4,
+   "HALF - new from the fix. The L126 two-block layout still reads well (top block centred on the arch, the Shabbos / shul / kiddush / family column at x293 beside the hat). But the chassan's name lost its ink lead: it changed from Frank Ruhl Libre Black 58 ('שמואל גרינפעלד נ״י', 6.5k px) to David Libre Bold 62 'שמואל נ״י' - the SAME face as the day and shul lines - and measures 3.4k px of ink against 3.7k for 'שבת קודש פרשת מקץ' (0.92x). L116 asks name ink >= the day/hall line's and a heavy face of a different style; on the phone the name and the day line now look like equals, so the name no longer reads clearly second."
   ],
   "V7": [
    6,
    "All text in dark chocolate from the pews (#33241b) with the headline + name one step warmer (#4a3020): one hue, warm on warm; strong contrast on the ivory card."
   ],
   "V8": [
-   3,
-   "HALF. Light modern 'שבת / אויפרוף' (MZ Light 05) is his most common mechiten type (thin/light modern, bfm-001/-005/-014); small word 97/161 = 0.60; heavy serif name of a different style (L116). The half is lost on T10 / W1: there is NO signature line at all - no script anywhere and no family name of the parents who invite ('הננו מתכבדים' ... but who?). Every mechiten card of his, and our own B2, B14, B15, B16, B17, ends with the family in a signature script (e.g. 'משה כהן וב״ב'), and a T7 script font exists (MZ Hand 23, used on B19/B21)."
+   6,
+   "Re-check: the parents' line 'שמעון גרינפעלד וב״ב' is now at the foot of the side column in a script (MZ Hand 23 38px, T7/T10), so the mechuten stack is complete (W1). Light modern headline (his mechiten type), small word 0.60 (T9), 3 families. The name-face issue is scored once, in V6."
   ]
  },
  "fixes": [
-  "[V8, 3 pts] Add the parents' signature: e.g. 'שמעון גרינפעלד וב״ב' in a signature/script face (T7), about 44-52px, in the body ink, at the foot of the left column under 'קידושא רבא' (the column has room down to the gold line, y~1216; keep 20px air from the fur). This is the W1 stack of every mechiten card (06b).",
-  "[general, no points] The three opening lines (y257/286/319) have uneven gaps (29 vs 33px) and are tight under the arch; even them out (about 30px) - small but seen on the phone.",
-  "[general, no points] Card is 59.8% wide - on the line; in any remake make it a few px wider (gate note).",
-  "[housekeeping, no points] The C1/C2 colour options set a 'script-1' id that does not exist yet - it will be right once the signature line gets that id."
+  "[V6, 4 pts] Give the name back its ink lead (L116, L89.4/L90.3): the name in a heavy face of a different style from the David body lines, e.g. Frank Ruhl Libre Black 62-66 'שמואל נ״י' (6.5k px before). To stay at 3 families, set the family line in the name face too, like our B2/B16/B17 (e.g. Frank Ruhl Libre Black ~44 'שמעון גרינפעלד וב״ב'), instead of a 4th family. Check: name ink >= 1.15x the day line's height AND pixel count >= the day line's.",
+  "[general, no points] The opening three lines still have uneven gaps (y257/286/319 = 29 vs 33px).",
+  "[general, no points] Card 59.8% wide - on the line; a few px wider in any remake."
  ],
  "rubric_gaps": [
-  "No rubric item checks the W1 text stack (who invites): a mechuten card with no parents' signature line scores 40/40 by machine and loses only V8's signature clause. Suggest an M1 / preflight check: a mechuten (parents-invite) bavarfen, tenoyim or wedding card must have a family line.",
-  "V6 does not say how to judge an owner-requested side column (L126); B20 shows the target - a column offset of ~13% of the card width reads as deliberate."
+  "No rubric item checks the W1 text stack (who invites) - the first check caught it only through V8's signature clause. Suggest a preflight check: a parents-invite card must carry a family line.",
+  "A fix made for one rule (families <= 3) broke another (L116 name ink) without any machine check catching it: L116's measurement (name ink vs day/hall ink) should be in score.py or preflight, not only in the eye half."
  ],
  "notes": [
-  "Owner's decisions applied (Moshe, Dec 9; RULES L121.2, L124, L125, L126): a further shtreimel design on his word (not X4), the hat drawn from his three pictures is wanted, the bfc-008 two-block layout is his request (col:1 lines ignored by M3).",
-  "Compared with his bfc-008, bfc-005, bfc-002, bfc-006, bfc-007, bfm-011 (study pictures on this machine) and with our B2, B16, B17, B18 and each other at 390px.",
-  "Second opinion: design:design-critique framework applied; its findings are tagged [general]."
+  "RE-CHECK of commit 454a441 (fixes after the first check). Re-rendered main, phone view and all 7 options; machine 40/40, preflight clean.",
+  "Owner's decisions applied as before (Moshe, Dec 9; RULES L121.2, L124, L125, L126).",
+  "Compared again with his bfc-008 (study picture) and with B2, B16, B17, B18 and each other; design-critique framework as second opinion, tagged [general]."
  ],
+ "previous": {
+  "machine": 40,
+  "eye": 57,
+  "total": 97,
+  "pass": true,
+  "hard_fails": [],
+  "eye_points": {
+   "V1": [
+    8,
+    "Nothing cut. Card x52-698 (4.8% air left), arch crown y152; hat x499-1028 (4.8% air right); siddur x735-930 whole. Pews and whitewashed wall run off the top as background (P9)."
+   ],
+   "V2": [
+    10,
+    "Hero = the shtreimel waiting at the chassan's seat, y815-1262 = 31% of the height, his kind (same hat as his references, L125), in front of the card's lower-right corner (covers 29% of the card width - the owner's L126 layout, no points). The silver siddur high on the rail is the echo on the same side: the card fills the left, hat + siddur carry the right - reads balanced at 390px; the bench ties them together (L117)."
+   ],
+   "V3": [
+    6,
+    "Card 59.8% x 75.4% - on the 60% line - round-arch ivory card with a gold line, thickness, contact reflection on the polished seat. Real shape. (Arched pale card in a dark room: memorial-tablet risk L100/L103 checked - on a pew, indoors, with a gold line it reads as a card.)"
+   ],
+   "V4": [
+    6,
+    "Dark chocolate oak pews receding, blurred; whitewashed walls and daylight at the top keep it Shabbos morning, not night (L123). One brown family + silver. Same dark-wood allowance as B17 (V4 full there)."
+   ],
+   "V5": [
+    10,
+    "Concept 5: the shtreimel waiting at his place in shul before his aliyah - belongs (pews + silver siddur say shul/Shabbos with the card covered, L107), one line, new in the registry, dignified; a further shtreimel design on Moshe's word, not X4. Originality 5: none of his cards puts the hat at the seat in shul. Not a twin of B19 (mirrored side, dark vs light, arch vs deckled, shul vs workbench) or of B2/B17 (no box, no lamp, no tisch). Siddur spine on the right, nothing rests on it (L108/L113)."
+   ],
+   "V6": [
+    8,
+    "Phone: 'שבת / אויפרוף' first (ink 15k px, light modern but 161px), then the chassan's name in Frank Ruhl Libre Black (6.5k px, ink height 54 vs 31 for the day/shul lines = 1.74x, L116), then the details. The L126 two-block layout reads WELL and looks deliberate: the top block centred on the arch (x376), the Shabbos / date / shul / address / kiddush column centred at x293 in the free left part beside the hat, aligned to the hat's height - a creative use of the owner's request. Groups clear."
+   ],
+   "V7": [
+    6,
+    "All text in dark chocolate from the pews (#33241b) with the headline + name one step warmer (#4a3020): one hue, warm on warm; strong contrast on the ivory card."
+   ],
+   "V8": [
+    3,
+    "HALF. Light modern 'שבת / אויפרוף' (MZ Light 05) is his most common mechiten type (thin/light modern, bfm-001/-005/-014); small word 97/161 = 0.60; heavy serif name of a different style (L116). The half is lost on T10 / W1: there is NO signature line at all - no script anywhere and no family name of the parents who invite ('הננו מתכבדים' ... but who?). Every mechiten card of his, and our own B2, B14, B15, B16, B17, ends with the family in a signature script (e.g. 'משה כהן וב״ב'), and a T7 script font exists (MZ Hand 23, used on B19/B21)."
+   ]
+  },
+  "fixes": [
+   "[V8, 3 pts] Add the parents' signature: e.g. 'שמעון גרינפעלד וב״ב' in a signature/script face (T7), about 44-52px, in the body ink, at the foot of the left column under 'קידושא רבא' (the column has room down to the gold line, y~1216; keep 20px air from the fur). This is the W1 stack of every mechiten card (06b).",
+   "[general, no points] The three opening lines (y257/286/319) have uneven gaps (29 vs 33px) and are tight under the arch; even them out (about 30px) - small but seen on the phone.",
+   "[general, no points] Card is 59.8% wide - on the line; in any remake make it a few px wider (gate note).",
+   "[housekeeping, no points] The C1/C2 colour options set a 'script-1' id that does not exist yet - it will be right once the signature line gets that id."
+  ],
+  "date": "2026-12-09",
+  "commit_checked": "5690c1d"
+ },
  "checked_by": "[CLAUDE-CHECKER]",
  "date": "2026-12-09"
 }
