@@ -8,60 +8,129 @@
  "eye_points": {
   "V1": [
    8,
-   "Nothing that matters is cut. Card with its gold edge x 360-1023, y 223-1249: 56px (5.2%) of air on the right, whole top and bottom. Hat x 45-414 (4.2% of air on the left), box whole with 158px of table under it, lamp whole (top 65px, right 57px). Every text line is inside the card; first ink 73px under the card top, last ink 63px above its bottom."
+   "Nothing that matters is cut. Card x 388-1039, y 246-1256: 41px (3.8%) of air on the right, whole top and bottom. Box left edge x 38 (3.5%), 112px of table under it; lamp whole (top y 56, right x 1039 = 41px). All over the 3% floor of L107.4, but thin. Every text line is inside the card: first ink 58px under the card top, last ink 51px above its bottom."
   ],
   "V2": [
-   10,
-   "Diagonal pair: the shtreimel on its black round base low left, the lit brass wall lamp high right from behind the card's corner (about a third of the group). The group is 31% of the picture height - the very bottom of the 30-60% range and only with the base; the hat alone is 21% (his bfc-008 hat alone is also about 21%, his pedestal makes his group about 48%). Scored like B12 (29.9%, full). Hat and base stand in front of the card's left edge by 54-59px (8-9% of the card), clear of every text line; fur, leather, brass and wood are real at 1:1. Next to his bfc-008 (C:/dev/work/B17/g3/hats.png and the live card) the hat is his kind: wider than high, upright fur dark below with golden tips, black velvet top. It reads as a shtreimel, not a spodik (L86, L119). His fur flares into a longer, paler brush; ours is a tidier drum."
+   5,
+   "HALF. Balance and size are right: diagonal pair, hat + box low left (x 38-436, y 835-1328 = 34% of the height, was 31%), lit brass wall lamp high right as the echo; fur hairs and the box touch the card's left edge (L117), box over the card about 5%, clear of every text line. The half is lost on REAL (P10, L86, L119, L120) - the hat, the reason for this new picture. What is now right, measured: seen from the side, no opening and no velvet; a drum 327px wide x about 275px high = 1.19 : 1 (L120 asks about 1.2 : 1); narrower than the lid (327 against 398 = 82%); curved lower edge and contact shadow on the lid; upright fur, dark below (rgb 53,29,17) with a pale band on the top quarter. It is the same KIND as his bfc-008 (seen today on the live card and in g6/hats_his_vs_retouch.png) and at 390px it reads as a fur hat resting on a hat box, no longer a ring with a hole. What is still not his, by eye and by number: (1) the outline - his sides are straight and the top fans OUT into long separate cream tips; ours has rounded shoulders, tucks in at the bottom corners and ends in a soft gradient of short even fur, so it reads tidier and a little like a fur cushion or a big brush (gate 7 wrote 'cushion-like' too); (2) colour - body saturation 0.68-0.70 against his 0.59 and the 0.6 of L120, tips 0.44 against his 0.35 (golden tan, his are cream); the lit right half is tan, not his dark chocolate; (3) scale - the box face is about 215px high under a 275px hat, so the hat still could not go into its own box. Yaakov rejected this hat twice after gates had passed it, and nothing in the design folder says he has seen THIS hat (changes.md quotes '1, make picture 9'; the picture used is picture 10 + a retouch). L120: a checker's GO on a hat is not enough."
   ],
   "V3": [
    6,
-   "Card 61.5% wide x 71.3% tall (both just over the 60% / 70% lines), scooped corners, double gold line, thickness, low brass stand with a contact line and its own reflection. Not a plain rectangle."
+   "Card 60.4% wide x 70.2% tall - both over the 60% / 70% lines by a hair (was 61.5 x 71.3). Four scooped corners, double gold line, thickness, low brass stand with a contact line and its mirror in the table. Not a plain rectangle."
   ],
   "V4": [
    6,
-   "Near-black walnut panelling: value 0.15, saturation 0.55, hue 20 - the same kind of dark as his bfc-010 (S 0.55, V 0.11); L89.7 allows a dark wall when it is near-black, and B8 was scored the same way. One colour family (walnut, ivory, brass). 1:1 crops of the wall and table, also brightened 2.5x: plain upright grain, no seam from the 60px card stretch, no AI crackle. The sharp upright edges in the table at x 53 and x 419 are the base's own reflection."
+   "Near-black walnut panelling (value 0.14, saturation 0.59), the same kind of dark as his bfc-010 / bfm-011 (L89.7). One colour family: walnut, ivory, brass. Whole picture brightened (gamma 0.4): plain upright veneer, no seam, band or box from the retouch, no AI crackle; the table shows only the box's and the stand's own reflections."
   ],
   "V5": [
-   5,
-   "HALF. CONCEPT 5/5: a shtreimel says chassan and aufruf Shabbos with the card covered, one-line meaning, dignified. B2 is not counted as a repeat (the owners asked for this second version); B5 (Shabbos hat on a hook) is kept by the registry as its own concept. Side by side with every one of our 100 backgrounds at phone size no other picture has the same object kind + layout + palette; the nearest is C2-B5 (same scooped ivory card, same dark walnut, same sconce behind the top-right corner, but a clock and mirrored). ORIGINALITY 0/5 (L88, L110.5): the ORIGINAL line is 'the shtreimel on its own closed box mirrored in the polished tisch table'. (1) Both parts are HIS objects from the bavarfen book: the shtreimel on a round stand at the card's lower left is his bfc-008, the black round shtreimel box is his bfc-002. Mixing two of his objects is allowed but is not the original idea the rule asks for. (2) It is not SEEN as a box: the base is 147px high under a 308px hat, so the hat could never fit inside it; no clasp, strap or handle. At phone size it reads as a hat on a low black round pedestal - his bfc-008 arrangement in a dark room. (3) The 'mirrored in the table' half cannot be seen at phone size: only a dim reflection of the black base shows, none of the fur. It is NOT X4: the background, the card, the light and the palette are clearly not his picture recoloured."
+   10,
+   "Concept 5: the chassan's shtreimel says aufruf Shabbos with the card covered (L107.1); one-line meaning; dignified. The second version of B2's concept is on the owners' word (registry line B17), not counted as a repeat. ORIGINALITY 5 (was 0 on the old picture): the ORIGINAL line is now 'the shtreimel resting on the lid of its own closed, clasped box at the tisch' and it is SEEN at phone size - lid seam, brass rim and clasp read as a hat box, not as his bfc-008 pedestal; the 'mirrored in the table' half that could not be seen is out of the line. None of his 33 cards has it: bfc-008 = hat on a white pedestal among dried roses in front of a torn stone slab, light garden; bfc-002 = hat INSIDE its open box beside a whisky glass on white marble. Honest limit, no points: both parts (shtreimel, round black box with brass clasp) are his objects and the hat sits where bfc-008's sits (low left, at the card's edge); the idea is a small true-to-life touch, not a new kind of picture (L111.3 allows that). Not X4: card, wall, light, palette and base are clearly not his picture recoloured. Against our own backgrounds nothing has the same object + layout + palette (nearest C2-B5: same card and walnut, a clock, mirrored)."
   ],
   "V6": [
    8,
-   "Measured by ink (render minus bare background). Phone 390px: headline 'אויפרוף' 45px tall, 154px wide, 1711px of ink - first at a glance ('שבת' 448). Chassan 'צבי נ״י' 17px tall, 369px of ink - second: 1.55x the height of the shul line (11px) and the parsha line (10px), ink 1.06x the shul line (348) and 1.42x the parsha line (259). Full size: name 47px / 2652 against shul 29px / 2402 and parsha 30px / 1753. L116 is met, by ink only just (6% over the shul line on the phone). Then day and shul. Groups are clear blocks: 13px inside every group, 50-51px between the six groups. Headline 428px = 64% of the card width, its centre at 27% of the card height. Every option also keeps the name over the shul line (F1 2866/2593, F3 2652/2402, F4 2556/2402, F5 2508/2403, F6 2556/2402). Note, no points: the family line at the bottom (478px of ink on the phone, 268px wide) is heavier than the chassan's name."
+   "Measured by ink on the phone render (390px, render minus the bare background). Headline 'אויפרוף' 45px tall, 155px wide, 1601 px of ink at half coverage - first by far ('שבת' 20px). Chassan 'צבי נ״י' 18px tall, 335 px - second: 1.38x the height of the shul line (13px) and 1.5x the parsha line (12px); ink 1.17x the shul line (287) and 1.45x the parsha line (231); summed coverage 312 against 283 and 218. Then day and shul. Full size: name 48px / 2877 against shul 37px / 2600 and parsha 32px / 1898. L116 is met, but only just: counting every faintly tinted pixel (threshold 18% coverage) the shul line has 438 against the name's 422 - 'בית קל' with its ק added ink since the last check (name/shul was 1.06, same count now 0.96). Groups are clear blocks: 12-14px inside every group, 48-54px between the six groups. Headline 428px = 65.5% of the card width. Every option keeps the name over the shul line at full size except F1 (3064 against 2920, 1.05). Note, no points: the family line at the bottom (16px tall, 374 px) still carries 1.12x the ink of the chassan's name after the 46 -> 42 fix."
   ],
   "V7": [
    6,
-   "One warm dark brown taken from the fur (#4a2a12 headline, name, shul, family; #3a2414 body - the two cannot be told apart, no stripes). Warm ink on a warm picture, contrast far over 7:1, the text sits on the card as print. C1 and C2 recolour every line and stay brown (C7)."
+   "One warm dark brown taken from the fur's shaded side (#4a2a12 headline, name, shul, family; #3a2414 body - not told apart, no stripes). Warm ink on a warm picture, far over 7:1, sits on the card as print. C1 and C2 recolour every line and stay brown (C7)."
   ],
   "V8": [
    6,
-   "Real fonts confirmed (fonts/mz/MZ-Sefer09.ttf drawn alone matches the render; the background shows). Main headline MZ Sefer 09 = heavy sefer, his mechiten type (bfm-002, -003, -012). T13 / L105 clean: T20 brush, T19 heavy block, B16 thin-narrow; the last heavy sefer in bavarfen is B8. T9: 'שבת' 103 = 0.65 of 158. Name and family in MZ Narrow 03, a heavy narrow face of a different class from the headline (L97.2, L116); name 73 = 0.46 of the headline, 151px wide against 'שבת' 154px. Body David Libre; 3 families. No T7 signature font exists in the catalog. Option faults are listed in the fixes, not scored here (same as the T3 and CH1 checks)."
+   "Text unchanged from the last check apart from the move; real fonts drawn (MZ Sefer 09 diamond feet, MZ Narrow 03, David Libre - no stand-in). Headline heavy sefer = his mechiten type (bfm-002, -003, -012); preflight clean (T13 / L105). 'שבת' 103 = 0.65 of 158 (T9). Name and family in MZ Narrow 03, a heavy narrow face of another class (L97.2); name 73 = 0.46 H, 152px wide against 'שבת' 154px. 3 families. No T7 signature font in the catalog."
   ]
  },
  "fixes": [
-  "V5 originality, 5 pts (L88, L110.5) - the only points lost. The picture needs one idea of its own that is SEEN at phone size. Easiest: make the base a REAL shtreimel box - as high as the hat or higher, with its leather strap or handle and brass clasp, lid closed - so nobody reads it as his bfc-008 pedestal; and make the table reflection show the fur, or take 'mirrored in the table' out of the ORIGINAL line. That is a new picture, so a new picture gate (L99). Check the new ORIGINAL line against his objects (bfc-002 box, bfc-008 stand) before writing it.",
-  "Owners' decision, no points: B2 and B17 now hold the same concept (registry line B17). Ask Yaakov or Moshe which one keeps it; until then B17 is a pass only because the owners asked for the second version. Show Yaakov C:/dev/work/B17/g3/hats.png once - he is the one who said 'spudic'.",
-  "Wording, no points (L112.4): the sample shul 'בביהמ״ד בית אל' writes a Name in full; heimish print writes בית א-ל or בית קל. Use another sample name (no other design uses this one).",
-  "Options, no points (L90.4, L106.3): F6 'MZ Tall 02 (thin tall)' is not thin - 12569px of headline ink against 12766 for the heavy main, and the same diamond-foot letters, so it looks like the main again. Put a really thin tall face there. The set has three sefer faces (main MZ Sefer 09, F1 Frank Ruhl Black, F3 Hadassah, which is labelled 'heavy block' but is a classic serif) and no true heavy block.",
-  "Reading order margin, no points (L116) [general]: on the phone the name out-inks the shul line by only 6%, and the family line (46px, 268px wide) carries more ink than the chassan's name. Name 73 -> about 78, or family 46 -> about 42.",
-  "Variety, no points (L106.5, L90.5): MZ Narrow 03 was the name face on T20 two designs ago and B16 used its sister MZ Narrow 07; B17 also has B16's ink (#4a2a12 / #4a2d1c), body face and word stack. Rotate the name face on the next bavarfen.",
-  "Sizes, no points (S1): the parsha and shul lines are 42px = 0.266 of the headline, at the floor of the range and at the X8 minimum; his are about 0.30.",
-  "[general] The headline's letters stand a little loose ('פ ר ו ף') and the upper-left of the picture (x 0-360, y 0-830, about 19%) is bare dark wall; neither costs points in his style, but a slightly bigger hat group would fill it."
+  "V2 the hat, 5 pts (L86, L119, L120) - the only points lost. FIRST show Yaakov (he rejected it twice) the bare hat next to his: C:/dev/work/B17d/g6/hats_his_vs_retouch.png and the phone picture. If he says yes, write his words in changes.md and this half comes back with no new picture. If he says no, do not retouch again (gate 7 said the same): new prompt - straight upright sides, the top fanning slightly OUTWARD into long separate cream tips (his bfc-008), dark chocolate-brown body, about 1.25 : 1, saturation about 0.6 - then a new picture gate (L99).",
+  "Same new picture, no extra points (P10): the box is about 215px high under a 275px hat - a real shtreimel box is as high as the hat or higher. Ask for 'a box taller than the hat'. Keep the lid seam, brass rim and clasp: they are what makes the ORIGINAL idea seen.",
+  "Reading order margin, no points (L116): on the phone the name beats the shul line by 10-17% in solid ink but loses by 4% when faint edge pixels are counted, and the family line is 12% heavier than the name. The name cannot grow (at 78 it would be about 162px, wider than 'שבת' at 154px - L112.2) and the shul line is at its 42 minimum (X8), so the safe fix is the family line 42 -> 38-40 in the main and every option, and in F1 big-2 44 -> 42.",
+  "Margins, no points (V1, V3): box 3.5%, card right 3.8%, lamp 3.8% from the edges and the card 60.4% x 70.2% - every one within a hair of its limit. A new picture should give the card 62% x 72% and 5% of air at the sides.",
+  "Variety, no points (L106.5, L90.5) - carried over: MZ Narrow 03 name face, #4a2a12 ink, David Libre body and the word stack are the same as B16 / T20. Rotate on the next bavarfen.",
+  "[general] The upper-left of the picture (x 0-380, y 0-830, about 20%) is bare dark wall and the lamp hangs free of the card; the headline's letters stand a little loose. No points in his style."
  ],
  "rubric_gaps": [
-  "V5 / picture gate: no rule checks that a 'box', 'case' or 'stand' in the ORIGINAL line has the real size to be that thing (a shtreimel box must be higher than the hat). L95.7 asks real scale but the gate did not measure it.",
-  "V5: the rubric does not say what happens when an owner asks for a second version of one of our own concepts - who keeps the registry line and whether the second one may pass. Scored here on the owners' word.",
-  "score.py M2 counts the options but does not check that an option labelled thin is thin (ink density against the main) or that at most two are sefer faces (L90.4, L106.3).",
-  "L116 measures the name against the day and shul lines only; the family line at the bottom can out-ink the chassan's name with no check.",
-  "No rule on a Name written in full inside sample names (בית אל)."
+  "RUBRIC has no line for 'the object looks like HIS object' - the shtreimel likeness (L86, L119, L120) can only be scored under V2 'real'. A hat that an owner rejected by eye needs the owner's yes recorded in the design folder (changes.md or notes/) BEFORE the check; the checker cannot stand in for it.",
+  "L116 says 'pixel count' but not at which coverage a pixel counts as ink: on the phone the name/shul result flips from 0.96 (18% coverage) to 1.17 (50% coverage). Fix the measure (suggest: summed coverage, or 50%) in the rule and in preflight.py.",
+  "L116 measures the name against the day and shul lines only; the family line at the bottom still out-inks the chassan's name (carried over).",
+  "Picture gate / V5: no measured check that a 'box' can hold its object (box height >= hat height) - carried over; the new box is taller but still short.",
+  "A wording fix after a check (בית אל -> בית קל) changed a line's ink and moved an L116 margin with no re-measure; preflight should re-run the ink test after any text change."
  ],
  "notes": [
-  "Run on Windows through wintool.py (Edge, local font copies): machine 40/40, check_text ALL OK, preflight clean against T20 T19 B16. Looked at 1:1: main, phone, F1 F3 F4 F5 F6 (C1, C2 by ink measurement), bare background plain and brightened, crops of hat, lamp, stand, wall, table.",
-  "His cards looked at on the live site today: bfc-008 (shtreimel on a pedestal), bfc-002 (whisky + open shtreimel box), and the category page (bfm-012, bfm-003, bfm-008, bfm-001, bfc-010, bfc-006, ss-008). Same language as his: yes. Clearly not his picture: yes.",
-  "Step 3b: no Design / CoDesign plugin in this session; the [general] lines are the checker's own general-design look.",
-  "Date checked: 2 Teves 5787 = Shabbos December 12, 2026, parshas Miketz - correct."
+  "RE-CHECK on the new picture of Dec 9 (commit 8acfe07). Run on Windows through wintool.py: machine 40/40, check_text ALL OK, preflight clean. Looked at: main, phone, all 7 options side by side, bare background at 1:1 (hat + box) and brightened whole, text crops, the hat strip.",
+  "The earlier result under 'previous' (95 PASS, Dec 8) was on the OLD picture, now designs/B17/background_v1.jpg (hat seen from above, low box).",
+  "His cards looked at on the live site today: bfc-008 (card page), bfc-002 (card page), and on the category page bfm-016, bfc-011, bfm-015, ss-007, bfm-017, ss-008, ss-006, bfm-014, bfc-010, sss-002, ss-002, bfm-004, bfm-011, bfm-005, ss-004. Same language as his: yes. Clearly not his picture: yes.",
+  "Step 3b: no Design / CoDesign plugin in this session; the [general] line is the checker's own general-design look.",
+  "Date checked by hand: 5787 has 385 days (Kislev 30), 1 Teves = Dec 11, so 2 Teves 5787 = Shabbos December 12, 2026, parshas Miketz - correct.",
+  "Not approved by the checker - status stays 'new'. 95 is the floor: the pass stands on the hat being the right KIND; whether it looks like a shtreimel to the owners is Yaakov's call."
  ],
  "checked_by": "[YAAKOV-AI-CHECKER]",
- "date": "2026-12-08"
+ "date": "2026-12-09",
+ "previous": [
+  {
+   "id": "B17",
+   "machine": 40,
+   "eye": 55,
+   "total": 95,
+   "pass": true,
+   "hard_fails": [],
+   "eye_points": {
+    "V1": [
+     8,
+     "Nothing that matters is cut. Card with its gold edge x 360-1023, y 223-1249: 56px (5.2%) of air on the right, whole top and bottom. Hat x 45-414 (4.2% of air on the left), box whole with 158px of table under it, lamp whole (top 65px, right 57px). Every text line is inside the card; first ink 73px under the card top, last ink 63px above its bottom."
+    ],
+    "V2": [
+     10,
+     "Diagonal pair: the shtreimel on its black round base low left, the lit brass wall lamp high right from behind the card's corner (about a third of the group). The group is 31% of the picture height - the very bottom of the 30-60% range and only with the base; the hat alone is 21% (his bfc-008 hat alone is also about 21%, his pedestal makes his group about 48%). Scored like B12 (29.9%, full). Hat and base stand in front of the card's left edge by 54-59px (8-9% of the card), clear of every text line; fur, leather, brass and wood are real at 1:1. Next to his bfc-008 (C:/dev/work/B17/g3/hats.png and the live card) the hat is his kind: wider than high, upright fur dark below with golden tips, black velvet top. It reads as a shtreimel, not a spodik (L86, L119). His fur flares into a longer, paler brush; ours is a tidier drum."
+    ],
+    "V3": [
+     6,
+     "Card 61.5% wide x 71.3% tall (both just over the 60% / 70% lines), scooped corners, double gold line, thickness, low brass stand with a contact line and its own reflection. Not a plain rectangle."
+    ],
+    "V4": [
+     6,
+     "Near-black walnut panelling: value 0.15, saturation 0.55, hue 20 - the same kind of dark as his bfc-010 (S 0.55, V 0.11); L89.7 allows a dark wall when it is near-black, and B8 was scored the same way. One colour family (walnut, ivory, brass). 1:1 crops of the wall and table, also brightened 2.5x: plain upright grain, no seam from the 60px card stretch, no AI crackle. The sharp upright edges in the table at x 53 and x 419 are the base's own reflection."
+    ],
+    "V5": [
+     5,
+     "HALF. CONCEPT 5/5: a shtreimel says chassan and aufruf Shabbos with the card covered, one-line meaning, dignified. B2 is not counted as a repeat (the owners asked for this second version); B5 (Shabbos hat on a hook) is kept by the registry as its own concept. Side by side with every one of our 100 backgrounds at phone size no other picture has the same object kind + layout + palette; the nearest is C2-B5 (same scooped ivory card, same dark walnut, same sconce behind the top-right corner, but a clock and mirrored). ORIGINALITY 0/5 (L88, L110.5): the ORIGINAL line is 'the shtreimel on its own closed box mirrored in the polished tisch table'. (1) Both parts are HIS objects from the bavarfen book: the shtreimel on a round stand at the card's lower left is his bfc-008, the black round shtreimel box is his bfc-002. Mixing two of his objects is allowed but is not the original idea the rule asks for. (2) It is not SEEN as a box: the base is 147px high under a 308px hat, so the hat could never fit inside it; no clasp, strap or handle. At phone size it reads as a hat on a low black round pedestal - his bfc-008 arrangement in a dark room. (3) The 'mirrored in the table' half cannot be seen at phone size: only a dim reflection of the black base shows, none of the fur. It is NOT X4: the background, the card, the light and the palette are clearly not his picture recoloured."
+    ],
+    "V6": [
+     8,
+     "Measured by ink (render minus bare background). Phone 390px: headline 'אויפרוף' 45px tall, 154px wide, 1711px of ink - first at a glance ('שבת' 448). Chassan 'צבי נ״י' 17px tall, 369px of ink - second: 1.55x the height of the shul line (11px) and the parsha line (10px), ink 1.06x the shul line (348) and 1.42x the parsha line (259). Full size: name 47px / 2652 against shul 29px / 2402 and parsha 30px / 1753. L116 is met, by ink only just (6% over the shul line on the phone). Then day and shul. Groups are clear blocks: 13px inside every group, 50-51px between the six groups. Headline 428px = 64% of the card width, its centre at 27% of the card height. Every option also keeps the name over the shul line (F1 2866/2593, F3 2652/2402, F4 2556/2402, F5 2508/2403, F6 2556/2402). Note, no points: the family line at the bottom (478px of ink on the phone, 268px wide) is heavier than the chassan's name."
+    ],
+    "V7": [
+     6,
+     "One warm dark brown taken from the fur (#4a2a12 headline, name, shul, family; #3a2414 body - the two cannot be told apart, no stripes). Warm ink on a warm picture, contrast far over 7:1, the text sits on the card as print. C1 and C2 recolour every line and stay brown (C7)."
+    ],
+    "V8": [
+     6,
+     "Real fonts confirmed (fonts/mz/MZ-Sefer09.ttf drawn alone matches the render; the background shows). Main headline MZ Sefer 09 = heavy sefer, his mechiten type (bfm-002, -003, -012). T13 / L105 clean: T20 brush, T19 heavy block, B16 thin-narrow; the last heavy sefer in bavarfen is B8. T9: 'שבת' 103 = 0.65 of 158. Name and family in MZ Narrow 03, a heavy narrow face of a different class from the headline (L97.2, L116); name 73 = 0.46 of the headline, 151px wide against 'שבת' 154px. Body David Libre; 3 families. No T7 signature font exists in the catalog. Option faults are listed in the fixes, not scored here (same as the T3 and CH1 checks)."
+    ]
+   },
+   "fixes": [
+    "V5 originality, 5 pts (L88, L110.5) - the only points lost. The picture needs one idea of its own that is SEEN at phone size. Easiest: make the base a REAL shtreimel box - as high as the hat or higher, with its leather strap or handle and brass clasp, lid closed - so nobody reads it as his bfc-008 pedestal; and make the table reflection show the fur, or take 'mirrored in the table' out of the ORIGINAL line. That is a new picture, so a new picture gate (L99). Check the new ORIGINAL line against his objects (bfc-002 box, bfc-008 stand) before writing it.",
+    "Owners' decision, no points: B2 and B17 now hold the same concept (registry line B17). Ask Yaakov or Moshe which one keeps it; until then B17 is a pass only because the owners asked for the second version. Show Yaakov C:/dev/work/B17/g3/hats.png once - he is the one who said 'spudic'.",
+    "Wording, no points (L112.4): the sample shul 'בביהמ״ד בית אל' writes a Name in full; heimish print writes בית א-ל or בית קל. Use another sample name (no other design uses this one).",
+    "Options, no points (L90.4, L106.3): F6 'MZ Tall 02 (thin tall)' is not thin - 12569px of headline ink against 12766 for the heavy main, and the same diamond-foot letters, so it looks like the main again. Put a really thin tall face there. The set has three sefer faces (main MZ Sefer 09, F1 Frank Ruhl Black, F3 Hadassah, which is labelled 'heavy block' but is a classic serif) and no true heavy block.",
+    "Reading order margin, no points (L116) [general]: on the phone the name out-inks the shul line by only 6%, and the family line (46px, 268px wide) carries more ink than the chassan's name. Name 73 -> about 78, or family 46 -> about 42.",
+    "Variety, no points (L106.5, L90.5): MZ Narrow 03 was the name face on T20 two designs ago and B16 used its sister MZ Narrow 07; B17 also has B16's ink (#4a2a12 / #4a2d1c), body face and word stack. Rotate the name face on the next bavarfen.",
+    "Sizes, no points (S1): the parsha and shul lines are 42px = 0.266 of the headline, at the floor of the range and at the X8 minimum; his are about 0.30.",
+    "[general] The headline's letters stand a little loose ('פ ר ו ף') and the upper-left of the picture (x 0-360, y 0-830, about 19%) is bare dark wall; neither costs points in his style, but a slightly bigger hat group would fill it."
+   ],
+   "rubric_gaps": [
+    "V5 / picture gate: no rule checks that a 'box', 'case' or 'stand' in the ORIGINAL line has the real size to be that thing (a shtreimel box must be higher than the hat). L95.7 asks real scale but the gate did not measure it.",
+    "V5: the rubric does not say what happens when an owner asks for a second version of one of our own concepts - who keeps the registry line and whether the second one may pass. Scored here on the owners' word.",
+    "score.py M2 counts the options but does not check that an option labelled thin is thin (ink density against the main) or that at most two are sefer faces (L90.4, L106.3).",
+    "L116 measures the name against the day and shul lines only; the family line at the bottom can out-ink the chassan's name with no check.",
+    "No rule on a Name written in full inside sample names (בית אל)."
+   ],
+   "notes": [
+    "Run on Windows through wintool.py (Edge, local font copies): machine 40/40, check_text ALL OK, preflight clean against T20 T19 B16. Looked at 1:1: main, phone, F1 F3 F4 F5 F6 (C1, C2 by ink measurement), bare background plain and brightened, crops of hat, lamp, stand, wall, table.",
+    "His cards looked at on the live site today: bfc-008 (shtreimel on a pedestal), bfc-002 (whisky + open shtreimel box), and the category page (bfm-012, bfm-003, bfm-008, bfm-001, bfc-010, bfc-006, ss-008). Same language as his: yes. Clearly not his picture: yes.",
+    "Step 3b: no Design / CoDesign plugin in this session; the [general] lines are the checker's own general-design look.",
+    "Date checked: 2 Teves 5787 = Shabbos December 12, 2026, parshas Miketz - correct."
+   ],
+   "checked_by": "[YAAKOV-AI-CHECKER]",
+   "date": "2026-12-08"
+  }
+ ]
 }
