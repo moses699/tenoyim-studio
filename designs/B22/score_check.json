@@ -1,0 +1,39 @@
+{
+ "id": "B22",
+ "machine": 40,
+ "eye": 54,
+ "total": 94,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [8, "Nothing that matters is cut: the hat (x30-600, y745-1280), the tumbler and every text line are inside the frame. The bottle body runs off the left edge, but its neck and mouth are whole; his bfc-007 pour does the same. The stream lands in the glass. No hands (X6)."],
+  "V2": [9, "POSTER set-up (06c B1, P8): the bottle comes in top-left, the glass is in the middle, the hat sits lower-left, and the text column is on the free right side. The objects fill y345-1280 (65% of the height) and the hat alone is 37%. It is HIS hat (bfc-005 crop, L130) and matches hat005 side by side: chestnut, glossy tails, velvet top. -1: the tumbler is about half the hat's width (a real one is about a quarter), so the shtreimel looks small, and it is tipped onto its side (same as gate 1-3)."],
+  "V3": [4, "Poster, no card (L127.5): the column has room and contrast (cream 6.9:1 or more, gold 5.2:1, gate 3). But the column is pressed to the right edge: x=1036, ink to 1033, a 44-47px margin = 4% (about 17px on a 390px phone). His posters keep 10-14% (bfm-008, bfm-006, bfm-012, bfc-007), and S7 asks for at least 8%. The flush-right alignment itself is HIS way (06c C3): no points taken for that."],
+  "V4": [6, "Warm cognac backdrop with amber bokeh top-left, lit, not night (L123). Coloured, not greyed (L128.3, sat ~0.67), and calm behind the column (luma std 6). Rich: bar, bokeh, pour, crystal, fur (L128.4). One global tone curve, no boxes (L130.2, checked at 1:1)."],
+  "V5": [8.5, "Concept 4/5: the l'chaim on the chassan's new shtreimel belongs to the aufruf and says itself in one line, and it is not in the registry as a pair. But whisky / l'chaim is already ours (B3 decanter; L82 'a second l'chaim drink'). The hat is what makes it new. Originality 4.5/5: the pour meeting the shtreimel in one moment is clearly seen at 390px, and none of his cards has it. -0.5: the pour half is his bfc-007 mirrored (crystal tumbler, stream from the upper side, warm-dark poster, column opposite). L88 allows that mix, and it is not a recolour (palette, bottle angle and the big hat all differ), so no X4."],
+  "V6": [7, "Phone, by ink (L116): headline first (27.2k px), then the gold name (9.4k px over 2 lines; ink ~50px a line vs 27-33px for the day/shul lines = 1.5x), then Shabbos and the shul. The groups read as blocks: 28-29px gaps between groups vs 13-16px inside them (2x, S5). -1: the headline is smaller than his posters. It spans y~72-340 = 18.6% of the height (06c C1: 20-25%) and only 47% of the width. The mid lines are 46/175 = 0.26 H (S1 target 0.28-0.33), so the day and shul are ~17px on the phone."],
+  "V7": [6, "Body cream #efe3cf; pale gold #e8c378 (the whisky and fur highlights) on the 2 headline lines + 'החתן' + the name. That is one hue + one accent on 4 lines (C1/C2), warm on warm (C4/C7), and the name in the headline colour as on his chusen cards (06c C4/C7). Nothing looks pasted on."],
+  "V8": [5.5, "MZ Tall 02 = his condensed tall type (bfm-008/bfm-006, 06c C2). Frank Ruhl Libre Black name under a display headline (L116); David Libre body; 3 families (T11). Not the lead font of B19/B20/B21 (Narrow 08 / Light 05 / Heavy 02). -0.5: MZ Tall 02 is a medium weight. On the busy amber poster it has less punch than 06c C1's 'HEAVY' two lines. Option F2 (MZ Narrow 03) is the heavy one and sits closer to his bfm-012/bfc-007 at phone size. The equal-size lines are his way (06c C1): no points taken."]
+ },
+ "fixes": [
+  "[V3, 2 pts] Move the whole flush-right column in from the edge: every line's x 1036 -> ~988 (8.5% margin, S7; his posters keep 10-14%), in the main AND every option. Measured: the gold headline's left end then lands at ~473, where the studio patch contrast is still 5.8-6.5:1 (y110-290). The address/English lines' left ends (~600+) stay clear of the bottle mouth (x<=555), and the name (left end ~745) stays clear of the stream (x530-650). Re-run score.py.",
+  "[V6, 1 pt] Make the headline his poster size and the mid lines his tier: 'שמחת'/'באווארפן' 175 -> ~188 (about 20% of the height), and the day + shul lines 46 -> 50-52 (0.27-0.28 H). Take the room from the gap above 'בשעה טובה', and keep the name's ink bottom at y<=860, above the glass rim (~880).",
+  "[V5, 1.5 pts - picture, not changed] The l'chaim half repeats our B3 whisky and mirrors his bfc-007 pour. No text fix for that. Only on the owner's word would a re-picture (another drink vessel or set-up) win it back.",
+  "[V2, 1 pt - picture, optional] The tumbler is about 2x too big for the hat (real scale ~1:4), so the shtreimel reads small. Only with a re-gate (L99).",
+  "[V8, 0.5 pt] Consider making F2 (MZ Narrow 03, heavy narrow) the main: it is the 'HEAVY' headline of 06c C1. If promoted, re-check the names by ink (L116) and every option.",
+  "[housekeeping, no points] C1/C2 set a 'script-1' line that does not exist. CONCEPT REGISTRY.md has no B22 line yet (L82): add it."
+ ],
+ "rubric_gaps": [
+  "S7 / V3 give margins only for a CARD. A poster column needs its own minimum (his posters 10-14% from the picture edge), else a flush-right column can sit on the edge and still get full machine points.",
+  "RULES L127.3 (a script 'החתן' at 50-56px, never the faintest line) disagrees with 06c C4 ('החתן' tiny on the chusen card, as on bfc-007). B22 follows 06c (David Libre Bold 30px, gold), and no points were taken. The rule book should say which one wins.",
+  "P10 checks the hero's own proportions, not the scale BETWEEN objects (glass vs hat). Suggest: the picture gate also compares sizes against real ones."
+ ],
+ "notes": [
+  "Owner's reset applied (06c, RULES L129-L130): flush-right poster column (C3) and two equal heavy lines 'שמחת / באווארפן' (C1) were NOT marked down; W4/L46 'never שמחת above' is replaced by 06c C1.",
+  "Date checked: Shabbos Dec 12 2026 = 2 Teves 5787 (Kislev full; Chanukah Dec 5-12), parshas Mikeitz. The Yiddish matches his chusen stack (06c C4).",
+  "Compared with his posters bfm-012, bfc-007, bfm-008, bfm-006, bfc-005, with hat005 at 1:1, and with our B21 and B3 at 390px: not a twin of either.",
+  "Second opinion (design-critique): first look = the hat and pour, then the gold headline. The hierarchy and group spacing are sound. The main general finding is the column's edge margin (fix 1). Contrast passes."
+ ],
+ "checked_by": "[CLAUDE-MAIN-CHECKER]",
+ "date": "2026-12-09"
+}
