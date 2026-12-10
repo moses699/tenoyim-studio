@@ -644,3 +644,9 @@ L129 (Dec 9, 18:52, Moshe: "Go through again all his Shabbos Ofrufs ... the back
   It wins over 06/06b. Headlines may be two EQUAL heavy lines; posters set the text in a FLUSH-RIGHT column beside a big object
   (design.json "align": "right", x = the right edge - the studio, build.py and score.py all support it); warm, coloured,
   festive pictures; rich card materials; the chusen card's name big on 2 lines in the headline colour.
+L130 (Dec 9, B22-B24 gates): (1) The shtreimel works only from HIS hat crop (bfc-005, source rect 410,640,480,560) pasted into
+  ChatGPT with the prompt - B22 and B24 came out as his hat at once. Keep that reference and wording for every shtreimel.
+  (2) Never lift or mute a backdrop with RECTANGLE masks (B22 gate 2 = 34: dark box patches behind the bottle). Use one tone
+  curve over the whole frame (lift the darks, back to unchanged by luma ~150) or a mask cut to the real shapes (L124.3).
+  (3) A black card lying flat on a field of fur is HIS bfm-011 (B23 gate 1 = 18, hard fail X4) - never that set-up.
+  (4) preflight now accepts an equal-size 2-line headline (0.95-1.05, 06c C1) as well as the 0.55-0.65 small word.

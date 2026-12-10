@@ -90,7 +90,7 @@ except ImportError:
 heb = {fam(l['font']) for l in d['lines'] if l.get('dir') != 'ltr'}
 if len(heb) == 1: bad.append(f'L95.3: every Hebrew line is {heb}')
 small = next((l for l in d['lines'] if l['id'] in ('big-0', 'script-0')), None)
-if small and not 0.5 <= small['size'] / L['headline']['size'] <= 0.66: bad.append(f"L95.4: small headline word {small['size']} = {small['size']/L['headline']['size']:.2f} of the headline (want 0.55-0.65)")
+if small and not (0.5 <= small['size'] / L['headline']['size'] <= 0.66 or 0.95 <= small['size'] / L['headline']['size'] <= 1.05): bad.append(f"L95.4: small headline word {small['size']} = {small['size']/L['headline']['size']:.2f} of the headline (want 0.55-0.65, or equal size per 06c C1)")
 for n in names:
     wn, wh = len(n['text']) * n['size'] * 0.55, max(len(t) for t in L['headline']['text'].split('\n')) * L['headline']['size'] * 0.55
     if wn > wh * 1.05: bad.append(f"L95.5: {n['id']} looks wider than the headline (~{wn:.0f} vs ~{wh:.0f}px)")
