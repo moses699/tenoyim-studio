@@ -1,0 +1,5 @@
+# B23 change log
+
+| n | date | line id | what changed | reason |
+|---|---|---|---|---|
+| 1 | 2026-12-09 | all | new design: picture 4 (2 fix prompts on the planner's picture), gate 40/40 GO (black-card-on-fur picture 1 failed X4 = his bfm-011; picture 2-3 card under 70% tall); main MZ Display 18 in madder, name column beside the hat (L126); 6 font options + 2 colours | Moshe: "let's do three more options with shtreimel ... more colorful, more in details" - By: [CLAUDE-MAIN] |
