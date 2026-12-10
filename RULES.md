@@ -662,3 +662,8 @@ L132 (Dec 9, 20:21, Moshe: "the Strymel is a little too skinny ... compare it to
   cut-and-paste a hat into a picture by hand: it failed three gates (old hat peeking out, grey halo, soft, wrong light).
   Let the image model redraw it in the scene, then gate. (4) The Shutterstock photo his designer uses (1341582254, Cheskygo)
   costs money - ask Moshe before buying any stock photo, never copy or clean a watermarked preview.
+L133 (Dec 9, 21:13, Moshe: "the triangle [shtreimel] is not proportion big enough for the picture. Also, the place where we
+  put the fonts ... we need different concepts. Go back to I Hope to See You and look what he does"): read rulebooks/06d.
+  (1) The shtreimel is the hero: >= 40% of the picture width on card designs, 55-70% on posters. (2) The text holder changes
+  per design - sculpted cartouche, columns/facade, hanging tag, torn paper, scroll, embossed card, envelope set, stand/podium,
+  flower arbor, graphic frame, or a poster - never again only plain/arched/framed rectangles.
