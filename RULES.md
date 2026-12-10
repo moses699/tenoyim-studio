@@ -650,3 +650,8 @@ L130 (Dec 9, B22-B24 gates): (1) The shtreimel works only from HIS hat crop (bfc
   curve over the whole frame (lift the darks, back to unchanged by luma ~150) or a mask cut to the real shapes (L124.3).
   (3) A black card lying flat on a field of fur is HIS bfm-011 (B23 gate 1 = 18, hard fail X4) - never that set-up.
   (4) preflight now accepts an equal-size 2-line headline (0.95-1.05, 06c C1) as well as the 0.55-0.65 small word.
+L131 (Dec 9, checkers on B22-B24): (1) Sister designs must not reuse the same hero rendering in the same pose - B22, B23 and B24
+  all show his bfc-005 hat tipped on its side because the reference crop is tipped. Next time ask in words for a different
+  pose per design ("standing level on its rim", "seen from the side") and check it against the reference before the gate.
+  (2) A bavarfen main headline must be a HEAVY face of his type (06c C1/C2): narrow heavy, heavy sefer, heavy block - not a
+  medium display face (B23 lost V8 with MZ Display 18). (3) Sister designs get their own sample name, shul and address.
