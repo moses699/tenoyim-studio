@@ -1,0 +1,49 @@
+{
+  "id": "B23",
+  "machine": 40,
+  "eye": 55.5,
+  "total": 95.5,
+  "pass": true,
+  "hard_fails": [],
+  "eye_points": {
+    "V1": [8, "Nothing that matters is cut. The hat's solid fur is at x 32-35 (3%, wisps 2.8%) with carpet visible beside it at 390px. The card top y67 leaves 4.7%, the gilt edge x1031 leaves 49px, the rose leaf 58px, the bowl foot 100px. Only the wall and the carpet run off the edges."],
+    "V2": [9, "The hero is HIS bfc-005 hat (L125/L130): real and glossy, with the velvet oval and fanning pale tips. It is 448 x 445px, 31% of the height, so just inside P3. The pewter bowl of red and cream roses at the card's lower-right foot is the echo, and hat, card and roses blend on one carpet (L117). -1: the fur covers 31.5% of the panel width (P3 asks 5-15%; B20 passed at 29%, and B24 lost 1 point at 47%). At 1:1 the hat lies tipped over in the same falling pose as B22, which does not match the idea's 'set out ready for Shabbos'. Both objects sit on the bottom band, and only the window glow answers them at the top."],
+    "V3": [5.5, "The card is big: the ivory is 70.6% x 72.6% (the whole object 74.6% x 75.1%). It is a real object: rounded corners, a stacked gilt cut edge, a low walnut easel. -0.5: at 390px the madder mount is a 7px hairline, so the card reads as a plain cream rounded rectangle. 06c B3 says 'the card is almost never a plain cream rectangle', and L128.2 asks for stone, torn paper or framed panels. The carpet carries the material richness, not the card."],
+    "V4": [5.5, "The olive plaster wall is calm with no AI texture, and the soft window beam at the upper left gives the old-master light. The carpet is warm and coloured (06c B2/B7, L128.3). -0.5: the wall is dim at the top and the right. Its linear luminance is 0.031-0.036 at the top and right edge (HSV value 0.21-0.23) and 0.074 at the lower left, under the 0.08 that L124.4 gives as 'still brown'. At phone size the top band reads somber, which is Yaakov's 'middle of the night' risk (L123). The gate also flagged it as a watch item."],
+    "V5": [9.5, "The chassan's shtreimel set out by his card for the aufruf Shabbos belongs to the simcha and is dignified. The shtreimel series is on Moshe's word (L121.2, L124). ORIGINAL: the oriental table carpet under an old-master olive wall is clearly visible and bold at 390px, and none of his 33 cards has a carpet. It is not his bfm-011 and not his bfc-005 set-up (L130.3). -0.5 (L124.2): in this round of three (B22/B23/B24) the hat is the identical rendering in the identical tipped pose each time. B24 is the same layout mirrored (big cream panel, hat at one lower corner, roses at the other, name column beside the hat) with the same level camera. Only the palette and the side differ, so on the studio page the three read as one hat stamped three times."],
+    "V6": [7, "Read on the phone by ink (L116). The headline reads first: 'באווארפן' 19.6k px, ink 610px wide = 80% of the panel (S7 maximum), plus 'שמחת' 4.4k; mid lines 49/158 = 0.31 H. Next comes the madder 2-line name, with ink height 55 vs 36 for the day line and 30 for the shul line (1.5x), 8.2k px in total. Then the day and the shul. The side column's centre x759 is 18% of the panel width off the centre line, so it reads as deliberate (L127.2). The groups are clear: 49px between groups, 13px inside (3.8x, S5). -0.5: each name line alone ties with or loses to the day line. Line 1 is 4959 px vs 5032 for the day line, and line 2 is 3281. Contrast-weighted (madder 7.5:1 vs brown 10.1:1) it is 2162 / 1396 vs 2450, the same finding as B22 and B24. -0.5: 'בשעה טובה ומוצלחת אי״ה' floats exactly halfway (49px / 48px) between the headline tail and the day group, belonging to neither."],
+    "V7": [6, "Madder #7a1520 is taken from the mount, the roses and the carpet's madder, and the deep brown #3a2414 from the walnut easel. Both are warm and agree with the warm window light (C3/C7). One text hue plus one accent, on the headline and the chassan's name (06c C7). Contrast against the ivory p5: 7.5:1 and 10.1:1. Nothing looks pasted on."],
+    "V8": [5, "The name is in Frank Ruhl Libre Black (heavy sefer serif, a different class from the headline, L116) over David Libre body: 3 families (T11). The chusen-card stack follows 06c C4: Yiddish opening, 'שמחת / באווארפן' (small word 0.60, T9), a tiny 'החתן', and the name big on 2 lines in the headline colour. The type differs from B22 (heavy narrow) and B24 (heavy sefer), so T13 is fine. All fonts load locally, with no stand-in. -1: the main headline face MZ Display 18 is a medium-weight display with flared 'bone' terminals (a dropped tail on every ו, a bulb on the ן). It is none of the faces 06c C2 lists for him (heavy condensed modern bfm-012/bfc-007, heavy classic sefer bfm-005/bfm-001, condensed tall, brush). It is lighter than the HEAVY of 06c C1 and reads a little whimsical for a chassidish aufruf. Option F3 (MZ Narrow 07) is the closest to his heavy two-line headline. Note, no points: the L126 'mixed type' label is plain David Libre Bold, not the small brush script he uses on bfc-008."]
+  },
+  "fixes": [
+    "1 (V8, 06c C1/C2, +1): Swap the main headline from MZ Display 18 to a HEAVY face of his bavarfen type. Promote F3 (MZ Narrow 07, heavy narrow, his bfm-012/bfc-007 look) with tools/promote.py B23 F3, or use a heavy classic sefer (Frank Ruhl Libre Black is the name face, so pick a sefer of another family). Keep the name in a different class from the headline (L116). After promote.py, re-check every option's name ink.",
+    "2 (V2 + V5, P3, L124.2, +1.5): The same hat rendering in the same tipped, falling pose is on B22, B23 and B24, and B24 is this layout mirrored. If the picture is redone, stand the hat upright (set out ready, as the idea says) and smaller on the panel (at most about 20% of its width, as B19 had), so it reads as a different hat moment from B22/B24. Use a mask cut to the shape, never rectangles (L130.2), then re-gate (L99).",
+    "3 (V6, L116, +0.5): Make the name out-ink the day line per line. Either the name 72 -> 78 (column room allows it: x630-886 in a 398px column), or the day and shul lines 49 -> 46 (still >= 42 and 0.29 H). Target per-line contrast-weighted ink >= 2450.",
+    "4 (V6, S5, +0.5): Attach 'בשעה טובה ומוצלחת אי״ה' to the day group. Move small-3 down about 20px (y468 -> 488), so its gap to the day line is about 25px and to the headline about 70px. Or move it up under the headline as the headline's tail, as 06c C4 lists it ('בשעה טובה ומוצלחת' after the headline).",
+    "5 (V4, L123/L124.4, +0.5): Lift the dim wall with ONE whole-frame tone curve: lift the darks so the top and right wall reach linear L about 0.06-0.08 (olive-brown), back to unchanged by luma about 150 (L130.2). Then re-gate (L99).",
+    "6 (V3, 06c B3/L128.2, +0.5): The madder mount is a hairline at 390px. Only with a new picture: ask for a clearly visible madder mount (about 2% of the card width) or a richer card material.",
+    "7 (no points, L126/06c C4): Set 'החתן' in a small thick-thin brush (MZ Brush 02 about 34-38px, madder), still tiny as 06c C4 asks but in the mixed type of L126 and his bfc-008. At 30px plain David Bold it is the least-ink line on the card (510 px, about 11px tall on a phone).",
+    "8 (no points, L112.4): B23 has the same chassan 'יעקב יוסף / הורוויץ', shul 'בביהמ״ד בית יהודה' and address '5308 13th Ave' as B21, B22 and B24, and the same 'שמחת / באווארפן' as B22. Give B23 its own sample name, shul and address (bavg.py chassan= shul=) so no two designs of the category are word twins.",
+    "[general] (design-critique second opinion): The headline's flared, bone-terminal display face has a different mood from the classical David body and the Frank Ruhl name, so the card mixes three typographic voices. A heavy face with plain terminals would tie it together (the same fix as 1). The small 'החתן' label at about 11px on the phone is the weakest-legibility text (the same fix as 7)."
+  ],
+  "rubric_gaps": [
+    "L112.4 (each design its own sample names/shul/family) has no line in RUBRIC.md. B21-B24 share the chassan, shul and address and no check caught it. Add it to preflight/score.py (M1 or a new machine check): compare the name/shul/address lines with the last 5 designs of the category.",
+    "There is no rule for reusing the SAME rendered hero (same rendering, same pose) across sister designs of one round. L124.2 asks for different camera, side and palette, but the hat itself is identical on B22/B23/B24. Add to V5: 'the hero object is not the same rendering and pose as a sister design of the round'.",
+    "06c C2 lists his bavarfen headline faces, but V8 has no measurable check that the main face is HEAVY. Tag each MZ face in the catalog with its 06c class (heavy condensed / heavy sefer / condensed tall / brush / decorative display), so preflight can refuse a 'decorative display' main on a bavarfen."
+  ],
+  "measurements": {
+    "panel_px": [240, 84, 1003, 1129],
+    "headline_ink": {"rows": [288, 406], "width": 610, "width_share_of_panel": 0.80, "px": 19582},
+    "small_word_ink": {"rows": [225, 276], "width": 228, "px": 4391},
+    "day_line_ink": {"rows": [525, 560], "px": 5032, "weighted": 2450},
+    "shul_line_ink": {"rows": [679, 708], "px": 4100, "weighted": 1967},
+    "name_line1_ink": {"rows": [893, 947], "px": 4959, "weighted": 2162},
+    "name_line2_ink": {"rows": [965, 1019], "px": 3281, "weighted": 1396},
+    "label_ink": {"rows": [845, 866], "px": 510},
+    "side_column_centre_offset_share": 0.18,
+    "group_gaps_px": {"between": 49, "inside": 13},
+    "wall_linear_Y": {"left": 0.074, "right": 0.036, "top": 0.031}
+  },
+  "checked_by": "[CLAUDE-MAIN-CHECKER]",
+  "date": "2026-12-09"
+}
