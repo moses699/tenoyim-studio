@@ -9,7 +9,7 @@
   ],
   "background": "designs/B24/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/bfc-005",
-  "idea": "Shabbos morning of the aufruf in a light home: a big cream card in a slim carved antique-gold baroque frame (his rich-frame kind, 06c) stands on a white marble console against an ivory wall; the chassan's new shtreimel - his own hat from bfc-005 as ChatGPT's model (L125, L130) - stands in front of the frame's lower-right corner; white hydrangea and cream roses at the lower left. ORIGINAL: a crisp Shabbos-morning sunbeam with window-bar shadows falling on the shtreimel and the marble, the panel itself evenly lit. Moshe, Dec 9: \"three more options with shtreimel ... more colorful, more in details\". Chusen card (06c C4): Yiddish opening, 'שבת / אויפרוף' in rust (C7 'rust on cream'), Shabbos and shul centred above the hat, 'החתן' small and the name on 2 lines in rust in a column beside the hat (L126). Main MZ Sefer 03 (heavy classic sefer, C2), name MZ Narrow 07, body David Libre.",
+  "idea": "Shabbos morning of the aufruf in a light home: a big cream card in a slim carved antique-gold baroque frame (his rich-frame kind, 06c) stands on a white marble console against an ivory wall; the chassan's new shtreimel - our OWN studio shtreimel photo (hat/our_hat1.jpg, made Dec 9 after Moshe: 'too skinny') as ChatGPT's model - stands in front of the frame's lower-right corner; white hydrangea and cream roses at the lower left. ORIGINAL: a crisp Shabbos-morning sunbeam with window-bar shadows falling on the shtreimel and the marble, the panel itself evenly lit. Moshe, Dec 9: \"three more options with shtreimel ... more colorful, more in details\". Chusen card (06c C4): Yiddish opening, 'שבת / אויפרוף' in rust (C7 'rust on cream'), Shabbos and shul centred above the hat, 'החתן' small and the name on 2 lines in rust in a column beside the hat (L126). Main MZ Sefer 03 (heavy classic sefer, C2), name MZ Narrow 07, body David Libre.",
   "ornaments": [],
   "lines": [
     {
@@ -129,8 +129,8 @@
       "font": "David Libre Bold",
       "size": 30,
       "color": "#8a3a1c",
-      "x": 339,
-      "y": 862,
+      "x": 304,
+      "y": 899,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -140,26 +140,13 @@
       "role": "big",
       "text": "יעקב יוסף\nהורוויץ",
       "font": "MZ Narrow 07",
-      "size": 64,
+      "size": 68,
       "color": "#8a3a1c",
       "line_height": 1.0,
-      "x": 339,
-      "y": 950,
+      "x": 304,
+      "y": 990,
       "col": 1,
       "align": "center"
-    },
-    {
-      "id": "small-9",
-      "role": "small",
-      "text": "קידושא רבא אחר התפילה",
-      "font": "David Libre Medium",
-      "size": 26,
-      "color": "#3a2414",
-      "x": 339,
-      "y": 1088,
-      "col": 1,
-      "align": "center",
-      "line_height": 1.2
     }
   ],
   "options": [
@@ -370,9 +357,6 @@
         },
         "name-1": {
           "color": "#4a2a18"
-        },
-        "small-9": {
-          "color": "#4a2a18"
         }
       }
     },
@@ -414,16 +398,13 @@
         },
         "name-1": {
           "color": "#6e1424"
-        },
-        "small-9": {
-          "color": "#6e1424"
         }
       }
     }
   ],
   "card_size": [
-    0.751,
-    0.722
+    0.752,
+    0.723
   ],
   "layout": {
     "shape": [
@@ -435,16 +416,16 @@
     ],
     "block": [
       [
-        530,
-        835,
-        960,
-        1250
+        495,
+        880,
+        1035,
+        1345
       ],
       [
         600,
-        815,
-        960,
-        835
+        860,
+        1000,
+        880
       ],
       [
         100,

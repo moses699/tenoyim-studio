@@ -9,7 +9,7 @@
   ],
   "background": "designs/B23/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/bfc-005",
-  "idea": "Erev Shabbos of the aufruf in an old-world chassidish home: the chassan's new shtreimel - his own hat from bfc-005 as ChatGPT's model (L125, L130) - set out ready for Shabbos on a table covered with an antique indigo, madder-red and gold oriental carpet, against a calm olive-green wall; a big ivory card on a thin madder-red mount with a stacked gilt edge stands on a low walnut easel; red and cream roses in a small pewter bowl. ORIGINAL: the old-master still life - the oriental carpet glowing under the hat and card in one warm window light (none of his 33 cards has a carpet). Concept from the independent concept planner (L100). Moshe, Dec 9: \"three more options with shtreimel ... more colorful, more in details\". Chusen card (06c C4): Yiddish opening, 'שמחת / באווארפן' in madder from the mount (C7), Shabbos and shul centred above the hat, 'החתן' small and the name on 2 lines in madder in a column beside the hat (L126). Main MZ Display 18 (high contrast, C2), name Frank Ruhl Libre Black, body David Libre.",
+  "idea": "Erev Shabbos of the aufruf in an old-world chassidish home: the chassan's new shtreimel - our OWN studio shtreimel photo (hat/our_hat1.jpg, made Dec 9 after Moshe: 'too skinny') as ChatGPT's model - set out ready for Shabbos on a table covered with an antique indigo, madder-red and gold oriental carpet, against a calm olive-green wall; a big ivory card on a thin madder-red mount with a stacked gilt edge stands on a low walnut easel; red and cream roses in a small pewter bowl. ORIGINAL: the old-master still life - the oriental carpet glowing under the hat and card in one warm window light (none of his 33 cards has a carpet). Concept from the independent concept planner (L100). Moshe, Dec 9: \"three more options with shtreimel ... more colorful, more in details\". Chusen card (06c C4): Yiddish opening, 'שמחת / באווארפן' in madder from the mount (C7), Shabbos and shul centred above the hat, 'החתן' small and the name on 2 lines in madder in a column beside the hat (L126). Main MZ Narrow 07 (narrow heavy, C1/C2; checker 95.5), name Frank Ruhl Libre Black, body David Libre.",
   "ornaments": [],
   "lines": [
     {
@@ -28,11 +28,11 @@
       "id": "big-0",
       "role": "big",
       "text": "שמחת",
-      "font": "MZ Display 18",
-      "size": 95,
+      "font": "MZ Narrow 07",
+      "size": 104,
       "color": "#7a1520",
       "x": 621,
-      "y": 245,
+      "y": 241,
       "align": "center",
       "line_height": 1.2
     },
@@ -40,12 +40,12 @@
       "id": "headline",
       "role": "headline",
       "text": "באווארפן",
-      "font": "MZ Display 18",
-      "size": 158,
+      "font": "MZ Narrow 07",
+      "size": 174,
       "color": "#7a1520",
       "line_height": 0.92,
       "x": 621,
-      "y": 322,
+      "y": 351,
       "align": "center"
     },
     {
@@ -56,7 +56,7 @@
       "size": 30,
       "color": "#3a2414",
       "x": 621,
-      "y": 468,
+      "y": 501,
       "align": "center",
       "line_height": 1.2
     },
@@ -65,10 +65,10 @@
       "role": "big",
       "text": "שבת קודש פרשת מקץ",
       "font": "David Libre Bold",
-      "size": 49,
+      "size": 54,
       "color": "#3a2414",
       "x": 621,
-      "y": 538,
+      "y": 553,
       "align": "center",
       "line_height": 1.2
     },
@@ -80,7 +80,7 @@
       "size": 30,
       "color": "#3a2414",
       "x": 621,
-      "y": 584,
+      "y": 601,
       "align": "center",
       "line_height": 1.2
     },
@@ -93,7 +93,7 @@
       "color": "#3a2414",
       "dir": "ltr",
       "x": 621,
-      "y": 618,
+      "y": 635,
       "align": "center",
       "line_height": 1.2
     },
@@ -102,10 +102,10 @@
       "role": "big",
       "text": "בביהמ״ד בית יהודה",
       "font": "David Libre Bold",
-      "size": 49,
+      "size": 54,
       "color": "#3a2414",
       "x": 621,
-      "y": 695,
+      "y": 694,
       "align": "center",
       "line_height": 1.2
     },
@@ -141,8 +141,8 @@
       "font": "David Libre Bold",
       "size": 30,
       "color": "#7a1520",
-      "x": 759,
-      "y": 854,
+      "x": 768,
+      "y": 852,
       "col": 1,
       "align": "center",
       "line_height": 1.2
@@ -155,8 +155,8 @@
       "size": 72,
       "color": "#7a1520",
       "line_height": 1.0,
-      "x": 759,
-      "y": 950,
+      "x": 768,
+      "y": 948,
       "col": 1,
       "align": "center"
     }
@@ -164,8 +164,8 @@
   "options": [
     {
       "id": "F1",
-      "label": "MZ Display 18 (high contrast)",
-      "note": "High-contrast headline in madder, name beside the hat",
+      "label": "MZ Narrow 07 (narrow heavy)",
+      "note": "Narrow heavy headline in madder, name beside the hat",
       "swatch": "#7a1520",
       "set": {}
     },
@@ -199,43 +199,42 @@
           "y": 624
         },
         "big-2": {
-          "size": 52,
-          "y": 694
+          "size": 52
         }
       }
     },
     {
       "id": "F3",
-      "label": "MZ Narrow 07 (narrow heavy)",
-      "note": "Narrow heavy headline",
+      "label": "MZ Display 18 (high contrast)",
+      "note": "High-contrast display headline",
       "swatch": "#7a1520",
       "set": {
         "big-0": {
-          "font": "MZ Narrow 07",
-          "size": 104,
-          "y": 241
+          "font": "MZ Display 18",
+          "size": 95,
+          "y": 245
         },
         "headline": {
-          "font": "MZ Narrow 07",
-          "size": 174,
-          "y": 351
+          "font": "MZ Display 18",
+          "size": 158,
+          "y": 322
         },
         "small-3": {
-          "y": 501
+          "y": 468
         },
         "big-1": {
-          "size": 54,
-          "y": 553
+          "size": 49,
+          "y": 538
         },
         "small-6": {
-          "y": 601
+          "y": 584
         },
         "english-1": {
-          "y": 635
+          "y": 618
         },
         "big-2": {
-          "size": 54,
-          "y": 694
+          "size": 49,
+          "y": 695
         }
       }
     },
@@ -247,16 +246,19 @@
       "set": {
         "big-0": {
           "font": "MZ Brush 02",
+          "size": 95,
           "y": 243
         },
         "headline": {
           "font": "MZ Brush 02",
+          "size": 158,
           "y": 311
         },
         "small-3": {
           "y": 464
         },
         "big-1": {
+          "size": 49,
           "y": 536
         },
         "small-6": {
@@ -264,6 +266,10 @@
         },
         "english-1": {
           "y": 616
+        },
+        "big-2": {
+          "size": 49,
+          "y": 695
         }
       }
     },
@@ -275,16 +281,19 @@
       "set": {
         "big-0": {
           "font": "MZ Heavy 02",
+          "size": 95,
           "y": 243
         },
         "headline": {
           "font": "MZ Heavy 02",
+          "size": 158,
           "y": 315
         },
         "small-3": {
           "y": 466
         },
         "big-1": {
+          "size": 49,
           "y": 537
         },
         "small-6": {
@@ -292,6 +301,10 @@
         },
         "english-1": {
           "y": 617
+        },
+        "big-2": {
+          "size": 49,
+          "y": 695
         }
       }
     },
@@ -303,16 +316,19 @@
       "set": {
         "big-0": {
           "font": "MZ Light 12",
+          "size": 95,
           "y": 246
         },
         "headline": {
           "font": "MZ Light 12",
+          "size": 158,
           "y": 328
         },
         "small-3": {
           "y": 473
         },
         "big-1": {
+          "size": 49,
           "y": 540
         },
         "small-6": {
@@ -320,6 +336,10 @@
         },
         "english-1": {
           "y": 620
+        },
+        "big-2": {
+          "size": 49,
+          "y": 695
         }
       }
     },
@@ -413,8 +433,8 @@
     }
   ],
   "card_size": [
-    0.708,
-    0.728
+    0.702,
+    0.724
   ],
   "layout": {
     "shape": [
@@ -427,9 +447,9 @@
     "block": [
       [
         30,
-        790,
-        545,
-        1280
+        855,
+        565,
+        1310
       ],
       [
         740,

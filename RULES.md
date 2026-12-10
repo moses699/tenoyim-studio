@@ -655,3 +655,10 @@ L131 (Dec 9, checkers on B22-B24): (1) Sister designs must not reuse the same he
   pose per design ("standing level on its rim", "seen from the side") and check it against the reference before the gate.
   (2) A bavarfen main headline must be a HEAVY face of his type (06c C1/C2): narrow heavy, heavy sefer, heavy block - not a
   medium display face (B23 lost V8 with MZ Display 18). (3) Sister designs get their own sample name, shul and address.
+L132 (Dec 9, 20:21, Moshe: "the Strymel is a little too skinny ... compare it to what he has"): (1) His hat is a LOW, WIDE drum,
+  tilted toward the camera, with a flat wide top rim, long pale-tipped tails and a big velvet opening. (2) We now have our OWN
+  studio shtreimel photo (made in ChatGPT on white, no watermark; /home/claude/hat/our_hat1.jpg - keep a copy with the work).
+  Give THAT as the model ("replace the shtreimel with EXACTLY the attached one") instead of his watermarked crop. (3) Never
+  cut-and-paste a hat into a picture by hand: it failed three gates (old hat peeking out, grey halo, soft, wrong light).
+  Let the image model redraw it in the scene, then gate. (4) The Shutterstock photo his designer uses (1341582254, Cheskygo)
+  costs money - ask Moshe before buying any stock photo, never copy or clean a watermarked preview.
