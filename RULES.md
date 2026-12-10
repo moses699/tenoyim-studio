@@ -678,3 +678,17 @@ L135 (Dec 10, Moshe, after several rounds: "you can't squeeze the shtreimel like
   the left as high as the right), the top rim a flat level ellipse, a small velvet crown (~30% of the width) in the centre.
   Never round, bulging, squashed, lopsided, or rising at the back or on one side. Model photo:
   assets/shtreimel/our_shtreimel_level.jpg. (assets/shtreimel/our_shtreimel_back_higher.jpg was a misreading - do not use it.)
+
+L136 (Dec 10, Moshe on tcs-025 -> T21 and tbs-055 -> T22, by voice: "same layout, different background", "this font is not close
+  similar to his ... what other fonts are similar", "the top three lines shouldn't be copy paste ... find something else that he
+  uses somewhere else ... mix that in", "I'm going to do a few of them with you ... then a prompt that you can make automatically
+  five or 10"): the HIS-LAYOUT REMAKE method. (1) LAYOUT: read his card's text layer in the browser (each line's text, font-family,
+  size and centre as per-mille of the card - the card is an <img> '...-watermarked-bg-...jpg' with the text drawn over it) and keep
+  his line order, groups, tiers and relative sizes; raise only lines that would fall under our minimums (small lines >= 22-24px,
+  names out-ink day/hall L116). (2) FONTS: match each of his fonts (usually 3: a headline face, a book face in two weights, a
+  signature script) with tools/fontmatch (rank all our Hebrew fonts, then decide by eye) - never a font that only 'feels' close.
+  (3) WORDS: never his exact lines in the finished design - build each block from wording he uses on his OTHER cards, mixed, same
+  line count and length, our own sample names (L131.3). Exception on Moshe's word: T22 keeps his words for now ("keep exact
+  words for him. We'll do the change later"). (4) PICTURE: our own picture by all our rules; HIS holder idea may inspire (Moshe on
+  tbs-055: "look at his stone ... so original ... the two pillars") but never his material+shape+framing together (L80).
+  (5) Moshe's own approval of a flower/holder picture for this series counts under L121.2 (T21 roses: "I love it", "It's amazing").
