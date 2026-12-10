@@ -114,7 +114,7 @@ def render(ID, pg, out_dir='/tmp'):
     """the design as the studio shows it (base lines, repo fonts): full 1080x1440 + phone 390x520, and every option"""
     d = json.load(open(f'{R}/designs/{ID}/design.json')); tmp = f'/tmp/_render_{ID}.html'; outs = []
     for name, v in variants(d):
-        open(tmp, 'w').write(page(v)); pg.goto('file://' + tmp); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(600)
+        open(tmp, 'w').write(page(v)); pg.goto('file://' + tmp); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(1500)
         f = f'{out_dir}/check_{ID}_{name}.png'; pg.screenshot(path=f); outs.append(f)
     im = Image.open(outs[0]).convert('RGB'); im.resize((390, 520)).save(f'{out_dir}/check_{ID}_phone.png')
     print('rendered', outs[0], f'{out_dir}/check_{ID}_phone.png', len(outs) - 1, 'options')

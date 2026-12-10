@@ -1,0 +1,63 @@
+{
+ "id": "T21",
+ "machine": 40,
+ "eye": 53.5,
+ "total": 93.5,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Nothing that matters is cut. The card (gilt deckle x 203-856, y 224-1217, foot in the black base) has 200-224px of air on three sides. The whole silver vase with its highest bud (y ~400) and the bowl (61px from the left edge) are inside. Only the console runs off the sides, which P9 allows."
+  ],
+  "V2": [
+   10,
+   "A diagonal pair (P2b). The hero is a tall slim silver vase of claret and ivory roses on the right, about 58% of the height (roses y ~400 to foot ~1230). They come out from BEHIND the card's right edge and one leaf crosses it (L117). The echo is a low silver bowl of roses in front of the card's lower-left corner. Front and back read as one composition. The hero is slim beside a dominant card (the gate took -0.5), but it is real and big enough: full."
+  ],
+  "V3": [
+   6,
+   "A thick ivory letterpress card with gilt torn deckled edges and a blind-embossed scroll border, standing in a black-lacquer slot base. The shape counts as real (P6 lists deckled/torn paper). Size by eye on the picture: 60.5% wide x 69.0% tall (y 224-1217). tools/cardsize.py says 0.598 x 0.667 because it stops at the bottom emboss band. That is at or just under the L97.4 / L112.5 floor of 70% tall. Scored full only because Moshe approved this exact card and picture ('I love it', L136.5 / L121.2). If his approval did not cover the card size, V3 is half (3) and the total falls to 90.5."
+  ],
+  "V4": [
+   6,
+   "Smooth heather-plum silk (hue 344-352, S ~0.21-0.235 at the top of the L128 band) over a black-lacquer console. It is calm, with no detail behind the text, and in one plum/claret/ivory/black+silver family. It is mid-dark, not 'light' (P5), but plum and black+gold are in his tenoyim code, and the text sits on a light ivory card. Retouch confirmed clean: see picture_retouch_check. Edge strips and the top band are clean at 1:1."
+  ],
+  "V5": [
+   7.5,
+   "CONCEPT 5/5: roses are one of HIS tenoyim things, and the picture is dignified. Under L136.5 / L121.2 Moshe's 'I love it' / 'It's amazing' counts as his choice, so it is not scored as a repeat of T1R/T8/T19/E1. Note: the L107 card-covered test is weak (roses alone do not say tenoyim). ORIGINALITY 2.5/5 (L127.4): the ORIGINAL is the gilt-torn deckle plus the blind-embossed scroll border on black lacquer and plum silk. At 390px the gold deckled outline reads, but the emboss is only a faint pattern, and the core is his most common set-up (card + roses). Side by side with E1 (a deckled card in a base on a mauve wall), the object and palette differ (roses + black lacquer vs quills + walnut), so it is not a repeat (L111.1). Half."
+  ],
+  "V6": [
+   4,
+   "HALF. The headline reads first by far: 'שמחת' / 'תנאים' are ~15k ink each against <=3.1k for any other line, and the axis is on the card (ink cx 527-528, card centre 530, emboss centre 526). The NAMES do NOT read second. L136(1) keeps L116 even in his-layout remakes. The chassan 'החתן יעקב צבי נ״י' (name-1, Hadassah Bold 40) is 32px tall with 2609 ink, against the hall 'באולם בית שלמה' at 35px / 3053 and the day 'ביום ה׳ פרשת וישב' at 26px / 3043. That is 0.85x the ink and 0.91x the height, a fail on both tests. It is also out-inked by the mechuten's line name-2 (2932). preflight reports the same (L97.1). On the phone the second tier is 7 bold lines of about the same weight, and the chassan's line does not stand out. Groups: inside-group gaps are 7-9px, between-group gaps 11-13px (about 1.4x, S5 target 2-3x), so it reads as one even column of 20 lines. This is close to his tight tcs-025 stack and Moshe kept the layout, so it is not counted on its own. S4: the first ink (y 294) is 17px under the embossed top scroll (ends y 277), but the last ink (y 1108) is 60px above the bottom scroll (y 1168). The stack is pushed against the top border. Not scored as faults (his choice, L136 / L121.2): his line order, inline couple/father tier sizes (0.20-0.25 H), 7 bold lines, and equal two-line headline."
+  ],
+  "V7": [
+   6,
+   "One ink #4a2431 (plum-aubergine) on every line, taken from the wall and the claret roses. It is warm in a warm picture (C1, C3, C7). Contrast on the ivory card (~#e4cdb7) is 8.6:1. C1 claret #6a1426 (7.9:1) and C2 aubergine #3a1f33 (9.6:1) each recolour all 20 lines in one hue (L106.2 / L110.3). Nothing looks pasted on."
+  ],
+  "V8": [
+   6,
+   "FULL. The headline is Keter YG Bold, a heavy sefer / calligraphic serif (his T2 chassidish default). It was matched to his tcs-025 BAHaYetzira with tools/fontmatch (L136.2), and the specimen sheet shows close letterforms. The bold lines are Hadassah Bold (= his FbOriya bold) and the light lines are David Libre Medium. That is 3 families (T11). T13: the last 3 designs are B23 (MZ Narrow 07), B24 (MZ Sefer 03) and B22 (MZ Narrow 03), and the previous one, B23, is narrow heavy, not sefer. The last tenoyim, T20, led with Lulav brush. So the slot and font are clean. preflight's L95.2/L97.2 note (name face is the same sefer class as the headline) and the equal two-word headline (T9) are his fonts and layout, kept on Moshe's word (L136): not scored. Every glyph present (preflight found no L104 issue). T7 signature not scored (no approved T7 face; his LiaAnita has no close match, fontmatch README)."
+  ]
+ },
+ "picture_retouch_check": "CONFIRMED FIXED. Crop x990-1080 y500-660 at 1:1, 4x and phone size, against bg8 (before retouch) and bg13 (gate 4). (a) The ghost blob is gone: the zone x1040-1076 y558-592 has mean RGB (106,82,86), luma 89.7, the same as the wall just above (89.6, RGB 105,83,86) and below (92.8). There is no smear or step, and the only change toward the edge is the gradual vignette (luma ~95 -> ~82 from x1040 to x1080, as on the left pad). (b) The bud is restored and whole: x1022-1032 y580-600 is claret (94,21,33), the same as bg8 (97,20,32), not the olive-brown (93,64,61) of bg13. Its tip ends ~x1036 with clear wall around it. At 4x one outer petal tip is slightly ragged, but it reads as a natural petal. At 390px it is a clean small claret bud. The final background differs from bg13 by only 0.12 mean (2.2 in the crop). Nothing else changed in the card area.",
+ "fixes": [
+  "V6, 4 pts (L136(1) -> L116 / L97.1): make the chassan's name read second. name-1 'החתן יעקב צבי נ״י' Hadassah Bold 40 -> 48 (ink 2609 -> ~3670 = 1.21x the hall line; height 32 -> 39px = 1.11x), or 50 for the full 1.15x height (40px, ink ~3990). Raise both headline lines with it, script-0 + headline Keter YG Bold 160 -> 172 (or 176 with name 50). That keeps 'שמחת' (~386px) wider than the name (~379px) (L106.4) and still keeps his equal two-line headline. Reflow: everything below name-1 moves down ~8px and everything below 'שמחת' a further ~8px / 'תנאים' ~16px. Then move the whole stack down ~6px. I test-rendered this (48/172, +6px): ink y 300-1136, 23px under the top scroll and 32px over the bottom scroll, no gap under 7px, and on the phone the chassan's line reads second. Re-check every option after (promote/options keep their own headline fonts and y's).",
+  "V6 / S4, part of fix 1: centre the stack in the embossed blank. Today it is 17px under the top scroll but 60px above the bottom scroll (first ink y 294, last y 1108, blank y 278-1167). Fix 1's reflow uses most of the spare bottom room. If you do not take fix 1, shift every line +20px.",
+  "V6 / S5, optional, 0 pts on his layout: the groups barely separate (inside 7-9px, between 11-13px). If any room is left after fix 1, give the 4 group breaks (blessing -> couple, couple -> 'שמחת', 'תנאים' -> details, time -> father) the extra pixels first, aiming for ~1.8-2x.",
+  "Options, 0 pts on the main (L106.3): there are 4 heavy-sefer faces, F1 Keter YG Bold, F2 Bona Nova Bold, F4 Noto Serif Hebrew Black and F5 Frank Ruhl Libre Black. F1 and F2 are near-twins at phone size. The rule is at most two. Replace F4 or F5 with a heavy block or thin-tall face of a different class (e.g. Hadassah is out, since it is the body face). F6 Lulav: 'שמחת' sits 7px under small-c and 'תנאים' 6px over small-4, the minimum. Give it +4-6px each side. The L116 fix (name-1) must be carried into every option.",
+  "Process, 0 pts: T21 is not in CONCEPT REGISTRY.md yet. The gate and L121.2 ask that Moshe's words ('I love it', 'It's amazing. Let's keep the layout.') go into the registry as well as the idea, so a later checker does not score it as a repeat (X4).",
+  "Wording, 0 pts, check only: 'עב״ג בת מחותני' names no kallah (the mechuten's line name-2 follows). That is a valid chassidish form and the idea says it is his tcs-025 order. If his card names the kallah, add her line (L118 also wants the kallah's line in the standard stack). The address '4314 14th Avenue' is also used on C2-S1 (other chat). Give it its own address (L131.3 / L112.4).",
+  "[general] Hierarchy (design-critique): first read is right (big plum headline, elegant gilt card, 8.6:1 contrast). But below it the second tier is flat: five bold sizes 26 / 30 / 32 / 40 / 42 that look like accidental steps, and the mechuten's long line (420px, the widest bold line) pulls the eye more than the chassan's. Fix 1 gives the name a clear step. Consider name-2 32 -> 30 so its 420px width stops competing.",
+  "[general] Whitespace (design-critique): an even 7-13px rhythm over 20 lines and a top-heavy position (17px vs 60px) make the card feel crammed under the top border while the bottom has air. Fix 2.",
+  "[general] Readability, 0 pts: the 23px light lines (small-c, small-4) become ~8px on a 390px phone and are the hardest to read on the card. They pass X8 (22). If fix 1 leaves room, use 24."
+ ],
+ "rubric_gaps": [
+  "score.py --render has a font-load race: it waits on document.fonts.ready right after goto (before any webfont is requested) and then only 600ms. In this check the first renders drew F3 (Frank Ruhl Libre Light) and F4 (Noto Serif Hebrew Black) in the SAME stand-in face (identical ink, 11211), and the base small lines in a stand-in. A re-render that waited 1500ms showed the real fonts (F4 heavy, 21k ink). Await each FontFace.load() (or wait for document.fonts.status=='loaded' after layout) before the screenshot. M5's '3px' gaps on F4/F6 in the bad render were artefacts.",
+  "L136 his-layout remakes: preflight still reports L112.2 / L112.3 / L95.2 / L97.2 on lines and fonts that L136 keeps on Moshe's word. Add a 'his_layout' flag in design.json so preflight lists those as INFO and keeps only the L116 / L97.1 name-ink test (which L136(1) keeps) as a fault.",
+  "tools/cardsize.py measures to the bottom emboss band on an embossed card (0.667) while the visible card is 0.690 tall. Measure the card's outer outline (gilt or deckle edge) when the inner field has a raised border.",
+  "S5 group-gap ratio and S4 top/bottom balance against the real inner blank (gate emboss_border_px) are still not machine-checked. M6 passed 40/40 at 1.4x gaps and a 17px vs 60px imbalance."
+ ],
+ "notes": "First check. Read SKILL.md, RUBRIC.md, RULES.md L77-L136, rulebooks 00 (both), 04, 04b, and the gates /home/claude/rt25/gate1-4.json. Ran python3 tools/score.py T21 --render (machine 40/40, nothing lost). Because of the font race (rubric_gaps 1), I re-rendered all variants with a 1500ms wait and judged those renders (/tmp/chk2_T21_*.png). Ink was measured per line from the render vs background.jpg (threshold 90). preflight T21 B23 B24 B22: L112.2 / L112.3 / L95.2 / L97.2 / L95.5 are excused by L136 (his tiers, bold lines and fonts, kept on Moshe's word). L97.1 (name not bigger than day/hall) is the open fault, and L136(1) keeps it. V3/P1 card 67% is discussed in V3. Font match: /home/claude/show/Fonts closest to his tcs-025.png (Keter YG Bold ~ BAHaYetzira, Hadassah Bold ~ FbOriya), accepted. Dates: 23 Kislev 5787 = Thursday 3 Dec 2026, Vayeishev (as D1 / T20). 'לקחת חבל' is his phrasing (portion, as in 'חבל נחלתו'; also on C2-T1/T2), not a typo. X8: small 23-27, English 27, mechuten line 32 (a small-c-type line, L118), chassan / father 40, day/hall 42, headline 160. 3 families, no tilt, contrast > 7.8:1 in every colour, min ink gap 7px in the corrected renders, no hard fail. Second opinion: design-critique applied to the corrected base and phone render. Score: 93.5, FAIL, on V6 only (names not second by ink). With fix 1 (name-1 48-50 + headline 172-176 + re-centre) V6 should go full (97.5). V3 / V4 / V5 are full or half only because of Moshe's recorded approval of this picture (L136.5); V3 would be half without it.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-10"
+}
