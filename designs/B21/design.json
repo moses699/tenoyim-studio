@@ -9,7 +9,7 @@
   ],
   "background": "designs/B21/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/bfc-005",
-  "idea": "A poster: the chassan's new shtreimel alone, photographed like a portrait on a polished dark walnut top that softly mirrors it, under one soft overhead spot, before a deep cocoa-brown backdrop; the text is set straight on the dark upper part. ORIGINAL: the mirrored walnut top and the spot pool - a studio portrait of the hat with no frame, no card and no props (his bfc-005 is a cut-out on a cream page with a gold scroll frame). Moshe, Dec 9: \"make a few different ones ... with a shtreimel but a different concept ... a real shtreimel like they have over there\"; the hat drawn from his three shtreimel pictures as references, on his word (L125). The poster keeps every line centred above the hat. Chusen card, short text set (L56): Yiddish opening, 'באווארפן' one huge heavy word in pale gold (his bfc-006/007 poster type), Shabbos and shul in cream bold, 'החתן' label over the chassan's name. Main look (L115): MZ Heavy 02 (a true heavy block, after the checker).",
+  "idea": "A poster: the chassan's new shtreimel alone, photographed like a portrait on a polished dark walnut top that softly mirrors it, under one soft overhead spot, before a deep cocoa-brown backdrop; the text is set straight on the dark upper part. ORIGINAL: the mirrored walnut top and the spot pool - a studio portrait of the hat with no frame, no card and no props (his bfc-005 is a cut-out on a cream page with a gold scroll frame). Moshe, Dec 9: \"make a few different ones ... with a shtreimel but a different concept ... a real shtreimel like they have over there\"; the hat drawn from his three shtreimel pictures as references, on his word (L125). The hat sits at the lower-left; the top lines run straight and centred down to it, then the shul, address, 'החתן' and the name come lower on the right beside the hat (Yaakov Dec 10, B5's idea). Chusen card, short text set (L56): Yiddish opening, 'באווארפן' one huge heavy word in pale gold (his bfc-006/007 poster type), Shabbos and shul in cream bold, 'החתן' label over the chassan's name. Main look (L115): MZ Heavy 02 (a true heavy block, after the checker).",
   "ornaments": [],
   "lines": [
     {
@@ -20,7 +20,7 @@
       "size": 29,
       "color": "#efe3cf",
       "x": 540,
-      "y": 84,
+      "y": 120,
       "align": "center",
       "line_height": 1.2
     },
@@ -33,7 +33,7 @@
       "color": "#e8c378",
       "line_height": 0.92,
       "x": 540,
-      "y": 169,
+      "y": 255,
       "align": "center"
     },
     {
@@ -44,7 +44,7 @@
       "size": 29,
       "color": "#efe3cf",
       "x": 540,
-      "y": 279,
+      "y": 400,
       "align": "center",
       "line_height": 1.2
     },
@@ -56,7 +56,7 @@
       "size": 48,
       "color": "#efe3cf",
       "x": 540,
-      "y": 348,
+      "y": 495,
       "align": "center",
       "line_height": 1.2
     },
@@ -68,7 +68,7 @@
       "size": 28,
       "color": "#efe3cf",
       "x": 540,
-      "y": 391,
+      "y": 548,
       "align": "center",
       "line_height": 1.2
     },
@@ -81,7 +81,7 @@
       "color": "#efe3cf",
       "dir": "ltr",
       "x": 540,
-      "y": 424,
+      "y": 588,
       "align": "center",
       "line_height": 1.2
     },
@@ -90,10 +90,10 @@
       "role": "big",
       "text": "בביהמ״ד בית יהודה",
       "font": "David Libre Bold",
-      "size": 48,
+      "size": 44,
       "color": "#efe3cf",
-      "x": 570,
-      "y": 494,
+      "x": 846,
+      "y": 845,
       "align": "center",
       "line_height": 1.2
     },
@@ -102,11 +102,11 @@
       "role": "english",
       "text": "5308 13th Ave  |  Brooklyn, NY",
       "font": "David Libre Medium",
-      "size": 28,
+      "size": 27,
       "color": "#efe3cf",
       "dir": "ltr",
-      "x": 580,
-      "y": 533,
+      "x": 856,
+      "y": 887,
       "align": "center",
       "line_height": 1.2
     },
@@ -117,22 +117,22 @@
       "font": "MZ Brush 02",
       "size": 52,
       "color": "#e8c378",
-      "x": 600,
-      "y": 598,
+      "x": 868,
+      "y": 980,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "name-1",
       "role": "big",
-      "text": "יעקב יוסף הורוויץ",
+      "text": "יעקב יוסף\nהורוויץ",
       "font": "David Libre Bold",
       "size": 64,
       "color": "#efe3cf",
-      "x": 610,
-      "y": 656,
+      "x": 866,
+      "y": 1073,
       "align": "center",
-      "line_height": 1.2
+      "line_height": 1.05
     }
   ],
   "options": [
@@ -151,25 +151,19 @@
       "set": {
         "headline": {
           "font": "MZ Heavy 14",
-          "y": 173
+          "y": 259
         },
         "small-3": {
-          "y": 289
+          "y": 410
         },
         "big-1": {
-          "y": 354
+          "y": 501
         },
         "small-6": {
-          "y": 397
+          "y": 554
         },
         "english-1": {
-          "y": 432
-        },
-        "big-2": {
-          "y": 498
-        },
-        "english-2": {
-          "y": 537
+          "y": 596
         }
       }
     },
@@ -182,25 +176,19 @@
         "headline": {
           "font": "MZ Display 18",
           "size": 162,
-          "y": 172
+          "y": 258
         },
         "small-3": {
-          "y": 281
+          "y": 402
         },
         "big-1": {
-          "y": 349
+          "y": 496
         },
         "small-6": {
-          "y": 392
+          "y": 549
         },
         "english-1": {
-          "y": 426
-        },
-        "big-2": {
-          "y": 495
-        },
-        "english-2": {
-          "y": 534
+          "y": 590
         }
       }
     },
@@ -213,16 +201,16 @@
         "headline": {
           "font": "MZ Brush 03",
           "size": 166,
-          "y": 165
+          "y": 251
         },
         "small-3": {
-          "y": 277
+          "y": 398
         },
         "big-1": {
-          "y": 346
+          "y": 493
         },
         "small-6": {
-          "y": 390
+          "y": 547
         }
       }
     },
@@ -237,31 +225,17 @@
           "size": 190
         },
         "small-3": {
-          "y": 300
+          "y": 421
         },
         "big-1": {
           "size": 51,
-          "y": 360
+          "y": 507
         },
         "small-6": {
-          "y": 404
+          "y": 561
         },
         "english-1": {
-          "y": 438
-        },
-        "big-2": {
-          "size": 51,
-          "y": 499
-        },
-        "english-2": {
-          "y": 539
-        },
-        "small-l": {
-          "y": 594
-        },
-        "name-1": {
-          "size": 68,
-          "y": 654
+          "y": 602
         }
       }
     },
@@ -274,25 +248,19 @@
         "headline": {
           "font": "MZ Light 12",
           "size": 175,
-          "y": 178
+          "y": 264
         },
         "small-3": {
-          "y": 296
+          "y": 417
         },
         "big-1": {
-          "y": 359
+          "y": 506
         },
         "small-6": {
-          "y": 402
+          "y": 559
         },
         "english-1": {
-          "y": 436
-        },
-        "big-2": {
-          "y": 500
-        },
-        "english-2": {
-          "y": 539
+          "y": 600
         }
       }
     },
