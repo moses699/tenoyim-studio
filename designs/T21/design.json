@@ -51,24 +51,24 @@
     {
       "id": "small-a",
       "role": "small",
-      "text": "בשמחת אירוסי בני למז״ט",
+      "text": "בשמחת אירוסי בני למז״ט החתן",
       "font": "Hadassah Bold",
       "size": 30,
       "color": "#4a2431",
       "x": 528,
-      "y": 406,
+      "y": 404,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "name-1",
       "role": "big",
-      "text": "החתן יעקב צבי נ״י",
+      "text": "יעקב צבי נ״י",
       "font": "Hadassah Bold",
-      "size": 48,
+      "size": 60,
       "color": "#4a2431",
       "x": 528,
-      "y": 441,
+      "y": 448,
       "align": "center",
       "line_height": 1.2
     },
@@ -80,7 +80,7 @@
       "size": 26,
       "color": "#4a2431",
       "x": 528,
-      "y": 480,
+      "y": 492,
       "align": "center",
       "line_height": 1.2
     },
@@ -92,7 +92,7 @@
       "size": 32,
       "color": "#4a2431",
       "x": 528,
-      "y": 514,
+      "y": 526,
       "align": "center",
       "line_height": 1.2
     },
@@ -104,7 +104,7 @@
       "size": 23,
       "color": "#4a2431",
       "x": 528,
-      "y": 546,
+      "y": 558,
       "align": "center",
       "line_height": 1.2
     },
@@ -117,7 +117,7 @@
       "color": "#4a2431",
       "line_height": 0.9,
       "x": 528,
-      "y": 628,
+      "y": 637,
       "align": "center"
     },
     {
@@ -129,7 +129,7 @@
       "color": "#4a2431",
       "line_height": 0.9,
       "x": 528,
-      "y": 744,
+      "y": 753,
       "align": "center"
     },
     {
@@ -140,7 +140,7 @@
       "size": 23,
       "color": "#4a2431",
       "x": 528,
-      "y": 818,
+      "y": 825,
       "align": "center",
       "line_height": 1.2
     },
@@ -152,7 +152,7 @@
       "size": 45,
       "color": "#4a2431",
       "x": 528,
-      "y": 854,
+      "y": 861,
       "align": "center",
       "line_height": 1.2
     },
@@ -164,7 +164,7 @@
       "size": 26,
       "color": "#4a2431",
       "x": 528,
-      "y": 883,
+      "y": 890,
       "align": "center",
       "line_height": 1.2
     },
@@ -177,7 +177,7 @@
       "color": "#4a2431",
       "dir": "ltr",
       "x": 528,
-      "y": 913,
+      "y": 920,
       "align": "center",
       "line_height": 1.2
     },
@@ -189,7 +189,7 @@
       "size": 45,
       "color": "#4a2431",
       "x": 528,
-      "y": 966,
+      "y": 971,
       "align": "center",
       "line_height": 1.2
     },
@@ -202,7 +202,7 @@
       "color": "#4a2431",
       "dir": "ltr",
       "x": 528,
-      "y": 997,
+      "y": 1002,
       "align": "center",
       "line_height": 1.2
     },
@@ -214,7 +214,7 @@
       "size": 27,
       "color": "#4a2431",
       "x": 528,
-      "y": 1026,
+      "y": 1028,
       "align": "center",
       "line_height": 1.2
     },
@@ -270,48 +270,36 @@
       "swatch": "#4a2431",
       "set": {
         "small-a": {
-          "y": 407
+          "y": 405
         },
         "name-1": {
-          "y": 442
-        },
-        "small-b": {
-          "y": 481
-        },
-        "name-2": {
-          "y": 515
-        },
-        "small-c": {
-          "y": 547
+          "y": 449
         },
         "script-0": {
           "font": "Bona Nova Bold",
-          "y": 616
+          "y": 625
         },
         "headline": {
           "font": "Bona Nova Bold",
-          "y": 730
+          "y": 739
         },
         "small-4": {
-          "y": 816
+          "y": 822
         },
         "big-3": {
-          "y": 852
+          "y": 859
         },
         "small-5": {
-          "y": 880
+          "y": 887
         },
         "english-1": {
-          "y": 910
+          "y": 918
         },
         "big-4": {
-          "y": 964
+          "y": 969
         },
         "english-2": {
-          "y": 995
-        },
-        "small-6": {
-          "y": 1025
+          "y": 1000
         }
       }
     },
@@ -322,39 +310,145 @@
       "swatch": "#4a2431",
       "set": {
         "small-a": {
-          "y": 408
+          "y": 406
         },
         "name-1": {
-          "y": 443
+          "y": 450
         },
         "small-b": {
-          "y": 482
+          "y": 494
         },
         "name-2": {
-          "y": 516
+          "y": 528
         },
         "small-c": {
-          "y": 548
+          "y": 560
         },
         "script-0": {
           "font": "Frank Ruhl Libre Light",
-          "y": 620
+          "y": 629
         },
         "headline": {
           "font": "Frank Ruhl Libre Light",
-          "y": 731
+          "y": 740
+        },
+        "small-4": {
+          "y": 819
+        },
+        "big-3": {
+          "y": 855
+        },
+        "small-5": {
+          "y": 884
+        },
+        "english-1": {
+          "y": 914
+        },
+        "big-4": {
+          "y": 967
+        },
+        "english-2": {
+          "y": 998
+        },
+        "small-6": {
+          "y": 1026
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "MZ Mix 060 (heavy modern block)",
+      "note": "Heavy modern block headline",
+      "swatch": "#4a2431",
+      "set": {
+        "small-a": {
+          "y": 407
+        },
+        "name-1": {
+          "y": 451
+        },
+        "small-b": {
+          "y": 494
+        },
+        "name-2": {
+          "y": 528
+        },
+        "small-c": {
+          "y": 560
+        },
+        "script-0": {
+          "font": "MZ Mix 060",
+          "size": 158,
+          "y": 631
+        },
+        "headline": {
+          "font": "MZ Mix 060",
+          "size": 158,
+          "y": 739
+        },
+        "small-4": {
+          "y": 816
+        },
+        "big-3": {
+          "y": 853
+        },
+        "small-5": {
+          "y": 881
+        },
+        "english-1": {
+          "y": 912
+        },
+        "big-4": {
+          "y": 965
+        },
+        "english-2": {
+          "y": 996
+        },
+        "small-6": {
+          "y": 1026
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "MZ Display 18 (display)",
+      "note": "Display headline",
+      "swatch": "#4a2431",
+      "set": {
+        "small-a": {
+          "y": 408
+        },
+        "name-1": {
+          "y": 452
+        },
+        "small-b": {
+          "y": 496
+        },
+        "name-2": {
+          "y": 530
+        },
+        "small-c": {
+          "y": 562
+        },
+        "script-0": {
+          "font": "MZ Display 18",
+          "y": 625
+        },
+        "headline": {
+          "font": "MZ Display 18",
+          "y": 728
         },
         "small-4": {
           "y": 812
         },
         "big-3": {
-          "y": 848
+          "y": 847
         },
         "small-5": {
           "y": 877
         },
         "english-1": {
-          "y": 907
+          "y": 906
         },
         "big-4": {
           "y": 962
@@ -368,162 +462,56 @@
       }
     },
     {
-      "id": "F4",
-      "label": "MZ Mix 060 (heavy modern block)",
-      "note": "Heavy modern block headline",
-      "swatch": "#4a2431",
-      "set": {
-        "small-a": {
-          "y": 409
-        },
-        "name-1": {
-          "y": 444
-        },
-        "small-b": {
-          "y": 483
-        },
-        "name-2": {
-          "y": 517
-        },
-        "small-c": {
-          "y": 549
-        },
-        "script-0": {
-          "font": "MZ Mix 060",
-          "size": 158,
-          "y": 622
-        },
-        "headline": {
-          "font": "MZ Mix 060",
-          "size": 158,
-          "y": 730
-        },
-        "small-4": {
-          "y": 810
-        },
-        "big-3": {
-          "y": 846
-        },
-        "small-5": {
-          "y": 874
-        },
-        "english-1": {
-          "y": 904
-        },
-        "big-4": {
-          "y": 960
-        },
-        "english-2": {
-          "y": 991
-        },
-        "small-6": {
-          "y": 1023
-        }
-      }
-    },
-    {
-      "id": "F5",
-      "label": "MZ Display 18 (display)",
-      "note": "Display headline",
-      "swatch": "#4a2431",
-      "set": {
-        "small-a": {
-          "y": 411
-        },
-        "name-1": {
-          "y": 446
-        },
-        "small-b": {
-          "y": 485
-        },
-        "name-2": {
-          "y": 519
-        },
-        "small-c": {
-          "y": 551
-        },
-        "script-0": {
-          "font": "MZ Display 18",
-          "y": 616
-        },
-        "headline": {
-          "font": "MZ Display 18",
-          "y": 719
-        },
-        "small-4": {
-          "y": 804
-        },
-        "big-3": {
-          "y": 840
-        },
-        "small-5": {
-          "y": 870
-        },
-        "english-1": {
-          "y": 900
-        },
-        "big-4": {
-          "y": 957
-        },
-        "english-2": {
-          "y": 988
-        },
-        "small-6": {
-          "y": 1022
-        }
-      }
-    },
-    {
       "id": "F6",
       "label": "Lulav CLM (brush)",
       "note": "Brush thick-thin",
       "swatch": "#4a2431",
       "set": {
         "small-a": {
-          "y": 403
+          "y": 400
         },
         "name-1": {
-          "y": 438
+          "y": 444
         },
         "small-b": {
-          "y": 477
+          "y": 489
         },
         "name-2": {
-          "y": 511
+          "y": 522
         },
         "small-c": {
-          "y": 543
+          "y": 554
         },
         "script-0": {
           "font": "Lulav CLM",
           "size": 160,
-          "y": 627
+          "y": 636
         },
         "headline": {
           "font": "Lulav CLM",
           "size": 160,
-          "y": 752
+          "y": 761
         },
         "small-4": {
-          "y": 828
+          "y": 834
         },
         "big-3": {
-          "y": 864
+          "y": 871
         },
         "small-5": {
-          "y": 892
+          "y": 899
         },
         "english-1": {
-          "y": 922
+          "y": 930
         },
         "big-4": {
-          "y": 972
+          "y": 977
         },
         "english-2": {
-          "y": 1003
+          "y": 1008
         },
         "small-6": {
-          "y": 1029
+          "y": 1032
         }
       }
     },
