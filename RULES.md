@@ -667,3 +667,8 @@ L133 (Dec 9, 21:13, Moshe: "the triangle [shtreimel] is not proportion big enoug
   (1) The shtreimel is the hero: >= 40% of the picture width on card designs, 55-70% on posters. (2) The text holder changes
   per design - sculpted cartouche, columns/facade, hanging tag, torn paper, scroll, embossed card, envelope set, stand/podium,
   flower arbor, graphic frame, or a poster - never again only plain/arched/framed rectangles.
+L134 (Dec 9, gates on B25-B27): a BIG shtreimel (L133) must still leave the words room. Put it at one LOWER CORNER, about
+  40-50% of the picture width, covering at most the holder's outer 15-20% (never its centre or widest part) - B25-B27
+  overshot to 50-67% wide and covered a third of the holder. Ask for each design's hat in its OWN pose in words (level on its
+  rim / seen from the side / turned), not "the same tilt" - B22-B27 all came out in our_hat1's one pose. Round holders (a lid,
+  a plate) cannot be 70% tall: test that the full text fits before the gate.
