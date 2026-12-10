@@ -22,7 +22,7 @@ opts = []
 for i in range(NP):
     opts.append({'id': f'F{i+1}', 'label': sp['labels'][i], 'note': sp['notes'][i], 'swatch': next(L['color'] for L in P[i] if L['id'] == 'headline'), 'set': diff(base, P[i])})
 for j, c in enumerate(sp['colours']):
-    st = {k: {'color': c['head']} for k in ('headline', 'script-1')}
+    st = {k: {'color': c['head']} for k in ('headline', 'script-1') if any(l['id'] == k for l in base)}
     for k in c.get('acc_ids', []): st[k] = {'color': c['acc']}
     for k in ('script-0', 'big-0'):  # L110.3: the small headline word always takes the headline colour (no two-tone headline)
         if k in st or k in c.get('acc_ids', []): st[k] = {'color': c['head']}

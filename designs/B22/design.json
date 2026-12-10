@@ -9,7 +9,7 @@
   ],
   "background": "designs/B22/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/bfc-005",
-  "idea": "A poster (06c: his poster kind, bfm-006/008/012, bfc-007): the chassan's new shtreimel - his own hat from bfc-005 as ChatGPT's model (L125, L128) - lies at the lower left on a polished walnut bar while whisky pours from a bottle into a cut-crystal glass beside it, warm amber light and bokeh. ORIGINAL: the l'chaim pour meeting the new shtreimel in one moment (his shtreimel cards are all light; his only pour card bfc-007 has no hat). Moshe, Dec 9: \"three more options with shtreimel ... look at the pictures from him\" after the 06c reset. Words per 06c C: a flush-right column beside the object (C3), 'שמחת / באווארפן' two equal heavy lines in pale gold (C1), chusen-card stack (C4) with 'החתן' small and the chassan's name big on 2 lines in the headline gold. Main MZ Tall 02 (heavy condensed tall, C2); name Frank Ruhl Libre Black; body David Libre.",
+  "idea": "A poster (06c: his poster kind, bfm-006/008/012, bfc-007): the chassan's new shtreimel - his own hat from bfc-005 as ChatGPT's model (L125, L128) - lies at the lower left on a polished walnut bar while whisky pours from a bottle into a cut-crystal glass beside it, warm amber light and bokeh. ORIGINAL: the l'chaim pour meeting the new shtreimel in one moment (his shtreimel cards are all light; his only pour card bfc-007 has no hat). Moshe, Dec 9: \"three more options with shtreimel ... look at the pictures from him\" after the 06c reset. Words per 06c C: a flush-right column beside the object (C3), 'שמחת / באווארפן' two equal heavy lines in pale gold (C1), chusen-card stack (C4) with 'החתן' small and the chassan's name big on 2 lines in the headline gold. Main MZ Narrow 03 (narrow heavy, C1/C2; checker 94 asked for a heavy face); name Frank Ruhl Libre Black; body David Libre.",
   "ornaments": [],
   "lines": [
     {
@@ -19,7 +19,7 @@
       "font": "David Libre Medium",
       "size": 29,
       "color": "#efe3cf",
-      "x": 1036,
+      "x": 988,
       "y": 66,
       "align": "right",
       "line_height": 1.2
@@ -28,47 +28,35 @@
       "id": "big-0",
       "role": "big",
       "text": "שמחת",
-      "font": "MZ Tall 02",
-      "size": 175,
+      "font": "MZ Narrow 03",
+      "size": 182,
       "color": "#e8c378",
       "line_height": 0.9,
-      "x": 1036,
-      "y": 151,
+      "x": 988,
+      "y": 162,
       "align": "right"
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "באווארפן",
-      "font": "MZ Tall 02",
-      "size": 175,
+      "font": "MZ Narrow 03",
+      "size": 182,
       "color": "#e8c378",
       "line_height": 0.9,
-      "x": 1036,
-      "y": 262,
+      "x": 988,
+      "y": 293,
       "align": "right"
     },
     {
       "id": "small-3",
       "role": "small",
-      "text": "בשעה טובה ומוצלחת",
+      "text": "בשעה טובה ומוצלחת אי״ה",
       "font": "David Libre Bold",
       "size": 30,
       "color": "#efe3cf",
-      "x": 1036,
-      "y": 405,
-      "align": "right",
-      "line_height": 1.2
-    },
-    {
-      "id": "small-4",
-      "role": "small",
-      "text": "וואס וועט פארקומען אי״ה",
-      "font": "David Libre Medium",
-      "size": 28,
-      "color": "#efe3cf",
-      "x": 1036,
-      "y": 435,
+      "x": 988,
+      "y": 451,
       "align": "right",
       "line_height": 1.2
     },
@@ -77,10 +65,10 @@
       "role": "big",
       "text": "שבת קודש פרשת מקץ",
       "font": "David Libre Bold",
-      "size": 46,
+      "size": 49,
       "color": "#efe3cf",
-      "x": 1036,
-      "y": 487,
+      "x": 988,
+      "y": 493,
       "align": "right",
       "line_height": 1.2
     },
@@ -91,8 +79,8 @@
       "font": "David Libre Medium",
       "size": 28,
       "color": "#efe3cf",
-      "x": 1036,
-      "y": 528,
+      "x": 988,
+      "y": 537,
       "align": "right",
       "line_height": 1.2
     },
@@ -104,8 +92,8 @@
       "size": 28,
       "color": "#efe3cf",
       "dir": "ltr",
-      "x": 1036,
-      "y": 562,
+      "x": 988,
+      "y": 571,
       "align": "right",
       "line_height": 1.2
     },
@@ -114,10 +102,10 @@
       "role": "big",
       "text": "בביהמ״ד בית יהודה",
       "font": "David Libre Bold",
-      "size": 46,
+      "size": 49,
       "color": "#efe3cf",
-      "x": 1036,
-      "y": 615,
+      "x": 988,
+      "y": 618,
       "align": "right",
       "line_height": 1.2
     },
@@ -129,8 +117,8 @@
       "size": 28,
       "color": "#efe3cf",
       "dir": "ltr",
-      "x": 1036,
-      "y": 653,
+      "x": 988,
+      "y": 658,
       "align": "right",
       "line_height": 1.2
     },
@@ -141,8 +129,8 @@
       "font": "David Libre Bold",
       "size": 30,
       "color": "#e8c378",
-      "x": 1036,
-      "y": 702,
+      "x": 988,
+      "y": 701,
       "align": "right",
       "line_height": 1.2
     },
@@ -154,151 +142,118 @@
       "size": 68,
       "color": "#e8c378",
       "line_height": 1.0,
-      "x": 1036,
-      "y": 781,
+      "x": 988,
+      "y": 780,
       "align": "right"
     }
   ],
   "options": [
     {
       "id": "F1",
-      "label": "MZ Tall 02 (condensed tall)",
-      "note": "Heavy condensed tall headline in pale gold, flush right",
+      "label": "MZ Narrow 03 (narrow heavy)",
+      "note": "Heavy narrow headline in pale gold, flush right",
       "swatch": "#e8c378",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "MZ Narrow 03 (narrow heavy)",
-      "note": "Narrow heavy headline",
+      "label": "MZ Tall 02 (condensed tall)",
+      "note": "Condensed tall headline",
       "swatch": "#e8c378",
       "set": {
         "big-0": {
-          "font": "MZ Narrow 03",
-          "size": 181,
-          "y": 155
+          "font": "MZ Tall 02",
+          "y": 156
         },
         "headline": {
-          "font": "MZ Narrow 03",
-          "size": 181,
-          "y": 285
+          "font": "MZ Tall 02",
+          "y": 271
         },
         "small-3": {
-          "y": 437
-        },
-        "small-4": {
-          "y": 467
+          "y": 422
         },
         "big-1": {
-          "size": 48,
-          "y": 508
+          "y": 474
         },
         "small-6": {
-          "y": 551
+          "y": 518
         },
         "english-1": {
-          "y": 585
+          "y": 552
         },
         "big-2": {
-          "size": 48,
-          "y": 626
+          "y": 608
         },
         "english-2": {
-          "y": 665
+          "y": 648
         }
       }
     },
     {
       "id": "F3",
-      "label": "MZ Heavy 14 (heavy modern)",
-      "note": "Heavy modern headline",
+      "label": "MZ Narrow 07 (narrow heavy)",
+      "note": "Second narrow heavy headline",
       "swatch": "#e8c378",
       "set": {
         "big-0": {
-          "font": "MZ Heavy 14",
-          "size": 158,
-          "y": 148
+          "font": "MZ Narrow 07",
+          "y": 165
         },
         "headline": {
-          "font": "MZ Heavy 14",
-          "size": 158,
-          "y": 246
+          "font": "MZ Narrow 07",
+          "y": 303
         },
         "small-3": {
-          "y": 387
-        },
-        "small-4": {
-          "y": 417
+          "y": 449
         },
         "big-1": {
-          "size": 44,
-          "y": 475
+          "y": 491
         },
         "small-6": {
-          "y": 516
+          "y": 535
         },
         "english-1": {
-          "y": 550
+          "y": 569
         },
         "big-2": {
-          "size": 44,
-          "y": 608
+          "y": 617
         },
         "english-2": {
-          "y": 646
-        },
-        "small-l": {
-          "y": 701
-        },
-        "name-1": {
-          "y": 780
+          "y": 657
         }
       }
     },
     {
       "id": "F4",
-      "label": "MZ Display 18 (high contrast)",
-      "note": "High-contrast display headline",
+      "label": "MZ Tall 08 (condensed tall)",
+      "note": "Second condensed tall headline",
       "swatch": "#e8c378",
       "set": {
         "big-0": {
-          "font": "MZ Display 18",
-          "size": 158,
-          "y": 148
+          "font": "MZ Tall 08",
+          "y": 161
         },
         "headline": {
-          "font": "MZ Display 18",
-          "size": 158,
-          "y": 245
+          "font": "MZ Tall 08",
+          "y": 280
         },
         "small-3": {
-          "y": 379
-        },
-        "small-4": {
-          "y": 409
+          "y": 422
         },
         "big-1": {
-          "size": 44,
-          "y": 469
+          "y": 473
         },
         "small-6": {
-          "y": 510
+          "y": 517
         },
         "english-1": {
-          "y": 544
+          "y": 551
         },
         "big-2": {
-          "size": 44,
-          "y": 605
+          "y": 608
         },
         "english-2": {
-          "y": 643
-        },
-        "small-l": {
-          "y": 701
-        },
-        "name-1": {
-          "y": 780
+          "y": 648
         }
       }
     },
@@ -311,41 +266,32 @@
         "big-0": {
           "font": "MZ Brush 02",
           "size": 158,
-          "y": 144
+          "y": 150
         },
         "headline": {
           "font": "MZ Brush 02",
           "size": 158,
-          "y": 230
+          "y": 236
         },
         "small-3": {
-          "y": 372
-        },
-        "small-4": {
-          "y": 402
+          "y": 384
         },
         "big-1": {
-          "size": 44,
-          "y": 465
+          "size": 48,
+          "y": 449
         },
         "small-6": {
-          "y": 506
+          "y": 492
         },
         "english-1": {
-          "y": 540
+          "y": 526
         },
         "big-2": {
-          "size": 44,
-          "y": 603
+          "size": 48,
+          "y": 596
         },
         "english-2": {
-          "y": 641
-        },
-        "small-l": {
-          "y": 701
-        },
-        "name-1": {
-          "y": 780
+          "y": 635
         }
       }
     },
@@ -358,41 +304,32 @@
         "big-0": {
           "font": "MZ Light 12",
           "size": 158,
-          "y": 154
+          "y": 159
         },
         "headline": {
           "font": "MZ Light 12",
           "size": 158,
-          "y": 254
+          "y": 259
         },
         "small-3": {
-          "y": 386
-        },
-        "small-4": {
-          "y": 416
+          "y": 398
         },
         "big-1": {
-          "size": 44,
-          "y": 474
+          "size": 48,
+          "y": 458
         },
         "small-6": {
-          "y": 515
+          "y": 501
         },
         "english-1": {
-          "y": 549
+          "y": 535
         },
         "big-2": {
-          "size": 44,
-          "y": 607
+          "size": 48,
+          "y": 601
         },
         "english-2": {
-          "y": 645
-        },
-        "small-l": {
-          "y": 701
-        },
-        "name-1": {
-          "y": 780
+          "y": 640
         }
       }
     },
@@ -405,9 +342,6 @@
         "headline": {
           "color": "#f3ead9"
         },
-        "script-1": {
-          "color": "#f3ead9"
-        },
         "small-2": {
           "color": "#f3ead9"
         },
@@ -415,9 +349,6 @@
           "color": "#f3ead9"
         },
         "small-3": {
-          "color": "#f3ead9"
-        },
-        "small-4": {
           "color": "#f3ead9"
         },
         "big-1": {
@@ -452,9 +383,6 @@
         "headline": {
           "color": "#e8c378"
         },
-        "script-1": {
-          "color": "#e8c378"
-        },
         "small-2": {
           "color": "#e8c378"
         },
@@ -462,9 +390,6 @@
           "color": "#e8c378"
         },
         "small-3": {
-          "color": "#e8c378"
-        },
-        "small-4": {
           "color": "#e8c378"
         },
         "big-1": {
@@ -504,14 +429,20 @@
       [
         0,
         340,
-        300,
+        200,
         735
       ],
       [
-        300,
-        455,
-        565,
+        200,
+        440,
+        380,
         735
+      ],
+      [
+        380,
+        560,
+        565,
+        720
       ],
       [
         520,
@@ -533,11 +464,11 @@
       ],
       [
         400,
-        545,
-        648,
+        700,
+        650,
         860
       ]
     ],
-    "cx": 1036
+    "cx": 988
   }
 }

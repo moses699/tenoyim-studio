@@ -3,3 +3,4 @@
 | n | date | line id | what changed | reason |
 |---|---|---|---|---|
 | 1 | 2026-12-09 | all | new design: picture gate 3 = 38/40 GO (backdrop lifted with one tone curve); main MZ Tall 02, flush-right column (06c C3); 6 font options + 2 colours | Moshe: "let's do three more options with shtreimel ... look at the pictures from him" - By: [CLAUDE-MAIN] |
+| 2 | 2026-12-09 | all | after checker 94: column edge x 1036 -> 988 (8.5% margin, his posters 10-14%); headline 175 -> 182; day/shul 46 -> 49; main MZ Tall 02 -> MZ Narrow 03 (heavy); 'בשעה טובה ומוצלחת' + 'וואס וועט פארקומען אי״ה' -> one line 'בשעה טובה ומוצלחת אי״ה'; options MZ Heavy 14 / MZ Display 18 -> MZ Narrow 07 / MZ Tall 08 (fit x>=400) | checker: "the column sits 44-47px from the right edge ... His posters keep 10-14%" - By: [CLAUDE-MAIN] |
