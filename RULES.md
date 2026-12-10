@@ -672,3 +672,7 @@ L134 (Dec 9, gates on B25-B27): a BIG shtreimel (L133) must still leave the word
   overshot to 50-67% wide and covered a third of the holder. Ask for each design's hat in its OWN pose in words (level on its
   rim / seen from the side / turned), not "the same tilt" - B22-B27 all came out in our_hat1's one pose. Round holders (a lid,
   a plate) cannot be 70% tall: test that the full text fits before the gate.
+L135 (Dec 10, Moshe: "you can't squeeze the shtreimel like that" / "look at the original shtreimel, you can't make the
+  shtreimel higher on one side"): a shtreimel is a firm, EVEN cylinder - straight upright sides, the fur the SAME HEIGHT all
+  the way round, the top rim a level circle parallel to the bottom, a SMALL velvet crown (~30% of the width) in the centre.
+  Never round, bulging, squashed, lopsided or higher on one side. Our model photo is now assets/shtreimel/our_shtreimel_level.jpg.
