@@ -1,0 +1,458 @@
+{
+  "id": "B24",
+  "title": "B24 Bavarfen - The Shtreimel in the Shabbos Sun",
+  "status": "new",
+  "category": "bavarfen",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/B24/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/bfc-005",
+  "idea": "Shabbos morning of the aufruf in a light home: a big cream card in a slim carved antique-gold baroque frame (his rich-frame kind, 06c) stands on a white marble console against an ivory wall; the chassan's new shtreimel - his own hat from bfc-005 as ChatGPT's model (L125, L130) - stands in front of the frame's lower-right corner; white hydrangea and cream roses at the lower left. ORIGINAL: a crisp Shabbos-morning sunbeam with window-bar shadows falling on the shtreimel and the marble, the panel itself evenly lit. Moshe, Dec 9: \"three more options with shtreimel ... more colorful, more in details\". Chusen card (06c C4): Yiddish opening, 'שבת / אויפרוף' in rust (C7 'rust on cream'), Shabbos and shul centred above the hat, 'החתן' small and the name on 2 lines in rust in a column beside the hat (L126). Main MZ Sefer 03 (heavy classic sefer, C2), name MZ Narrow 07, body David Libre.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "איך וויל אייך הערצליך איינלאדענען צו מיין",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3a2414",
+      "x": 513,
+      "y": 232,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-0",
+      "role": "big",
+      "text": "שבת",
+      "font": "MZ Sefer 03",
+      "size": 95,
+      "color": "#8a3a1c",
+      "x": 513,
+      "y": 308,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "אויפרוף",
+      "font": "MZ Sefer 03",
+      "size": 158,
+      "color": "#8a3a1c",
+      "line_height": 0.92,
+      "x": 513,
+      "y": 397,
+      "align": "center"
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "בשעה טובה ומוצלחת אי״ה",
+      "font": "David Libre Bold",
+      "size": 30,
+      "color": "#3a2414",
+      "x": 513,
+      "y": 546,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "שבת קודש פרשת מקץ",
+      "font": "David Libre Bold",
+      "size": 46,
+      "color": "#3a2414",
+      "x": 513,
+      "y": 607,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "ב׳ טבת תשפ״ז",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3a2414",
+      "x": 513,
+      "y": 648,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Shabbos, December 12, 2026",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3a2414",
+      "dir": "ltr",
+      "x": 513,
+      "y": 682,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "בביהמ״ד בית יהודה",
+      "font": "David Libre Bold",
+      "size": 46,
+      "color": "#3a2414",
+      "x": 513,
+      "y": 748,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "5308 13th Ave  |  Brooklyn, NY",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3a2414",
+      "dir": "ltr",
+      "x": 513,
+      "y": 786,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-l",
+      "role": "small",
+      "text": "החתן",
+      "font": "David Libre Bold",
+      "size": 30,
+      "color": "#8a3a1c",
+      "x": 339,
+      "y": 862,
+      "col": 1,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "big",
+      "text": "יעקב יוסף\nהורוויץ",
+      "font": "MZ Narrow 07",
+      "size": 64,
+      "color": "#8a3a1c",
+      "line_height": 1.0,
+      "x": 339,
+      "y": 950,
+      "col": 1,
+      "align": "center"
+    },
+    {
+      "id": "small-9",
+      "role": "small",
+      "text": "קידושא רבא אחר התפילה",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3a2414",
+      "x": 339,
+      "y": 1088,
+      "col": 1,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "MZ Sefer 03 (heavy sefer)",
+      "note": "Heavy sefer headline in rust, name beside the hat",
+      "swatch": "#8a3a1c",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "MZ Sefer 12 (sefer)",
+      "note": "Second sefer headline",
+      "swatch": "#8a3a1c",
+      "set": {
+        "big-0": {
+          "font": "MZ Sefer 12",
+          "y": 306
+        },
+        "headline": {
+          "font": "MZ Sefer 12",
+          "y": 382
+        },
+        "small-3": {
+          "y": 534
+        },
+        "big-1": {
+          "y": 601
+        },
+        "small-6": {
+          "y": 642
+        },
+        "english-1": {
+          "y": 676
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "MZ Display 18 (high contrast)",
+      "note": "High-contrast display headline",
+      "swatch": "#8a3a1c",
+      "set": {
+        "big-0": {
+          "font": "MZ Display 18",
+          "size": 99,
+          "y": 306
+        },
+        "headline": {
+          "font": "MZ Display 18",
+          "size": 165,
+          "y": 385
+        },
+        "small-3": {
+          "y": 541
+        },
+        "big-1": {
+          "y": 604
+        },
+        "small-6": {
+          "y": 645
+        },
+        "english-1": {
+          "y": 679
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "MZ Brush 05 (brush)",
+      "note": "Brush headline",
+      "swatch": "#8a3a1c",
+      "set": {
+        "big-0": {
+          "font": "MZ Brush 05",
+          "size": 113,
+          "y": 304
+        },
+        "headline": {
+          "font": "MZ Brush 05",
+          "size": 189,
+          "y": 375
+        },
+        "small-3": {
+          "y": 523
+        },
+        "big-1": {
+          "size": 51,
+          "y": 593
+        },
+        "small-6": {
+          "y": 637
+        },
+        "english-1": {
+          "y": 671
+        },
+        "big-2": {
+          "size": 51,
+          "y": 746
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Frank Ruhl Libre Black (heavy serif)",
+      "note": "Heavy serif headline",
+      "swatch": "#8a3a1c",
+      "set": {
+        "big-0": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 105,
+          "y": 314
+        },
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 175,
+          "y": 409
+        },
+        "small-3": {
+          "y": 543
+        },
+        "big-1": {
+          "size": 47,
+          "y": 604
+        },
+        "small-6": {
+          "y": 646
+        },
+        "english-1": {
+          "y": 680
+        },
+        "big-2": {
+          "size": 47,
+          "y": 747
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "MZ Light 05 (light modern)",
+      "note": "Light modern headline",
+      "swatch": "#8a3a1c",
+      "set": {
+        "big-0": {
+          "font": "MZ Light 05",
+          "size": 113,
+          "y": 306
+        },
+        "headline": {
+          "font": "MZ Light 05",
+          "size": 188,
+          "y": 401
+        },
+        "small-3": {
+          "y": 552
+        },
+        "big-1": {
+          "size": 51
+        },
+        "small-6": {
+          "y": 651
+        },
+        "english-1": {
+          "y": 685
+        },
+        "big-2": {
+          "size": 51,
+          "y": 746
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Deep chocolate",
+      "note": "all text deep chocolate, one hue",
+      "swatch": "#4a2a18",
+      "set": {
+        "headline": {
+          "color": "#4a2a18"
+        },
+        "small-2": {
+          "color": "#4a2a18"
+        },
+        "big-0": {
+          "color": "#4a2a18"
+        },
+        "small-3": {
+          "color": "#4a2a18"
+        },
+        "big-1": {
+          "color": "#4a2a18"
+        },
+        "small-6": {
+          "color": "#4a2a18"
+        },
+        "english-1": {
+          "color": "#4a2a18"
+        },
+        "big-2": {
+          "color": "#4a2a18"
+        },
+        "english-2": {
+          "color": "#4a2a18"
+        },
+        "small-l": {
+          "color": "#4a2a18"
+        },
+        "name-1": {
+          "color": "#4a2a18"
+        },
+        "small-9": {
+          "color": "#4a2a18"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Burgundy",
+      "note": "all text burgundy, one hue",
+      "swatch": "#6e1424",
+      "set": {
+        "headline": {
+          "color": "#6e1424"
+        },
+        "small-2": {
+          "color": "#6e1424"
+        },
+        "big-0": {
+          "color": "#6e1424"
+        },
+        "small-3": {
+          "color": "#6e1424"
+        },
+        "big-1": {
+          "color": "#6e1424"
+        },
+        "small-6": {
+          "color": "#6e1424"
+        },
+        "english-1": {
+          "color": "#6e1424"
+        },
+        "big-2": {
+          "color": "#6e1424"
+        },
+        "english-2": {
+          "color": "#6e1424"
+        },
+        "small-l": {
+          "color": "#6e1424"
+        },
+        "name-1": {
+          "color": "#6e1424"
+        },
+        "small-9": {
+          "color": "#6e1424"
+        }
+      }
+    }
+  ],
+  "card_size": [
+    0.751,
+    0.722
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      150,
+      205,
+      878,
+      1112
+    ],
+    "block": [
+      [
+        530,
+        835,
+        960,
+        1250
+      ],
+      [
+        600,
+        815,
+        960,
+        835
+      ],
+      [
+        100,
+        1120,
+        300,
+        1250
+      ]
+    ],
+    "cx": 513
+  }
+}
