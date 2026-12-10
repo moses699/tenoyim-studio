@@ -2,7 +2,7 @@ import json, os, sys
 from fontTools.ttLib import TTFont
 from playwright.sync_api import sync_playwright
 R=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
-H=json.load(open(f'{R}/tools/remake/heb_fonts.json')); C=json.load(open(f'{R}/fonts/catalog.json'))
+sys.path.insert(0,f'{R}/tools'); from fontpaths import load; H=load(); C=json.load(open(f'{R}/fonts/catalog.json'))
 for k,v in C.items():
     if not v.startswith('google:'):
         v=v[6:] if v.startswith('fonts/') else v

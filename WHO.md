@@ -8,6 +8,7 @@ Every save to this repository starts with a WHO code in [brackets]: in the commi
 | [DESIGNER-AI] | the designer's ChatGPT (Codex) or Claude (Code) | design changes it makes for him |
 | [YAAKOV-AI] | Yaakov's Claude (Code), on Yaakov's computer: design changes and new designs it makes for him (since Dec 8) | pushes under Yaakov's GitHub name (yaakov-B) |
 | [CLAUDE-MAIN] | Claude, Moshe's main chat (rules, rule books, studio website, new designs) | uploads through Moshe's Chrome |
+| [CLAUDE-PC] | Claude, the designer chat on Moshe's Windows computer (Dec 10): Chassan cards only, one at a time as Moshe gives them | pushes from Moshe's computer |
 | [CLAUDE-2] | Claude, Moshe's second chat (more designs) | uploads through Moshe's Chrome |
 Note: [CLAUDE-MAIN] and [CLAUDE-2] post through Moshe's GitHub account, so the GitHub name alone (moses699) does NOT tell who it was:
 always read the code. The designer's own saves also show his own GitHub name.

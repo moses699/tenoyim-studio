@@ -7,7 +7,8 @@ from playwright.sync_api import sync_playwright
 from PIL import Image
 R = str(pathlib.Path(__file__).resolve().parents[1]); CAT = json.load(open(f'{R}/fonts/catalog.json'))
 # google: fonts load from the web in the studio; here use a local copy of the same font when this machine has one
-LOCAL = json.load(open('/home/claude/b16/heb_fonts.json')) if os.path.exists('/home/claude/b16/heb_fonts.json') else {}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from fontpaths import load as _load_fonts
+LOCAL = _load_fonts()   # repo-relative font paths (fonts/google/...), works on any computer
 def font_url(f):
     v = CAT.get(f, '')
     if v.startswith('google:'): return 'file://' + LOCAL[f] if f in LOCAL else None

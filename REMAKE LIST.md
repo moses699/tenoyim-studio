@@ -1,0 +1,10 @@
+# REMAKE LIST - his cards already taken for the his-layout remake (RULES.md L136)
+Before you start a remake, look here. If his card is listed, do not take it. Add your row FIRST (status "started"),
+commit and push it, THEN start - so two chats never take the same card. Update the status when it changes.
+
+| His card | Our ID | Chat (WHO code) | Status | Notes |
+|---|---|---|---|---|
+| tcs-025 | T21 | [CLAUDE-MAIN] | posted Dec 10 | Keter YG Bold / Hadassah Bold / David Libre; our roses picture; opening mixed from tbs-037 + tcs-001 |
+| tbs-055 | T22 | [CLAUDE-MAIN] | started Dec 10 (picture in progress) | his words kept for now on Moshe's word; Lulav CLM / Noa Shalev / Keter YG Medium / MZ Ktav 21 signature |
+
+Reserved IDs: T21, T22, B25, B26, B27 = [CLAUDE-MAIN].

@@ -1,10 +1,11 @@
 """Generic remake builder: python3 buildr.py <config.py>  (config defines D, SHAPE, BLOCK, CX, LINES(reg,bold,hf,hs), PAIR, COLORS, META, FONTFILES)"""
-import json, html, sys, math, runpy, os
+import json, html, sys, math, runpy, os, shutil
 from playwright.sync_api import sync_playwright
 from PIL import Image
 cfg = runpy.run_path(sys.argv[1]); D = cfg['D']; os.makedirs(D + '/f', exist_ok=True)
 import os as _os
-H = json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'heb_fonts.json')))
+sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..')); from fontpaths import load as _load_fonts
+H = _load_fonts()   # repo-relative font paths, works on any computer
 # use the SAME font file the studio uses (repo catalog) whenever it is a file there; google: fonts fall back to the local copy
 _R = _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..')); _CAT = json.load(open(f'{_R}/fonts/catalog.json'))
 for _k, _v in _CAT.items():
@@ -14,7 +15,7 @@ for _k, _v in _CAT.items():
 FONTS = {}
 for k in {f for p in cfg['PAIR'].values() for f in p} | set(cfg.get('EXTRA_FONTS', [])):
     src = H[k]; dst = k.replace(' ', '') + os.path.splitext(src)[1]
-    os.system(f'cp "{src}" "{D}/f/{dst}"')
+    shutil.copy(src, f'{D}/f/{dst}')   
     FONTS[k] = dst
 def page(lines, bg=True):
     css = ''.join(f"@font-face{{font-family:'{k}';src:url('f/{f}')}}" for k, f in FONTS.items())

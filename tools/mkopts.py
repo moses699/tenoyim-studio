@@ -2,7 +2,9 @@
 import json, sys, os, copy, subprocess, html
 from playwright.sync_api import sync_playwright
 import pathlib; R = str(pathlib.Path(__file__).resolve().parents[1])
-cat = json.load(open(f'{R}/fonts/catalog.json')); loc = json.load(open(os.environ.get('HEB_FONTS', '/home/claude/b16/heb_fonts.json')))
+cat = json.load(open(f'{R}/fonts/catalog.json'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from fontpaths import load as _load_fonts
+loc = json.load(open(os.environ['HEB_FONTS'])) if os.environ.get('HEB_FONTS') else _load_fonts()   # repo-relative paths
 def path(f):
     s = cat.get(f, '')
     if s and not s.startswith('google:'):

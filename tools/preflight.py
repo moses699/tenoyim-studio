@@ -66,7 +66,7 @@ if not cs and d.get('kind') != 'poster': bad.append('card_size missing - measure
 try:
     from fontTools.ttLib import TTFont
     CAT = json.load(open(f'{R}/fonts/catalog.json'))
-    try: HEB = json.load(open('/home/claude/b16/heb_fonts.json'))
+    try: sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from fontpaths import load as _lf; HEB = _lf()
     except Exception: HEB = {}
     def fpath(n):
         v = CAT.get(n, '')
