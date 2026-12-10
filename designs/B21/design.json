@@ -92,7 +92,7 @@
       "font": "David Libre Bold",
       "size": 48,
       "color": "#efe3cf",
-      "x": 540,
+      "x": 570,
       "y": 494,
       "align": "center",
       "line_height": 1.2
@@ -105,7 +105,7 @@
       "size": 28,
       "color": "#efe3cf",
       "dir": "ltr",
-      "x": 540,
+      "x": 580,
       "y": 533,
       "align": "center",
       "line_height": 1.2
@@ -117,7 +117,7 @@
       "font": "MZ Brush 02",
       "size": 52,
       "color": "#e8c378",
-      "x": 540,
+      "x": 600,
       "y": 598,
       "align": "center",
       "line_height": 1.2
@@ -129,7 +129,7 @@
       "font": "David Libre Bold",
       "size": 64,
       "color": "#efe3cf",
-      "x": 540,
+      "x": 610,
       "y": 656,
       "align": "center",
       "line_height": 1.2
