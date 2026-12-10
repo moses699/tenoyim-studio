@@ -1,66 +1,133 @@
 {
  "id": "B22",
  "machine": 40,
- "eye": 56.5,
- "total": 96.5,
+ "eye": 55.5,
+ "total": 95.5,
  "pass": true,
  "hard_fails": [],
  "eye_points": {
   "V1": [
    8,
-   "Unchanged picture, nothing that matters is cut: the hat, the tumbler and every text line are inside the frame. The bottle body runs off the left edge, but its neck and mouth are whole (as on his bfc-007). The text clears the bottle mouth (x<=555): the shul line ends at x606 and the address at x631. The name's ink bottom (y845) is 35px above the glass rim. No hands (X6)."
+   "New picture (gate 10). Nothing that matters is cut. The level hat is whole (solid fur from x~49, bottom ~y1300) and so is the tumbler (right edge x805). The bottle comes in from the left edge on purpose, with its neck and mouth whole (his bfc-007 way). Every text line is inside the frame. No hands and no letters in the picture (X6)."
   ],
   "V2": [
-   9,
-   "Picture unchanged since gate 3 (38/40). It is a POSTER (06c B1, P8): bottle top-left, glass in the middle, HIS bfc-005 hat lower-left (L130), text column on the free right. The objects fill 65% of the height. -1 as before: the tumbler is about twice the real scale next to the hat, so the shtreimel reads smaller, and the hat is tipped on its side."
+   8.5,
+   "POSTER set-up: bottle top-left, tumbler in the middle, the new level shtreimel lower-left, text column on the free right. Together they fill y340-1300. The hat is now an even upright cylinder like our_shtreimel_level.jpg (L135). Its tips are level within ~3px on both sides, and at 1:1 neither the back nor one side rises. -1 (as at the gate): the tumbler is too big for the hat (67% of its height), so the shtreimel reads smaller. -0.5 (NEW): the level hat is narrower than the old tipped one. It is now 46.8% of the picture width, under L133's 55-70% for a poster (the hat and glass together reach 70%). Moshe's 'not proportion big enough' is the risk."
   ],
   "V3": [
    6,
-   "Poster, no card (L127.5). Fixed: the column's right ink edge is now x986-987, a 93px margin = 8.6% (S7 >= 8%; was 4%). The text area has room and contrast: cream 7.0-8.1:1 and gold 5.3-6.1:1 by patch in the stack. The flush-right column is HIS way (06c C3), so no points were taken for it."
+   "Poster, no card (L127.5). The text column has room and contrast. The ink's right edge is x986-987, a 93px margin (8.6%, S7). Cream is at least 8.6:1 and gold at least 6.5:1 in the column (gate 10 row-strict), and gold is 5.0:1 at its weakest left end (x471). The flush-right column is his way (06c C3)."
   ],
   "V4": [
    6,
-   "Unchanged: warm cognac backdrop with amber bokeh top-left. It is lit, not night (L123), coloured and not greyed (L128.3), and calm behind the column. One global tone curve, no boxes (L130.2; seen at 1:1)."
+   "Warm cognac bar, amber bokeh top-left, lit and coloured (L123, L128.3). The column area is calm (high-pass std 0.72). One whole-frame curve and no boxes (gate 10 LUT check, L130.2). The wall is a little darker than before (linear L 0.035), but at 390px it still reads as a warm brown, not night."
   ],
   "V5": [
-   8.5,
-   "Unchanged concept and picture. Concept 4/5: the l'chaim on the new shtreimel belongs to the aufruf, and the B22 registry line is now in (L82). But l'chaim/whisky is already ours (B3), and the hat is what makes it new. Originality 4.5/5: the pour meeting the shtreimel reads at 390px, and none of his cards has it. -0.5: the pour half mirrors his bfc-007. L88 allows that mix, and it is not a recolour (no X4)."
+   8,
+   "Concept 4/5, unchanged: the l'chaim poured beside the chassan's new shtreimel belongs to the aufruf, but l'chaim/whisky is already ours (B3). Originality 4/5: the pour meeting the shtreimel in one moment reads at 390px, and none of his cards has it. -0.5: the pour still mirrors his bfc-007. -0.5 (L131.1/L134): the same hat rendering, pose and velvet fold is in all three sisters. That is not a recolour of his work (no X4)."
   ],
   "V6": [
    7,
-   "Phone, by ink (L116). The headline now clearly reads first: MZ Narrow 03 182px, ink y100-417 = 22% of the height (06c C1: 20-25%), 49k px. Mid lines 49/182 = 0.27 H (M8 range; just under S1's 0.28-0.33). Names by ink: the block passes L116. Its ink is 52px tall a line vs 36px for the day line = 1.44x, and the 2 lines total 7.5k px vs 5.2k for the day line (contrast-weighted 905k vs 726k). But each name line alone has less ink than the day line (4.5k / 3.0k vs 5.2k; weighted 544k / 361k vs 726k). The gold is lower in contrast (5.6:1) than the cream (7.5:1), and the day/shul grew 46 -> 49 while the name stayed 68. So at 390px the name, the day and the shul tie for second (-0.5). Groups: the gaps BETWEEN groups are 20-21px and INSIDE them 11-13px = 1.6-1.9x (S5 asks 2-3x; the first check had 2x). 'בשעה טובה ומוצלחת אי״ה' floats halfway (20px / 20px) between the headline tail and the day group (-0.5)."
+   "Read on the phone by ink (L116). The headline comes first: MZ Narrow 03 at 182, ink y100-417 (22% of the height). Mid lines are 49/182 = 0.27 H. The gold name block reads next as a block (ink 7.5k against 5.2k for the day line, ink height 52 against 36 = 1.44x). Per line it still ties: line 1 is 4.5k and line 2 3.0k against the day line's 5.2k (-0.5). Groups: 20-21px between groups against 12px inside = 1.7x (S5 asks 2-3x). 'בשעה טובה ומוצלחת אי״ה' (small-3, y438-459) still floats with 21px above and 21px below (-0.5). Both are the same as the last check: they were not fixed in the rebuild."
   ],
   "V7": [
    6,
-   "Unchanged palette. Cream #efe3cf body; pale gold #e8c378 (the whisky and fur highlights) on the 2 headline lines + 'החתן' + the name = one hue + one accent on 4 lines (C1/C2), warm on warm (C4/C7), and the name in the headline colour as on his chusen cards (06c C4/C7). The stray script-1 colour key is gone from C1/C2. The gold headline's left end (x471; F5/F6 x412-415) now reaches the warm glow that gate 3 flagged (gold_headline_min_x 520). The studio patch measure there is 4.67-5.33 (F5/F6 4.73-4.97): it passes X9, so no points were taken."
+   "Cream #efe3cf body. Pale gold #e8c378 from the whisky and the fur tips is on the 2 headline lines, 'החתן' and the name. That is one hue + one accent on 4 lines (C1/C2), warm on warm. Nothing looks pasted on."
   ],
   "V8": [
    6,
-   "Fixed: the main is now MZ Narrow 03, a heavy narrow modern face. It gives the HEAVY two equal lines of 06c C1/C2 (his bfm-012 / bfc-007 look), and the equal size is his way: no points taken. Name in Frank Ruhl Libre Black, a heavy sefer serif and a different class from the headline (L97/L116). Body in David Libre. That is 3 families (T11). Not the lead font of B19/B20/B21, and not the type of B21 directly before it (MZ Heavy 02, heavy-modern; L105 'in a row'). All fonts load locally (David Libre Medium from the local copy), so there is no stand-in."
+   "MZ Narrow 03 is a heavy narrow face of his type (06c C1/C2). The name is in Frank Ruhl Libre Black (a different class, L116) and the body in David Libre: 3 families. `preflight.py B22 B21 B20 B19` is clean. All fonts load locally, with no stand-ins."
   ]
  },
  "fixes": [
-  "[V6, 0.5 pt, S5] Make the groups real blocks. Pull 'בשעה טובה ומוצלחת אי״ה' (small-3) up and onto the day group: y451 -> ~443. It sits at x671+, clear of the ן tail at x486-501, so it may come above y437. That leaves ~10-12px to 'שבת קודש' and opens the gaps BETWEEN groups (day group -> shul, shul/address -> 'החתן') from 20 to ~26-28px (2-2.3x the 11-13px inside). Room: name ink bottom may go to ~860 (glass rim ~880). Apply in the main and every option.",
-  "[V6, 0.5 pt, L116] Let the name win second place per line, not only as a block. Grow name-1 from 68 to ~74-76 so each name line's ink is >= the day line's (4.5k -> ~5.3k px), then re-check every option by ink. Or take the day/shul back to 47 (0.26 H keeps M8). Keep the name's left end clear of the stream (x530-650) and its ink bottom <= ~860.",
-  "[V5, 1.5 pts - picture, not changed] The l'chaim half repeats our B3 whisky meaning and mirrors his bfc-007 pour. No text fix for that. Only on the owner's word would a re-picture win it back.",
-  "[V2, 1 pt - picture, optional] The tumbler is about 2x too big for the hat, and the hat is tipped on its side. Only with a re-gate (L99).",
-  "[general, 0 pt] The gold headline's left end (x471 in the main, x412-415 in F5/F6) sits in the warm glow that gate 3 marked (keep gold at x>=520). The patch contrast passes (4.67-5.33), but the ן tail at y350-417 is the weakest gold on the poster (pixel 4.4:1). Only if Moshe calls it faint: take the headline 182 -> ~176 or tighten its letter_spacing. The column cannot move right, because the 8.6% margin is needed."
+  "[V6, 0.5 pt, S5] Make the groups real blocks. Move small-3 'בשעה טובה ומוצלחת אי״ה' up from y451 to ~443, so it joins the day group (its ink starts at x671, clear of the ן tail at x471-500). Then spread the room so the gaps BETWEEN groups (headline -> day group, day group -> shul group, shul group -> 'החתן') are ~26-30px, while the gaps inside groups stay ~12px. The column floor can go to name ink bottom ~855 (the glass rim is at ~880 and the stream at x<=634). Do it in the main and every option.",
+  "[V6, 0.5 pt, L116] Let each name line beat the day line. Grow name-1 from 68 to ~74 (line 1 ink ~5.3k against 5.2k), or take big-1/big-2 back from 49 to 47 (0.26 H still passes M8). Keep the name's left end at x>=700 (stream x<=634) and its ink bottom at <=~860.",
+  "[V2, 0.5 pt, L133 - picture] The level hat is 46.8% of the picture width, under the 55-70% poster figure. Show Moshe whether it reads big enough. If not, ask for the same hat ~15% bigger, keeping the level, even shape. It can only grow up into the empty wall left of the column (the column starts at x~570 at y480-670).",
+  "[V2, 1 pt - picture] The tumbler is 67% of the hat's height (a real one is ~50-60%), which makes the shtreimel look small. A smaller glass would fix this and the L133 size together.",
+  "[V5, 0.5 pt, L131.1/L134 - picture] The same hat rendering is in B22, B23 and B24: the same level drum, the same lower-left-to-upper-right swirl, the same velvet fold, seen from the same height (I checked the three crops side by side). L134 asks for each design's hat in its OWN pose, described in words. Moshe chose this exact level model (L135), so it costs half a point, not more. Next time, keep the level, even model and ask in words for a different view per design (for example turned a quarter, or seen a little more from above), then gate it against our_shtreimel_level.jpg.",
+  "[no points, L131.3 - 4th check running, still not done] B22 still uses the same sample chassan 'יעקב יוסף / הורוויץ', shul 'בביהמ״ד בית יהודה' and address '5308 13th Ave' as B21, B22, B23 and B24. Give each sister its own sample name, shul and address (name-1, big-2, english-2, in the main and every option). No rule takes points for this yet, but it is the easiest open fix.",
+  "[V5, 1 pt - concept, unchanged] l'chaim repeats our B3, and the pour mirrors his bfc-007. There is no text fix for this.",
+  "[owner check, no points, L120] The hat is the palest of the three (body luma 43 against the model's 30): a honey chestnut with silvery tips. If Moshe wants it darker, darken ONLY the hat, with a mask cut to its outline, and re-gate.",
+  "[general] Design-critique second opinion: the first look is the hat and the pour, then the gold headline, which is right for a poster. The middle tier is the weak point. Twelve lines in an even ~12-21px rhythm read as one list on the phone, and the cream bold day/shul compete with the gold name for second place (fixes 1-2). Contrast passes everywhere."
  ],
  "rubric_gaps": [
-  "tools/preflight.py T13/L105 compares the headline TYPE with recent[0], which (with no recent IDs given) is the OLDEST of the last 3 same-category designs in index order. That is not the previous design: B22 was flagged against B19 (3 back), while B21 directly before it is a different class. It should compare with the last design made (the highest ID / latest commit), or take the recent IDs in order.",
-  "L116 says 'name ink >= the day/hall line's' and does not say whether it means the whole 2-line name block or each line. B22 passes as a block and fails per line, and at phone size that reads as a tie. Suggest: each name line's contrast-weighted ink >= the strongest day/hall line, because a gold name on a dark poster has less contrast than a cream body line.",
-  "S5 has no machine check (M6 only measures fill and the biggest gap). A small 'groups ratio' check would have caught the 1.6-1.9x here: the median gap between groups / the median gap inside them >= 2.",
-  "From the first check, still open: a poster column margin minimum (his 10-14%) for S7/V3; the 'החתן' size conflict (L127.3 vs 06c C4); P10 does not check the scale between objects."
+  "L133's hero size (55-70% of the width on a poster) is in neither the gate's V2 nor RUBRIC V2. The gate let a 46.8% hat pass with no point taken. Add 'hero >= the L133 share' to V2.",
+  "S5 (gap between groups >= 2x the gap inside) still has no machine check. B22 has been at 1.7x for 3 checks while M6 gives full points.",
+  "L116 is still not clear on 'per line' or 'per block'. This is the 4th check where B22 passes by block and ties by line.",
+  "L131.3 (own sample words per sister) has no machine check, and it has now gone unapplied through 4 checks."
  ],
  "notes": [
-  "RE-CHECK of commit 7f9f996 (changes.md row 2). Every first-check fix was carried out: the column edge x1036 -> 988 (ink margin 4% -> 8.6%), headline 175 -> 182 (ink 22% of the height), day/shul 46 -> 49, main MZ Narrow 03 (heavy), the two small lines merged, the F3/F4 options swapped (MZ Narrow 07 / MZ Tall 08), the script-1 key removed, and the registry line added.",
-  "Owner's reset applied (06c, RULES L129-L130): the flush-right poster column (C3) and the two equal heavy lines 'שמחת / באווארפן' (C1) were NOT marked down.",
-  "Rendered fresh (old /tmp/check_B22_* deleted). I looked at the main, the phone view, all 8 options (F1=main, F2 MZ Tall 02, F3 MZ Narrow 07, F4 MZ Tall 08, F5 MZ Brush 02, F6 MZ Light 12, C1 all ivory, C2 all gold), 1:1 crops of the column (main, F4, F5) and the background at 1:1 (top and the hat/glass half). In every option the headline clears the stack. In none does the name, shul or address line touch the bottle mouth or the stream. The names are the same in all options (only the headline changes), so the name-by-ink result above holds for every option.",
-  "Date checked again: Shabbos Dec 12 2026 = 2 Teves 5787, parshas Mikeitz. The merged line 'בשעה טובה ומוצלחת אי״ה' fits his chusen stack (06c C4 'בשעה טובה ומוצלחת' / 'אי״ה דעם').",
-  "Second opinion (design-critique, Design plugin) on /tmp/check_B22_base.png. First look = the hat and the pour, then the gold headline: right for a poster. The hierarchy is clear at the top. The middle tier is crowded: the bold cream day/shul compete with the gold name for second (fix 2). The spacing between the stack's lines is too even, so the 6 groups read as one list on the phone (fix 1). Contrast passes. The type pairing (heavy narrow display + heavy serif name + book serif body) is consistent.",
-  "Machine 40/40 unchanged (score.py --render)."
+  "RE-CHECK after the new picture (changes.md row 4: hat A, the level even shtreimel, gate 10 = 37). The text was rebuilt around the new hat/glass boxes, but none of the last check's text fixes (groups, name per line) was carried out.",
+  "Rendered fresh with score.py --render. I looked at the main, the phone view, all 8 options (contact sheet), a 1:1 crop of the column, the stream and the glass, and the three sister hats side by side next to our_shtreimel_level.jpg. All the options keep clear of the bottle mouth, the stream and the glass.",
+  "My own band measure (render minus background, rows in x440-1040): headline ink y100-417, stack bands at 438-459 / 480-515 / 527-544 / 556-582 / 602-631 / 643-671 / 692-712 / 726-777 / 794-845.",
+  "Machine 40/40."
  ],
  "previous": [
+  {
+   "id": "B22",
+   "machine": 40,
+   "eye": 56.5,
+   "total": 96.5,
+   "pass": true,
+   "hard_fails": [],
+   "eye_points": {
+    "V1": [
+     8,
+     "Unchanged picture, nothing that matters is cut: the hat, the tumbler and every text line are inside the frame. The bottle body runs off the left edge, but its neck and mouth are whole (as on his bfc-007). The text clears the bottle mouth (x<=555): the shul line ends at x606 and the address at x631. The name's ink bottom (y845) is 35px above the glass rim. No hands (X6)."
+    ],
+    "V2": [
+     9,
+     "Picture unchanged since gate 3 (38/40). It is a POSTER (06c B1, P8): bottle top-left, glass in the middle, HIS bfc-005 hat lower-left (L130), text column on the free right. The objects fill 65% of the height. -1 as before: the tumbler is about twice the real scale next to the hat, so the shtreimel reads smaller, and the hat is tipped on its side."
+    ],
+    "V3": [
+     6,
+     "Poster, no card (L127.5). Fixed: the column's right ink edge is now x986-987, a 93px margin = 8.6% (S7 >= 8%; was 4%). The text area has room and contrast: cream 7.0-8.1:1 and gold 5.3-6.1:1 by patch in the stack. The flush-right column is HIS way (06c C3), so no points were taken for it."
+    ],
+    "V4": [
+     6,
+     "Unchanged: warm cognac backdrop with amber bokeh top-left. It is lit, not night (L123), coloured and not greyed (L128.3), and calm behind the column. One global tone curve, no boxes (L130.2; seen at 1:1)."
+    ],
+    "V5": [
+     8.5,
+     "Unchanged concept and picture. Concept 4/5: the l'chaim on the new shtreimel belongs to the aufruf, and the B22 registry line is now in (L82). But l'chaim/whisky is already ours (B3), and the hat is what makes it new. Originality 4.5/5: the pour meeting the shtreimel reads at 390px, and none of his cards has it. -0.5: the pour half mirrors his bfc-007. L88 allows that mix, and it is not a recolour (no X4)."
+    ],
+    "V6": [
+     7,
+     "Phone, by ink (L116). The headline now clearly reads first: MZ Narrow 03 182px, ink y100-417 = 22% of the height (06c C1: 20-25%), 49k px. Mid lines 49/182 = 0.27 H (M8 range; just under S1's 0.28-0.33). Names by ink: the block passes L116. Its ink is 52px tall a line vs 36px for the day line = 1.44x, and the 2 lines total 7.5k px vs 5.2k for the day line (contrast-weighted 905k vs 726k). But each name line alone has less ink than the day line (4.5k / 3.0k vs 5.2k; weighted 544k / 361k vs 726k). The gold is lower in contrast (5.6:1) than the cream (7.5:1), and the day/shul grew 46 -> 49 while the name stayed 68. So at 390px the name, the day and the shul tie for second (-0.5). Groups: the gaps BETWEEN groups are 20-21px and INSIDE them 11-13px = 1.6-1.9x (S5 asks 2-3x; the first check had 2x). 'בשעה טובה ומוצלחת אי״ה' floats halfway (20px / 20px) between the headline tail and the day group (-0.5)."
+    ],
+    "V7": [
+     6,
+     "Unchanged palette. Cream #efe3cf body; pale gold #e8c378 (the whisky and fur highlights) on the 2 headline lines + 'החתן' + the name = one hue + one accent on 4 lines (C1/C2), warm on warm (C4/C7), and the name in the headline colour as on his chusen cards (06c C4/C7). The stray script-1 colour key is gone from C1/C2. The gold headline's left end (x471; F5/F6 x412-415) now reaches the warm glow that gate 3 flagged (gold_headline_min_x 520). The studio patch measure there is 4.67-5.33 (F5/F6 4.73-4.97): it passes X9, so no points were taken."
+    ],
+    "V8": [
+     6,
+     "Fixed: the main is now MZ Narrow 03, a heavy narrow modern face. It gives the HEAVY two equal lines of 06c C1/C2 (his bfm-012 / bfc-007 look), and the equal size is his way: no points taken. Name in Frank Ruhl Libre Black, a heavy sefer serif and a different class from the headline (L97/L116). Body in David Libre. That is 3 families (T11). Not the lead font of B19/B20/B21, and not the type of B21 directly before it (MZ Heavy 02, heavy-modern; L105 'in a row'). All fonts load locally (David Libre Medium from the local copy), so there is no stand-in."
+    ]
+   },
+   "fixes": [
+    "[V6, 0.5 pt, S5] Make the groups real blocks. Pull 'בשעה טובה ומוצלחת אי״ה' (small-3) up and onto the day group: y451 -> ~443. It sits at x671+, clear of the ן tail at x486-501, so it may come above y437. That leaves ~10-12px to 'שבת קודש' and opens the gaps BETWEEN groups (day group -> shul, shul/address -> 'החתן') from 20 to ~26-28px (2-2.3x the 11-13px inside). Room: name ink bottom may go to ~860 (glass rim ~880). Apply in the main and every option.",
+    "[V6, 0.5 pt, L116] Let the name win second place per line, not only as a block. Grow name-1 from 68 to ~74-76 so each name line's ink is >= the day line's (4.5k -> ~5.3k px), then re-check every option by ink. Or take the day/shul back to 47 (0.26 H keeps M8). Keep the name's left end clear of the stream (x530-650) and its ink bottom <= ~860.",
+    "[V5, 1.5 pts - picture, not changed] The l'chaim half repeats our B3 whisky meaning and mirrors his bfc-007 pour. No text fix for that. Only on the owner's word would a re-picture win it back.",
+    "[V2, 1 pt - picture, optional] The tumbler is about 2x too big for the hat, and the hat is tipped on its side. Only with a re-gate (L99).",
+    "[general, 0 pt] The gold headline's left end (x471 in the main, x412-415 in F5/F6) sits in the warm glow that gate 3 marked (keep gold at x>=520). The patch contrast passes (4.67-5.33), but the ן tail at y350-417 is the weakest gold on the poster (pixel 4.4:1). Only if Moshe calls it faint: take the headline 182 -> ~176 or tighten its letter_spacing. The column cannot move right, because the 8.6% margin is needed."
+   ],
+   "rubric_gaps": [
+    "tools/preflight.py T13/L105 compares the headline TYPE with recent[0], which (with no recent IDs given) is the OLDEST of the last 3 same-category designs in index order. That is not the previous design: B22 was flagged against B19 (3 back), while B21 directly before it is a different class. It should compare with the last design made (the highest ID / latest commit), or take the recent IDs in order.",
+    "L116 says 'name ink >= the day/hall line's' and does not say whether it means the whole 2-line name block or each line. B22 passes as a block and fails per line, and at phone size that reads as a tie. Suggest: each name line's contrast-weighted ink >= the strongest day/hall line, because a gold name on a dark poster has less contrast than a cream body line.",
+    "S5 has no machine check (M6 only measures fill and the biggest gap). A small 'groups ratio' check would have caught the 1.6-1.9x here: the median gap between groups / the median gap inside them >= 2.",
+    "From the first check, still open: a poster column margin minimum (his 10-14%) for S7/V3; the 'החתן' size conflict (L127.3 vs 06c C4); P10 does not check the scale between objects."
+   ],
+   "notes": [
+    "RE-CHECK of commit 7f9f996 (changes.md row 2). Every first-check fix was carried out: the column edge x1036 -> 988 (ink margin 4% -> 8.6%), headline 175 -> 182 (ink 22% of the height), day/shul 46 -> 49, main MZ Narrow 03 (heavy), the two small lines merged, the F3/F4 options swapped (MZ Narrow 07 / MZ Tall 08), the script-1 key removed, and the registry line added.",
+    "Owner's reset applied (06c, RULES L129-L130): the flush-right poster column (C3) and the two equal heavy lines 'שמחת / באווארפן' (C1) were NOT marked down.",
+    "Rendered fresh (old /tmp/check_B22_* deleted). I looked at the main, the phone view, all 8 options (F1=main, F2 MZ Tall 02, F3 MZ Narrow 07, F4 MZ Tall 08, F5 MZ Brush 02, F6 MZ Light 12, C1 all ivory, C2 all gold), 1:1 crops of the column (main, F4, F5) and the background at 1:1 (top and the hat/glass half). In every option the headline clears the stack. In none does the name, shul or address line touch the bottle mouth or the stream. The names are the same in all options (only the headline changes), so the name-by-ink result above holds for every option.",
+    "Date checked again: Shabbos Dec 12 2026 = 2 Teves 5787, parshas Mikeitz. The merged line 'בשעה טובה ומוצלחת אי״ה' fits his chusen stack (06c C4 'בשעה טובה ומוצלחת' / 'אי״ה דעם').",
+    "Second opinion (design-critique, Design plugin) on /tmp/check_B22_base.png. First look = the hat and the pour, then the gold headline: right for a poster. The hierarchy is clear at the top. The middle tier is crowded: the bold cream day/shul compete with the gold name for second (fix 2). The spacing between the stack's lines is too even, so the 6 groups read as one list on the phone (fix 1). Contrast passes. The type pairing (heavy narrow display + heavy serif name + book serif body) is consistent.",
+    "Machine 40/40 unchanged (score.py --render)."
+   ],
+   "checked_by": "[CLAUDE-MAIN-CHECKER]",
+   "date": "2026-12-09"
+  },
   {
    "id": "B22",
    "machine": 40,
@@ -126,5 +193,5 @@
   }
  ],
  "checked_by": "[CLAUDE-MAIN-CHECKER]",
- "date": "2026-12-09"
+ "date": "2026-12-10"
 }

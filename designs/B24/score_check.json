@@ -1,138 +1,201 @@
 {
  "id": "B24",
  "machine": 40,
- "eye": 57.5,
- "total": 97.5,
+ "eye": 56.5,
+ "total": 96.5,
  "pass": true,
  "hard_fails": [],
  "eye_points": {
   "V1": [
    8,
-   "Nothing that matters is cut. The frame is whole: the crest top is at y~28 and the leftmost leaf at x~30 (2-2.8%, under L107.4's 3% but touching nothing, as at the gate and the last check). The hat's right edge is at x~1013 (67px from the edge) and its bottom at ~y1335. The marble runs off the bottom, as a surface may."
+   "New picture (gate 8). Nothing that matters is cut. The frame and its crest are whole (crest top y28 and leftmost leaf x31 are under L107.4's 3%, but touch nothing, as on every earlier check). The hat's right edge is 88px from the edge and its bottom 84px. The marble runs off the bottom, as a surface may."
   ],
   "V2": [
-   9,
-   "The new hat is our studio shtreimel (L132.2): a wide, full drum (515 x 438px, ratio 1.18, 30.4% of the picture height). It has the velvet oval and pale crest, rests on the marble in front of the frame's lower-right corner, and takes the sun on its right flank, with its shadow falling away from the sun. Frame, hat (lower right) and the roses and hydrangea (lower left) balance as one composition (L117). -1: the hat now covers 52% of the panel width (it was 47%) over the bottom ~29% (P3 asks 5-15%). It hides the frame's whole lower-right corner, and the name column is down to 302px."
+   8,
+   "The level shtreimel stands in front of the frame's lower-right corner, and the roses and hydrangea answer it at the lower left: a diagonal pair, one composition (L117). It is 48.8% of the width (L133 met), and the drum is even and level (tips within ~2-13px). -1.5: it covers 56% of the panel width, including the panel's centre line at the bottom (x463-917, centre 511). L134 says at most the outer 15-20%, 'never its centre'. Last check took -1 at 52%, before L134 was applied to B24. -0.5 (NEW, L135): the drum is squatter than the model (h/w 0.84 against 0.98), which is the 'squeezed' direction Moshe rejected."
   ],
   "V3": [
    6,
-   "The panel is 75.2% x 72.3% inside a carved antique-gold baroque frame with a shell crest. That is his rich-frame kind (06c), not an arch (L128.2) and not a plain rectangle."
+   "The panel is 75% x 72% in a carved antique-gold frame with a shell crest. That is his rich-frame kind (06c A), not an arch and not a plain card."
   ],
   "V4": [
    6,
-   "The ivory wall is light and warm (linear Y 0.64-0.75, saturation 0.14-0.18, inside L128.3). The marble is calm. The window-bar sunbeam stays on the right wall, the marble and the hat, never behind the text. One warm family plus gold."
+   "Light ivory wall, warm and calm (saturation ~0.12-0.18), white marble, and a crisp window-bar sunbeam on the right wall and the marble. The sunbeam is never behind the text: only a small wedge touches the panel corner x850-917 y855-925, with no text there."
   ],
   "V5": [
    9,
-   "Concept 5/5: the chassan's new shtreimel by his framed invitation in the Shabbos-morning sun of the aufruf. With the card covered it still says aufruf (L107). It is dignified and on Moshe's word (L121.2). Originality: the window-bar sunbeam is crisp on the wall and the marble at 390px, and new to his cards. -0.5: on the hat the bars mix with the fur's own spiral bands. -0.5 (L131.1): B22, B23 and B24 show the same rendering of our_hat1.jpg in the same tipped pose, and B24 is still B23's set-up mirrored (half a point because Moshe asked for 'EXACTLY the attached one', L132.2)."
+   "Concept 5/5: the chassan's new shtreimel by his framed invitation in the Shabbos-morning sun. It says aufruf with the card covered (L107). Originality: the window-bar sunbeam reads at 390px, and none of his cards has it. -0.5: the bars no longer fall ON the hat, as the idea and the registry say; the hat only has a sunlit flank. -0.5 (L131.1/L134): the same hat rendering, pose and fold is in all three sisters."
   ],
   "V6": [
    7.5,
-   "Read on the phone by ink (L116). The headline reads first: 'אויפרוף' has 21.0k px and is 556px wide (68% of the panel), with 'שבת' 4.9k (0.60 H). Mid lines are 46/158 = 0.29 H. Next comes the rust 2-line name block: 7.3k px against 4.6k for the day line, and ink 66px tall against 35 (1.9x). Then the day and the shul. The groups are clear: 38px between them against 11-12px inside (3.2x, S5). The side column's centre x304 is 26% of the panel width off centre (L127.2). The kiddush line is gone, so the name now closes the card (last check's fix 2 is done). -0.5: per line, name line 1 still narrowly loses to the day line: 4448 px (darkness-weighted 2409) against 4588 (2973). Line 2 has 2836 (1533). The name went 64 -> 68, where the last check asked for ~74."
+   "Read on the phone by ink (L116). The headline comes first: 'אויפרוף' at 158 (21.0k px, 68% of the panel), with 'שבת' 95 = 0.60 H. Mid lines are 46/158 = 0.29 H. Groups: 38-39px between groups against 11-12px inside = 3.2x (S5). The rust name block reads next (7.3k against 4.6k for the day line, ink height 65 against 35 = 1.86x). The side column's centre x304 is 26% of the panel width off centre (L127.2). -0.5 (unchanged): per line, name line 1 (4.45k) is just under the day line (4.6k). The two name lines have only 4px of air (ink y995 -> 999) at line_height 1.0. That is not a touch (X3), but it is tight."
   ],
   "V7": [
    6,
-   "The rust #8a3a1c is taken from the hat's chestnut fur and sunlit tips, and deep brown #3a2414 is used for the body. One hue plus one accent on 4 lines (C1/C2), warm on warm (C7). Contrast is 6.3:1 and 11.8:1. Nothing looks pasted on."
+   "Rust #8a3a1c comes from the chestnut fur and its sunlit flank, and deep brown #3a2414 is the body. One hue + one accent on 4 lines (C1/C2). Contrast is 6.25:1 and 11.7:1 (gate 8). Warm on warm."
   ],
   "V8": [
    6,
-   "The headline is MZ Sefer 03, a heavy classic sefer of his type (06c C2). It is a different type from B23 (heavy narrow) and B22 (heavy narrow): `preflight.py B24 B23 B22 B21` is clean. The name is heavy narrow MZ Narrow 07 under the sefer headline (L116), and the body is David Libre: 3 families. The chassan's name is big on 2 lines in the headline colour (06c C4). Note, no points: MZ Sefer 03's wide sidebearings make 'ש ב ת' and 'אויפרוף' look letter-spaced, looser than his clean heavy sefer (bfm-005)."
+   "MZ Sefer 03 is a heavy classic sefer of his type (06c C2), and a different type from B23 and B22: `preflight.py B24 B23 B22 B21` is clean. The name is heavy narrow MZ Narrow 07 under it (L116) and the body David Libre: 3 families. Note, no points: MZ Sefer 03's wide sidebearings still make 'ש ב ת' look letter-spaced."
   ]
  },
  "fixes": [
-  "1 (V2, P3, +1, picture only): The hat covers 52% of the panel width, worse than the old picture's 47%. On any re-render, ask for the hat ~25% smaller or further right, so that it covers at most ~30-35% of the panel width. Re-gate (L99).",
-  "2 (V6, L116, +0.5): Make name line 1 win on its own. Set name-1 68 -> 74 and big-1/big-2 46 -> 44 (0.28 H; M8 still OK). Estimate: name line 1 ~5.3k px (weighted ~2.85k) against the day line's ~4.2k (~2.7k). Width ~224px fits the 302px side_column_rect. Keep the ink bottom <= ~1105 (leaf tip at y1128) and 20px from the fur (x~544 at y960, ~500 at y1110+). The name lines have only 3px of air between the ף/ק tails and line 2 at line_height 1.0, so use 1.05 if the size grows.",
-  "3 (V5, +0.5, picture only): Let the window-bar sunbeam fall boldly across the panel's free right margin or the frame rail, so the ORIGINAL reads at 390px and not only inside the fur bands.",
-  "4 (V5, L131.1, +0.5, picture only): The same hat rendering and pose is on B22, B23 and B24. Ask for a different pose per design in words, keeping our_hat1.jpg as the model, and show Moshe (L132.2).",
-  "5 (no points, L131.3 - not applied): The same sample chassan, shul and address as B21-B23. Give B24 its own.",
-  "6 (no points, [general]): Tighten the headline's letter spacing (about -4 to -6), or promote F5 (Frank Ruhl Libre Black, his bfm-005 heavy sefer). After any promote, re-check the name's ink (L115/L116).",
-  "[general] (design-critique second opinion): The first look goes to the big sunlit hat, then the rust headline. The hat is the largest single mass on the card, and its honey-ginger lit side pulls the eye from the words. Fix 1 also fixes this. Hierarchy and grouping are otherwise clean, rust on cream passes (6.3:1), and the left side column reads as deliberate.",
-  "[general, owner check] The sunlit half of the hat is the most ginger of the three (body saturation 0.82 against 0.78 for our model). If Moshe calls it ginger (L120), mute only the hat's saturation toward ~0.7 with a mask cut to its silhouette, then re-gate."
+  "[V2, 1.5 pts, L134 - picture] The hat covers 56% of the panel width, across its centre line. On the next picture, ask for the same level hat ~25% smaller or moved right, so that it covers at most the panel's outer ~20-30% (right of x~700). That also lets the name column move back toward the centre. Re-gate (L99).",
+  "[V2, 0.5 pt, L135 - picture, owner check] The drum is ~15% lower for its width than our_shtreimel_level.jpg (h/w 0.84 against 0.98). Show Moshe the bare frame next to the model. If he calls it squeezed, send a fix prompt: 'only one change: the shtreimel is about 15% taller, same width, exactly the attached model's proportions'. Then re-gate and re-measure the text room.",
+  "[V6, 0.5 pt, L116 + air] name-1 68 -> 74 with line_height 1.0 -> 1.06, and big-1/big-2 46 -> 44 (0.28 H, M8 OK). The column is x153-418. The name is now 205px wide and will be ~223px, so it fits. Keep the ink bottom at <=~1100 (leaf tip y1125) and the right end at x<=420 (fur at x463).",
+  "[V5, 0.5 pt - picture] Let the window-bar shadows fall clearly across the hat (or the frame's right rail), as the ORIGINAL and the registry say.",
+  "[V5, 0.5 pt, L131.1/L134 - picture] The same hat rendering is in B22, B23 and B24: the same level drum, the same lower-left-to-upper-right swirl, the same velvet fold, seen from the same height (I checked the three crops side by side). L134 asks for each design's hat in its OWN pose, described in words. Moshe chose this exact level model (L135), so it costs half a point, not more. Next time, keep the level, even model and ask in words for a different view per design (for example turned a quarter, or seen a little more from above), then gate it against our_shtreimel_level.jpg.",
+  "[no points, L131.3 - 4th check running, still not done] B24 still uses the same sample chassan 'יעקב יוסף / הורוויץ', shul 'בביהמ״ד בית יהודה' and address '5308 13th Ave' as B21, B22, B23 and B24. Give each sister its own sample name, shul and address (name-1, big-2, english-2, in the main and every option). No rule takes points for this yet, but it is the easiest open fix.",
+  "[no points, general] Tighten the headline's letter_spacing (~-4 to -6) on 'שבת'/'אויפרוף', or promote F5 (Frank Ruhl Libre Black), his bfm-005 clean heavy sefer. Re-check the name's ink after any promote.",
+  "[general] Design-critique second opinion: the first look is the big sunlit hat, the largest single mass, with its ginger-lit flank. Then the rust headline. The words come a clear second to the prop, and fix 1 corrects that. Grouping is the best of the three (3.2x), contrast passes, and the left side column reads as deliberate. There is an empty band between the address (y799) and 'החתן' (y890) over the hat. It is acceptable, because the name column sits left of the hat."
  ],
  "rubric_gaps": [
-  "Still no cap on how much of the panel the hero may cover when an L126 side column is used: B24 went from 47% to 52% and the gate still gave GO. Suggest <= 35% of the panel width.",
-  "L116 still does not say per line or per block. Both B23 and B24 pass by block and fail by line for the third check running. Suggest writing 'each name line's darkness-weighted ink >= the strongest day/hall line' into L116 and preflight.",
-  "L131.3 (own sample words per sister design) has no machine check."
+  "L134's 'covering at most the holder's outer 15-20%, never its centre' is not in RUBRIC V2 or in the gate's V2. Gate 8 took only -1 for 56%. Add a cap (e.g. <= 35% of the panel width, never across the centre line) with a fixed deduction.",
+  "L135 'never squashed' needs a number. Suggest h/w within 10% of the model's 0.98.",
+  "L131.3 has no machine check."
  ],
- "measurements": {
-  "panel_px": [
-   107,
-   164,
-   919,
-   1205
-  ],
-  "headline_ink": {
-   "rows": [
-    350,
-    494
-   ],
-   "width": 556,
-   "px": 21029
-  },
-  "small_word_ink": {
-   "rows": [
-    282,
-    338
-   ],
-   "px": 4947
-  },
-  "day_line_ink": {
-   "rows": [
-    593,
-    627
-   ],
-   "px": 4588,
-   "weighted": 2973
-  },
-  "shul_line_ink": {
-   "rows": [
-    731,
-    759
-   ],
-   "px": 3729,
-   "weighted": 2405
-  },
-  "name_line1_ink": {
-   "rows": [
-    931,
-    996
-   ],
-   "px": 4448,
-   "weighted": 2409
-  },
-  "name_line2_ink": {
-   "rows": [
-    999,
-    1063
-   ],
-   "px": 2836,
-   "weighted": 1533
-  },
-  "label_ink": {
-   "rows": [
-    890,
-    911
-   ],
-   "px": 529
-  },
-  "side_column_centre_offset_share": 0.26,
-  "group_gaps_px": {
-   "between": 38,
-   "inside": 12
-  },
-  "wall_linear_Y": {
-   "top": 0.753,
-   "left": 0.635,
-   "right": 0.736
-  },
-  "hat_on_panel_share_of_width": 0.52,
-  "weighted_note": "weighted = sum of (bg luma - ink luma)/255 over the line's ink pixels"
- },
- "second_opinion": "design-critique (general), run on /tmp/check_B24_base.png: the sunlit hat competes with the headline as the first look; loose headline tracking; otherwise clean hierarchy and contrast.",
- "fonts_note": "All fonts loaded from repo/local files; no stand-ins.",
- "checked_by": "[CLAUDE-MAIN-CHECKER]",
- "date": "2026-12-09",
+ "notes": [
+  "RE-CHECK after the new picture (changes.md row 3: hat A, the level shtreimel, gate 8 = 37.5). The text was rebuilt around the new hat box. Last check's fixes 2 (name size) and 6 (headline spacing) were not done.",
+  "Rendered fresh with score.py --render. I looked at the main, the phone view, all 8 options (contact sheet; every option keeps the name column clear of the fur and the flowers), a 1:1 crop of the hat and the name column, and the three sister hats side by side with the model.",
+  "Band measure: top block ink y220-799, 'החתן' 890-911, name 931-995 / 999-1063, x201-406.",
+  "Machine 40/40."
+ ],
  "previous": [
+  {
+   "id": "B24",
+   "machine": 40,
+   "eye": 57.5,
+   "total": 97.5,
+   "pass": true,
+   "hard_fails": [],
+   "eye_points": {
+    "V1": [
+     8,
+     "Nothing that matters is cut. The frame is whole: the crest top is at y~28 and the leftmost leaf at x~30 (2-2.8%, under L107.4's 3% but touching nothing, as at the gate and the last check). The hat's right edge is at x~1013 (67px from the edge) and its bottom at ~y1335. The marble runs off the bottom, as a surface may."
+    ],
+    "V2": [
+     9,
+     "The new hat is our studio shtreimel (L132.2): a wide, full drum (515 x 438px, ratio 1.18, 30.4% of the picture height). It has the velvet oval and pale crest, rests on the marble in front of the frame's lower-right corner, and takes the sun on its right flank, with its shadow falling away from the sun. Frame, hat (lower right) and the roses and hydrangea (lower left) balance as one composition (L117). -1: the hat now covers 52% of the panel width (it was 47%) over the bottom ~29% (P3 asks 5-15%). It hides the frame's whole lower-right corner, and the name column is down to 302px."
+    ],
+    "V3": [
+     6,
+     "The panel is 75.2% x 72.3% inside a carved antique-gold baroque frame with a shell crest. That is his rich-frame kind (06c), not an arch (L128.2) and not a plain rectangle."
+    ],
+    "V4": [
+     6,
+     "The ivory wall is light and warm (linear Y 0.64-0.75, saturation 0.14-0.18, inside L128.3). The marble is calm. The window-bar sunbeam stays on the right wall, the marble and the hat, never behind the text. One warm family plus gold."
+    ],
+    "V5": [
+     9,
+     "Concept 5/5: the chassan's new shtreimel by his framed invitation in the Shabbos-morning sun of the aufruf. With the card covered it still says aufruf (L107). It is dignified and on Moshe's word (L121.2). Originality: the window-bar sunbeam is crisp on the wall and the marble at 390px, and new to his cards. -0.5: on the hat the bars mix with the fur's own spiral bands. -0.5 (L131.1): B22, B23 and B24 show the same rendering of our_hat1.jpg in the same tipped pose, and B24 is still B23's set-up mirrored (half a point because Moshe asked for 'EXACTLY the attached one', L132.2)."
+    ],
+    "V6": [
+     7.5,
+     "Read on the phone by ink (L116). The headline reads first: 'אויפרוף' has 21.0k px and is 556px wide (68% of the panel), with 'שבת' 4.9k (0.60 H). Mid lines are 46/158 = 0.29 H. Next comes the rust 2-line name block: 7.3k px against 4.6k for the day line, and ink 66px tall against 35 (1.9x). Then the day and the shul. The groups are clear: 38px between them against 11-12px inside (3.2x, S5). The side column's centre x304 is 26% of the panel width off centre (L127.2). The kiddush line is gone, so the name now closes the card (last check's fix 2 is done). -0.5: per line, name line 1 still narrowly loses to the day line: 4448 px (darkness-weighted 2409) against 4588 (2973). Line 2 has 2836 (1533). The name went 64 -> 68, where the last check asked for ~74."
+    ],
+    "V7": [
+     6,
+     "The rust #8a3a1c is taken from the hat's chestnut fur and sunlit tips, and deep brown #3a2414 is used for the body. One hue plus one accent on 4 lines (C1/C2), warm on warm (C7). Contrast is 6.3:1 and 11.8:1. Nothing looks pasted on."
+    ],
+    "V8": [
+     6,
+     "The headline is MZ Sefer 03, a heavy classic sefer of his type (06c C2). It is a different type from B23 (heavy narrow) and B22 (heavy narrow): `preflight.py B24 B23 B22 B21` is clean. The name is heavy narrow MZ Narrow 07 under the sefer headline (L116), and the body is David Libre: 3 families. The chassan's name is big on 2 lines in the headline colour (06c C4). Note, no points: MZ Sefer 03's wide sidebearings make 'ש ב ת' and 'אויפרוף' look letter-spaced, looser than his clean heavy sefer (bfm-005)."
+    ]
+   },
+   "fixes": [
+    "1 (V2, P3, +1, picture only): The hat covers 52% of the panel width, worse than the old picture's 47%. On any re-render, ask for the hat ~25% smaller or further right, so that it covers at most ~30-35% of the panel width. Re-gate (L99).",
+    "2 (V6, L116, +0.5): Make name line 1 win on its own. Set name-1 68 -> 74 and big-1/big-2 46 -> 44 (0.28 H; M8 still OK). Estimate: name line 1 ~5.3k px (weighted ~2.85k) against the day line's ~4.2k (~2.7k). Width ~224px fits the 302px side_column_rect. Keep the ink bottom <= ~1105 (leaf tip at y1128) and 20px from the fur (x~544 at y960, ~500 at y1110+). The name lines have only 3px of air between the ף/ק tails and line 2 at line_height 1.0, so use 1.05 if the size grows.",
+    "3 (V5, +0.5, picture only): Let the window-bar sunbeam fall boldly across the panel's free right margin or the frame rail, so the ORIGINAL reads at 390px and not only inside the fur bands.",
+    "4 (V5, L131.1, +0.5, picture only): The same hat rendering and pose is on B22, B23 and B24. Ask for a different pose per design in words, keeping our_hat1.jpg as the model, and show Moshe (L132.2).",
+    "5 (no points, L131.3 - not applied): The same sample chassan, shul and address as B21-B23. Give B24 its own.",
+    "6 (no points, [general]): Tighten the headline's letter spacing (about -4 to -6), or promote F5 (Frank Ruhl Libre Black, his bfm-005 heavy sefer). After any promote, re-check the name's ink (L115/L116).",
+    "[general] (design-critique second opinion): The first look goes to the big sunlit hat, then the rust headline. The hat is the largest single mass on the card, and its honey-ginger lit side pulls the eye from the words. Fix 1 also fixes this. Hierarchy and grouping are otherwise clean, rust on cream passes (6.3:1), and the left side column reads as deliberate.",
+    "[general, owner check] The sunlit half of the hat is the most ginger of the three (body saturation 0.82 against 0.78 for our model). If Moshe calls it ginger (L120), mute only the hat's saturation toward ~0.7 with a mask cut to its silhouette, then re-gate."
+   ],
+   "rubric_gaps": [
+    "Still no cap on how much of the panel the hero may cover when an L126 side column is used: B24 went from 47% to 52% and the gate still gave GO. Suggest <= 35% of the panel width.",
+    "L116 still does not say per line or per block. Both B23 and B24 pass by block and fail by line for the third check running. Suggest writing 'each name line's darkness-weighted ink >= the strongest day/hall line' into L116 and preflight.",
+    "L131.3 (own sample words per sister design) has no machine check."
+   ],
+   "measurements": {
+    "panel_px": [
+     107,
+     164,
+     919,
+     1205
+    ],
+    "headline_ink": {
+     "rows": [
+      350,
+      494
+     ],
+     "width": 556,
+     "px": 21029
+    },
+    "small_word_ink": {
+     "rows": [
+      282,
+      338
+     ],
+     "px": 4947
+    },
+    "day_line_ink": {
+     "rows": [
+      593,
+      627
+     ],
+     "px": 4588,
+     "weighted": 2973
+    },
+    "shul_line_ink": {
+     "rows": [
+      731,
+      759
+     ],
+     "px": 3729,
+     "weighted": 2405
+    },
+    "name_line1_ink": {
+     "rows": [
+      931,
+      996
+     ],
+     "px": 4448,
+     "weighted": 2409
+    },
+    "name_line2_ink": {
+     "rows": [
+      999,
+      1063
+     ],
+     "px": 2836,
+     "weighted": 1533
+    },
+    "label_ink": {
+     "rows": [
+      890,
+      911
+     ],
+     "px": 529
+    },
+    "side_column_centre_offset_share": 0.26,
+    "group_gaps_px": {
+     "between": 38,
+     "inside": 12
+    },
+    "wall_linear_Y": {
+     "top": 0.753,
+     "left": 0.635,
+     "right": 0.736
+    },
+    "hat_on_panel_share_of_width": 0.52,
+    "weighted_note": "weighted = sum of (bg luma - ink luma)/255 over the line's ink pixels"
+   },
+   "second_opinion": "design-critique (general), run on /tmp/check_B24_base.png: the sunlit hat competes with the headline as the first look; loose headline tracking; otherwise clean hierarchy and contrast.",
+   "fonts_note": "All fonts loaded from repo/local files; no stand-ins.",
+   "checked_by": "[CLAUDE-MAIN-CHECKER]",
+   "date": "2026-12-09"
+  },
   {
    "id": "B24",
    "machine": 40,
@@ -194,5 +257,7 @@
    "checked_by": "[CLAUDE-MAIN-CHECKER]",
    "date": "2026-12-09"
   }
- ]
+ ],
+ "checked_by": "[CLAUDE-MAIN-CHECKER]",
+ "date": "2026-12-10"
 }

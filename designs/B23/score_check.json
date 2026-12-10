@@ -1,142 +1,207 @@
 {
  "id": "B23",
  "machine": 40,
- "eye": 56.0,
- "total": 96.0,
+ "eye": 55.5,
+ "total": 95.5,
  "pass": true,
  "hard_fails": [],
  "eye_points": {
   "V1": [
    8,
-   "Nothing that matters is cut. The hat's solid fur ends at x~33 (3%), with carpet beside it. The card top is at y66, its gilt edge at x1031 (49px from the edge), the rose leaf at ~x1010 and the bowl foot at ~y1340. Only the wall and the carpet run off the edges."
+   "New picture (gate 9). Nothing that matters is cut: the hat's solid fur starts at x~38, the card top at y64, the gilt edge ends 48px from the right, and the bowl sits 98px above the bottom. Only the wall and the carpet run off the edges."
   ],
   "V2": [
-   9,
-   "The new hat is our studio shtreimel (L132.2): a wide, full drum (473 x 447px, ratio 1.06, 31% of the picture height, inside P3). It has the velvet oval, glossy tails swirling the same way as our_hat1.jpg, and a pale crest. It is no longer 'skinny'. Hat, card and the pewter bowl of roses blend on one carpet (L117), with a soft hat shadow on the panel. -1: the fur covers the ivory from x243 to ~505, which is 34.6% of the panel width (P3 asks 5-15%; it was 31.5% on the old picture). Both objects sit on the bottom band, and only the window glow answers them at the top."
+   8.5,
+   "The level hat stands on the carpet in front of the card's lower-left, and the pewter bowl of roses answers it at the lower right: a diagonal pair that blends with the card (L117). It is 42.5% of the width and 30% of the height (L133 met). -1 (unchanged): the fur covers 36% of the panel width over its bottom 23% (L134 caps this at 15-20%). -0.5 (NEW, L135): at 1:1 the rim peaks LEFT of centre. Mirrored tips read 10-15px higher on the left (gate 9: x100 y917 against x436 y929). That is the mild form of 'higher on one side', which Moshe rejected on Dec 10. At 390px it is hard to see."
   ],
   "V3": [
    5.5,
-   "The ivory is 70.2% x 72.4% (cardsize 0.702/0.724). It is a real object: rounded corners, a stacked page edge on the right and a walnut tripod easel. -0.5 (unchanged): the madder mount is a ~7px hairline, so at 390px the card reads as a cream rounded rectangle (06c B3, L128.2)."
+   "Ivory card 70% x 72.5% with rounded corners, a stacked gilt page edge and a walnut easel (holder kind 8, card on a stand). -0.5 (unchanged): the madder mount is a ~6px hairline, so at 390px it reads as a cream rounded rectangle (06c B3, L128.2)."
   ],
   "V4": [
    5.5,
-   "The olive wall is calm, with an old-master window glow at the upper left, and the carpet is warm and coloured (06c B2/B7). -0.5 (unchanged): the wall is dim. Median linear Y is 0.030 at the top and 0.031 on the right, against 0.075 at the lower left. L124.4 says about 0.08, so the top band reads somber on the phone (L123)."
+   "A calm olive wall with an old-master window glow at the upper left, and a warm, coloured carpet. -0.5 (unchanged): the wall is still dim at the top and right (value ~0.21, linear Y ~0.03). That is Yaakov's L123 'night' risk on the phone."
   ],
   "V5": [
    9.5,
-   "Concept 5/5: the chassan's shtreimel set out by his card for the aufruf Shabbos is dignified and on Moshe's word (L121.2/L124). Originality: the oriental table carpet under an old-master olive wall is bold at 390px, and none of his 33 cards has one. It is not his bfm-011 or bfc-005 set-up. -0.5 (L131.1): B22, B23 and B24 now all show the same rendering of our_hat1.jpg in the same tipped pose (I compared the three backgrounds side by side). B24 is still this layout mirrored. This follows Moshe's L132.2 ('EXACTLY the attached one'), so it is half a point, not more."
+   "Concept 5/5: the chassan's shtreimel set out by his card for the aufruf Shabbos. It says aufruf with the card covered, and it is on Moshe's word (L121.2). Originality 5/5: the oriental carpet under an old-master still life is bold at 390px, and none of his 33 cards has it. -0.5 (L131.1/L134): the same hat rendering, pose and fold is in all three sisters."
   ],
   "V6": [
    7.5,
-   "Read on the phone by ink (L116). The headline reads first: 'באווארפן' has 26.9k px and is 487px wide (64% of the panel), plus 'שמחת' 6.5k (0.60 H, T9). Mid lines are 54/174 = 0.31 H. Next comes the madder 2-line name block: 8.4k px against 6.1k for the day line, and ink 55px tall against 40 (1.38x). Then the day and shul groups. The side column's centre x768 is 19% of the panel width off the card's centre line (L127.2). 'בשעה טובה' now belongs to the day group: it is 28px above it and about 78px below the headline's baseline, so last check's 'floats' finding is fixed. -0.5: per line, the name still loses to the day line, and by more than before, because the day and shul lines grew from 49 to 54. Name line 1 has 5032 px (darkness-weighted 2987) and line 2 has 3333 (1943), against 6058 (3891) for the day line. Note, no points: the gaps between the groups in the detail stack are now 28-29px against 13 inside them (2.2x, the bottom of S5), so the details read as one long block of 8 lines."
+   "Read on the phone by ink (L116). The headline comes first: 'באווארפן' at 174 (26.8k px, 64% of the panel), with 'שמחת' 104 = 0.60 H (T9). Mid lines are 54/174 = 0.31 H. Groups: 29-30px between groups against 12-13px inside = 2.3x (S5 met), and the name group is set off by 64px. The madder name block reads next as a block (8.4k px against 6.1k for the day line, ink height 55 against 40 = 1.38x). The side column's centre x767 is 19% of the panel width off centre (L127.2). -0.5 (unchanged): per line, name line 1 (5.0k) still has less ink than the day line (6.1k)."
   ],
   "V7": [
    6,
-   "Madder #7a1520 comes from the mount, the roses and the carpet, and deep brown #3a2414 from the walnut easel. The new hat is chestnut-copper, and both inks agree with the warm window light (C3/C7). It is one hue plus one accent, on the headline, 'החתן' and the name (C1/C2). Contrast is 7.3:1 and 10.0:1. Nothing looks pasted on."
+   "Madder #7a1520 comes from the mount, the roses and the carpet, and deep brown #3a2414 from the walnut. One hue + one accent, on the headline, 'החתן' and the name (C1/C2). Contrast is 6.9-7.2:1 and 9.4:1 (gate 9). Warm on warm, nothing pasted on."
   ],
   "V8": [
    5,
-   "The main headline is now MZ Narrow 07, a narrow heavy face of his type (06c C1/C2), which fixes last check's V8 point. The name is in Frank Ruhl Libre Black, a different class (L116), and the body is David Libre: 3 families (T11). All fonts load locally, with no stand-ins. -1 (T13/L105): heavy narrow is the SAME TYPE as the previous design, B22 (MZ Narrow 03). `python3 tools/preflight.py B23 B22 B21 B20` reports: 'T13/L105: headline MZ Narrow 07 is the same TYPE (condensed) as the previous design B22'. Plain `preflight.py B23` said clean because it was not given the previous design. Note, no points: the face's dry-brush rough edges are fine for a heavy chusen headline (06b bfc-008 heavy brush)."
+   "MZ Narrow 07 is heavy narrow, which is his type (06c C1/C2). The name is in Frank Ruhl Libre Black and the body in David Libre: 3 families, with no stand-ins. -1 (unchanged, T13/L105): `preflight.py B23 B22 B21 B20` still reports the same TYPE (condensed) as the previous design, B22 (MZ Narrow 03). Last check's fix 1 was not done."
   ]
  },
  "fixes": [
-  "1 (V8, T13/L105, +1): Change the main headline type so it does not repeat B22's heavy narrow. Do not use heavy sefer (that is B24, the next design), MZ Heavy 02 (B21's lead font) or the condensed MZ Tall 02 (preflight puts it in the same 'condensed' class). His heavy brush (06b bfc-008/bfc-002, 06c C2) is left: promote F4 (MZ Brush 02) with tools/promote.py B23 F4, then re-run preflight with B22 B21 B20 and re-check the name's ink (L115/L116).",
-  "2 (V2, P3, +1, picture only): The hat covers 34.6% of the panel width. On any new picture, ask for the hat ~20% smaller or further left, so that it covers at most ~20-25% of the panel width. Re-gate (L99).",
-  "3 (V6, L116, +0.5): Make each name line out-ink the day line. Set name-1 72 -> 78 and big-1/big-2 54 -> 50 (0.29 H; M8 still OK). Estimate: name line 1 ~5.9k px (weighted ~3.5k) against the day line's ~5.2k (~3.3k). The column has room (name ~278px wide in the 376px side_column_rect). Keep the name's ink bottom above y~1085 (rose tops at y1108) and its left edge right of x580 (hat shadow).",
-  "4 (V5, L131.1, +0.5, picture only): The same hat rendering and pose is on B22, B23 and B24. On the next re-render, keep our_hat1.jpg as the model but ask in words for a different pose per design, for example 'standing level on its rim, seen from the side'. Show Moshe first, because L132.2 asked for 'EXACTLY the attached one'.",
-  "5 (V4, L123/L124.4, +0.5): Lift the dim olive wall (linear Y 0.030 top and right) toward ~0.06-0.08 with ONE whole-frame tone curve, never rectangles (L130.2). Then re-gate (L99).",
-  "6 (V3, 06c B3/L128.2, +0.5, picture only): The madder mount is a hairline at 390px. Ask for a clearly visible mount (~2% of the card width) or a richer card material.",
-  "7 (no points, L131.3 - not applied): B23 still has the same chassan 'יעקב יוסף / הורוויץ', shul 'בביהמ״ד בית יהודה' and address '5308 13th Ave' as B21, B22 and B24. Give it its own sample words.",
-  "8 (no points, L126/L127.3 vs 06c C4): 'החתן' is a plain 30px David Bold, the faintest line on the card (529 px). L127.3 asks for a thick-thin brush/script label, which also gives L126's mixed type. A brush at about 36-40px in madder would satisfy both.",
-  "[general] (design-critique second opinion): The first look goes to the headline, then the dark fur mass, then the details. The rough dry-brush headline, the crisp Frank Ruhl name and the David body are three textures. Fix 1 (a brush headline) or keeping the name crisp both work, but the label should join one of them (fix 8). The detail stack's even 28-29px rhythm makes 8 lines read as one block. Widening the gap between the day group and the shul group to ~40px (moving the shul group down 10px, with room before 'החתן') would restore the S5 blocks. Contrast passes everywhere.",
-  "[general, owner check] The velvet top shows as a flat black oval (it reads as a hole at 390px, L120), as it does on our_hat1.jpg itself. Moshe approved that model (L132), so there are no points. Show him the bare picture next to our_hat1.jpg before more hats are made."
+  "[V8, 1 pt, T13/L105] Change the main headline type so it does not repeat B22's heavy narrow. Promote F4 (MZ Brush 02, his heavy brush bfc-008/bfc-002) with `tools/promote.py B23 F4`. Then re-run `preflight.py B23 B22 B21 B20` and re-check the name's ink against the day line (L115/L116).",
+  "[V2, 0.5 pt, L135 - picture, owner check] The hat's rim rises 10-15px on the left at 1:1. Show Moshe the bare frame next to our_shtreimel_level.jpg. If he sees it, send a fix prompt: 'keep this exact image, only one change: the shtreimel's top rim is perfectly level, the left the same height as the right'. Then re-gate (L99).",
+  "[V6, 0.5 pt, L116] Make each name line beat the day line: name-1 72 -> 78 and big-1/big-2 54 -> 50 (0.29 H, M8 OK). The column has room: the name is now x639-895 and the side column runs x565-956. Keep the ink bottom at <=~1085 (rose tops ~1105) and the left end at x>=565 (hat shadow to x540).",
+  "[V2, 1 pt - picture] The hat covers 36% of the panel width (L134 cap 15-20%). On the next picture, move it ~100px left or make it ~15% smaller, with the same level shape.",
+  "[V5, 0.5 pt, L131.1/L134 - picture] The same hat rendering is in B22, B23 and B24: the same level drum, the same lower-left-to-upper-right swirl, the same velvet fold, seen from the same height (I checked the three crops side by side). L134 asks for each design's hat in its OWN pose, described in words. Moshe chose this exact level model (L135), so it costs half a point, not more. Next time, keep the level, even model and ask in words for a different view per design (for example turned a quarter, or seen a little more from above), then gate it against our_shtreimel_level.jpg.",
+  "[V4, 0.5 pt - picture] Lift the dim olive wall (top and right, linear Y ~0.03) toward ~0.06 with ONE whole-frame tone curve, never boxes (L130.2). Then re-gate.",
+  "[V3, 0.5 pt - picture] The madder mount is a hairline at 390px. Ask for a clearly visible mount (~2% of the card width).",
+  "[no points, L131.3 - 4th check running, still not done] B23 still uses the same sample chassan 'יעקב יוסף / הורוויץ', shul 'בביהמ״ד בית יהודה' and address '5308 13th Ave' as B21, B22, B23 and B24. Give each sister its own sample name, shul and address (name-1, big-2, english-2, in the main and every option). No rule takes points for this yet, but it is the easiest open fix.",
+  "[no points, L127.3 vs 06c C4] 'החתן' (small-l) is a plain 30px David Bold and the faintest line on the card (ink 515px). A thick-thin brush at ~38-44px in madder would satisfy L127.3 and L126's mixed type.",
+  "[general] Design-critique second opinion: the first look is the madder headline, then the dark fur mass, then the details. The hierarchy and grouping are the cleanest of the three, and contrast passes. Three textures (dry-brush narrow headline, crisp Frank Ruhl name, book David body) are one more than needed. Fix 1 (a brush headline) or a label in the headline face would tie them together."
  ],
  "rubric_gaps": [
-  "preflight.py checks T13's 'same TYPE as the previous design' only against recent[0], which is the first ID given on the command line. Run with no IDs, recent[0] becomes the OLDEST of the auto-added same-category designs, so B23 came back 'clean' even though it repeats B22's type. Fix: auto-insert the previous design of the category (by index order) as recent[0].",
-  "L131.3 (own sample name/shul/address per sister design) is still not checked by preflight or score.py. It was raised on the last check and is still not applied on B23/B24.",
-  "L127.3 ('החתן' as a 50-56px script, never the faintest line) contradicts 06c C4 ('החתן' tiny). Neither checker scores it. The rule book should pick one."
+  "L135 (an even, level shtreimel) is not in RUBRIC V2. Add 'the shtreimel is level and even like our_shtreimel_level.jpg (mirrored tip heights within ~5px)' as a named V2 check, so that a gate cannot pass a lean as 'mostly'.",
+  "preflight's T13 check needs the previous IDs given in order. Run with no IDs it still says clean for B23 (gap reported on the last check).",
+  "L131.3 has no machine check."
  ],
- "measurements": {
-  "panel_px": [
-   243,
-   84,
-   1001,
-   1128
-  ],
-  "headline_ink": {
-   "rows": [
-    288,
-    458
-   ],
-   "width": 487,
-   "px": 26853
-  },
-  "small_word_ink": {
-   "rows": [
-    205,
-    275
-   ],
-   "px": 6452
-  },
-  "day_line_ink": {
-   "rows": [
-    538,
-    577
-   ],
-   "px": 6058,
-   "weighted": 3891
-  },
-  "shul_line_ink": {
-   "rows": [
-    676,
-    709
-   ],
-   "px": 4887,
-   "weighted": 3130
-  },
-  "name_line1_ink": {
-   "rows": [
-    891,
-    945
-   ],
-   "px": 5032,
-   "weighted": 2987
-  },
-  "name_line2_ink": {
-   "rows": [
-    963,
-    1017
-   ],
-   "px": 3333,
-   "weighted": 1943
-  },
-  "label_ink": {
-   "rows": [
-    843,
-    864
-   ],
-   "px": 529
-  },
-  "side_column_centre_offset_share": 0.19,
-  "group_gaps_px": {
-   "between": 29,
-   "inside": 13,
-   "small3_to_day": 28
-  },
-  "wall_linear_Y": {
-   "top": 0.03,
-   "right": 0.031,
-   "left_low": 0.075
-  },
-  "hat_on_panel_share_of_width": 0.346,
-  "preflight_with_recent": "T13/L105 same TYPE (condensed) as B22",
-  "weighted_note": "weighted = sum of (bg luma - ink luma)/255 over the line's ink pixels"
- },
- "second_opinion": "design-critique (general), run on /tmp/check_B23_base.png: hierarchy headline -> hat -> details -> name; three typographic textures; label weakest; even detail rhythm. Listed under [general].",
- "fonts_note": "All fonts loaded from repo/local files; no stand-ins.",
- "checked_by": "[CLAUDE-MAIN-CHECKER]",
- "date": "2026-12-09",
+ "notes": [
+  "RE-CHECK after the new picture (changes.md row 3: hat A, the level shtreimel, gate 9 = 37). The text was rebuilt around the new hat. The last check's fixes 1 (T13) and 3 (name ink) were not done.",
+  "Rendered fresh with score.py --render. I looked at the main, the phone view, all 8 options (contact sheet), a 1:1 crop of the hat, the name column and the roses, and the three sister hats side by side with the model.",
+  "Band measure: top block ink y150-779, 'החתן' 843-864, name 891-945 / 963-1017. The name's left end is x639, 120px+ right of the hat's fur on the panel (x<=517).",
+  "Machine 40/40."
+ ],
  "previous": [
+  {
+   "id": "B23",
+   "machine": 40,
+   "eye": 56.0,
+   "total": 96.0,
+   "pass": true,
+   "hard_fails": [],
+   "eye_points": {
+    "V1": [
+     8,
+     "Nothing that matters is cut. The hat's solid fur ends at x~33 (3%), with carpet beside it. The card top is at y66, its gilt edge at x1031 (49px from the edge), the rose leaf at ~x1010 and the bowl foot at ~y1340. Only the wall and the carpet run off the edges."
+    ],
+    "V2": [
+     9,
+     "The new hat is our studio shtreimel (L132.2): a wide, full drum (473 x 447px, ratio 1.06, 31% of the picture height, inside P3). It has the velvet oval, glossy tails swirling the same way as our_hat1.jpg, and a pale crest. It is no longer 'skinny'. Hat, card and the pewter bowl of roses blend on one carpet (L117), with a soft hat shadow on the panel. -1: the fur covers the ivory from x243 to ~505, which is 34.6% of the panel width (P3 asks 5-15%; it was 31.5% on the old picture). Both objects sit on the bottom band, and only the window glow answers them at the top."
+    ],
+    "V3": [
+     5.5,
+     "The ivory is 70.2% x 72.4% (cardsize 0.702/0.724). It is a real object: rounded corners, a stacked page edge on the right and a walnut tripod easel. -0.5 (unchanged): the madder mount is a ~7px hairline, so at 390px the card reads as a cream rounded rectangle (06c B3, L128.2)."
+    ],
+    "V4": [
+     5.5,
+     "The olive wall is calm, with an old-master window glow at the upper left, and the carpet is warm and coloured (06c B2/B7). -0.5 (unchanged): the wall is dim. Median linear Y is 0.030 at the top and 0.031 on the right, against 0.075 at the lower left. L124.4 says about 0.08, so the top band reads somber on the phone (L123)."
+    ],
+    "V5": [
+     9.5,
+     "Concept 5/5: the chassan's shtreimel set out by his card for the aufruf Shabbos is dignified and on Moshe's word (L121.2/L124). Originality: the oriental table carpet under an old-master olive wall is bold at 390px, and none of his 33 cards has one. It is not his bfm-011 or bfc-005 set-up. -0.5 (L131.1): B22, B23 and B24 now all show the same rendering of our_hat1.jpg in the same tipped pose (I compared the three backgrounds side by side). B24 is still this layout mirrored. This follows Moshe's L132.2 ('EXACTLY the attached one'), so it is half a point, not more."
+    ],
+    "V6": [
+     7.5,
+     "Read on the phone by ink (L116). The headline reads first: 'באווארפן' has 26.9k px and is 487px wide (64% of the panel), plus 'שמחת' 6.5k (0.60 H, T9). Mid lines are 54/174 = 0.31 H. Next comes the madder 2-line name block: 8.4k px against 6.1k for the day line, and ink 55px tall against 40 (1.38x). Then the day and shul groups. The side column's centre x768 is 19% of the panel width off the card's centre line (L127.2). 'בשעה טובה' now belongs to the day group: it is 28px above it and about 78px below the headline's baseline, so last check's 'floats' finding is fixed. -0.5: per line, the name still loses to the day line, and by more than before, because the day and shul lines grew from 49 to 54. Name line 1 has 5032 px (darkness-weighted 2987) and line 2 has 3333 (1943), against 6058 (3891) for the day line. Note, no points: the gaps between the groups in the detail stack are now 28-29px against 13 inside them (2.2x, the bottom of S5), so the details read as one long block of 8 lines."
+    ],
+    "V7": [
+     6,
+     "Madder #7a1520 comes from the mount, the roses and the carpet, and deep brown #3a2414 from the walnut easel. The new hat is chestnut-copper, and both inks agree with the warm window light (C3/C7). It is one hue plus one accent, on the headline, 'החתן' and the name (C1/C2). Contrast is 7.3:1 and 10.0:1. Nothing looks pasted on."
+    ],
+    "V8": [
+     5,
+     "The main headline is now MZ Narrow 07, a narrow heavy face of his type (06c C1/C2), which fixes last check's V8 point. The name is in Frank Ruhl Libre Black, a different class (L116), and the body is David Libre: 3 families (T11). All fonts load locally, with no stand-ins. -1 (T13/L105): heavy narrow is the SAME TYPE as the previous design, B22 (MZ Narrow 03). `python3 tools/preflight.py B23 B22 B21 B20` reports: 'T13/L105: headline MZ Narrow 07 is the same TYPE (condensed) as the previous design B22'. Plain `preflight.py B23` said clean because it was not given the previous design. Note, no points: the face's dry-brush rough edges are fine for a heavy chusen headline (06b bfc-008 heavy brush)."
+    ]
+   },
+   "fixes": [
+    "1 (V8, T13/L105, +1): Change the main headline type so it does not repeat B22's heavy narrow. Do not use heavy sefer (that is B24, the next design), MZ Heavy 02 (B21's lead font) or the condensed MZ Tall 02 (preflight puts it in the same 'condensed' class). His heavy brush (06b bfc-008/bfc-002, 06c C2) is left: promote F4 (MZ Brush 02) with tools/promote.py B23 F4, then re-run preflight with B22 B21 B20 and re-check the name's ink (L115/L116).",
+    "2 (V2, P3, +1, picture only): The hat covers 34.6% of the panel width. On any new picture, ask for the hat ~20% smaller or further left, so that it covers at most ~20-25% of the panel width. Re-gate (L99).",
+    "3 (V6, L116, +0.5): Make each name line out-ink the day line. Set name-1 72 -> 78 and big-1/big-2 54 -> 50 (0.29 H; M8 still OK). Estimate: name line 1 ~5.9k px (weighted ~3.5k) against the day line's ~5.2k (~3.3k). The column has room (name ~278px wide in the 376px side_column_rect). Keep the name's ink bottom above y~1085 (rose tops at y1108) and its left edge right of x580 (hat shadow).",
+    "4 (V5, L131.1, +0.5, picture only): The same hat rendering and pose is on B22, B23 and B24. On the next re-render, keep our_hat1.jpg as the model but ask in words for a different pose per design, for example 'standing level on its rim, seen from the side'. Show Moshe first, because L132.2 asked for 'EXACTLY the attached one'.",
+    "5 (V4, L123/L124.4, +0.5): Lift the dim olive wall (linear Y 0.030 top and right) toward ~0.06-0.08 with ONE whole-frame tone curve, never rectangles (L130.2). Then re-gate (L99).",
+    "6 (V3, 06c B3/L128.2, +0.5, picture only): The madder mount is a hairline at 390px. Ask for a clearly visible mount (~2% of the card width) or a richer card material.",
+    "7 (no points, L131.3 - not applied): B23 still has the same chassan 'יעקב יוסף / הורוויץ', shul 'בביהמ״ד בית יהודה' and address '5308 13th Ave' as B21, B22 and B24. Give it its own sample words.",
+    "8 (no points, L126/L127.3 vs 06c C4): 'החתן' is a plain 30px David Bold, the faintest line on the card (529 px). L127.3 asks for a thick-thin brush/script label, which also gives L126's mixed type. A brush at about 36-40px in madder would satisfy both.",
+    "[general] (design-critique second opinion): The first look goes to the headline, then the dark fur mass, then the details. The rough dry-brush headline, the crisp Frank Ruhl name and the David body are three textures. Fix 1 (a brush headline) or keeping the name crisp both work, but the label should join one of them (fix 8). The detail stack's even 28-29px rhythm makes 8 lines read as one block. Widening the gap between the day group and the shul group to ~40px (moving the shul group down 10px, with room before 'החתן') would restore the S5 blocks. Contrast passes everywhere.",
+    "[general, owner check] The velvet top shows as a flat black oval (it reads as a hole at 390px, L120), as it does on our_hat1.jpg itself. Moshe approved that model (L132), so there are no points. Show him the bare picture next to our_hat1.jpg before more hats are made."
+   ],
+   "rubric_gaps": [
+    "preflight.py checks T13's 'same TYPE as the previous design' only against recent[0], which is the first ID given on the command line. Run with no IDs, recent[0] becomes the OLDEST of the auto-added same-category designs, so B23 came back 'clean' even though it repeats B22's type. Fix: auto-insert the previous design of the category (by index order) as recent[0].",
+    "L131.3 (own sample name/shul/address per sister design) is still not checked by preflight or score.py. It was raised on the last check and is still not applied on B23/B24.",
+    "L127.3 ('החתן' as a 50-56px script, never the faintest line) contradicts 06c C4 ('החתן' tiny). Neither checker scores it. The rule book should pick one."
+   ],
+   "measurements": {
+    "panel_px": [
+     243,
+     84,
+     1001,
+     1128
+    ],
+    "headline_ink": {
+     "rows": [
+      288,
+      458
+     ],
+     "width": 487,
+     "px": 26853
+    },
+    "small_word_ink": {
+     "rows": [
+      205,
+      275
+     ],
+     "px": 6452
+    },
+    "day_line_ink": {
+     "rows": [
+      538,
+      577
+     ],
+     "px": 6058,
+     "weighted": 3891
+    },
+    "shul_line_ink": {
+     "rows": [
+      676,
+      709
+     ],
+     "px": 4887,
+     "weighted": 3130
+    },
+    "name_line1_ink": {
+     "rows": [
+      891,
+      945
+     ],
+     "px": 5032,
+     "weighted": 2987
+    },
+    "name_line2_ink": {
+     "rows": [
+      963,
+      1017
+     ],
+     "px": 3333,
+     "weighted": 1943
+    },
+    "label_ink": {
+     "rows": [
+      843,
+      864
+     ],
+     "px": 529
+    },
+    "side_column_centre_offset_share": 0.19,
+    "group_gaps_px": {
+     "between": 29,
+     "inside": 13,
+     "small3_to_day": 28
+    },
+    "wall_linear_Y": {
+     "top": 0.03,
+     "right": 0.031,
+     "left_low": 0.075
+    },
+    "hat_on_panel_share_of_width": 0.346,
+    "preflight_with_recent": "T13/L105 same TYPE (condensed) as B22",
+    "weighted_note": "weighted = sum of (bg luma - ink luma)/255 over the line's ink pixels"
+   },
+   "second_opinion": "design-critique (general), run on /tmp/check_B23_base.png: hierarchy headline -> hat -> details -> name; three typographic textures; label weakest; even detail rhythm. Listed under [general].",
+   "fonts_note": "All fonts loaded from repo/local files; no stand-ins.",
+   "checked_by": "[CLAUDE-MAIN-CHECKER]",
+   "date": "2026-12-09"
+  },
   {
    "id": "B23",
    "machine": 40,
@@ -271,5 +336,7 @@
    "checked_by": "[CLAUDE-MAIN-CHECKER]",
    "date": "2026-12-09"
   }
- ]
+ ],
+ "checked_by": "[CLAUDE-MAIN-CHECKER]",
+ "date": "2026-12-10"
 }
