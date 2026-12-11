@@ -15,9 +15,9 @@
     {
       "id": "big-1",
       "role": "big",
-      "text": "מיט פרייד לאד איך דיך איין צו מיין",
+      "text": "איך וויל אייך הערצליך איינלאדענען צו מיין",
       "font": "Frank Ruhl Libre Bold",
-      "size": 49,
+      "size": 41,
       "color": "#f3e4cc",
       "x": 540,
       "y": 151,
@@ -28,8 +28,8 @@
       "id": "headline",
       "role": "headline",
       "text": "באווארפן",
-      "font": "MZ Heavy 28",
-      "size": 202,
+      "font": "Keter YG Bold",
+      "size": 190,
       "color": "#e0b56c",
       "x": 540,
       "y": 353,
@@ -37,51 +37,39 @@
       "line_height": 1
     },
     {
-      "id": "big-2",
-      "role": "big",
+      "id": "small-1",
+      "role": "small",
       "text": "וואס וועט זיין אי״ה דעם",
       "font": "Frank Ruhl Libre Bold",
-      "size": 41,
-      "color": "#f3e4cc",
+      "size": 28,
+      "color": "#e0b56c",
       "x": 540,
-      "y": 504,
+      "y": 524,
       "align": "center",
       "line_height": 1,
-      "letter_spacing": "8px"
+      "letter_spacing": "15px"
     },
     {
-      "id": "big-3",
+      "id": "big-2",
       "role": "big",
       "text": "שבת קודש פרשת מקץ",
       "font": "Frank Ruhl Libre Bold",
       "size": 59,
       "color": "#f3e4cc",
       "x": 540,
-      "y": 590,
+      "y": 619,
       "align": "center",
       "line_height": 1
     },
     {
-      "id": "small-1",
-      "role": "small",
-      "text": "ב׳ טבת תשפ״ז",
-      "font": "Frank Ruhl Libre Bold",
-      "size": 32,
-      "color": "#e0b56c",
-      "x": 540,
-      "y": 651,
-      "align": "center",
-      "line_height": 1
-    },
-    {
-      "id": "big-4",
+      "id": "big-3",
       "role": "big",
       "text": "בביהמ״ד קהל חסידים",
       "font": "Frank Ruhl Libre Bold",
       "size": 71,
       "color": "#f3e4cc",
       "x": 540,
-      "y": 719,
+      "y": 711,
       "align": "center",
       "line_height": 1
     },
@@ -93,19 +81,19 @@
       "size": 35,
       "color": "#f3e4cc",
       "x": 540,
-      "y": 780,
+      "y": 773,
       "align": "center",
       "line_height": 1
     },
     {
-      "id": "big-5",
+      "id": "big-4",
       "role": "big",
       "text": "החתן",
       "font": "Frank Ruhl Libre Medium",
       "size": 51,
       "color": "#e0b56c",
-      "x": 227,
-      "y": 943,
+      "x": 200,
+      "y": 960,
       "align": "center",
       "line_height": 1
     },
@@ -116,8 +104,8 @@
       "font": "Frank Ruhl Libre Black",
       "size": 57,
       "color": "#f3e4cc",
-      "x": 227,
-      "y": 1015,
+      "x": 200,
+      "y": 1032,
       "align": "center",
       "line_height": 1
     },
@@ -128,8 +116,8 @@
       "font": "Frank Ruhl Libre Black",
       "size": 61,
       "color": "#f3e4cc",
-      "x": 227,
-      "y": 1084,
+      "x": 200,
+      "y": 1102,
       "align": "center",
       "line_height": 1
     }
@@ -137,32 +125,71 @@
   "options": [
     {
       "id": "F1",
-      "label": "MZ Heavy 28 (heavy)",
-      "note": "Our heavy headline font",
+      "label": "Keter YG Bold (soft classic)",
+      "note": "Moshe's pick",
       "swatch": "#e0b56c",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "MZ Sefer 03 (heavy sefer)",
-      "note": "Heavy sefer letters",
+      "label": "Shlomo Bold (wide classic)",
+      "note": "Wide classic sefer letters",
       "swatch": "#e0b56c",
       "set": {
         "headline": {
-          "font": "MZ Sefer 03",
-          "size": 156
+          "font": "Shlomo Bold",
+          "size": 160
         }
       }
     },
     {
       "id": "F3",
-      "label": "Frank Ruhl Libre Black (classic)",
-      "note": "Classic heavy serif",
+      "label": "Noto Serif Hebrew Black (heavy sharp)",
+      "note": "Heavy and sharp",
       "swatch": "#e0b56c",
       "set": {
         "headline": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 190
+          "font": "Noto Serif Hebrew Black",
+          "size": 176
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Suez One (thick modern)",
+      "note": "Thick modern, word opened a little wider",
+      "swatch": "#e0b56c",
+      "set": {
+        "headline": {
+          "font": "Suez One",
+          "size": 172,
+          "letter_spacing": "12px"
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Drugulin CLM Bold (old print)",
+      "note": "Old print style, word opened a little wider",
+      "swatch": "#e0b56c",
+      "set": {
+        "headline": {
+          "font": "Drugulin CLM Bold",
+          "size": 216,
+          "letter_spacing": "10px"
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "MZ Narrow 07 (tall tight)",
+      "note": "Tall and tight, word opened a little wider",
+      "swatch": "#e0b56c",
+      "set": {
+        "headline": {
+          "font": "MZ Narrow 07",
+          "size": 189,
+          "letter_spacing": "14px"
         }
       }
     },
@@ -184,9 +211,6 @@
         "big-3": {
           "color": "#f3e4cc"
         },
-        "big-4": {
-          "color": "#f3e4cc"
-        },
         "english-1": {
           "color": "#f3e4cc"
         },
@@ -199,7 +223,7 @@
         "small-1": {
           "color": "#e0b56c"
         },
-        "big-5": {
+        "big-4": {
           "color": "#e0b56c"
         }
       }
@@ -216,22 +240,19 @@
         "big-1": {
           "color": "#f3e4cc"
         },
+        "small-1": {
+          "color": "#f3e4cc"
+        },
         "big-2": {
           "color": "#f3e4cc"
         },
         "big-3": {
           "color": "#f3e4cc"
         },
-        "small-1": {
-          "color": "#f3e4cc"
-        },
-        "big-4": {
-          "color": "#f3e4cc"
-        },
         "english-1": {
           "color": "#f3e4cc"
         },
-        "big-5": {
+        "big-4": {
           "color": "#f3e4cc"
         },
         "name-1": {
@@ -260,9 +281,6 @@
         "big-3": {
           "color": "#f3e4cc"
         },
-        "big-4": {
-          "color": "#f3e4cc"
-        },
         "english-1": {
           "color": "#f3e4cc"
         },
@@ -275,7 +293,7 @@
         "small-1": {
           "color": "#ffd36e"
         },
-        "big-5": {
+        "big-4": {
           "color": "#ffd36e"
         }
       }
@@ -298,9 +316,6 @@
         "big-3": {
           "color": "#f3e4cc"
         },
-        "big-4": {
-          "color": "#f3e4cc"
-        },
         "english-1": {
           "color": "#f3e4cc"
         },
@@ -313,7 +328,7 @@
         "small-1": {
           "color": "#f0a868"
         },
-        "big-5": {
+        "big-4": {
           "color": "#f0a868"
         }
       }
@@ -336,9 +351,6 @@
         "big-3": {
           "color": "#e0b56c"
         },
-        "big-4": {
-          "color": "#e0b56c"
-        },
         "english-1": {
           "color": "#e0b56c"
         },
@@ -351,7 +363,7 @@
         "small-1": {
           "color": "#fff6e0"
         },
-        "big-5": {
+        "big-4": {
           "color": "#fff6e0"
         }
       }
@@ -359,5 +371,5 @@
   ],
   "kind": "poster",
   "made_by": "[CLAUDE-PC]",
-  "sample": true
+  "no_hebrew_date": "Moshe, Dec 11 2026, on B26: \"Take out the date from all of them\"; \"No, don't put back the date ... fix the studio\""
 }
