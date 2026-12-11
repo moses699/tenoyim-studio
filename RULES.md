@@ -717,3 +717,11 @@ L138 (Dec 10 19:12, Moshe on T22, which still had his tbs-055 words: "keep the l
   kallah, both fathers, grandfathers, the signing couple - never his sample names and never ours already used (L131.3); placeholders
   like 'נאמען' become real-looking made-up names. (4) The hall: a DIFFERENT hall name, one he uses on another card (not the one on
   the card we follow), with a different address. (5) Date: our standard sample date (tools/check_text.py).
+
+L139 (Dec 11, Moshe on the B28 kiddush picture: "Nah", "when you give me images, you go and you get me modern images. There's a
+  Hasidic crowd that have a different style ... do a bottle of whiskey"): the PICTURE STYLE is chassidish, not modern. Not a
+  minimal, clean, catalogue / boutique / Pinterest look (bare walnut wall, sparse modern stand, a few cookies). His crowd's look is
+  RICH and TRADITIONAL: heavy dark carved wood, deep velvet (burgundy, bottle green, navy) with gold embroidery or fringe, antique
+  silver, cut crystal, warm low light, fullness - things you see on a chassidish Shabbos table and in a rebbe's house. When his
+  card uses a drink (whiskey, bronfen), use a drink - a premium unlabelled bottle - in our own set-up. Ask in every picture prompt
+  for this chassidish richness, and drop an idea that only works as a modern still life.
