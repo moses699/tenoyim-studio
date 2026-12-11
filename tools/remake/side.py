@@ -29,3 +29,27 @@ def place_his(lines, his_cy, top, bottom, his_top=None, his_bottom=None):
     for l, cy in zip(lines, his_cy):
         l['y'] = round(top + (cy - a) * k)
     return lines
+
+
+def place_his_groups(groups, his_cy, top, bottom, nf, gin=8, min_gap=18):
+    """L137, the practical form: each GROUP aims at HIS place on the card (the mid-point of his group, mapped linearly from his
+    first..last line centre onto top..bottom); inside the group our lines are stacked with our own sizes + gin. Where our bigger
+    groups would touch, they are pushed apart (at least min_gap px of estimated clear space), keeping his big breaks."""
+    flat = [c for g in his_cy for c in g]; a, b = min(flat), max(flat); k = (bottom - top) / float(b - a)
+    Hs = [sum(_h(l, nf) for l in g) + gin * (len(g) - 1) for g in groups]
+    mids = [top + ((min(c) + max(c)) / 2.0 - a) * k for c in his_cy]
+    lo = top - _h(groups[0][0], nf) / 2.0; hi = bottom + _h(groups[-1][-1], nf) / 2.0
+    for _ in range(200):
+        moved = False
+        for i in range(len(groups) - 1):
+            need = (Hs[i] + Hs[i + 1]) / 2.0 + min_gap - (mids[i + 1] - mids[i])
+            if need > 0.5:
+                mids[i] -= need / 2.0; mids[i + 1] += need / 2.0; moved = True
+        mids[0] = max(mids[0], lo + Hs[0] / 2.0); mids[-1] = min(mids[-1], hi - Hs[-1] / 2.0)
+        if not moved: break
+    out = []
+    for g, H, mid in zip(groups, Hs, mids):
+        y = mid - H / 2.0
+        for l in g:
+            l['y'] = round(y + _h(l, nf) / 2); y += _h(l, nf) + gin; out.append(l)
+    return out

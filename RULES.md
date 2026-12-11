@@ -706,3 +706,14 @@ L137 (Dec 10, Moshe on the T22 draft next to his tbs-055: "look how different it
   crowding the text. (4) The family signature is big (~0.6 of the headline) and easy to read; until our calligraphy font exists use
   a clear, tall face, never a thin scribbly handwriting (Moshe did not like MZ Ktav on T22). (5) Keep the wording our own
   (mixed from his other cards, L136.3) - Moshe likes that it is not word for word.
+
+L138 (Dec 10 19:12, Moshe on T22, which still had his tbs-055 words: "keep the layout, keep amount of words and everything, but
+  change the wording a little bit because it can be a copy. Look at other designs ... don't copy the אולם פרדס יואל. Use a
+  different name of a hall that he uses ... Same thing, זעליג ווייס. Use a different name. The same thing, יואל אקערמאן ...
+  בן מו״ה נאמען - put a fake name", "Make it a rule."): when we use HIS layout we must change the words - ALWAYS, from the first
+  build (this replaces the "keep his words for now" exception in L136.3). (1) Keep his line count, line order and about the same
+  number of words per line. (2) Re-word every block: openings from phrasings he or the community use on OTHER cards (בשבח והודיה
+  לשוכן מעונה / הנני מתכבד / להשתתף בשמחתינו ...), never his exact lines. (3) Every person is a NEW made-up name - chassan,
+  kallah, both fathers, grandfathers, the signing couple - never his sample names and never ours already used (L131.3); placeholders
+  like 'נאמען' become real-looking made-up names. (4) The hall: a DIFFERENT hall name, one he uses on another card (not the one on
+  the card we follow), with a different address. (5) Date: our standard sample date (tools/check_text.py).
