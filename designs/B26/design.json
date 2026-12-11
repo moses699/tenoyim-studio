@@ -114,7 +114,7 @@
       "role": "name",
       "text": "ראזענבערג",
       "font": "Frank Ruhl Libre Black",
-      "size": 61,
+      "size": 57,
       "color": "#f3e4cc",
       "x": 200,
       "y": 1102,
@@ -194,6 +194,161 @@
       }
     },
     {
+      "id": "F7",
+      "label": "Keter YG Bold + gold name in the same font",
+      "note": "The name and החתן in the big word's font and gold",
+      "swatch": "#e0b56c",
+      "set": {
+        "big-4": {
+          "font": "Keter YG Bold",
+          "size": 45
+        },
+        "name-1": {
+          "font": "Keter YG Bold",
+          "size": 56,
+          "color": "#e0b56c"
+        },
+        "name-2": {
+          "font": "Keter YG Bold",
+          "size": 56,
+          "color": "#e0b56c"
+        }
+      }
+    },
+    {
+      "id": "F8",
+      "label": "Shlomo Bold + gold name in the same font",
+      "note": "The name and החתן in the big word's font and gold",
+      "swatch": "#e0b56c",
+      "set": {
+        "headline": {
+          "font": "Shlomo Bold",
+          "size": 160
+        },
+        "big-4": {
+          "font": "Shlomo Bold",
+          "size": 42
+        },
+        "name-1": {
+          "font": "Shlomo Bold",
+          "size": 52,
+          "color": "#e0b56c"
+        },
+        "name-2": {
+          "font": "Shlomo Bold",
+          "size": 52,
+          "color": "#e0b56c"
+        }
+      }
+    },
+    {
+      "id": "F9",
+      "label": "Noto Serif Hebrew Black + gold name in the same font",
+      "note": "The name and החתן in the big word's font and gold",
+      "swatch": "#e0b56c",
+      "set": {
+        "headline": {
+          "font": "Noto Serif Hebrew Black",
+          "size": 176
+        },
+        "big-4": {
+          "font": "Noto Serif Hebrew Black",
+          "size": 42
+        },
+        "name-1": {
+          "font": "Noto Serif Hebrew Black",
+          "size": 52,
+          "color": "#e0b56c"
+        },
+        "name-2": {
+          "font": "Noto Serif Hebrew Black",
+          "size": 52,
+          "color": "#e0b56c"
+        }
+      }
+    },
+    {
+      "id": "F10",
+      "label": "Suez One + gold name in the same font",
+      "note": "The name and החתן in the big word's font and gold",
+      "swatch": "#e0b56c",
+      "set": {
+        "headline": {
+          "font": "Suez One",
+          "size": 172,
+          "letter_spacing": "12px"
+        },
+        "big-4": {
+          "font": "Suez One",
+          "size": 42
+        },
+        "name-1": {
+          "font": "Suez One",
+          "size": 52,
+          "color": "#e0b56c"
+        },
+        "name-2": {
+          "font": "Suez One",
+          "size": 52,
+          "color": "#e0b56c"
+        }
+      }
+    },
+    {
+      "id": "F11",
+      "label": "Drugulin CLM Bold + gold name in the same font",
+      "note": "The name and החתן in the big word's font and gold",
+      "swatch": "#e0b56c",
+      "set": {
+        "headline": {
+          "font": "Drugulin CLM Bold",
+          "size": 216,
+          "letter_spacing": "10px"
+        },
+        "big-4": {
+          "font": "Drugulin CLM Bold",
+          "size": 50
+        },
+        "name-1": {
+          "font": "Drugulin CLM Bold",
+          "size": 62,
+          "color": "#e0b56c"
+        },
+        "name-2": {
+          "font": "Drugulin CLM Bold",
+          "size": 62,
+          "color": "#e0b56c"
+        }
+      }
+    },
+    {
+      "id": "F12",
+      "label": "MZ Narrow 07 + gold name in the same font",
+      "note": "The name and החתן in the big word's font and gold",
+      "swatch": "#e0b56c",
+      "set": {
+        "headline": {
+          "font": "MZ Narrow 07",
+          "size": 189,
+          "letter_spacing": "14px"
+        },
+        "big-4": {
+          "font": "MZ Narrow 07",
+          "size": 53
+        },
+        "name-1": {
+          "font": "MZ Narrow 07",
+          "size": 66,
+          "color": "#e0b56c"
+        },
+        "name-2": {
+          "font": "MZ Narrow 07",
+          "size": 66,
+          "color": "#e0b56c"
+        }
+      }
+    },
+    {
       "id": "C1",
       "label": "Gold word, cream lines",
       "note": "Gold word, cream lines",
@@ -212,12 +367,6 @@
           "color": "#f3e4cc"
         },
         "english-1": {
-          "color": "#f3e4cc"
-        },
-        "name-1": {
-          "color": "#f3e4cc"
-        },
-        "name-2": {
           "color": "#f3e4cc"
         },
         "small-1": {
@@ -284,12 +433,6 @@
         "english-1": {
           "color": "#f3e4cc"
         },
-        "name-1": {
-          "color": "#f3e4cc"
-        },
-        "name-2": {
-          "color": "#f3e4cc"
-        },
         "small-1": {
           "color": "#ffd36e"
         },
@@ -319,12 +462,6 @@
         "english-1": {
           "color": "#f3e4cc"
         },
-        "name-1": {
-          "color": "#f3e4cc"
-        },
-        "name-2": {
-          "color": "#f3e4cc"
-        },
         "small-1": {
           "color": "#f0a868"
         },
@@ -352,12 +489,6 @@
           "color": "#e0b56c"
         },
         "english-1": {
-          "color": "#e0b56c"
-        },
-        "name-1": {
-          "color": "#e0b56c"
-        },
-        "name-2": {
           "color": "#e0b56c"
         },
         "small-1": {
