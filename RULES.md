@@ -793,3 +793,12 @@ L146 (Dec 11, Moshe on BM3: "you're mixing modern and traditional because the fu
   IBM Plex, Rubik) or a modern serif (Suez One). The headline may be BOLD even when his is thin. Never show one font set only:
   make several mixes per design (headline + lines + a different script for the name) and let Moshe pick. Check every script
   font has the letters (Ktavbold has NO Hebrew; Lulav CLM has no ״ - write נ"י).
+
+L147 (Dec 11, from the font-creator chat [CLAUDE-2] via Moshe: "WHERE OUR FONTS ARE - CHECK THIS EVERY TIME, WE KEEP ADDING FONTS"):
+  (1) Before choosing fonts for any design, read the NEWEST fonts/catalog.json from GitHub (git pull first). (2) Open-licence fonts
+  (Google, Culmus, Open Siddur, our MZ fonts) are in the repo under fonts/. (3) "Do not share the file" fonts (Ot Chaim memorial
+  fonts, Fontshok, Fontimonim/AlefAlefAlef free, Lia Fonts) are listed with "where": "PC" and live only on Moshe's computer in
+  C:\Users\55918\Downloads\Tenoyim designs\Fonts\ - use them in designs, NEVER upload the files anywhere public. (4) Ot Chaim fonts
+  are memorial fonts from the handwriting of people who were killed: use with respect, never on joke or silly text. (5) Still
+  banned: Gveret Levin and Dana Yad (L42/L65); "Dana" from Fontshok (Dana Ben Oved) is a different font and is allowed. (6) If a
+  listed font's file can't be reached, say so; never download fonts yourself.
