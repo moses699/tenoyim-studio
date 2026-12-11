@@ -1,0 +1,352 @@
+{
+  "id": "B25",
+  "title": "B25 Bavarfen - The Meat Board, Corner Out of the Picture",
+  "status": "new",
+  "category": "bavarfen",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/B25/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/bfm-014",
+  "idea": "THE KIDDUSH MEAT BOARD (poster, no card). Moshe, Dec 10: \"a meat board goes very popular by kiddush bavarfen\". A wide dark-walnut plank of sliced meats lies diagonal on the right on light ivory, its top corner sticking out of the picture (Moshe: \"the top corner is allowed to be cut off like its sticking out of the picture\"). Words: our fonts in a centred column on the left; sizes and gaps mixed from two of his cards and flipped (Moshe: \"mix two of his cards and flip\"). SAMPLE picture (quick capture, not gated yet).",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בעזרת השם יתברך",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#7a2230",
+      "x": 292,
+      "y": 137,
+      "align": "center",
+      "line_height": 1,
+      "letter_spacing": "6px"
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "בשבח והודאה להשי״ת",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2b1d16",
+      "x": 292,
+      "y": 223,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "על כל החסד אשר גמל עמנו ברוב רחמיו",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2b1d16",
+      "x": 292,
+      "y": 256,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "הנני מתכבד להזמין את קרובי וידידי",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2b1d16",
+      "x": 292,
+      "y": 288,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "להשתתף בשמחת לבבי",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2b1d16",
+      "x": 292,
+      "y": 320,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "big-0",
+      "role": "big",
+      "text": "שמחת",
+      "font": "MZ Heavy 28",
+      "size": 144,
+      "color": "#2b1d16",
+      "x": 308,
+      "y": 464,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "באווארפן",
+      "font": "MZ Heavy 28",
+      "size": 158,
+      "color": "#2b1d16",
+      "x": 308,
+      "y": 586,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "של בני החתן נפתלי הירצקא נ״י",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 35,
+      "color": "#7a2230",
+      "x": 292,
+      "y": 701,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "שתתקיים אי״ה",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#2b1d16",
+      "x": 292,
+      "y": 770,
+      "align": "center",
+      "line_height": 1,
+      "letter_spacing": "3px"
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "שבת קודש פרשת מקץ",
+      "font": "David Libre Bold",
+      "size": 43,
+      "color": "#2b1d16",
+      "x": 292,
+      "y": 816,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "ב׳ טבת תשפ״ז",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#2b1d16",
+      "x": 292,
+      "y": 865,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "בביהמ״ד קהל חסידים",
+      "font": "David Libre Bold",
+      "size": 42,
+      "color": "#2b1d16",
+      "x": 292,
+      "y": 924,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1420 51st Street",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2b1d16",
+      "x": 292,
+      "y": 973,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-8",
+      "role": "small",
+      "text": "שחרית בשעה 9:30",
+      "font": "David Libre Medium",
+      "size": 23,
+      "color": "#7a2230",
+      "x": 270,
+      "y": 1031,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-9",
+      "role": "small",
+      "text": "קידושא רבא לאחר התפילה",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#7a2230",
+      "x": 270,
+      "y": 1068,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "name-1",
+      "role": "name",
+      "text": "אברהם יצחק",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 53,
+      "color": "#2b1d16",
+      "x": 227,
+      "y": 1159,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "name-2",
+      "role": "name",
+      "text": "רוזענבערג",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 55,
+      "color": "#2b1d16",
+      "x": 227,
+      "y": 1220,
+      "align": "center",
+      "line_height": 1
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "MZ Heavy 28 (heavy)",
+      "note": "Our heavy headline font",
+      "swatch": "#2b1d16",
+      "set": {}
+    },
+    {
+      "id": "C1",
+      "label": "Dark walnut",
+      "note": "Dark walnut",
+      "swatch": "#2b1d16",
+      "set": {
+        "headline": {
+          "color": "#2b1d16"
+        },
+        "small-1": {
+          "color": "#7a2230"
+        },
+        "big-1": {
+          "color": "#7a2230"
+        },
+        "small-8": {
+          "color": "#7a2230"
+        },
+        "small-9": {
+          "color": "#7a2230"
+        },
+        "small-2": {
+          "color": "#2b1d16"
+        },
+        "small-3": {
+          "color": "#2b1d16"
+        },
+        "small-4": {
+          "color": "#2b1d16"
+        },
+        "small-5": {
+          "color": "#2b1d16"
+        },
+        "big-0": {
+          "color": "#2b1d16"
+        },
+        "small-6": {
+          "color": "#2b1d16"
+        },
+        "big-2": {
+          "color": "#2b1d16"
+        },
+        "small-7": {
+          "color": "#2b1d16"
+        },
+        "big-3": {
+          "color": "#2b1d16"
+        },
+        "english-1": {
+          "color": "#2b1d16"
+        },
+        "name-1": {
+          "color": "#2b1d16"
+        },
+        "name-2": {
+          "color": "#2b1d16"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Deep wine",
+      "note": "Deep wine",
+      "swatch": "#4a1420",
+      "set": {
+        "headline": {
+          "color": "#4a1420"
+        },
+        "small-1": {
+          "color": "#2b1d16"
+        },
+        "big-1": {
+          "color": "#2b1d16"
+        },
+        "small-8": {
+          "color": "#2b1d16"
+        },
+        "small-9": {
+          "color": "#2b1d16"
+        },
+        "small-2": {
+          "color": "#4a1420"
+        },
+        "small-3": {
+          "color": "#4a1420"
+        },
+        "small-4": {
+          "color": "#4a1420"
+        },
+        "small-5": {
+          "color": "#4a1420"
+        },
+        "big-0": {
+          "color": "#4a1420"
+        },
+        "small-6": {
+          "color": "#4a1420"
+        },
+        "big-2": {
+          "color": "#4a1420"
+        },
+        "small-7": {
+          "color": "#4a1420"
+        },
+        "big-3": {
+          "color": "#4a1420"
+        },
+        "english-1": {
+          "color": "#4a1420"
+        },
+        "name-1": {
+          "color": "#4a1420"
+        },
+        "name-2": {
+          "color": "#4a1420"
+        }
+      }
+    }
+  ],
+  "kind": "poster",
+  "made_by": "[CLAUDE-PC]",
+  "sample": true
+}

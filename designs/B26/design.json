@@ -1,0 +1,225 @@
+{
+  "id": "B26",
+  "title": "B26 Bavarfen - The Round Meat Board from the Corner",
+  "status": "new",
+  "category": "bavarfen",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/B26/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/bfc-008",
+  "idea": "THE ROUND KIDDUSH MEAT BOARD (poster, no card). A very large round wood-slice board of sliced meats comes in from the bottom right corner, cut by the edges, on deep wine-black; the words sit straight on the background above it, the Chassan's name at the left beside the board. Our own idea in place of his stone card (Moshe: \"the second marble is still a copy of his marble idea\"; then \"the second one is very nice\"). SAMPLE picture (quick capture, not gated yet).",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "מיט פרייד לאד איך דיך איין צו מיין",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 49,
+      "color": "#f3e4cc",
+      "x": 540,
+      "y": 151,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "באווארפן",
+      "font": "MZ Heavy 28",
+      "size": 202,
+      "color": "#e0b56c",
+      "x": 540,
+      "y": 317,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "וואס וועט זיין אי״ה דעם",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 41,
+      "color": "#f3e4cc",
+      "x": 540,
+      "y": 468,
+      "align": "center",
+      "line_height": 1,
+      "letter_spacing": "8px"
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "שבת קודש פרשת מקץ",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 59,
+      "color": "#f3e4cc",
+      "x": 540,
+      "y": 554,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "ב׳ טבת תשפ״ז",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 32,
+      "color": "#e0b56c",
+      "x": 540,
+      "y": 615,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "בביהמ״ד קהל חסידים",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 71,
+      "color": "#f3e4cc",
+      "x": 540,
+      "y": 683,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1420 51st Street",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 35,
+      "color": "#f3e4cc",
+      "x": 540,
+      "y": 744,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "big-5",
+      "role": "big",
+      "text": "החתן",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 51,
+      "color": "#e0b56c",
+      "x": 227,
+      "y": 914,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "name-1",
+      "role": "name",
+      "text": "נפתלי הירצקא",
+      "font": "Frank Ruhl Libre Black",
+      "size": 57,
+      "color": "#f3e4cc",
+      "x": 227,
+      "y": 986,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "name-2",
+      "role": "name",
+      "text": "רוזענבערג",
+      "font": "Frank Ruhl Libre Black",
+      "size": 61,
+      "color": "#f3e4cc",
+      "x": 227,
+      "y": 1056,
+      "align": "center",
+      "line_height": 1
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "MZ Heavy 28 (heavy)",
+      "note": "Our heavy headline font",
+      "swatch": "#e0b56c",
+      "set": {}
+    },
+    {
+      "id": "C1",
+      "label": "Gold word, cream lines",
+      "note": "Gold word, cream lines",
+      "swatch": "#e0b56c",
+      "set": {
+        "headline": {
+          "color": "#e0b56c"
+        },
+        "big-1": {
+          "color": "#f3e4cc"
+        },
+        "big-2": {
+          "color": "#f3e4cc"
+        },
+        "big-3": {
+          "color": "#f3e4cc"
+        },
+        "big-4": {
+          "color": "#f3e4cc"
+        },
+        "english-1": {
+          "color": "#f3e4cc"
+        },
+        "name-1": {
+          "color": "#f3e4cc"
+        },
+        "name-2": {
+          "color": "#f3e4cc"
+        },
+        "small-1": {
+          "color": "#e0b56c"
+        },
+        "big-5": {
+          "color": "#e0b56c"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "All cream",
+      "note": "All cream",
+      "swatch": "#f3e4cc",
+      "set": {
+        "headline": {
+          "color": "#f3e4cc"
+        },
+        "big-1": {
+          "color": "#f3e4cc"
+        },
+        "big-2": {
+          "color": "#f3e4cc"
+        },
+        "big-3": {
+          "color": "#f3e4cc"
+        },
+        "small-1": {
+          "color": "#f3e4cc"
+        },
+        "big-4": {
+          "color": "#f3e4cc"
+        },
+        "english-1": {
+          "color": "#f3e4cc"
+        },
+        "big-5": {
+          "color": "#f3e4cc"
+        },
+        "name-1": {
+          "color": "#f3e4cc"
+        },
+        "name-2": {
+          "color": "#f3e4cc"
+        }
+      }
+    }
+  ],
+  "kind": "poster",
+  "made_by": "[CLAUDE-PC]",
+  "sample": true
+}

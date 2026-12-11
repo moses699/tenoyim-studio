@@ -575,6 +575,21 @@
       "id": "TC1",
       "title": "TC1 Tenoyim (Chassan) - The Pen Before the Signing",
       "category": "tenoyim"
+    },
+    {
+      "id": "B25",
+      "title": "B25 Bavarfen - The Meat Board, Corner Out of the Picture",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B26",
+      "title": "B26 Bavarfen - The Round Meat Board from the Corner",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B27",
+      "title": "B27 Bavarfen - The Crooked Meat Board",
+      "category": "bavarfen"
     }
   ],
   "categories": [

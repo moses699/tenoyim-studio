@@ -1,0 +1,314 @@
+{
+  "id": "B27",
+  "title": "B27 Bavarfen - The Crooked Meat Board",
+  "status": "new",
+  "category": "bavarfen",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/B27/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/bfm-012",
+  "idea": "THE KIDDUSH MEAT BOARD, PUT DOWN CROOKED (poster, no card). A wide walnut plank of sliced meats on the left, a little crooked as if just put down, on dark green; the words fill the page on the right (Moshe: \"words need to fill up page and spacing to be his style ... board a little crooked\"; then \"the next one is beautiful\"). SAMPLE picture (quick capture, not gated yet).",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בשבח והודאה להשי״ת",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#dcb36c",
+      "x": 756,
+      "y": 115,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "על כל החסד אשר גמל עמנו ברוב רחמיו",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#dcb36c",
+      "x": 756,
+      "y": 148,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "הנני מתכבד להזמין את קרובי וידידי",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#dcb36c",
+      "x": 756,
+      "y": 180,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "להשתתף בשמחת לבבי",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#dcb36c",
+      "x": 756,
+      "y": 212,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "big-0",
+      "role": "big",
+      "text": "שמחת",
+      "font": "MZ Heavy 32",
+      "size": 161,
+      "color": "#f1e6d0",
+      "x": 756,
+      "y": 382,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "אויפרוף",
+      "font": "MZ Heavy 32",
+      "size": 180,
+      "color": "#f1e6d0",
+      "x": 756,
+      "y": 543,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "של בני החתן נפתלי הירצקא נ״י",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 33,
+      "color": "#f1e6d0",
+      "x": 756,
+      "y": 710,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "שתתקיים אי״ה",
+      "font": "David Libre Medium",
+      "size": 24,
+      "color": "#dcb36c",
+      "x": 756,
+      "y": 785,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "שבת קודש פרשת מקץ",
+      "font": "David Libre Bold",
+      "size": 43,
+      "color": "#dcb36c",
+      "x": 756,
+      "y": 834,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "ב׳ טבת תשפ״ז",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#dcb36c",
+      "x": 756,
+      "y": 880,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "בביהמ״ד קהל חסידים",
+      "font": "David Libre Bold",
+      "size": 43,
+      "color": "#dcb36c",
+      "x": 756,
+      "y": 938,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1420 51st Street",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#f1e6d0",
+      "x": 756,
+      "y": 996,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "small-8",
+      "role": "small",
+      "text": "שחרית בשעה 9:30",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#dcb36c",
+      "x": 756,
+      "y": 1065,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "name-1",
+      "role": "name",
+      "text": "אברהם יצחק",
+      "font": "Frank Ruhl Libre Black",
+      "size": 70,
+      "color": "#f1e6d0",
+      "x": 756,
+      "y": 1144,
+      "align": "center",
+      "line_height": 1
+    },
+    {
+      "id": "name-2",
+      "role": "name",
+      "text": "רוזענבערג",
+      "font": "Frank Ruhl Libre Black",
+      "size": 68,
+      "color": "#f1e6d0",
+      "x": 756,
+      "y": 1219,
+      "align": "center",
+      "line_height": 1
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "MZ Heavy 32 (heavy)",
+      "note": "Our heavy headline font",
+      "swatch": "#f1e6d0",
+      "set": {}
+    },
+    {
+      "id": "C1",
+      "label": "Cream word, gold lines",
+      "note": "Cream word, gold lines",
+      "swatch": "#f1e6d0",
+      "set": {
+        "headline": {
+          "color": "#f1e6d0"
+        },
+        "small-1": {
+          "color": "#dcb36c"
+        },
+        "small-2": {
+          "color": "#dcb36c"
+        },
+        "small-3": {
+          "color": "#dcb36c"
+        },
+        "small-4": {
+          "color": "#dcb36c"
+        },
+        "small-6": {
+          "color": "#dcb36c"
+        },
+        "big-1": {
+          "color": "#dcb36c"
+        },
+        "small-7": {
+          "color": "#dcb36c"
+        },
+        "big-2": {
+          "color": "#dcb36c"
+        },
+        "small-8": {
+          "color": "#dcb36c"
+        },
+        "big-0": {
+          "color": "#f1e6d0"
+        },
+        "small-5": {
+          "color": "#f1e6d0"
+        },
+        "english-1": {
+          "color": "#f1e6d0"
+        },
+        "name-1": {
+          "color": "#f1e6d0"
+        },
+        "name-2": {
+          "color": "#f1e6d0"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "All cream",
+      "note": "All cream",
+      "swatch": "#f1e6d0",
+      "set": {
+        "headline": {
+          "color": "#f1e6d0"
+        },
+        "small-1": {
+          "color": "#f1e6d0"
+        },
+        "small-2": {
+          "color": "#f1e6d0"
+        },
+        "small-3": {
+          "color": "#f1e6d0"
+        },
+        "small-4": {
+          "color": "#f1e6d0"
+        },
+        "big-0": {
+          "color": "#f1e6d0"
+        },
+        "small-5": {
+          "color": "#f1e6d0"
+        },
+        "small-6": {
+          "color": "#f1e6d0"
+        },
+        "big-1": {
+          "color": "#f1e6d0"
+        },
+        "small-7": {
+          "color": "#f1e6d0"
+        },
+        "big-2": {
+          "color": "#f1e6d0"
+        },
+        "english-1": {
+          "color": "#f1e6d0"
+        },
+        "small-8": {
+          "color": "#f1e6d0"
+        },
+        "name-1": {
+          "color": "#f1e6d0"
+        },
+        "name-2": {
+          "color": "#f1e6d0"
+        }
+      }
+    }
+  ],
+  "kind": "poster",
+  "made_by": "[CLAUDE-PC]",
+  "sample": true
+}
