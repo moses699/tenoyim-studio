@@ -767,6 +767,9 @@ L143 (Dec 11, Moshe on the BM3 bar mitzvah pictures: "Take away the talis becaus
   timeless bags." Do NOT give every design the same bag: vary it - black velvet with a gold crown and stripes; smooth black leather
   with a debossed crown and gold foil line; navy quilted leather with a small gold metal crown; black pebbled leather with a gold
   stitched border and a small gold plate - always new, square, crisp, no letters.
+  (8) Moshe (Dec 11): "always match the color, just the concept of that leather or the quilted goes on top." When a bag style
+  (smooth leather, quilted leather, pebbled leather, velvet) moves to another picture, recolour it to that picture's palette
+  (navy velvet table -> navy quilted leather; burgundy velvet -> burgundy leather; green wall -> bottle-green leather).
 
 L144 (Dec 11, Moshe on B26, the round meat board made by [CLAUDE-PC]: "Take out the date from all of them" and "No, don't put back
   the date ... fix the studio"): a design whose design.json has "no_hebrew_date": true is not required to have the line
