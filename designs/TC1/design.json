@@ -18,7 +18,7 @@
       "text": "מיט גרויס פרייד לאד איך דיך איין זיך משתתף צו זיין אין מיין שמחת",
       "font": "David Libre Medium",
       "size": 30,
-      "color": "#f3e2c2",
+      "color": "#f8c64a",
       "x": 540,
       "y": 200
     },
@@ -28,7 +28,7 @@
       "text": "תנאים",
       "font": "Karantina Light",
       "size": 471,
-      "color": "#e3ad66",
+      "color": "#ffffff",
       "x": 523,
       "y": 389,
       "line_height": 0.9,
@@ -41,7 +41,7 @@
       "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#f3e2c2",
+      "color": "#b59f86",
       "x": 426,
       "y": 622,
       "col": 1
@@ -52,7 +52,7 @@
       "text": "ביום ה׳ פרשת וישב",
       "font": "David Libre Bold",
       "size": 44,
-      "color": "#f3e2c2",
+      "color": "#f8c64a",
       "x": 391,
       "y": 690,
       "col": 1
@@ -63,7 +63,7 @@
       "text": "כ״ג כסלו תשפ״ז לפ״ק",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#f3e2c2",
+      "color": "#b59f86",
       "x": 340,
       "y": 728,
       "col": 1
@@ -74,7 +74,7 @@
       "text": "Thursday, December 3",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#f3e2c2",
+      "color": "#ffffff",
       "x": 359,
       "y": 760,
       "dir": "ltr",
@@ -86,7 +86,7 @@
       "text": "באולם שע״י",
       "font": "David Libre Bold",
       "size": 44,
-      "color": "#f3e2c2",
+      "color": "#f8c64a",
       "x": 331,
       "y": 832,
       "col": 1
@@ -97,7 +97,7 @@
       "text": "1420 51st Street",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#f3e2c2",
+      "color": "#ffffff",
       "x": 319,
       "y": 869,
       "dir": "ltr",
@@ -109,7 +109,7 @@
       "text": "נפתלי הירצקא",
       "font": "Heebo ExtraBold",
       "size": 50,
-      "color": "#f3e2c2",
+      "color": "#f8c64a",
       "x": 373,
       "y": 966,
       "col": 1
@@ -120,7 +120,7 @@
       "text": "ראזענבערג",
       "font": "Heebo ExtraBold",
       "size": 50,
-      "color": "#f3e2c2",
+      "color": "#f8c64a",
       "x": 337,
       "y": 1022,
       "col": 1
@@ -131,7 +131,7 @@
       "id": "F1",
       "label": "Karantina Light (tall modern)",
       "note": "Tall thin modern word at his proportions",
-      "swatch": "#e3ad66",
+      "swatch": "#ffffff",
       "set": {}
     },
     {
@@ -381,39 +381,39 @@
     },
     {
       "id": "M4",
-      "label": "Mix: white word + gold lines",
-      "note": "White word; gold top line, day, hall and name; white addresses; small lines dimmed",
-      "swatch": "#ffffff",
+      "label": "Mix: gold word + cream lines (the first look)",
+      "note": "The look before Dec 11: gold word, every other line cream",
+      "swatch": "#e3ad66",
       "set": {
-        "headline": {
-          "color": "#ffffff"
-        },
-        "big-1": {
-          "color": "#f8c64a"
-        },
-        "big-2": {
-          "color": "#f8c64a"
-        },
         "small-1": {
-          "color": "#f8c64a"
+          "color": "#f3e2c2"
         },
-        "name-1": {
-          "color": "#f8c64a"
-        },
-        "name-2": {
-          "color": "#f8c64a"
+        "headline": {
+          "color": "#e3ad66"
         },
         "small-3": {
-          "color": "#b59f86"
+          "color": "#f3e2c2"
+        },
+        "big-1": {
+          "color": "#f3e2c2"
         },
         "small-6": {
-          "color": "#b59f86"
+          "color": "#f3e2c2"
         },
         "english-1": {
-          "color": "#ffffff"
+          "color": "#f3e2c2"
+        },
+        "big-2": {
+          "color": "#f3e2c2"
         },
         "english-2": {
-          "color": "#ffffff"
+          "color": "#f3e2c2"
+        },
+        "name-1": {
+          "color": "#f3e2c2"
+        },
+        "name-2": {
+          "color": "#f3e2c2"
         }
       }
     },
