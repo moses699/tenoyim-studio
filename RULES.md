@@ -730,3 +730,12 @@ L140 (Dec 11, Moshe on the B28 draft: "I don't want the decanter", "You have to 
   and ours."): (1) every his-layout draft we show Moshe is ONE picture with HIS card and OURS side by side, same height, labelled
   (tools/sidebyside.py; his picture stays local, never committed). (2) When his card shows a drink bottle and Moshe asks for a
   bottle, use a real BOTTLE (glass bottle with a cork or cap, no label), not a crystal decanter.
+
+L141 (Dec 11, Moshe on the B28 draft: "Its too close lets flip whiskey bottle on the other side", "Look at the spacing and size
+  and grouping of fonts and also the name is too close in the bottom we cant be so close to his"): (1) a his-layout remake must not
+  read as his card: put the main object on the OTHER side from his (a mirror of our own picture is fine when nothing in it has
+  writing) and set the text column on the free side. (2) The father's / signer's name at the bottom must NOT use his signature
+  font or look: give it a different family (B28: Frank Ruhl Libre Bold instead of his condensed Yiddishkeit-style name) and keep
+  clear room above the bottom border. (3) When we have more lines than he does (our date + English), do not squeeze them into his
+  centres: build our OWN clear groups, the same small pitch inside a group and one bigger, even gap between groups (more after the
+  headline, which has descenders), with sizes in his proportions (blessing lines small, about 24).
