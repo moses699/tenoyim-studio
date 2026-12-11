@@ -739,3 +739,7 @@ L141 (Dec 11, Moshe on the B28 draft: "Its too close lets flip whiskey bottle on
   clear room above the bottom border. (3) When we have more lines than he does (our date + English), do not squeeze them into his
   centres: build our OWN clear groups, the same small pitch inside a group and one bigger, even gap between groups (more after the
   headline, which has descenders), with sizes in his proportions (blessing lines small, about 24).
+
+L142 (Dec 11, Moshe on B28: "Remove english date so there is more space let his space"): on a his-layout remake, when HIS card has
+  no English date, leave ours out too and use the room for his spacing. check_text no longer requires the English bavarfen date
+  (the Hebrew date and parsha are still required).

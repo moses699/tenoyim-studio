@@ -39,7 +39,7 @@ for L in d['lines']:
 if len(fams) > 3: fail('TOO MANY FONT FAMILIES', sorted(fams))
 texts = ' '.join(L['text'] for L in d['lines'])
 DATES = {'tenoyim': ('כ״ג כסלו תשפ״ז', 'ביום ה׳ פרשת וישב', 'Dec'), 'wedding': ('ה׳ טבת תשפ״ז',),
-         'bavarfen': ('ב׳ טבת תשפ״ז', 'שבת קודש פרשת מקץ', 'Shabbos, December 12, 2026')}
+         'bavarfen': ('ב׳ טבת תשפ״ז', 'שבת קודש פרשת מקץ')}   # English date optional (L142, Moshe on B28)
 for must in (() if EN else DATES.get(d.get('category', 'tenoyim'), ())):
     if must not in texts: fail('MISSING/WRONG DATE TEXT', must)
 print('ALL OK' if ok else 'FIX THE ABOVE')
