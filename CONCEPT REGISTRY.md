@@ -127,6 +127,8 @@ T21 | tenoyim | THE VORT IN BLOOM (his tcs-025 text layout, L136): tall gilt-edg
 T22 | tenoyim | THE ONYX BETWEEN THE COLUMNS (his tbs-055 text layout + spacing, L136-L138): tall pale honey onyx slice with its natural banded caramel/amber rind and thick translucent edge in a gilt bronze cradle, between dark walnut barley-twist columns with gold capitals, sage plaster wall, walnut floor; cream + apricot roses with eucalyptus and ivy lower left, ivy-and-rose garland on the right column | Moshe's direction and approval (Dec 10: "look how he does the marble piece stone ... the two pillars"; "i like the image i like the background i like the sides", "Love it" - L121.2)
 TC1 | tenoyim | THE PEN BEFORE THE SIGNING (poster, no card; Chassan card, his tca-006 layout, L136): one heavy claret-lacquer fountain pen with gold bands, alone, extreme close-up from the lower right on dark ebony; the blank deckled parchment of the tenoyim along the bottom with one plain pool of claret wax; a drop of ink on the nib | the signature not yet written - the moment before the tenoyim are signed. SECOND picture of the signing icon (E1 = shtar + two quills, light scene) on Moshe's word, Dec 10: "I like the pen idea" (L121.2) - not a repeat (X4)
 
+B28-B31 | bavarfen | THE WHISKEY ON VELVET (his bfm-006 text layout FLIPPED, L136-L142): a tall unlabelled whiskey bottle with a wooden cork on the RIGHT, a cut-crystal glass and lekach on a silver tray beside it, burgundy velvet with a gold embroidered border and fringe, carved dark wood panelling; text column on the left; four font versions (Horev / Romm Vilna / Karantina / Ptilnarrow) | Moshe's direction (Dec 10-11: "do a bottle of whiskey", "lets flip whiskey bottle on the other side", "a little taller", "I want all 4 on studio" - L121.2)
+
 ## SET-UPS used (information only since L111: a layout may repeat when the object, card shape and palette are clearly different)
 - card on a low easel/stand on a table + tall hero LEFT + small echo lower-RIGHT: T3, CH1; mirrored (hero right, echo lower-left): T7
 - card on a floor easel + furniture hero beside it: W2 (parked, = C2-BO1 chair), T4 (parked)
@@ -136,4 +138,5 @@ TC1 | tenoyim | THE PEN BEFORE THE SIGNING (poster, no card; Chassan card, his t
 - card standing ON the hero object: T4 set-up 2 (parked)
 - hero in front of the card's lower corner + the name/details block set BESIDE it in its own column (his bfc-008, L126): B19 (hat lower-left), B20 (hat lower-right)
 - card HUNG on the wall from one knob by a cord, foot just above a console + tall hero standing on the console RIGHT (not covering the card) + low lying echo lower-LEFT: T18
+- POSTER, his column flipped: one tall object standing on the RIGHT on a draped table, the text column on the free LEFT (his bfm-006 flipped, L141): B28-B31
 - POSTER: one object in extreme close-up from the lower right, dark ground, giant word on top + flush-left details column at the left (his tca-006): TC1

@@ -590,6 +590,26 @@
       "id": "B27",
       "title": "B27 Bavarfen - The Crooked Meat Board",
       "category": "bavarfen"
+    },
+    {
+      "id": "B28",
+      "title": "B28 Bavarfen - The Whiskey on Velvet (Horev)",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B29",
+      "title": "B29 Bavarfen - The Whiskey on Velvet (Romm)",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B30",
+      "title": "B30 Bavarfen - The Whiskey on Velvet (Karantina)",
+      "category": "bavarfen"
+    },
+    {
+      "id": "B31",
+      "title": "B31 Bavarfen - The Whiskey on Velvet (Ptilnarrow)",
+      "category": "bavarfen"
     }
   ],
   "categories": [

@@ -1,0 +1,470 @@
+{
+  "id": "B28",
+  "title": "B28 Bavarfen - The Whiskey on Velvet (Horev)",
+  "status": "new",
+  "category": "bavarfen",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/B28/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/bfm-006",
+  "idea": "HIS bfm-006 TEXT LAYOUT on our own picture, flipped (L136, L141). A tall unlabelled whiskey bottle with a wooden cork stands on the RIGHT on burgundy velvet with a gold embroidered border and fringe, a cut-crystal glass and lekach on a silver tray beside it, carved dark wood panelling behind; the whole left side is calm for the text (his bottle is on the left against a barrel). ORIGINAL: our own room and table (carved dark panelling, burgundy velvet with gold embroidery and fringe, crystal glass and lekach on a silver tray) with the bottle on the opposite side to his, a plain unlabelled bottle with a wooden cork (his is a dark-capped bottle against a barrel on bare wood). Chassidish, not modern (L139); a real bottle, not a decanter (L140). Moshe: 'do a bottle of whiskey', 'lets flip whiskey bottle on the other side', 'We need a taller bottle', 'Yes a little taller'. Text: our own words, made-up names, a different shul (L138), our own clear groups (L141.3), no English date (L142), the father's name in Frank Ruhl Libre Bold, not his signature look (L141.2). Fonts: Horev CLM Heavy heavy square headline with Frank Ruhl Libre for the small lines (Moshe: 'a little different fonts'; one of four versions B28-B31 he asked to see on the studio).",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בשבח והודאה לבורא עולם על החסד הגדול",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 24,
+      "color": "#ffffff",
+      "y": 180,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "אשר עשה עמנו הנני מתכבד להזמין את מכרי",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 24,
+      "color": "#ffffff",
+      "y": 213,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "ומיודעי להשתתף ולשמוח עמנו בשמחתנו",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 24,
+      "color": "#ffffff",
+      "y": 246,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-0",
+      "role": "headline",
+      "text": "שמחת",
+      "font": "Horev CLM Heavy",
+      "size": 175,
+      "color": "#ffffff",
+      "line_height": 0.9,
+      "y": 422,
+      "x": 270,
+      "align": "center"
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "אויפרוף",
+      "font": "Horev CLM Heavy",
+      "size": 175,
+      "color": "#ffffff",
+      "line_height": 0.9,
+      "y": 576,
+      "x": 270,
+      "align": "center"
+    },
+    {
+      "id": "small-a",
+      "role": "small",
+      "text": "של בני החתן",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 27,
+      "color": "#ffffff",
+      "y": 714,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "name",
+      "text": "שמחה בונים נ״י",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 52,
+      "color": "#ffffff",
+      "y": 759,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "שתתקיים בעזה״י",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 24,
+      "color": "#ffffff",
+      "y": 844,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "שבת קודש פרשת מקץ",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 46,
+      "color": "#ffffff",
+      "y": 886,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "ב׳ טבת תשפ״ז",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 27,
+      "color": "#ffffff",
+      "y": 928,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "בביהמ״ד שומרי שבת",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 46,
+      "color": "#ffffff",
+      "y": 1014,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1421 50th Street, Brooklyn",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 27,
+      "color": "#ffffff",
+      "dir": "ltr",
+      "y": 1056,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "שחרית בשעה 9:00",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 27,
+      "color": "#ffffff",
+      "y": 1130,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "big",
+      "text": "משה דוד פרידמאן",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 58,
+      "color": "#ffffff",
+      "letter_spacing": 2,
+      "y": 1230,
+      "x": 270,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Horev CLM Heavy + Frank Ruhl Libre",
+      "note": "As Moshe saw it",
+      "swatch": "#ffffff",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Romm Vilna Title + Frank Ruhl Libre",
+      "note": "The B29 version",
+      "swatch": "#ffffff",
+      "set": {
+        "script-0": {
+          "font": "Romm Vilna Title",
+          "size": 168,
+          "y": 388
+        },
+        "headline": {
+          "font": "Romm Vilna Title",
+          "size": 168,
+          "y": 536
+        },
+        "small-a": {
+          "y": 672
+        },
+        "name-1": {
+          "y": 717
+        },
+        "small-5": {
+          "y": 802
+        },
+        "big-1": {
+          "y": 844
+        },
+        "small-6": {
+          "y": 886
+        },
+        "big-2": {
+          "y": 972
+        },
+        "english-2": {
+          "y": 1014
+        },
+        "small-7": {
+          "y": 1088
+        },
+        "script-1": {
+          "y": 1218
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Karantina Bold + Assistant",
+      "note": "The B30 version",
+      "swatch": "#ffffff",
+      "set": {
+        "small-1": {
+          "font": "Assistant SemiBold",
+          "size": 26,
+          "y": 210
+        },
+        "small-2": {
+          "font": "Assistant SemiBold",
+          "size": 26,
+          "y": 243
+        },
+        "small-3": {
+          "font": "Assistant SemiBold",
+          "size": 26,
+          "y": 276
+        },
+        "script-0": {
+          "font": "Karantina Bold"
+        },
+        "headline": {
+          "font": "Karantina Bold"
+        },
+        "small-a": {
+          "font": "Assistant Light"
+        },
+        "name-1": {
+          "font": "Assistant SemiBold"
+        },
+        "small-5": {
+          "font": "Assistant Light"
+        },
+        "big-1": {
+          "font": "Assistant SemiBold"
+        },
+        "small-6": {
+          "font": "Assistant Light"
+        },
+        "big-2": {
+          "font": "Assistant SemiBold"
+        },
+        "small-7": {
+          "font": "Assistant Light"
+        },
+        "script-1": {
+          "y": 1227
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Ptilnarrow Medium + Heebo",
+      "note": "The B31 version",
+      "swatch": "#ffffff",
+      "set": {
+        "small-1": {
+          "font": "Heebo Light"
+        },
+        "small-2": {
+          "font": "Heebo Light"
+        },
+        "small-3": {
+          "font": "Heebo Light"
+        },
+        "script-0": {
+          "font": "Ptilnarrow Medium Webfont"
+        },
+        "headline": {
+          "font": "Ptilnarrow Medium Webfont"
+        },
+        "small-a": {
+          "font": "Heebo Light"
+        },
+        "name-1": {
+          "font": "Heebo Medium"
+        },
+        "small-5": {
+          "font": "Heebo Light"
+        },
+        "big-1": {
+          "font": "Heebo Medium"
+        },
+        "small-6": {
+          "font": "Heebo Light"
+        },
+        "big-2": {
+          "font": "Heebo Medium"
+        },
+        "small-7": {
+          "font": "Heebo Light"
+        },
+        "script-1": {
+          "y": 1227
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "White",
+      "note": "all text white, one hue",
+      "swatch": "#ffffff",
+      "set": {
+        "headline": {
+          "color": "#ffffff"
+        },
+        "script-1": {
+          "color": "#ffffff"
+        },
+        "small-1": {
+          "color": "#ffffff"
+        },
+        "small-2": {
+          "color": "#ffffff"
+        },
+        "small-3": {
+          "color": "#ffffff"
+        },
+        "script-0": {
+          "color": "#ffffff"
+        },
+        "name-1": {
+          "color": "#ffffff"
+        },
+        "small-5": {
+          "color": "#ffffff"
+        },
+        "big-1": {
+          "color": "#ffffff"
+        },
+        "small-6": {
+          "color": "#ffffff"
+        },
+        "big-2": {
+          "color": "#ffffff"
+        },
+        "english-2": {
+          "color": "#ffffff"
+        },
+        "small-7": {
+          "color": "#ffffff"
+        },
+        "small-a": {
+          "color": "#ffffff"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Warm cream",
+      "note": "all text warm cream from the gold border, one hue",
+      "swatch": "#f3e2bd",
+      "set": {
+        "headline": {
+          "color": "#f3e2bd"
+        },
+        "script-1": {
+          "color": "#f3e2bd"
+        },
+        "small-1": {
+          "color": "#f3e2bd"
+        },
+        "small-2": {
+          "color": "#f3e2bd"
+        },
+        "small-3": {
+          "color": "#f3e2bd"
+        },
+        "script-0": {
+          "color": "#f3e2bd"
+        },
+        "name-1": {
+          "color": "#f3e2bd"
+        },
+        "small-5": {
+          "color": "#f3e2bd"
+        },
+        "big-1": {
+          "color": "#f3e2bd"
+        },
+        "small-6": {
+          "color": "#f3e2bd"
+        },
+        "big-2": {
+          "color": "#f3e2bd"
+        },
+        "english-2": {
+          "color": "#f3e2bd"
+        },
+        "small-7": {
+          "color": "#f3e2bd"
+        },
+        "small-a": {
+          "color": "#f3e2bd"
+        }
+      }
+    }
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      40,
+      120,
+      510,
+      1300
+    ],
+    "block": [
+      [
+        755,
+        330,
+        975,
+        1065
+      ],
+      [
+        620,
+        805,
+        762,
+        985
+      ],
+      [
+        475,
+        1000,
+        858,
+        1150
+      ]
+    ],
+    "cx": 270
+  }
+}

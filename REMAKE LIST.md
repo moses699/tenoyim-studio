@@ -8,6 +8,6 @@ commit and push it, THEN start - so two chats never take the same card. Update t
 | tbs-055 | T22 | [CLAUDE-MAIN] | posted Dec 10 (Moshe: "I love it") | his layout + spacing (L137), our words/names/hall (L138); Lulav CLM / David Libre / Frank Sofer Bold signature |
 | tca-002 | (ID from Moshe) | [CLAUDE-PC] | fonts studied Dec 10, on hold | Chassan card (hanging tag); waiting for the font creator's heavy square sefer face - Moshe: "His is more square, ours is more roundy" |
 | tca-006 | TC1 | [CLAUDE-PC] | posted Dec 10, checker 89 (fixes in progress) | Chassan card, dark poster; the pen before the signing - Moshe: "I like the pen idea", "Beautiful all three put up on studio"; Karantina Light main + scribe / brush / pen / sefer options; Heebo ExtraBold name; David Libre body; our gold + cream |
-| bfm-006 | B28 | [CLAUDE-MAIN] | started Dec 10 | his layout: text column on the right over a dark photo, huge 2-line headline; fonts Yiddishkeit Bold / Carmela / David Libre |
+| bfm-006 | B28-B31 | [CLAUDE-MAIN] | posted Dec 11 (4 font versions, Moshe's Favorites) | his layout flipped: our whiskey bottle on the RIGHT, text on the left; B28 Horev, B29 Romm Vilna, B30 Karantina, B31 Ptilnarrow (L139-L142) |
 
-Reserved IDs: T21, T22, B25, B26, B27, B28 = [CLAUDE-MAIN]. TC1, TC2, TC3 (Chassan cards) = [CLAUDE-PC].
+Reserved IDs: T21, T22, B25, B26, B27, B28, B29, B30, B31 = [CLAUDE-MAIN]. TC1, TC2, TC3 (Chassan cards) = [CLAUDE-PC].

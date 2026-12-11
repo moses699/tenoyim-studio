@@ -1,0 +1,61 @@
+{
+ "id": "B29",
+ "machine": 40,
+ "eye": 56.0,
+ "total": 96.0,
+ "pass": true,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Nothing that matters is cut: bottle cork 170px from the top, tray and glass whole, all text inside. Only the wall crest, velvet and fringe run off the edges (setting)."
+  ],
+  "V2": [
+   9,
+   "Poster with the object on one side (P8), bottle 62% tall (over 60% by Moshe's 'taller' request, not deducted), glass + tray blend with it (L117). -0.5 AI filigree pattern on the lekach; -0.5 the carved crest sits right on the cork, at 390px the bottle grows into it (gate)."
+  ],
+  "V3": [
+   6,
+   "Poster, no card: the left text area is big, calm and dark, the column spans 12-86% of the height; nothing on the glass/tray (address 35-55px air from the tray rim)."
+  ],
+  "V4": [
+   5.5,
+   "Rich chassidish mahogany + burgundy as Moshe asked (L139), one family. -0.5 hot orange sheen on the panel edges and the moulding band behind the chassan line."
+  ],
+  "V5": [
+   9,
+   "Concept 5/5: l'chaim bronfen + lekach at the aufruf kiddush, held drink concept but Moshe's own direction written in idea + registry (L121.2/L136.5); shared picture of B28-B31 is Moshe's request. Originality 4/5: velvet with embroidered gold border/fringe + carved tisch-room panelling, nothing bolder; the idea has no 'ORIGINAL:' line (L88)."
+  ],
+  "V6": [
+   7,
+   "Phone: Romm Vilna headline reads at a glance, then father's name, day, shul; clear blocks. -1: name-1 (Romm 44, regular weight) ink 3056px = 0.84x the day line - fails L116/L136.1."
+  ],
+  "V7": [
+   6,
+   "White on a dark warm poster = his bfm-006 and C4; one hue, nothing pasted on. Warm cream (C2) is available as an option."
+  ],
+  "V8": [
+   5.5,
+   "Romm Vilna Title = classic sefer title, the best fit for a chassidish aufruf (L16 default). -0.5: name-1 in the headline face (L89.4)."
+  ]
+ },
+ "fixes": [
+  "[V6 L116/L136.1] name-1 in Frank Ruhl Libre Black ~50px so it out-inks the day line.",
+  "[V8 L89.4] name-1 out of the headline face (see above, one change fixes both).",
+  "[V5 L88] add the 'ORIGINAL:' line to the idea.",
+  "[V2 picture, re-gate] optional crest/lekach fix as in the gate.",
+  "[general] time line 32 -> 27 (3 tiers); the gap time -> father's name (133px) is the largest - even it with the other group gaps (~85px)."
+ ],
+ "rubric_gaps": [
+  "No rule for sibling font versions on one picture (B28-B31): V5/L51 had to be judged from the caller's note of Moshe's words.",
+  "M8/L116 do not say which line is 'the name' on a mechuten card (chassan line vs the inviting father at the bottom); this check used the chassan line (L136.1).",
+  "The rubric cannot tell when an owner-chosen font (Horev L89.6, Ptilnarrow L42) overrides a written ban; note the owner's word in the idea so the checker can see it."
+ ],
+ "not_checked": [
+  "His live category pages (only his bfm-006 local picture and the rule books 06/06b/06c/06d were used).",
+  "Hebrew date via check_text only (M1 passed)."
+ ],
+ "notes": "Owner's choices not deducted: shared picture, top three lines, father's name in Frank Ruhl Libre Bold, flipped bottle, no English date, P1-P4 font mixes. Picture gate /home/claude/rb28/gate_bottle.json 37.5 GO (L121.2).",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-11"
+}
