@@ -185,7 +185,7 @@
       "role": "name",
       "text": "ראזענבערג",
       "font": "Frank Ruhl Libre Black",
-      "size": 68,
+      "size": 65,
       "color": "#f1e6d0",
       "x": 756,
       "y": 1219,
@@ -230,6 +230,102 @@
         "headline": {
           "font": "Frank Ruhl Libre Black",
           "size": 178
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Shlomo Bold (wide classic)",
+      "note": "Wide classic sefer letters",
+      "swatch": "#f1e6d0",
+      "set": {
+        "big-0": {
+          "font": "Shlomo Bold",
+          "size": 153
+        },
+        "headline": {
+          "font": "Shlomo Bold",
+          "size": 145
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Noto Serif Hebrew Black (heavy sharp)",
+      "note": "Heavy and sharp",
+      "swatch": "#f1e6d0",
+      "set": {
+        "big-0": {
+          "font": "Noto Serif Hebrew Black",
+          "size": 154
+        },
+        "headline": {
+          "font": "Noto Serif Hebrew Black",
+          "size": 159
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "Keter YG Bold (soft classic)",
+      "note": "Soft classic",
+      "swatch": "#f1e6d0",
+      "set": {
+        "big-0": {
+          "font": "Keter YG Bold",
+          "size": 172
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 174
+        }
+      }
+    },
+    {
+      "id": "F7",
+      "label": "Suez One (thick modern)",
+      "note": "Thick modern",
+      "swatch": "#f1e6d0",
+      "set": {
+        "big-0": {
+          "font": "Suez One",
+          "size": 157
+        },
+        "headline": {
+          "font": "Suez One",
+          "size": 157
+        }
+      }
+    },
+    {
+      "id": "F8",
+      "label": "Drugulin CLM Bold (old print)",
+      "note": "Old print style",
+      "swatch": "#f1e6d0",
+      "set": {
+        "big-0": {
+          "font": "Drugulin CLM Bold",
+          "size": 188
+        },
+        "headline": {
+          "font": "Drugulin CLM Bold",
+          "size": 197
+        }
+      }
+    },
+    {
+      "id": "F9",
+      "label": "MZ Narrow 07 (tall tight)",
+      "note": "Tall and tight",
+      "swatch": "#f1e6d0",
+      "set": {
+        "big-0": {
+          "font": "MZ Narrow 07",
+          "size": 182
+        },
+        "headline": {
+          "font": "MZ Narrow 07",
+          "size": 166
         }
       }
     },
