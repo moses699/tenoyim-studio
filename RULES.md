@@ -753,3 +753,7 @@ L143 (Dec 11, Moshe on the BM3 bar mitzvah pictures: "Take away the talis becaus
   silver, carving) with the boy's new, modern-looking set (his i-104 is modern: calligraphy and clean shapes).
   (4) A text holder should not be a plain square frame: give it a shape or a detail (deckled edge, carved crest, a softly shaped
   gilt frame), and keep the holder straight and front-on (no tilt, no keystone).
+  (5) Moshe (Dec 11): "His [tefillin] is brand new ... Our [tefillin] looks old ... also old covers for the table. Same idea, but new.
+  It's like nice, make it clean." EVERYTHING in a bar mitzvah picture is BRAND NEW AND CLEAN: glossy tefillin with crisp square
+  edges, smooth glossy straps in a neat coil, crisp new velvet with no wear, creases or dust, bright polished silver. Put
+  "EVERYTHING IS BRAND NEW AND CLEAN" in every bar mitzvah prompt.

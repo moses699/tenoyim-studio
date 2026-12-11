@@ -17,6 +17,7 @@ if re.search(r'\barch', low) and re.search(r'stone ledge|stone plinth|plinth|out
 if re.search(r'seforim|sefer|siddur|chumash|gemara|tehillim', low) and re.search(r'(on top of|resting on|rests on|sits on|placed on|standing on|lies on|lying on) (top of )?(the |a )?(stack|seforim|sefer|books|siddur|chumash|gemara|tehillim)', re.sub(r'nothing (else )?on top of (the |them)?\w*', '', low)): bad.append('L113 nothing may rest ON seforim (bizayon seforim) - only another sefer')
 if re.search(r'tehillim|siddur|sefer|seforim|chumash|gemara|bentcher|machzor', low) and re.search(r'on the seat|on (a|the) (chair|cushion|bench seat)|seat of the chair', low) and not re.search(r'nothing on the seat|seat is empty', low): bad.append('L108 a sefer on a seat / cushion - never put seforim where people sit')
 if re.search(r'veil|sheet|cloth', low) and re.search(r'over the (top of the )?(arch|card)', low): bad.append('L100 cloth over an upright card = ghost/covered mirror')
+if 'bar mitzvah' in low and re.search(r'\b(tallis|talis|tallit)\b', low) and not neg(r'(tallis|talis|tallit)'): bad.append('L143 a bar mitzvah boy has no tallis')
 for need, why in [('no people', 'every prompt: no people'), ('no hands', 'every prompt: no hands'), ('no text', 'every prompt: no text'),
                   ('thickness', 'L93.1 card thickness'), ('shadow', 'L93.1 contact shadow'), ('saturation', 'L87 say low saturation')]:
     if need not in low: bad.append(f'missing "{need}" - {why}')
