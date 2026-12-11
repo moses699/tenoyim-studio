@@ -763,3 +763,7 @@ L143 (Dec 11, Moshe on the BM3 bar mitzvah pictures: "Take away the talis becaus
   (malchutjudaica.com classic collection, seen Dec 11): flat and square with a top zipper, black crushed velvet, a bold gold
   embroidered crown in the centre, a few small clear crystals, thin gold stripes down one side - NOT a drawstring pouch, not a
   soft old velvet bag with a thin vine border. Never a name or letters on it.
+  (7) Moshe (Dec 11, on the crown bag on every picture): "a lot of people use the leather. Let's get a mix from a few different
+  timeless bags." Do NOT give every design the same bag: vary it - black velvet with a gold crown and stripes; smooth black leather
+  with a debossed crown and gold foil line; navy quilted leather with a small gold metal crown; black pebbled leather with a gold
+  stitched border and a small gold plate - always new, square, crisp, no letters.
