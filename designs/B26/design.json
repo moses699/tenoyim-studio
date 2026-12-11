@@ -32,7 +32,7 @@
       "size": 202,
       "color": "#e0b56c",
       "x": 540,
-      "y": 317,
+      "y": 353,
       "align": "center",
       "line_height": 1
     },
@@ -44,7 +44,7 @@
       "size": 41,
       "color": "#f3e4cc",
       "x": 540,
-      "y": 468,
+      "y": 504,
       "align": "center",
       "line_height": 1,
       "letter_spacing": "8px"
@@ -57,7 +57,7 @@
       "size": 59,
       "color": "#f3e4cc",
       "x": 540,
-      "y": 554,
+      "y": 590,
       "align": "center",
       "line_height": 1
     },
@@ -69,7 +69,7 @@
       "size": 32,
       "color": "#e0b56c",
       "x": 540,
-      "y": 615,
+      "y": 651,
       "align": "center",
       "line_height": 1
     },
@@ -81,7 +81,7 @@
       "size": 71,
       "color": "#f3e4cc",
       "x": 540,
-      "y": 683,
+      "y": 719,
       "align": "center",
       "line_height": 1
     },
@@ -93,7 +93,7 @@
       "size": 35,
       "color": "#f3e4cc",
       "x": 540,
-      "y": 744,
+      "y": 780,
       "align": "center",
       "line_height": 1
     },
@@ -105,7 +105,7 @@
       "size": 51,
       "color": "#e0b56c",
       "x": 227,
-      "y": 914,
+      "y": 943,
       "align": "center",
       "line_height": 1
     },
@@ -117,7 +117,7 @@
       "size": 57,
       "color": "#f3e4cc",
       "x": 227,
-      "y": 986,
+      "y": 1015,
       "align": "center",
       "line_height": 1
     },
@@ -129,7 +129,7 @@
       "size": 61,
       "color": "#f3e4cc",
       "x": 227,
-      "y": 1056,
+      "y": 1084,
       "align": "center",
       "line_height": 1
     }
@@ -141,6 +141,30 @@
       "note": "Our heavy headline font",
       "swatch": "#e0b56c",
       "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "MZ Sefer 03 (heavy sefer)",
+      "note": "Heavy sefer letters",
+      "swatch": "#e0b56c",
+      "set": {
+        "headline": {
+          "font": "MZ Sefer 03",
+          "size": 156
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Frank Ruhl Libre Black (classic)",
+      "note": "Classic heavy serif",
+      "swatch": "#e0b56c",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 190
+        }
+      }
     },
     {
       "id": "C1",
@@ -215,6 +239,120 @@
         },
         "name-2": {
           "color": "#f3e4cc"
+        }
+      }
+    },
+    {
+      "id": "C3",
+      "label": "Bright gold word",
+      "note": "Bright gold word",
+      "swatch": "#ffd36e",
+      "set": {
+        "headline": {
+          "color": "#ffd36e"
+        },
+        "big-1": {
+          "color": "#f3e4cc"
+        },
+        "big-2": {
+          "color": "#f3e4cc"
+        },
+        "big-3": {
+          "color": "#f3e4cc"
+        },
+        "big-4": {
+          "color": "#f3e4cc"
+        },
+        "english-1": {
+          "color": "#f3e4cc"
+        },
+        "name-1": {
+          "color": "#f3e4cc"
+        },
+        "name-2": {
+          "color": "#f3e4cc"
+        },
+        "small-1": {
+          "color": "#ffd36e"
+        },
+        "big-5": {
+          "color": "#ffd36e"
+        }
+      }
+    },
+    {
+      "id": "C4",
+      "label": "Copper word",
+      "note": "Copper word",
+      "swatch": "#f0a868",
+      "set": {
+        "headline": {
+          "color": "#f0a868"
+        },
+        "big-1": {
+          "color": "#f3e4cc"
+        },
+        "big-2": {
+          "color": "#f3e4cc"
+        },
+        "big-3": {
+          "color": "#f3e4cc"
+        },
+        "big-4": {
+          "color": "#f3e4cc"
+        },
+        "english-1": {
+          "color": "#f3e4cc"
+        },
+        "name-1": {
+          "color": "#f3e4cc"
+        },
+        "name-2": {
+          "color": "#f3e4cc"
+        },
+        "small-1": {
+          "color": "#f0a868"
+        },
+        "big-5": {
+          "color": "#f0a868"
+        }
+      }
+    },
+    {
+      "id": "C5",
+      "label": "White word, gold lines",
+      "note": "White word, gold lines",
+      "swatch": "#fff6e0",
+      "set": {
+        "headline": {
+          "color": "#fff6e0"
+        },
+        "big-1": {
+          "color": "#e0b56c"
+        },
+        "big-2": {
+          "color": "#e0b56c"
+        },
+        "big-3": {
+          "color": "#e0b56c"
+        },
+        "big-4": {
+          "color": "#e0b56c"
+        },
+        "english-1": {
+          "color": "#e0b56c"
+        },
+        "name-1": {
+          "color": "#e0b56c"
+        },
+        "name-2": {
+          "color": "#e0b56c"
+        },
+        "small-1": {
+          "color": "#fff6e0"
+        },
+        "big-5": {
+          "color": "#fff6e0"
         }
       }
     }

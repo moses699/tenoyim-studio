@@ -228,6 +228,38 @@
       "set": {}
     },
     {
+      "id": "F2",
+      "label": "MZ Sefer 03 (heavy sefer)",
+      "note": "Heavy sefer letters",
+      "swatch": "#2b1d16",
+      "set": {
+        "big-0": {
+          "font": "MZ Sefer 03",
+          "size": 135
+        },
+        "headline": {
+          "font": "MZ Sefer 03",
+          "size": 126
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Frank Ruhl Libre Black (classic)",
+      "note": "Classic heavy serif",
+      "swatch": "#2b1d16",
+      "set": {
+        "big-0": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 162
+        },
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 159
+        }
+      }
+    },
+    {
       "id": "C1",
       "label": "Dark walnut",
       "note": "Dark walnut",
