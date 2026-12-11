@@ -17,3 +17,15 @@ def stack_block(lines, nf, x, top, bottom, gin=12, gap=None, align='center'):
             l['x'] = x; l['y'] = round(yy + _h(l, nf) / 2); yy += _h(l, nf) + gin; out.append(l)
         y += H + g_gap
     return out
+
+
+def place_his(lines, his_cy, top, bottom, his_top=None, his_bottom=None):
+    """L137: put our lines at HIS vertical rhythm. his_cy[i] = his centre y (any unit, e.g. from read_card.js) of lines[i]
+    (a flat list in reading order). His first..last centres are mapped linearly onto top..bottom (our px). No 'grp' keys
+    are set, so build.py keeps these positions (it still reports overlaps)."""
+    a = his_top if his_top is not None else min(his_cy)
+    b = his_bottom if his_bottom is not None else max(his_cy)
+    k = (bottom - top) / float(b - a)
+    for l, cy in zip(lines, his_cy):
+        l['y'] = round(top + (cy - a) * k)
+    return lines

@@ -692,3 +692,17 @@ L136 (Dec 10, Moshe on tcs-025 -> T21 and tbs-055 -> T22, by voice: "same layout
   words for him. We'll do the change later"). (4) PICTURE: our own picture by all our rules; HIS holder idea may inspire (Moshe on
   tbs-055: "look at his stone ... so original ... the two pillars") but never his material+shape+framing together (L80).
   (5) Moshe's own approval of a flower/holder picture for this series counts under L121.2 (T21 roses: "I love it", "It's amazing").
+
+L137 (Dec 10, Moshe on the T22 draft next to his tbs-055: "look how different it is. When after the words לבוא ולקחת חבל, he
+  has some space. It looks a little stuffed up ... his is a little taller ... much more read easily", "study well his spacing between
+  what and what", "I like the fact that you didn't copy the word for word and you kept the layout, but keep the layout that he has
+  with these fonts", "this got to be added as a rule for the future"): in a his-layout remake (L136) keep HIS VERTICAL RHYTHM, not
+  only his line order. (1) Measure every line's centre and size from his text layer (tools/fontmatch/read_card.js) and place our
+  lines at his centres, scaled linearly from his first to his last line onto our text area (tools/remake/side.py place_his) -
+  never squeeze his text into a short box with the builder's even reflow. (2) His rhythm (tbs-055, in our 1080x1440 px): small
+  lines 1.45-1.5x their size apart; the couple block tight; a BIG air after the headline (~55px of clear space) and before the
+  family signature (~85px); the day block, the hall and the time each separated by ~45px of clear space. (3) His text spans about
+  70% of the picture height (15% to 85%): the holder must be tall enough for that - ask for a taller holder before shrinking or
+  crowding the text. (4) The family signature is big (~0.6 of the headline) and easy to read; until our calligraphy font exists use
+  a clear, tall face, never a thin scribbly handwriting (Moshe did not like MZ Ktav on T22). (5) Keep the wording our own
+  (mixed from his other cards, L136.3) - Moshe likes that it is not word for word.
