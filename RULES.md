@@ -725,3 +725,8 @@ L139 (Dec 11, Moshe on the B28 kiddush picture: "Nah", "when you give me images,
   silver, cut crystal, warm low light, fullness - things you see on a chassidish Shabbos table and in a rebbe's house. When his
   card uses a drink (whiskey, bronfen), use a drink - a premium unlabelled bottle - in our own set-up. Ask in every picture prompt
   for this chassidish richness, and drop an idea that only works as a modern still life.
+
+L140 (Dec 11, Moshe on the B28 draft: "I don't want the decanter", "You have to put it in one page ... one next to each other. His
+  and ours."): (1) every his-layout draft we show Moshe is ONE picture with HIS card and OURS side by side, same height, labelled
+  (tools/sidebyside.py; his picture stays local, never committed). (2) When his card shows a drink bottle and Moshe asks for a
+  bottle, use a real BOTTLE (glass bottle with a cork or cap, no label), not a crystal decanter.
