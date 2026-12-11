@@ -743,3 +743,13 @@ L141 (Dec 11, Moshe on the B28 draft: "Its too close lets flip whiskey bottle on
 L142 (Dec 11, Moshe on B28: "Remove english date so there is more space let his space"): on a his-layout remake, when HIS card has
   no English date, leave ours out too and use the room for his spacing. check_text no longer requires the English bavarfen date
   (the Hebrew date and parsha are still required).
+
+L143 (Dec 11, Moshe on the BM3 bar mitzvah pictures: "Take away the talis because a bar mitzvah boy does not have a talit. Please
+  create this as a rule and understanding"; "the tefillin bag is an old tefillin bag. We're talking about Bar Mitzvah boy"):
+  (1) BAR MITZVAH: NO TALLIS anywhere in the picture (in our chassidish world a boy wears a tallis only after his wedding). The
+  hero is the boy's NEW tefillin. (2) The tefillin bag is the boy's NEW bag: small and crisp, like today's bar mitzvah sets
+  (e.g. malchutjudaica.com "classic collection": black or grey velvet with gold or silver embroidery; only an example, other
+  makers are fine), never an old, worn or big bag, never with letters. (3) Mix: traditional chassidish setting (mahogany, velvet,
+  silver, carving) with the boy's new, modern-looking set (his i-104 is modern: calligraphy and clean shapes).
+  (4) A text holder should not be a plain square frame: give it a shape or a detail (deckled edge, carved crest, a softly shaped
+  gilt frame), and keep the holder straight and front-on (no tilt, no keystone).
