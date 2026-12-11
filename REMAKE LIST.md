@@ -7,6 +7,6 @@ commit and push it, THEN start - so two chats never take the same card. Update t
 | tcs-025 | T21 | [CLAUDE-MAIN] | posted Dec 10, checker 97 PASS | Keter YG Bold / Hadassah Bold / David Libre; our roses picture; opening mixed from tbs-037 + tcs-001 |
 | tbs-055 | T22 | [CLAUDE-MAIN] | posted Dec 10 (Moshe: "I love it") | his layout + spacing (L137), our words/names/hall (L138); Lulav CLM / David Libre / Frank Sofer Bold signature |
 | tca-002 | (ID from Moshe) | [CLAUDE-PC] | fonts studied Dec 10, on hold | Chassan card (hanging tag); waiting for the font creator's heavy square sefer face - Moshe: "His is more square, ours is more roundy" |
-| tca-006 | (ID from Moshe) | [CLAUDE-PC] | started Dec 10 (picture) | Chassan card, dark poster; concept: the pen that signs the tenoyim - Moshe: "I like the pen idea"; tall thin headline + signature script waiting for the font creator |
+| tca-006 | TC1 | [CLAUDE-PC] | posted Dec 10, checker 89 (fixes in progress) | Chassan card, dark poster; the pen before the signing - Moshe: "I like the pen idea", "Beautiful all three put up on studio"; Karantina Light main + scribe / brush / pen / sefer options; Heebo ExtraBold name; David Libre body; our gold + cream |
 
-Reserved IDs: T21, T22, B25, B26, B27 = [CLAUDE-MAIN].
+Reserved IDs: T21, T22, B25, B26, B27 = [CLAUDE-MAIN]. TC1, TC2, TC3 (Chassan cards) = [CLAUDE-PC].

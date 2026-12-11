@@ -9,17 +9,17 @@
   ],
   "background": "designs/TC1/background.jpg",
   "competitor_link": "https://ihopetoseeyou.com/card/tca-006",
-  "idea": "THE PEN BEFORE THE SIGNING (poster, no card; a Chassan card - the chassan himself invites). One heavy claret-lacquer fountain pen with gold bands and a gold nib, alone, in an extreme close-up from the lower right on a diagonal, on dark glossy ebony; along the bottom the blank deckled parchment of the tenoyim waiting to be signed, with one plain pool of claret sealing wax; one warm lamp. ORIGINAL: one round drop of ink on the nib tip catching the lamp, and the pen's gold bands mirrored in the ebony - none of his tenoyim cards has a pen. Moshe, Dec 10, shown the idea in words (L32): \"I like the pen idea\" - his word for a second, clearly different picture of the signing icon (L121.2; E1 has the shtar with two quills in a light scene). HIS-LAYOUT REMAKE (L136-L138) of his tca-006, measured by an independent helper: the big word 59% of the card width with its left edge on the details column (x 229) and its bottom at 38.5% of the height, the details in a flush-left column, a thin double frame (insets 65 / 97 px). Moshe on the drafts: \"We can't copy the same colors as him\" (ours: gold from the pen's bands, cream from the parchment), \"The calligraphy cannot go into there. It's not going to be able to be read\" (the name in clear heavy letters, clear of the pen), \"Look at his, how big his word is\" (word enlarged 1.6x to his measure), \"need to look a little different ... Fonts, we have to come up with some idea\" (the big word looks written by the pen: scribe-pen / brush letters instead of his thin modern word), then: \"Beautiful all three put up on studio\". Words are our own (L138): a new opening line, a different hall (one he uses on tca-005), made-up names, our sample date. Main Karantina Light (tall thin, his proportions; Frank Sofer led T18 and Lulav T20/T22, T13); options: Frank Sofer Bold scribe pen, Lulav CLM brush, Makabi YG pen, Frank Ruhl Libre Black; name Heebo ExtraBold; body David Libre.",
+  "idea": "THE PEN BEFORE THE SIGNING (poster, no card; a Chassan card - the chassan himself invites). One heavy claret-lacquer fountain pen with gold bands and a gold nib, alone, in an extreme close-up from the lower right on a diagonal, on dark glossy ebony; along the bottom the blank deckled parchment of the tenoyim waiting to be signed, with one plain pool of claret sealing wax; one warm lamp. ORIGINAL: one round drop of ink on the nib tip catching the lamp, and the pen's gold bands mirrored in the ebony - none of his tenoyim cards has a pen. Moshe, Dec 10, shown the idea in words (L32): \"I like the pen idea\" - his word for a second, clearly different picture of the signing icon (L121.2; E1 has the shtar with two quills in a light scene). HIS-LAYOUT REMAKE (L136-L138) of his tca-006, measured by an independent helper: the big word 59% of the card width with its left edge on the details column (x 229) and its bottom at 38.5% of the height, the details in a flush-left column, a thin double frame (insets 65 / 97 px; ours is open at the bottom and fades out before the pen and the parchment). Moshe on the drafts: \"We can't copy the same colors as him\" (ours: gold from the pen's bands, cream from the parchment), \"The calligraphy cannot go into there. It's not going to be able to be read\" (the name in clear heavy letters, clear of the pen), \"Look at his, how big his word is\" (word enlarged 1.6x to his measure), \"need to look a little different ... Fonts, we have to come up with some idea\" (the big word looks written by the pen: scribe-pen / brush letters instead of his thin modern word), then: \"Beautiful all three put up on studio\". Words are our own (L138): a new opening line, a different hall (one he uses on tca-005), made-up names, our sample date. Main Karantina Light (tall thin, his proportions; Frank Sofer led T18 and Lulav T20/T22, T13); options: Frank Sofer Bold scribe pen, Lulav CLM brush, Frank Ruhl Libre Black; name Heebo ExtraBold; body David Libre.",
   "ornaments": [],
   "lines": [
     {
       "id": "small-1",
       "role": "small",
-      "text": "מיט גרויס שמחה לאד איך דיך איין זיך משתתף צו זיין אין מיין שמחת",
+      "text": "מיט גרויס פרייד לאד איך דיך איין זיך משתתף צו זיין אין מיין שמחת",
       "font": "David Libre Medium",
-      "size": 23,
+      "size": 26,
       "color": "#f3e2c2",
-      "x": 510,
+      "x": 540,
       "y": 178
     },
     {
@@ -27,11 +27,12 @@
       "role": "headline",
       "text": "תנאים",
       "font": "Karantina Light",
-      "size": 512,
+      "size": 513,
       "color": "#e3ad66",
-      "x": 510,
+      "x": 546,
       "y": 374,
       "line_height": 0.9,
+      "letter_spacing": 14,
       "col": 1
     },
     {
@@ -140,14 +141,14 @@
       "swatch": "#e3ad66",
       "set": {
         "small-1": {
-          "y": 306,
+          "y": 322,
           "x": 549
         },
         "headline": {
           "font": "Frank Sofer Bold",
-          "size": 303,
-          "y": 495,
-          "x": 546
+          "size": 276,
+          "y": 499,
+          "x": 553
         }
       }
     },
@@ -158,50 +159,32 @@
       "swatch": "#e3ad66",
       "set": {
         "small-1": {
-          "y": 326,
-          "x": 549
+          "y": 339,
+          "x": 548
         },
         "headline": {
           "font": "Lulav CLM",
-          "size": 217,
-          "y": 480,
-          "x": 545
+          "size": 198,
+          "y": 485,
+          "x": 552
         }
       }
     },
     {
       "id": "F4",
-      "label": "Makabi YG (calligraphic pen)",
-      "note": "Calligraphic pen word",
-      "swatch": "#e3ad66",
-      "set": {
-        "small-1": {
-          "y": 329,
-          "x": 550
-        },
-        "headline": {
-          "font": "Makabi YG",
-          "size": 216,
-          "y": 443,
-          "x": 548
-        }
-      }
-    },
-    {
-      "id": "F5",
       "label": "Frank Ruhl Libre Black (heavy sefer)",
       "note": "Heavy sefer word",
       "swatch": "#e3ad66",
       "set": {
         "small-1": {
-          "y": 310,
+          "y": 326,
           "x": 549
         },
         "headline": {
           "font": "Frank Ruhl Libre Black",
-          "size": 283,
-          "y": 463,
-          "x": 551
+          "size": 258,
+          "y": 471,
+          "x": 558
         }
       }
     },
@@ -287,9 +270,9 @@
     "shape": [
       "rect",
       110,
-      150,
+      155,
       970,
-      990
+      985
     ],
     "block": [
       [
