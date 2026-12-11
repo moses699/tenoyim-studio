@@ -472,6 +472,279 @@
           "color": "#4a1420"
         }
       }
+    },
+    {
+      "id": "G1",
+      "label": "Background: Deep navy blue",
+      "note": "Same board and words on a different background colour",
+      "swatch": "#14233f",
+      "set": {
+        "small-1": {
+          "color": "#e0b56c"
+        },
+        "small-2": {
+          "color": "#f3e6cf"
+        },
+        "small-3": {
+          "color": "#f3e6cf"
+        },
+        "small-4": {
+          "color": "#f3e6cf"
+        },
+        "small-5": {
+          "color": "#f3e6cf"
+        },
+        "big-0": {
+          "font": "Keter YG Bold",
+          "size": 164,
+          "color": "#f3e6cf"
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 164,
+          "color": "#f3e6cf"
+        },
+        "big-1": {
+          "color": "#e0b56c"
+        },
+        "small-6": {
+          "color": "#f3e6cf"
+        },
+        "big-2": {
+          "color": "#f3e6cf"
+        },
+        "small-7": {
+          "color": "#f3e6cf"
+        },
+        "big-3": {
+          "color": "#f3e6cf"
+        },
+        "english-1": {
+          "color": "#f3e6cf"
+        },
+        "small-8": {
+          "color": "#e0b56c"
+        },
+        "small-9": {
+          "color": "#e0b56c"
+        },
+        "name-1": {
+          "color": "#f3e6cf"
+        },
+        "name-2": {
+          "color": "#f3e6cf"
+        }
+      },
+      "background": "designs/B25/bg_navy.jpg"
+    },
+    {
+      "id": "G2",
+      "label": "Background: Charcoal black",
+      "note": "Same board and words on a different background colour",
+      "swatch": "#1d1c1b",
+      "set": {
+        "small-1": {
+          "color": "#e0b56c"
+        },
+        "small-2": {
+          "color": "#f3e6cf"
+        },
+        "small-3": {
+          "color": "#f3e6cf"
+        },
+        "small-4": {
+          "color": "#f3e6cf"
+        },
+        "small-5": {
+          "color": "#f3e6cf"
+        },
+        "big-0": {
+          "font": "Keter YG Bold",
+          "size": 164,
+          "color": "#f3e6cf"
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 164,
+          "color": "#f3e6cf"
+        },
+        "big-1": {
+          "color": "#e0b56c"
+        },
+        "small-6": {
+          "color": "#f3e6cf"
+        },
+        "big-2": {
+          "color": "#f3e6cf"
+        },
+        "small-7": {
+          "color": "#f3e6cf"
+        },
+        "big-3": {
+          "color": "#f3e6cf"
+        },
+        "english-1": {
+          "color": "#f3e6cf"
+        },
+        "small-8": {
+          "color": "#e0b56c"
+        },
+        "small-9": {
+          "color": "#e0b56c"
+        },
+        "name-1": {
+          "color": "#f3e6cf"
+        },
+        "name-2": {
+          "color": "#f3e6cf"
+        }
+      },
+      "background": "designs/B25/bg_charcoal.jpg"
+    },
+    {
+      "id": "G3",
+      "label": "Background: Dark teal",
+      "note": "Same board and words on a different background colour",
+      "swatch": "#0f3b3d",
+      "set": {
+        "small-1": {
+          "color": "#e3bd7a"
+        },
+        "small-2": {
+          "color": "#f3e6cf"
+        },
+        "small-3": {
+          "color": "#f3e6cf"
+        },
+        "small-4": {
+          "color": "#f3e6cf"
+        },
+        "small-5": {
+          "color": "#f3e6cf"
+        },
+        "big-0": {
+          "font": "Keter YG Bold",
+          "size": 164,
+          "color": "#f3e6cf"
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 164,
+          "color": "#f3e6cf"
+        },
+        "big-1": {
+          "color": "#e3bd7a"
+        },
+        "small-6": {
+          "color": "#f3e6cf"
+        },
+        "big-2": {
+          "color": "#f3e6cf"
+        },
+        "small-7": {
+          "color": "#f3e6cf"
+        },
+        "big-3": {
+          "color": "#f3e6cf"
+        },
+        "english-1": {
+          "color": "#f3e6cf"
+        },
+        "small-8": {
+          "color": "#e3bd7a"
+        },
+        "small-9": {
+          "color": "#e3bd7a"
+        },
+        "name-1": {
+          "color": "#f3e6cf"
+        },
+        "name-2": {
+          "color": "#f3e6cf"
+        }
+      },
+      "background": "designs/B25/bg_teal.jpg"
+    },
+    {
+      "id": "G4",
+      "label": "Background: Plum",
+      "note": "Same board and words on a different background colour",
+      "swatch": "#3a1836",
+      "set": {
+        "small-1": {
+          "color": "#e0b56c"
+        },
+        "small-2": {
+          "color": "#f3e6cf"
+        },
+        "small-3": {
+          "color": "#f3e6cf"
+        },
+        "small-4": {
+          "color": "#f3e6cf"
+        },
+        "small-5": {
+          "color": "#f3e6cf"
+        },
+        "big-0": {
+          "font": "Keter YG Bold",
+          "size": 164,
+          "color": "#f3e6cf"
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 164,
+          "color": "#f3e6cf"
+        },
+        "big-1": {
+          "color": "#e0b56c"
+        },
+        "small-6": {
+          "color": "#f3e6cf"
+        },
+        "big-2": {
+          "color": "#f3e6cf"
+        },
+        "small-7": {
+          "color": "#f3e6cf"
+        },
+        "big-3": {
+          "color": "#f3e6cf"
+        },
+        "english-1": {
+          "color": "#f3e6cf"
+        },
+        "small-8": {
+          "color": "#e0b56c"
+        },
+        "small-9": {
+          "color": "#e0b56c"
+        },
+        "name-1": {
+          "color": "#f3e6cf"
+        },
+        "name-2": {
+          "color": "#f3e6cf"
+        }
+      },
+      "background": "designs/B25/bg_plum.jpg"
+    },
+    {
+      "id": "G5",
+      "label": "Background: Clean bright white",
+      "note": "Same board and words on a different background colour",
+      "swatch": "#fbf8f2",
+      "set": {
+        "big-0": {
+          "font": "Keter YG Bold",
+          "size": 164
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 164
+        }
+      },
+      "background": "designs/B25/bg_white.jpg"
     }
   ],
   "kind": "poster",

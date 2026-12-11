@@ -205,6 +205,7 @@ function withOption(d, opt) {
   if (!opt || !opt.set) return d;
   const c = JSON.parse(JSON.stringify(d));
   c.lines.forEach(L => Object.assign(L, opt.set[L.id] || {}, opt.set['*'] || {}));
+  if (opt.background) c.background = opt.background;   // an option may also swap the picture (Moshe Dec 11: all background colours under one card)
   return c;
 }
 
