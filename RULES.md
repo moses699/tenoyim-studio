@@ -784,3 +784,12 @@ L145 (Dec 11, Moshe on BM3-BM9: "think about the coloring in reference to the ba
   So on a light card: pick the deep colour of the bag / velvet / wall in OUR picture (navy, burgundy, bottle green, charcoal),
   dark enough for strong contrast (check_text >= 4.5), and use it for all the text; a second colour only if he does it on that
   kind of card. Never default to one plain black on every design. See rulebooks/12 Font colours.md.
+
+L146 (Dec 11, Moshe on BM3: "you're mixing modern and traditional because the furniture is traditional, font is modern, the
+  [tefillin] bag is also a little between ... it has to click"; "We need to use a mix of fonts ... The top, bar mitzvah, maybe we
+  find something different or more like bold ... I'll pick and choose"): the FONTS MUST MATCH THE PICTURE'S STYLE. Traditional
+  scene (carved wood, gilt, velvet, silver) -> classic Hebrew fonts (Keter YG, Romm Vilna, Hadassah, MZ Heavy, Horev, sofer/stam)
+  with Frank Ruhl / David lines; modern scene (marble, brass, studio, plain walls) -> modern sans (Heebo, Assistant, Karantina,
+  IBM Plex, Rubik) or a modern serif (Suez One). The headline may be BOLD even when his is thin. Never show one font set only:
+  make several mixes per design (headline + lines + a different script for the name) and let Moshe pick. Check every script
+  font has the letters (Ktavbold has NO Hebrew; Lulav CLM has no ״ - write נ"י).
