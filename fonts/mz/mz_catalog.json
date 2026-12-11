@@ -6245,5 +6245,150 @@
    "light-modern"
   ],
   "batch": "batch7"
+ },
+ {
+  "name": "MZ Heavy 28",
+  "file": "MZ-Heavy-28.ttf",
+  "variant": "a: closest to his",
+  "kind": "heavy Frank sefer display (PublicoBanner type), new curved letter set",
+  "jobs": [
+   "headline",
+   "bold key lines",
+   "names"
+  ],
+  "judge": 88.4,
+  "judge2": 91.0,
+  "letters_flagged": [],
+  "hebrew_copy_check": "CLEAR",
+  "copy_reasons": [],
+  "numbers_english_copy_check": "CLEAR",
+  "independent_shape_check": 63.8,
+  "width_em": {
+   "אויפרוף": 2.921,
+   "תנאים": 2.47
+  },
+  "characters": 121,
+  "note": "letters drawn 1.157x the usual MZ size, so at the same px size it matches his letter height",
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "made": "Dec 10 2026, MZ font creator (our own strokes, new hand-drawn frankh letter set), studio request: PublicoBanner type (tca-002)"
+ },
+ {
+  "name": "MZ Heavy 29",
+  "file": "MZ-Heavy-29.ttf",
+  "variant": "b: a little wider",
+  "kind": "heavy Frank sefer display (PublicoBanner type), new curved letter set",
+  "jobs": [
+   "headline",
+   "bold key lines",
+   "names"
+  ],
+  "judge": 93.1,
+  "judge2": 93.1,
+  "letters_flagged": [],
+  "hebrew_copy_check": "CLEAR",
+  "copy_reasons": [],
+  "numbers_english_copy_check": "CLEAR",
+  "independent_shape_check": 58.5,
+  "width_em": {
+   "אויפרוף": 3.103,
+   "תנאים": 2.622
+  },
+  "characters": 121,
+  "note": "letters drawn 1.157x the usual MZ size, so at the same px size it matches his letter height",
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "made": "Dec 10 2026, MZ font creator (our own strokes, new hand-drawn frankh letter set), studio request: PublicoBanner type (tca-002)"
+ },
+ {
+  "name": "MZ Heavy 30",
+  "file": "MZ-Heavy-30.ttf",
+  "variant": "c: a little narrower",
+  "kind": "heavy Frank sefer display (PublicoBanner type), new curved letter set",
+  "jobs": [
+   "headline",
+   "bold key lines",
+   "names"
+  ],
+  "judge": 90.5,
+  "judge2": 90.5,
+  "letters_flagged": [],
+  "hebrew_copy_check": "CLEAR",
+  "copy_reasons": [],
+  "numbers_english_copy_check": "CLEAR",
+  "independent_shape_check": 63.6,
+  "width_em": {
+   "אויפרוף": 2.749,
+   "תנאים": 2.31
+  },
+  "characters": 121,
+  "note": "letters drawn 1.157x the usual MZ size, so at the same px size it matches his letter height",
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "made": "Dec 10 2026, MZ font creator (our own strokes, new hand-drawn frankh letter set), studio request: PublicoBanner type (tca-002)"
+ },
+ {
+  "name": "MZ Heavy 31",
+  "file": "MZ-Heavy-31.ttf",
+  "variant": "d: heavier",
+  "kind": "heavy Frank sefer display (PublicoBanner type), new curved letter set",
+  "jobs": [
+   "headline",
+   "bold key lines",
+   "names"
+  ],
+  "judge": 82.5,
+  "judge2": 86.6,
+  "letters_flagged": [],
+  "hebrew_copy_check": "CLEAR",
+  "copy_reasons": [],
+  "numbers_english_copy_check": "CLEAR",
+  "independent_shape_check": 60.7,
+  "width_em": {
+   "אויפרוף": 2.952,
+   "תנאים": 2.524
+  },
+  "characters": 121,
+  "note": "letters drawn 1.157x the usual MZ size, so at the same px size it matches his letter height",
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "made": "Dec 10 2026, MZ font creator (our own strokes, new hand-drawn frankh letter set), studio request: PublicoBanner type (tca-002)"
+ },
+ {
+  "name": "MZ Heavy 32",
+  "file": "MZ-Heavy-32.ttf",
+  "variant": "e: own idea - long thorns",
+  "kind": "heavy Frank sefer display (PublicoBanner type), new curved letter set",
+  "jobs": [
+   "headline",
+   "bold key lines",
+   "names"
+  ],
+  "judge": 85.3,
+  "judge2": 82.4,
+  "letters_flagged": [],
+  "hebrew_copy_check": "CLEAR",
+  "copy_reasons": [],
+  "numbers_english_copy_check": "CLEAR",
+  "independent_shape_check": 58.5,
+  "width_em": {
+   "אויפרוף": 2.979,
+   "תנאים": 2.511
+  },
+  "characters": 121,
+  "note": "letters drawn 1.157x the usual MZ size, so at the same px size it matches his letter height",
+  "pairs_with_kinds": [
+   "light-modern",
+   "script"
+  ],
+  "made": "Dec 10 2026, MZ font creator (our own strokes, new hand-drawn frankh letter set), studio request: PublicoBanner type (tca-002)"
  }
 ]
