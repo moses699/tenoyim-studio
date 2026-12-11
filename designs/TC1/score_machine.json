@@ -1,0 +1,18 @@
+{
+ "id": "TC1",
+ "machine": 36,
+ "of": 40,
+ "points": {
+  "M1 gate": 8,
+  "M2 options": 3,
+  "M3 centred": 3,
+  "M4 inside + clear of prop": 8,
+  "M5 no overlaps": 6,
+  "M6 fills the card": 4,
+  "M7 colour discipline": 4,
+  "M8 size tiers": 0
+ },
+ "lost": [
+  "mid lines are 0.09 of the headline (want 0.26-0.40, S1)"
+ ]
+}
