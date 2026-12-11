@@ -1,0 +1,312 @@
+{
+  "id": "BM8-5",
+  "title": "BM8-5 Bar Mitzvah - The Navy Studio (Rubik Bold)",
+  "status": "new",
+  "category": "bar-mitzvah",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/BM8-5/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/i-104",
+  "idea": "FONT SAMPLE 5 of 6 for BM8 (Moshe Dec 11: \"Put each design on its own separate in the studio so we can pick the best option\"). HIS i-104 text layout on our own picture, flipped (L136, L141); modern fonts for a modern scene (L146): headline Rubik Bold, lines Rubik, boy's name MZ Brush 01. ORIGINAL: our own room, holder and new tefillin bag (his is a torn parchment on black with gold filigree, tefillin lower right). Bar mitzvah rules L143 (no tallis, new glossy tefillin, modern bag in the picture's colour). Colour L145: all text deep navy (navy from the studio and the quilted bag).",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בשבח והודאה להשי״ת על כל הטוב",
+      "font": "Rubik Light",
+      "size": 24,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 184,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "הננו מתכבדים להזמין את קרובינו ומכרינו",
+      "font": "Rubik Light",
+      "size": 24,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 210,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "להשתתף בשמחת",
+      "font": "Rubik Light",
+      "size": 24,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 240,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "בר\nמצוה",
+      "font": "Rubik Bold",
+      "size": 158,
+      "color": "#1b2a4e",
+      "line_height": 0.9,
+      "x": 695,
+      "y": 396,
+      "align": "center"
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "של בננו היקר",
+      "font": "Rubik Light",
+      "size": 24,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 568,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "name",
+      "text": "יוסף מאיר נ״י",
+      "font": "MZ Brush 01",
+      "size": 64,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 597,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "שתתקיים אי״ה",
+      "font": "Rubik Light",
+      "size": 24,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 673,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "ביום ד׳ פרשת ויגש",
+      "font": "Rubik Medium",
+      "size": 42,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 705,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "ו׳ טבת תשפ״ז",
+      "font": "Rubik Light",
+      "size": 26,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 735,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "באולם בית שלמה",
+      "font": "Rubik Medium",
+      "size": 42,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 797,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1820 50th Street",
+      "font": "Frank Ruhl Libre Medium",
+      "size": 27,
+      "color": "#1b2a4e",
+      "dir": "ltr",
+      "x": 695,
+      "y": 831,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "בשעה 7:30",
+      "font": "Rubik Medium",
+      "size": 30,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 888,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-8",
+      "role": "small",
+      "text": "המצפה לקבל פניכם",
+      "font": "Rubik Light",
+      "size": 24,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 947,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "name",
+      "text": "יעקב צבי ורחל גרינוואלד",
+      "font": "Rubik Medium",
+      "size": 34,
+      "color": "#1b2a4e",
+      "x": 695,
+      "y": 980,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Rubik Bold + Rubik + MZ Brush 01",
+      "note": "Font mix 5",
+      "swatch": "#1b2a4e",
+      "set": {}
+    },
+    {
+      "id": "C1",
+      "label": "Deep navy",
+      "note": "navy from the studio and the quilted bag, one hue",
+      "swatch": "#1b2a4e",
+      "set": {
+        "headline": {
+          "color": "#1b2a4e"
+        },
+        "small-1": {
+          "color": "#1b2a4e"
+        },
+        "small-2": {
+          "color": "#1b2a4e"
+        },
+        "small-3": {
+          "color": "#1b2a4e"
+        },
+        "small-4": {
+          "color": "#1b2a4e"
+        },
+        "name-1": {
+          "color": "#1b2a4e"
+        },
+        "small-5": {
+          "color": "#1b2a4e"
+        },
+        "big-1": {
+          "color": "#1b2a4e"
+        },
+        "small-6": {
+          "color": "#1b2a4e"
+        },
+        "big-2": {
+          "color": "#1b2a4e"
+        },
+        "english-1": {
+          "color": "#1b2a4e"
+        },
+        "small-7": {
+          "color": "#1b2a4e"
+        },
+        "small-8": {
+          "color": "#1b2a4e"
+        },
+        "name-2": {
+          "color": "#1b2a4e"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Black",
+      "note": "all text near-black, one hue",
+      "swatch": "#1a1a1a",
+      "set": {
+        "headline": {
+          "color": "#1a1a1a"
+        },
+        "small-1": {
+          "color": "#1a1a1a"
+        },
+        "small-2": {
+          "color": "#1a1a1a"
+        },
+        "small-3": {
+          "color": "#1a1a1a"
+        },
+        "small-4": {
+          "color": "#1a1a1a"
+        },
+        "name-1": {
+          "color": "#1a1a1a"
+        },
+        "small-5": {
+          "color": "#1a1a1a"
+        },
+        "big-1": {
+          "color": "#1a1a1a"
+        },
+        "small-6": {
+          "color": "#1a1a1a"
+        },
+        "big-2": {
+          "color": "#1a1a1a"
+        },
+        "english-1": {
+          "color": "#1a1a1a"
+        },
+        "small-7": {
+          "color": "#1a1a1a"
+        },
+        "small-8": {
+          "color": "#1a1a1a"
+        },
+        "name-2": {
+          "color": "#1a1a1a"
+        }
+      }
+    }
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      340,
+      98,
+      961,
+      1107
+    ],
+    "block": [
+      [
+        0,
+        727,
+        545,
+        1440
+      ]
+    ],
+    "cx": 695
+  }
+}
