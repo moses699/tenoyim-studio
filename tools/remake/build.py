@@ -23,7 +23,8 @@ def page(lines, bg=True):
     for l in lines:
         pos = (f"right:{1080 - l['x']}px;top:{l['y']}px;transform:translateY(-50%);text-align:right;" if l.get('align') == 'right' else f"left:{l['x']}px;top:{l['y']}px;transform:translate(-50%,-50%);text-align:center;")   # flush-right column (his posters, 06c C3)
         st = (f"position:absolute;{pos}font-family:'{l['font']}';"
-              f"font-size:{l['size']}px;color:{l['color']};white-space:pre;line-height:{l.get('line_height', 1.2)};direction:{l.get('dir', 'rtl')}")
+              f"font-size:{l['size']}px;color:{l['color']};white-space:pre;line-height:{l.get('line_height', 1.2)};direction:{l.get('dir', 'rtl')}"
+              + (";font-style:italic" if l.get('italic') else ''))
         h += f"<div data-id='{l['id']}' style=\"{st}\">{html.escape(l['text'])}</div>"
     b = "background:url(background.jpg) 0 0/1080px 1440px" if bg else ''
     return f"<meta charset=utf-8><style>{css}body{{margin:0}}</style><div id=c style='position:relative;width:1080px;height:1440px;{b}'>{h}</div>"

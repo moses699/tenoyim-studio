@@ -775,3 +775,12 @@ L144 (Dec 11, Moshe on B26, the round meat board made by [CLAUDE-PC]: "Take out 
   the date ... fix the studio"): a design whose design.json has "no_hebrew_date": true is not required to have the line
   "ב׳ טבת תשפ״ז" (tools/check_text.py). "שבת קודש פרשת מקץ" stays required. Set the field ONLY on a card where Moshe himself said
   to take the date out, and write his words in that design's changes.md.
+
+L145 (Dec 11, Moshe on BM3-BM9: "think about the coloring in reference to the background, in reference to the [tefillin bag], that it
+  should be contrast. And look at ... his website, also how he does the fonts based on such an image concept ... all the time we
+  need to learn, and I don't have to repeat these"): TEXT COLOUR COMES FROM THE PICTURE. Checked on his bar mitzvah cards (Dec 11):
+  every line in ONE deep colour taken from the scene's main colour - steel blue rgb(34,64,93) on the blue curtain (bmi-013), navy
+  rgb(24,48,72) on navy (bmi-009), deep maroon-brown rgb(48,24,24) on brown + gold (bmi-011), black on neutral (bmi-012).
+  So on a light card: pick the deep colour of the bag / velvet / wall in OUR picture (navy, burgundy, bottle green, charcoal),
+  dark enough for strong contrast (check_text >= 4.5), and use it for all the text; a second colour only if he does it on that
+  kind of card. Never default to one plain black on every design. See rulebooks/12 Font colours.md.
