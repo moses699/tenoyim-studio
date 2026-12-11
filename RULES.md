@@ -757,3 +757,9 @@ L143 (Dec 11, Moshe on the BM3 bar mitzvah pictures: "Take away the talis becaus
   It's like nice, make it clean." EVERYTHING in a bar mitzvah picture is BRAND NEW AND CLEAN: glossy tefillin with crisp square
   edges, smooth glossy straps in a neat coil, crisp new velvet with no wear, creases or dust, bright polished silver. Put
   "EVERYTHING IS BRAND NEW AND CLEAN" in every bar mitzvah prompt.
+  (6) Moshe (Dec 11): "you have to use more modern [tefillin] bags ... Look at the link"; "Look at his [tefillin], I-104, brand new";
+  "a boy doesn't wear silver trim"; "The bag in the back is old." The boy's tefillin are PLAIN high-gloss jet black (fresh lacquer
+  shine, razor-sharp square edges, wide square base, glossy new straps) - NEVER silver covers. The bag is the MODERN shop bag
+  (malchutjudaica.com classic collection, seen Dec 11): flat and square with a top zipper, black crushed velvet, a bold gold
+  embroidered crown in the centre, a few small clear crystals, thin gold stripes down one side - NOT a drawstring pouch, not a
+  soft old velvet bag with a thin vine border. Never a name or letters on it.
