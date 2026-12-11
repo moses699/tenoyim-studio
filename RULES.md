@@ -767,3 +767,8 @@ L143 (Dec 11, Moshe on the BM3 bar mitzvah pictures: "Take away the talis becaus
   timeless bags." Do NOT give every design the same bag: vary it - black velvet with a gold crown and stripes; smooth black leather
   with a debossed crown and gold foil line; navy quilted leather with a small gold metal crown; black pebbled leather with a gold
   stitched border and a small gold plate - always new, square, crisp, no letters.
+
+L144 (Dec 11, Moshe on B26, the round meat board made by [CLAUDE-PC]: "Take out the date from all of them" and "No, don't put back
+  the date ... fix the studio"): a design whose design.json has "no_hebrew_date": true is not required to have the line
+  "ב׳ טבת תשפ״ז" (tools/check_text.py). "שבת קודש פרשת מקץ" stays required. Set the field ONLY on a card where Moshe himself said
+  to take the date out, and write his words in that design's changes.md.
