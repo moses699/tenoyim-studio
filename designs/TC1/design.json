@@ -20,17 +20,17 @@
       "size": 30,
       "color": "#f3e2c2",
       "x": 540,
-      "y": 175
+      "y": 200
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "תנאים",
       "font": "Karantina Light",
-      "size": 513,
+      "size": 471,
       "color": "#e3ad66",
-      "x": 546,
-      "y": 374,
+      "x": 523,
+      "y": 389,
       "line_height": 0.9,
       "letter_spacing": 14,
       "col": 1
@@ -43,7 +43,7 @@
       "size": 27,
       "color": "#f3e2c2",
       "x": 426,
-      "y": 618,
+      "y": 622,
       "col": 1
     },
     {
@@ -54,7 +54,7 @@
       "size": 44,
       "color": "#f3e2c2",
       "x": 391,
-      "y": 661,
+      "y": 690,
       "col": 1
     },
     {
@@ -65,7 +65,7 @@
       "size": 27,
       "color": "#f3e2c2",
       "x": 340,
-      "y": 703,
+      "y": 728,
       "col": 1
     },
     {
@@ -76,7 +76,7 @@
       "size": 27,
       "color": "#f3e2c2",
       "x": 359,
-      "y": 738,
+      "y": 760,
       "dir": "ltr",
       "col": 1
     },
@@ -88,7 +88,7 @@
       "size": 44,
       "color": "#f3e2c2",
       "x": 331,
-      "y": 797,
+      "y": 832,
       "col": 1
     },
     {
@@ -99,7 +99,7 @@
       "size": 27,
       "color": "#f3e2c2",
       "x": 319,
-      "y": 838,
+      "y": 869,
       "dir": "ltr",
       "col": 1
     },
@@ -110,8 +110,8 @@
       "font": "Heebo ExtraBold",
       "size": 50,
       "color": "#f3e2c2",
-      "x": 383,
-      "y": 906,
+      "x": 373,
+      "y": 966,
       "col": 1
     },
     {
@@ -121,8 +121,8 @@
       "font": "Heebo ExtraBold",
       "size": 50,
       "color": "#f3e2c2",
-      "x": 338,
-      "y": 965,
+      "x": 337,
+      "y": 1022,
       "col": 1
     }
   ],
@@ -261,6 +261,198 @@
         },
         "name-2": {
           "color": "#e3ad66"
+        }
+      }
+    },
+    {
+      "id": "M1",
+      "label": "Mix: bright gold + white",
+      "note": "Bright gold word, day, hall and name; white lines; small lines dimmed",
+      "swatch": "#f8c64a",
+      "set": {
+        "headline": {
+          "color": "#f8c64a"
+        },
+        "big-1": {
+          "color": "#f8c64a"
+        },
+        "big-2": {
+          "color": "#f8c64a"
+        },
+        "name-1": {
+          "color": "#f8c64a"
+        },
+        "name-2": {
+          "color": "#f8c64a"
+        },
+        "small-1": {
+          "color": "#ffffff"
+        },
+        "english-1": {
+          "color": "#ffffff"
+        },
+        "english-2": {
+          "color": "#ffffff"
+        },
+        "small-3": {
+          "color": "#b59f86"
+        },
+        "small-6": {
+          "color": "#b59f86"
+        }
+      }
+    },
+    {
+      "id": "M2",
+      "label": "Mix: hollow white word + gold",
+      "note": "Hollow white word; gold day and hall; white name; small lines dimmed",
+      "swatch": "#ffffff",
+      "set": {
+        "headline": {
+          "color": "transparent",
+          "stroke": "3px #ffffff"
+        },
+        "big-1": {
+          "color": "#f8c64a"
+        },
+        "big-2": {
+          "color": "#f8c64a"
+        },
+        "small-3": {
+          "color": "#b59f86"
+        },
+        "small-6": {
+          "color": "#b59f86"
+        },
+        "english-1": {
+          "color": "#b59f86"
+        },
+        "english-2": {
+          "color": "#b59f86"
+        },
+        "name-1": {
+          "color": "#ffffff"
+        },
+        "name-2": {
+          "color": "#ffffff"
+        },
+        "small-1": {
+          "color": "#ffffff"
+        }
+      }
+    },
+    {
+      "id": "M3",
+      "label": "Mix: white + wax red",
+      "note": "White word and name; day and hall in the red of the wax seal; small lines dimmed",
+      "swatch": "#f0625a",
+      "set": {
+        "headline": {
+          "color": "#ffffff"
+        },
+        "name-1": {
+          "color": "#ffffff"
+        },
+        "name-2": {
+          "color": "#ffffff"
+        },
+        "big-1": {
+          "color": "#f0625a"
+        },
+        "big-2": {
+          "color": "#f0625a"
+        },
+        "small-3": {
+          "color": "#b59f86"
+        },
+        "small-6": {
+          "color": "#b59f86"
+        },
+        "small-1": {
+          "color": "#f3e2c2"
+        },
+        "english-1": {
+          "color": "#f3e2c2"
+        },
+        "english-2": {
+          "color": "#f3e2c2"
+        }
+      }
+    },
+    {
+      "id": "M4",
+      "label": "Mix: white word + gold lines",
+      "note": "White word; gold top line, day, hall and name; white addresses; small lines dimmed",
+      "swatch": "#ffffff",
+      "set": {
+        "headline": {
+          "color": "#ffffff"
+        },
+        "big-1": {
+          "color": "#f8c64a"
+        },
+        "big-2": {
+          "color": "#f8c64a"
+        },
+        "small-1": {
+          "color": "#f8c64a"
+        },
+        "name-1": {
+          "color": "#f8c64a"
+        },
+        "name-2": {
+          "color": "#f8c64a"
+        },
+        "small-3": {
+          "color": "#b59f86"
+        },
+        "small-6": {
+          "color": "#b59f86"
+        },
+        "english-1": {
+          "color": "#ffffff"
+        },
+        "english-2": {
+          "color": "#ffffff"
+        }
+      }
+    },
+    {
+      "id": "M5",
+      "label": "Mix: shining gold word + white",
+      "note": "Shining gold word; white day, hall and name; gold small accents",
+      "swatch": "#f8c64a",
+      "set": {
+        "headline": {
+          "color": "#f8c64a",
+          "gradient": "linear-gradient(180deg,#fff3c4 0%,#f8c64a 45%,#c98a2b 100%)"
+        },
+        "big-1": {
+          "color": "#ffffff"
+        },
+        "big-2": {
+          "color": "#ffffff"
+        },
+        "name-1": {
+          "color": "#ffffff"
+        },
+        "name-2": {
+          "color": "#ffffff"
+        },
+        "small-3": {
+          "color": "#b59f86"
+        },
+        "small-6": {
+          "color": "#b59f86"
+        },
+        "small-1": {
+          "color": "#f8c64a"
+        },
+        "english-1": {
+          "color": "#f8c64a"
+        },
+        "english-2": {
+          "color": "#f8c64a"
         }
       }
     }
