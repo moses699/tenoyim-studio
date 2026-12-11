@@ -1,0 +1,60 @@
+{
+ "id": "T22",
+ "machine": 40,
+ "eye": 56.0,
+ "total": 96.0,
+ "pass": true,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [
+   8,
+   "Nothing that matters is cut. Stone, its rind and the gilt cradle are fully inside. The column tops have 41-43px of air (on the 3% line, and by eye they do not touch), the flowers have 41px. The text runs from ink y 142 to 1214, inside the stone's calm area (115-1248)."
+  ],
+  "V2": [
+   9.5,
+   "A symmetric pair: two walnut barley-twist columns either side of a tall onyx slab, with a diagonal flower echo (roses lower left, garland upper right, L117 crossing). The holder is 84% tall. -0.5 as the gate gave: the columns and roses look like a glossy CG render, not a photo like his."
+  ],
+  "V3": [
+   6,
+   "A real shape: a wavy banded onyx slab with a translucent side edge, 59.8% wide incl. the edge x 84% tall (gate3). Width is on the 60% floor."
+  ],
+  "V4": [
+   6,
+   "A calm sage plaster wall and a walnut floor, one warm sage/walnut/honey family. The wall is mid-dark (gate -0.5), but Moshe approved this background in his own words ('i like the background', L121.2), and the text sits on the light stone."
+  ],
+  "V5": [
+   9,
+   "Concept 5/5: the stone-between-pillars set-up is Moshe's own request (L136.4), with his words in the idea (L121.2). Originality 4/5: the barley-twist walnut columns read clearly at 390px and are not his white Corinthian. The onyx rind reads only as a 'wavy gilt-edged cream panel' at phone size (L127.4)."
+  ],
+  "V6": [
+   6,
+   "The headline reads first by far: Lulav ~20k ink per word against <=5k for any other line. The axis is on the stone (every line's ink cx is 541-545; the rind-to-rind centre is ~540). Groups read as blocks: 9-15px gaps inside a group, 19-31px between groups. -1 NAMES: the chassan is inline in the 32px couple line ('בשמחת אירוסי בני החתן חיים נ״י', David Libre Bold). Its ink is 3231 against the hall's 3769, and its height 25px against 36px (0.69x, L116 needs 1.15x). At 390px the day, hall and signature read before the names. 32 is also under the X8 names minimum of 34: check_text passes it only because the role is 'big'. This is not a hard fail, because it is his inline sentence line (L136/L138.1 keep the long couple line). -1 L137 RHYTHM: our 22px minimum made the couple block 200px tall, against his 115. That pushed the middle down by up to 90px from his scaled centres (the headline is at y 707, his scaled 618). The clear air after 'תנאים' is 28px (L137.2 ~55) and before the family 27px (~85). The day/hall/time breaks are 23-31px (~45). That is the 'stuffed up' look Moshe named in L137, at about half his air."
+  ],
+  "V7": [
+   6,
+   "One ink #301703, a deep walnut brown taken from the columns. It is warm and agrees with the honey stone, about 13:1 contrast. C1 walnut #4a2a14 and C2 deep sage #2e3a2a (from the wall) each recolour all 22 lines (L106.2). Nothing looks pasted on."
+  ],
+  "V8": [
+   5.5,
+   "The main is right: the Lulav CLM brush is his tbs-055 type (fontmatch, L136.2). The book lines are David Libre Bold/Medium and the signature is Frank Sofer Bold (L137.4). That is 3 families. T13: the last 3 designs are T21 Keter, B23 MZ Narrow 07 and B24 MZ Sefer 03, so it is clean. Preflight's T20 note is about the last tenoyim, not the last 3. -0.5 options (L106.3): F2 Keter, F3 Hadassah and F4 Frank Sofer are 3 heavy-sefer headlines (the limit is 2). F1 Lulav and F6 Noa Shalev are near-twin thick-thin brushes at phone size. F5 MZ Brush 02 renders small and weak: 75-77px ink tall against Lulav's 107, with 62px between 'שמחת' and 'תנאים', so the two words come apart."
+  ]
+ },
+ "fixes": [
+  "V6 / L137.2, 1 pt: give back his air after the headline and before the family. Tighten the couple block: small-b y 367 -> 360, name-2 406 -> 392, small-c 444 -> 430, small-d 477 -> 463 (in-block gaps 13-16px). Raise the headline pair: script-0 571 -> 557, headline 707 -> 693. small-4 stays at 800, so the air after 'תנאים' goes 28 -> 43px. Lower the family: script-1 1127 -> 1143, small-7 1174 -> 1190, small-8 1205 -> 1221. The air before the family goes 27 -> 44px. small-8 ink then ends at y 1230, still inside the calm area (1248), 70px clear of the roses (x 403 vs ~330) and above the cradle (~1268). F2-F6 set their own y's: apply the same deltas (small-b -7; name-2, small-c, small-d -14; script-0 and headline -14). Re-run score.py --render.",
+  "V6 / X8 + L116, 1 pt: name-1 and name-2 David Libre Bold 32 -> 34. X8 says names 34, and check_text lets 32 through only because the role is 'big'. Width 427 -> ~454 (x ~315-769), still 31px clear of the right ivy (x >= 800) and inside the gate block (790). Name ink becomes ~3650 > day 2943. The L116 height test (1.15x the hall) cannot be met while L138.1 keeps his long couple line: that is for Moshe to decide, so it is not counted further.",
+  "V8 / L106.3, 0.5 pt (options): replace F3 Hadassah Bold (the 3rd heavy sefer) with a thin class, e.g. Frank Ruhl Libre Light or Yehuda CLM Light (still 3 families). F5 MZ Brush 02: size 160 -> ~176 and pull the two words together (script-0 y 570 -> ~578, headline 708 -> ~700) to bring the word gap from 62px to ~35px. Test-render after. Consider swapping F6 Noa Shalev for a non-brush class, since at phone size it is a twin of F1 Lulav.",
+  "L137.4, 0 pts, optional: the family signature script-1 (Frank Sofer Bold 56) is 0.35 of the headline. His is ~0.6. 62-64px fits the width (~440-450px). Only do this if fix 1 leaves the vertical room.",
+  "Process, 0 pts: changes.md has TWO rows numbered 1. The first is stale: it names Noa Shalev / Keter YG Medium, which T22 does not use. Delete it and keep the second (Lulav CLM 158 / David Libre / Frank Sofer Bold). Log fixes 1-3 with before -> after.",
+  "Wording, 0 pts (checked): every phrase is correct. בעזהשי״ת / בשבח והודיה לשוכן מעונה / הנני בזה להזמין ... שיחיו / להשתתף בשמחתינו / בשמחת אירוסי בני החתן ... נ״י / עב״ג הכלה המהוללה תחי׳ (no kallah name: a valid chassidish form) / בת מחותני / מו״ה ... הי״ו / שתתקיים בעזה״י בשעה טובה ומוצלחת / ביום ה׳ פרשת וישב / כ״ג כסלו תשפ״ז לפ״ק = Thursday, December 3, 2026 (check_text OK) / בשעה 8:00 בערב. No leftover sample name of his (ישראל, יואל אקערמאן, פרדס יואל, זעליג ווייס, נאמען, מאיר שמואל, נפתלי יחזקאל בראך): none found. No full name, hall or address is reused from another design. Only common first names overlap: C2-BM1 'אליעזר חיים נ״י' (here חיים and אליעזר are separate people) and C2-M2 'ר׳ משה אהרן גרין' (here משה אהרן גלאנץ). Optional: change small-8 to another first name. I could not check that 'קרן ויואל משה' is a hall used on another of his cards (L138.4): no hall list on this machine."
+ ],
+ "rubric_gaps": [
+  "check_text classes the inline chassan line as role 'big' (min 32), so X8's names-34 rule is never applied to a couple line that holds the chassan's name. Apply MIN 34 to any line whose text contains 'החתן' or ends in 'נ״י'.",
+  "L116 (name ink height >= 1.15x day/hall) conflicts with L138.1 (keep his line count and words per line) when his layout puts the names inline in a long sentence (tbs-055). Ask Moshe which wins for his-layout remakes, and write it into L136(1).",
+  "L137 rhythm is not machine-checked. place_his_groups with min_gap 22 expands his tight couple block and silently eats the air after the headline and before the family (28/27px vs his ~55/~85). score.py should report the clear air after the headline and before script-1 against L137.2.",
+  "preflight L95.5 width estimates are wrong for David Libre (says name-1 ~528px; measured 427px < headline 472px). Measure on the render.",
+  "preflight T13 flags T20 (the last tenoyim) while RUBRIC V8 says the last 3 designs. One of the two should be the rule."
+ ],
+ "notes": "First check. Read SKILL.md, RUBRIC.md, RULES.md L116/L118/L121/L136-L138, rulebooks/00 (X list) and 04, /home/claude/rt22n/gate3.json and cfg.py (his tbs-055 centres). score.py T22 --render: machine 40/40. check_text designs/T22/design.json: ALL OK. All 6 headline fonts rendered as themselves (contact sheet: 6 different faces). Ink was measured per line on the renders against background.jpg (diff > 90). Minimum gap is 9px in every option (small-5 -> english-1), so no X3. Every line is centred (ink cx 541-545). Nothing is over the ivy, roses or rind: name-1 ends x 755 against ivy x >= 800, and small-8 starts x 403 against roses <= ~330. 3 families, no tilt, contrast ~10-13:1 in all colours. Not scored as faults (Moshe's choices, L136/L137/L138/L121.2): his line order, tiers, the long couple line, the 10 bold lines and the picture. Score 96, PASS. With fixes 1-3 about 98.5.",
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-10"
+}

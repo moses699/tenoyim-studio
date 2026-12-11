@@ -31,7 +31,7 @@
       "font": "David Libre Medium",
       "size": 22,
       "color": "#301703",
-      "y": 187,
+      "y": 184,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -43,7 +43,7 @@
       "font": "David Libre Medium",
       "size": 22,
       "color": "#301703",
-      "y": 218,
+      "y": 213,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -55,7 +55,7 @@
       "font": "David Libre Medium",
       "size": 22,
       "color": "#301703",
-      "y": 249,
+      "y": 242,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -65,9 +65,9 @@
       "role": "big",
       "text": "בשמחת אירוסי בני החתן חיים נ״י",
       "font": "David Libre Bold",
-      "size": 32,
+      "size": 34,
       "color": "#301703",
-      "y": 296,
+      "y": 294,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -79,7 +79,7 @@
       "font": "David Libre Bold",
       "size": 22,
       "color": "#301703",
-      "y": 334,
+      "y": 332,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -91,7 +91,7 @@
       "font": "David Libre Bold",
       "size": 22,
       "color": "#301703",
-      "y": 367,
+      "y": 363,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -101,9 +101,9 @@
       "role": "big",
       "text": "מו״ה שלמה זלמן ראזענבערג הי״ו",
       "font": "David Libre Bold",
-      "size": 32,
+      "size": 34,
       "color": "#301703",
-      "y": 406,
+      "y": 400,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -115,7 +115,7 @@
       "font": "David Libre Bold",
       "size": 22,
       "color": "#301703",
-      "y": 444,
+      "y": 438,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -127,7 +127,7 @@
       "font": "David Libre Bold",
       "size": 22,
       "color": "#301703",
-      "y": 477,
+      "y": 469,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -140,7 +140,7 @@
       "size": 158,
       "color": "#301703",
       "line_height": 0.9,
-      "y": 571,
+      "y": 567,
       "x": 542,
       "align": "center"
     },
@@ -152,7 +152,7 @@
       "size": 158,
       "color": "#301703",
       "line_height": 0.9,
-      "y": 707,
+      "y": 701,
       "x": 542,
       "align": "center"
     },
@@ -163,7 +163,7 @@
       "font": "David Libre Medium",
       "size": 22,
       "color": "#301703",
-      "y": 800,
+      "y": 798,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -175,7 +175,7 @@
       "font": "David Libre Bold",
       "size": 42,
       "color": "#301703",
-      "y": 842,
+      "y": 839,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -187,7 +187,7 @@
       "font": "David Libre Medium",
       "size": 25,
       "color": "#301703",
-      "y": 886,
+      "y": 881,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -200,7 +200,7 @@
       "size": 27,
       "color": "#301703",
       "dir": "ltr",
-      "y": 921,
+      "y": 914,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -212,7 +212,7 @@
       "font": "David Libre Bold",
       "size": 42,
       "color": "#301703",
-      "y": 975,
+      "y": 972,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -225,7 +225,7 @@
       "size": 27,
       "color": "#301703",
       "dir": "ltr",
-      "y": 1020,
+      "y": 1015,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -237,7 +237,7 @@
       "font": "David Libre Bold",
       "size": 28,
       "color": "#301703",
-      "y": 1067,
+      "y": 1066,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -249,7 +249,7 @@
       "font": "Frank Sofer Bold",
       "size": 56,
       "color": "#301703",
-      "y": 1127,
+      "y": 1131,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -261,7 +261,7 @@
       "font": "David Libre Medium",
       "size": 22,
       "color": "#301703",
-      "y": 1174,
+      "y": 1176,
       "x": 542,
       "align": "center",
       "line_height": 1.2
@@ -294,73 +294,128 @@
       "swatch": "#301703",
       "set": {
         "small-1": {
-          "y": 186
+          "y": 183
         },
         "small-2": {
-          "y": 217
+          "y": 212
         },
         "small-3": {
-          "y": 248
+          "y": 241
         },
         "name-1": {
-          "y": 294
+          "y": 293
         },
         "small-a": {
-          "y": 333
+          "y": 330
         },
         "small-b": {
-          "y": 366
+          "y": 361
         },
         "name-2": {
-          "y": 404
+          "y": 399
         },
         "small-c": {
-          "y": 443
+          "y": 436
         },
         "small-d": {
-          "y": 476
+          "y": 467
         },
         "script-0": {
           "font": "Keter YG Bold",
           "size": 160,
-          "y": 570
+          "y": 566
         },
         "headline": {
           "font": "Keter YG Bold",
           "size": 160,
-          "y": 708
+          "y": 702
         },
         "small-4": {
-          "y": 801
+          "y": 800
         },
         "big-3": {
-          "y": 844
+          "y": 840
         },
         "small-5": {
-          "y": 888
+          "y": 882
         },
         "english-1": {
-          "y": 923
+          "y": 915
         },
         "big-4": {
-          "y": 976
+          "y": 973
         },
         "english-2": {
-          "y": 1021
+          "y": 1016
+        },
+        "small-6": {
+          "y": 1067
         }
       }
     },
     {
       "id": "F3",
-      "label": "Hadassah Bold (heavy serif)",
-      "note": "Heavy serif headline",
+      "label": "Frank Ruhl Libre Light (thin)",
+      "note": "Thin classic headline",
       "swatch": "#301703",
       "set": {
+        "small-1": {
+          "y": 183
+        },
+        "small-2": {
+          "y": 212
+        },
+        "small-3": {
+          "y": 241
+        },
+        "name-1": {
+          "y": 293
+        },
+        "small-a": {
+          "y": 330
+        },
+        "small-b": {
+          "y": 361
+        },
+        "name-2": {
+          "y": 399
+        },
+        "small-c": {
+          "y": 436
+        },
+        "small-d": {
+          "y": 467
+        },
         "script-0": {
-          "font": "Hadassah Bold"
+          "font": "Frank Ruhl Libre Light",
+          "size": 160,
+          "y": 566
         },
         "headline": {
-          "font": "Hadassah Bold"
+          "font": "Frank Ruhl Libre Light",
+          "size": 160,
+          "y": 702
+        },
+        "small-4": {
+          "y": 800
+        },
+        "big-3": {
+          "y": 840
+        },
+        "small-5": {
+          "y": 882
+        },
+        "english-1": {
+          "y": 915
+        },
+        "big-4": {
+          "y": 973
+        },
+        "english-2": {
+          "y": 1016
+        },
+        "small-6": {
+          "y": 1067
         }
       }
     },
@@ -371,59 +426,62 @@
       "swatch": "#301703",
       "set": {
         "small-1": {
-          "y": 186
+          "y": 183
         },
         "small-2": {
-          "y": 217
+          "y": 212
         },
         "small-3": {
-          "y": 248
+          "y": 241
         },
         "name-1": {
-          "y": 294
+          "y": 293
         },
         "small-a": {
-          "y": 333
+          "y": 330
         },
         "small-b": {
-          "y": 366
+          "y": 361
         },
         "name-2": {
-          "y": 404
+          "y": 399
         },
         "small-c": {
-          "y": 443
+          "y": 436
         },
         "small-d": {
-          "y": 476
+          "y": 467
         },
         "script-0": {
           "font": "Frank Sofer Bold",
           "size": 160,
-          "y": 570
+          "y": 566
         },
         "headline": {
           "font": "Frank Sofer Bold",
           "size": 160,
-          "y": 708
+          "y": 702
         },
         "small-4": {
-          "y": 801
+          "y": 800
         },
         "big-3": {
-          "y": 844
+          "y": 840
         },
         "small-5": {
-          "y": 888
+          "y": 882
         },
         "english-1": {
-          "y": 923
+          "y": 915
         },
         "big-4": {
-          "y": 976
+          "y": 973
         },
         "english-2": {
-          "y": 1021
+          "y": 1016
+        },
+        "small-6": {
+          "y": 1067
         }
       }
     },
@@ -434,122 +492,128 @@
       "swatch": "#301703",
       "set": {
         "small-1": {
-          "y": 186
+          "y": 183
         },
         "small-2": {
-          "y": 217
+          "y": 212
         },
         "small-3": {
-          "y": 248
+          "y": 241
         },
         "name-1": {
-          "y": 294
+          "y": 293
         },
         "small-a": {
-          "y": 333
+          "y": 330
         },
         "small-b": {
-          "y": 366
+          "y": 361
         },
         "name-2": {
-          "y": 404
+          "y": 399
         },
         "small-c": {
-          "y": 443
+          "y": 436
         },
         "small-d": {
-          "y": 476
+          "y": 467
         },
         "script-0": {
           "font": "MZ Brush 02",
           "size": 160,
-          "y": 570
+          "y": 566
         },
         "headline": {
           "font": "MZ Brush 02",
           "size": 160,
-          "y": 708
+          "y": 702
         },
         "small-4": {
-          "y": 801
+          "y": 800
         },
         "big-3": {
-          "y": 844
+          "y": 840
         },
         "small-5": {
-          "y": 888
+          "y": 882
         },
         "english-1": {
-          "y": 923
+          "y": 915
         },
         "big-4": {
-          "y": 976
+          "y": 973
         },
         "english-2": {
-          "y": 1021
+          "y": 1016
+        },
+        "small-6": {
+          "y": 1067
         }
       }
     },
     {
       "id": "F6",
-      "label": "Noa Shalev Regular (book)",
-      "note": "Book headline",
+      "label": "MZ Display 18 (display)",
+      "note": "Display headline",
       "swatch": "#301703",
       "set": {
         "small-1": {
-          "y": 186
+          "y": 183
         },
         "small-2": {
-          "y": 217
+          "y": 212
         },
         "small-3": {
-          "y": 248
+          "y": 241
         },
         "name-1": {
-          "y": 294
+          "y": 293
         },
         "small-a": {
-          "y": 333
+          "y": 330
         },
         "small-b": {
-          "y": 366
+          "y": 361
         },
         "name-2": {
-          "y": 404
+          "y": 399
         },
         "small-c": {
-          "y": 443
+          "y": 436
         },
         "small-d": {
-          "y": 476
+          "y": 467
         },
         "script-0": {
-          "font": "Noa Shalev Regular",
+          "font": "MZ Display 18",
           "size": 160,
-          "y": 570
+          "y": 566
         },
         "headline": {
-          "font": "Noa Shalev Regular",
+          "font": "MZ Display 18",
           "size": 160,
-          "y": 708
+          "y": 702
         },
         "small-4": {
-          "y": 801
+          "y": 800
         },
         "big-3": {
-          "y": 844
+          "y": 840
         },
         "small-5": {
-          "y": 888
+          "y": 882
         },
         "english-1": {
-          "y": 923
+          "y": 915
         },
         "big-4": {
-          "y": 976
+          "y": 973
         },
         "english-2": {
-          "y": 1021
+          "y": 1016
+        },
+        "small-6": {
+          "y": 1067
         }
       }
     },
