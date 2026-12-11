@@ -17,10 +17,10 @@
       "role": "small",
       "text": "מיט גרויס פרייד לאד איך דיך איין זיך משתתף צו זיין אין מיין שמחת",
       "font": "David Libre Medium",
-      "size": 26,
+      "size": 30,
       "color": "#f3e2c2",
       "x": 540,
-      "y": 178
+      "y": 175
     },
     {
       "id": "headline",
@@ -40,9 +40,9 @@
       "role": "small",
       "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
       "font": "David Libre Medium",
-      "size": 24,
+      "size": 27,
       "color": "#f3e2c2",
-      "x": 404,
+      "x": 426,
       "y": 618,
       "col": 1
     },
@@ -62,9 +62,9 @@
       "role": "small",
       "text": "כ״ג כסלו תשפ״ז לפ״ק",
       "font": "David Libre Medium",
-      "size": 24,
+      "size": 27,
       "color": "#f3e2c2",
-      "x": 327,
+      "x": 340,
       "y": 703,
       "col": 1
     },
@@ -108,10 +108,10 @@
       "role": "name",
       "text": "נפתלי הירצקא",
       "font": "Heebo ExtraBold",
-      "size": 48,
+      "size": 50,
       "color": "#f3e2c2",
-      "x": 377,
-      "y": 905,
+      "x": 383,
+      "y": 906,
       "col": 1
     },
     {
@@ -119,10 +119,10 @@
       "role": "name",
       "text": "רוזענבערג",
       "font": "Heebo ExtraBold",
-      "size": 48,
+      "size": 50,
       "color": "#f3e2c2",
-      "x": 334,
-      "y": 962,
+      "x": 338,
+      "y": 965,
       "col": 1
     }
   ],
@@ -141,7 +141,7 @@
       "swatch": "#e3ad66",
       "set": {
         "small-1": {
-          "y": 322,
+          "y": 319,
           "x": 549
         },
         "headline": {
@@ -159,7 +159,7 @@
       "swatch": "#e3ad66",
       "set": {
         "small-1": {
-          "y": 339,
+          "y": 336,
           "x": 548
         },
         "headline": {
@@ -177,7 +177,7 @@
       "swatch": "#e3ad66",
       "set": {
         "small-1": {
-          "y": 326,
+          "y": 323,
           "x": 549
         },
         "headline": {
