@@ -1,0 +1,739 @@
+{
+  "id": "T22",
+  "title": "T22 Tenoyim - The Onyx Between the Columns",
+  "status": "new",
+  "category": "tenoyim",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/T22/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/tbs-055",
+  "idea": "HIS tbs-055 TEXT LAYOUT AND SPACING on our own picture (Moshe Dec 10: \"the same layout, different design background. Look how he does the marble piece stone ... the two pillars on the side is so different\"; on our picture: \"i like the image i like the background i like the sides\", \"Love it\" - L121.2 / L136). A tall slice of pale honey onyx with its natural banded caramel-and-amber rind and a thick translucent side edge stands in a gilt bronze cradle between two dark walnut barley-twist columns with gold capitals, sage plaster wall, walnut floor; cream and apricot roses with eucalyptus and ivy at the lower left over the stone's corner, an ivy-and-rose garland on the right column crossing its upper edge (L117). ORIGINAL: a translucent banded onyx holder whose own rind frames the text, between twisted walnut columns (his is a chipped cream slab between white Corinthian columns). Text: his tbs-055 order, tiers and vertical rhythm (L137, groups placed where he places them, big air after the headline and before the family); OUR words, made-up names and a different hall (L138); fonts matched to his with tools/fontmatch (L136): Lulav CLM = his brush headline, David Libre Bold / Medium for his book lines (close to his FbAstrobol; keeps us within 3 font families); the family signature in Frank Sofer Bold until our calligraphy font exists (Moshe did not like the handwriting stand-in).",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-0",
+      "role": "small",
+      "text": "בעזהשי״ת",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#301703",
+      "y": 150,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בשבח והודיה לשוכן מעונה",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#301703",
+      "y": 187,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "הנני בזה להזמין את קרובי ידידי ומכירי שיחיו",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#301703",
+      "y": 218,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "להשתתף בשמחתינו",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#301703",
+      "y": 249,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "big",
+      "text": "בשמחת אירוסי בני החתן חיים נ״י",
+      "font": "David Libre Bold",
+      "size": 32,
+      "color": "#301703",
+      "y": 296,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-a",
+      "role": "small",
+      "text": "עב״ג הכלה המהוללה תחי׳",
+      "font": "David Libre Bold",
+      "size": 22,
+      "color": "#301703",
+      "y": 334,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-b",
+      "role": "small",
+      "text": "בת מחותני",
+      "font": "David Libre Bold",
+      "size": 22,
+      "color": "#301703",
+      "y": 367,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "big",
+      "text": "מו״ה שלמה זלמן ראזענבערג הי״ו",
+      "font": "David Libre Bold",
+      "size": 32,
+      "color": "#301703",
+      "y": 406,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-c",
+      "role": "small",
+      "text": "בן מו״ה אליעזר הי״ו",
+      "font": "David Libre Bold",
+      "size": 22,
+      "color": "#301703",
+      "y": 444,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-d",
+      "role": "small",
+      "text": "חתן מו״ה בנימין זאב שפיטצער הי״ו",
+      "font": "David Libre Bold",
+      "size": 22,
+      "color": "#301703",
+      "y": 477,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-0",
+      "role": "headline",
+      "text": "שמחת",
+      "font": "Lulav CLM",
+      "size": 158,
+      "color": "#301703",
+      "line_height": 0.9,
+      "y": 571,
+      "x": 542,
+      "align": "center"
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "תנאים",
+      "font": "Lulav CLM",
+      "size": 158,
+      "color": "#301703",
+      "line_height": 0.9,
+      "y": 707,
+      "x": 542,
+      "align": "center"
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "שתתקיים בעזה״י בשעה טובה ומוצלחת",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#301703",
+      "y": 800,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "David Libre Bold",
+      "size": 42,
+      "color": "#301703",
+      "y": 842,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז לפ״ק",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#301703",
+      "y": 886,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3, 2026",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#301703",
+      "dir": "ltr",
+      "y": 921,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "באולם קרן ויואל משה",
+      "font": "David Libre Bold",
+      "size": 42,
+      "color": "#301703",
+      "y": 975,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "580 Bedford Avenue",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#301703",
+      "dir": "ltr",
+      "y": 1020,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בשעה 8:00 בערב",
+      "font": "David Libre Bold",
+      "size": 28,
+      "color": "#301703",
+      "y": 1067,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "big",
+      "text": "יצחק פריינד ורעיתו",
+      "font": "Frank Sofer Bold",
+      "size": 56,
+      "color": "#301703",
+      "y": 1127,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "בן מו״ה ישכר דוב הי״ו",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#301703",
+      "y": 1174,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-8",
+      "role": "small",
+      "text": "חתן מו״ה משה אהרן גלאנץ הי״ו",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#301703",
+      "y": 1205,
+      "x": 542,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Lulav CLM (brush)",
+      "note": "Closest to his brush headline",
+      "swatch": "#301703",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Keter YG Bold (calligraphic serif)",
+      "note": "Calligraphic serif headline",
+      "swatch": "#301703",
+      "set": {
+        "small-1": {
+          "y": 186
+        },
+        "small-2": {
+          "y": 217
+        },
+        "small-3": {
+          "y": 248
+        },
+        "name-1": {
+          "y": 294
+        },
+        "small-a": {
+          "y": 333
+        },
+        "small-b": {
+          "y": 366
+        },
+        "name-2": {
+          "y": 404
+        },
+        "small-c": {
+          "y": 443
+        },
+        "small-d": {
+          "y": 476
+        },
+        "script-0": {
+          "font": "Keter YG Bold",
+          "size": 160,
+          "y": 570
+        },
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 160,
+          "y": 708
+        },
+        "small-4": {
+          "y": 801
+        },
+        "big-3": {
+          "y": 844
+        },
+        "small-5": {
+          "y": 888
+        },
+        "english-1": {
+          "y": 923
+        },
+        "big-4": {
+          "y": 976
+        },
+        "english-2": {
+          "y": 1021
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Hadassah Bold (heavy serif)",
+      "note": "Heavy serif headline",
+      "swatch": "#301703",
+      "set": {
+        "script-0": {
+          "font": "Hadassah Bold"
+        },
+        "headline": {
+          "font": "Hadassah Bold"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Frank Sofer Bold (sofer)",
+      "note": "Sofer headline",
+      "swatch": "#301703",
+      "set": {
+        "small-1": {
+          "y": 186
+        },
+        "small-2": {
+          "y": 217
+        },
+        "small-3": {
+          "y": 248
+        },
+        "name-1": {
+          "y": 294
+        },
+        "small-a": {
+          "y": 333
+        },
+        "small-b": {
+          "y": 366
+        },
+        "name-2": {
+          "y": 404
+        },
+        "small-c": {
+          "y": 443
+        },
+        "small-d": {
+          "y": 476
+        },
+        "script-0": {
+          "font": "Frank Sofer Bold",
+          "size": 160,
+          "y": 570
+        },
+        "headline": {
+          "font": "Frank Sofer Bold",
+          "size": 160,
+          "y": 708
+        },
+        "small-4": {
+          "y": 801
+        },
+        "big-3": {
+          "y": 844
+        },
+        "small-5": {
+          "y": 888
+        },
+        "english-1": {
+          "y": 923
+        },
+        "big-4": {
+          "y": 976
+        },
+        "english-2": {
+          "y": 1021
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "MZ Brush 02 (brush)",
+      "note": "Second brush",
+      "swatch": "#301703",
+      "set": {
+        "small-1": {
+          "y": 186
+        },
+        "small-2": {
+          "y": 217
+        },
+        "small-3": {
+          "y": 248
+        },
+        "name-1": {
+          "y": 294
+        },
+        "small-a": {
+          "y": 333
+        },
+        "small-b": {
+          "y": 366
+        },
+        "name-2": {
+          "y": 404
+        },
+        "small-c": {
+          "y": 443
+        },
+        "small-d": {
+          "y": 476
+        },
+        "script-0": {
+          "font": "MZ Brush 02",
+          "size": 160,
+          "y": 570
+        },
+        "headline": {
+          "font": "MZ Brush 02",
+          "size": 160,
+          "y": 708
+        },
+        "small-4": {
+          "y": 801
+        },
+        "big-3": {
+          "y": 844
+        },
+        "small-5": {
+          "y": 888
+        },
+        "english-1": {
+          "y": 923
+        },
+        "big-4": {
+          "y": 976
+        },
+        "english-2": {
+          "y": 1021
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "Noa Shalev Regular (book)",
+      "note": "Book headline",
+      "swatch": "#301703",
+      "set": {
+        "small-1": {
+          "y": 186
+        },
+        "small-2": {
+          "y": 217
+        },
+        "small-3": {
+          "y": 248
+        },
+        "name-1": {
+          "y": 294
+        },
+        "small-a": {
+          "y": 333
+        },
+        "small-b": {
+          "y": 366
+        },
+        "name-2": {
+          "y": 404
+        },
+        "small-c": {
+          "y": 443
+        },
+        "small-d": {
+          "y": 476
+        },
+        "script-0": {
+          "font": "Noa Shalev Regular",
+          "size": 160,
+          "y": 570
+        },
+        "headline": {
+          "font": "Noa Shalev Regular",
+          "size": 160,
+          "y": 708
+        },
+        "small-4": {
+          "y": 801
+        },
+        "big-3": {
+          "y": 844
+        },
+        "small-5": {
+          "y": 888
+        },
+        "english-1": {
+          "y": 923
+        },
+        "big-4": {
+          "y": 976
+        },
+        "english-2": {
+          "y": 1021
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Walnut",
+      "note": "all text walnut brown from the columns, one hue",
+      "swatch": "#4a2a14",
+      "set": {
+        "headline": {
+          "color": "#4a2a14"
+        },
+        "script-1": {
+          "color": "#4a2a14"
+        },
+        "small-0": {
+          "color": "#4a2a14"
+        },
+        "small-1": {
+          "color": "#4a2a14"
+        },
+        "small-2": {
+          "color": "#4a2a14"
+        },
+        "small-3": {
+          "color": "#4a2a14"
+        },
+        "name-1": {
+          "color": "#4a2a14"
+        },
+        "small-a": {
+          "color": "#4a2a14"
+        },
+        "small-b": {
+          "color": "#4a2a14"
+        },
+        "name-2": {
+          "color": "#4a2a14"
+        },
+        "small-c": {
+          "color": "#4a2a14"
+        },
+        "small-d": {
+          "color": "#4a2a14"
+        },
+        "script-0": {
+          "color": "#4a2a14"
+        },
+        "small-4": {
+          "color": "#4a2a14"
+        },
+        "big-3": {
+          "color": "#4a2a14"
+        },
+        "small-5": {
+          "color": "#4a2a14"
+        },
+        "english-1": {
+          "color": "#4a2a14"
+        },
+        "big-4": {
+          "color": "#4a2a14"
+        },
+        "english-2": {
+          "color": "#4a2a14"
+        },
+        "small-6": {
+          "color": "#4a2a14"
+        },
+        "small-7": {
+          "color": "#4a2a14"
+        },
+        "small-8": {
+          "color": "#4a2a14"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Deep sage",
+      "note": "all text deep sage from the wall, one hue",
+      "swatch": "#2e3a2a",
+      "set": {
+        "headline": {
+          "color": "#2e3a2a"
+        },
+        "script-1": {
+          "color": "#2e3a2a"
+        },
+        "small-0": {
+          "color": "#2e3a2a"
+        },
+        "small-1": {
+          "color": "#2e3a2a"
+        },
+        "small-2": {
+          "color": "#2e3a2a"
+        },
+        "small-3": {
+          "color": "#2e3a2a"
+        },
+        "name-1": {
+          "color": "#2e3a2a"
+        },
+        "small-a": {
+          "color": "#2e3a2a"
+        },
+        "small-b": {
+          "color": "#2e3a2a"
+        },
+        "name-2": {
+          "color": "#2e3a2a"
+        },
+        "small-c": {
+          "color": "#2e3a2a"
+        },
+        "small-d": {
+          "color": "#2e3a2a"
+        },
+        "script-0": {
+          "color": "#2e3a2a"
+        },
+        "small-4": {
+          "color": "#2e3a2a"
+        },
+        "big-3": {
+          "color": "#2e3a2a"
+        },
+        "small-5": {
+          "color": "#2e3a2a"
+        },
+        "english-1": {
+          "color": "#2e3a2a"
+        },
+        "big-4": {
+          "color": "#2e3a2a"
+        },
+        "english-2": {
+          "color": "#2e3a2a"
+        },
+        "small-6": {
+          "color": "#2e3a2a"
+        },
+        "small-7": {
+          "color": "#2e3a2a"
+        },
+        "small-8": {
+          "color": "#2e3a2a"
+        }
+      }
+    }
+  ],
+  "card_size": [
+    0.595,
+    0.79
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      262,
+      100,
+      822,
+      1232
+    ],
+    "block": [
+      [
+        50,
+        1010,
+        345,
+        1325
+      ],
+      [
+        60,
+        800,
+        205,
+        1010
+      ],
+      [
+        790,
+        110,
+        1040,
+        560
+      ]
+    ],
+    "cx": 542
+  }
+}

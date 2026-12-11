@@ -229,6 +229,7 @@ async function designOrder() {
   const idx = await getJSON('designs/index.json');
   let c = null; try { c = sessionStorage.getItem('cat'); } catch (e) {}
   if (c === '__fav') { const fl = await loadFavs(); if (fl.length) return fl.filter(id => idx.designs.some(d => d.id === id)); }
+  if (c === '__moshe') { const ml = await loadMosheFavs(); const ids = mosheGroups(idx, ml).flatMap(g => g.items.map(d => d.id)); if (ids.length) return ids; }
   const cats = (idx.categories || [{ id: 'tenoyim' }]).map(c => c.id);
   return cats.flatMap(c => idx.designs.filter(d => (d.category || 'tenoyim') === c).map(d => d.id));
 }
@@ -263,19 +264,38 @@ async function toggleFav(id) {
 }
 const starBtn = (id, on, big) => `<button class="star" data-fav="${id}" title="${on ? 'Remove from' : 'Add to'} favourites" style="border:none;background:${big ? '#fff' : 'rgba(255,255,255,.9)'};font-size:${big ? 22 : 20}px;line-height:1;padding:4px 8px;border-radius:20px;color:${on ? '#e0a400' : '#999'}">${on ? '★' : '☆'}</button>`;
 
+// MOSHE'S FAVORITES (Moshe Dec 10: "Make a special tab where it says Moshe's favorites, and underneath it should be categories")
+// read from favorites/MOSHE.json for everyone (Moshe's own stars write to the same file when he is signed in as Moshe)
+let mosheFavs = null;
+async function loadMosheFavs() {
+  if (getWho() === 'MOSHE') return loadFavs();
+  if (mosheFavs) return mosheFavs;
+  try { const r = await fetch('favorites/MOSHE.json' + bust()); mosheFavs = r.ok ? ((await r.json()).designs || []) : []; } catch (e) { mosheFavs = []; }
+  return mosheFavs;
+}
+function mosheGroups(idx, ml) {
+  const cats = idx.categories || [{ id: 'tenoyim', title: 'Tenoyim' }];
+  return cats.map(c => ({ cat: c, items: ml.map(id => idx.designs.find(d => d.id === id)).filter(d => d && (d.category || 'tenoyim') === c.id) })).filter(g => g.items.length);
+}
+
 let currentCat = null;
 async function home() {
   const idx = await getJSON('designs/index.json');
   const cats = idx.categories || [{ id: 'tenoyim', title: 'Tenoyim' }];
   if (!currentCat) { try { currentCat = sessionStorage.getItem('cat'); } catch (e) {} }
   const fl = await loadFavs();
-  if (currentCat !== '__fav' && !cats.some(c => c.id === currentCat)) currentCat = cats[0].id;
+  const ml = await loadMosheFavs();
+  if (currentCat !== '__fav' && currentCat !== '__moshe' && !cats.some(c => c.id === currentCat)) currentCat = cats[0].id;
   const app = $('#app');
-  const list = currentCat === '__fav' ? fl.map(id => idx.designs.find(d => d.id === id)).filter(Boolean) : idx.designs.filter(d => (d.category || 'tenoyim') === currentCat);
-  app.innerHTML = `<div class="tabs"><button class="tab ${currentCat === '__fav' ? 'on' : ''}" data-cat="__fav" style="border-color:#e0a400">★ Favourites <span class="n">${fl.length}</span></button>${cats.map(c => `<button class="tab ${c.id === currentCat ? 'on' : ''}" data-cat="${c.id}">${esc(c.title)} <span class="n">${idx.designs.filter(d => (d.category || 'tenoyim') === c.id).length}</span></button>`).join('')}</div>
+  const groups = currentCat === '__moshe' ? mosheGroups(idx, ml) : null;
+  const list = currentCat === '__moshe' ? groups.flatMap(g => g.items) : currentCat === '__fav' ? fl.map(id => idx.designs.find(d => d.id === id)).filter(Boolean) : idx.designs.filter(d => (d.category || 'tenoyim') === currentCat);
+  app.innerHTML = `<div class="tabs"><button class="tab ${currentCat === '__moshe' ? 'on' : ''}" data-cat="__moshe" style="border-color:#b8860b;font-weight:700">★ Moshe's Favorites <span class="n">${mosheGroups(idx, ml).reduce((n, g) => n + g.items.length, 0)}</span></button><button class="tab ${currentCat === '__fav' ? 'on' : ''}" data-cat="__fav" style="border-color:#e0a400">★ Favourites <span class="n">${fl.length}</span></button>${cats.map(c => `<button class="tab ${c.id === currentCat ? 'on' : ''}" data-cat="${c.id}">${esc(c.title)} <span class="n">${idx.designs.filter(d => (d.category || 'tenoyim') === c.id).length}</span></button>`).join('')}</div>
     <p class="muted" style="margin-top:0">Tap a design to review it.</p><div class="grid" id="grid"></div>`;
   document.querySelectorAll('.tab').forEach(b => b.onclick = () => { currentCat = b.dataset.cat; try { sessionStorage.setItem('cat', currentCat); } catch (e) {} home(); });
-  if (!list.length) $('#grid').innerHTML = currentCat === '__fav' ? '<p class="muted">No favourites yet. Tap the ☆ on any design to add it here.</p>' : '<p class="muted">No designs here yet.</p>';
+  if (!list.length) $('#grid').innerHTML = currentCat === '__moshe' ? '<p class="muted">No favorites of Moshe yet.</p>' : currentCat === '__fav' ? '<p class="muted">No favourites yet. Tap the ☆ on any design to add it here.</p>' : '<p class="muted">No designs here yet.</p>';
+  // Moshe's Favorites: one section per category (Tenoyim, Bavarfen, ...), each with its own grid
+  const gridFor = {};
+  if (groups) { $('#grid').outerHTML = groups.map(g => `<h3 style="margin:18px 0 8px">${esc(g.cat.title)} <span class="muted" style="font-weight:400">(${g.items.length})</span></h3><div class="grid" id="grid-${g.cat.id}"></div>`).join('') || '<p class="muted">No favorites of Moshe yet.</p>'; groups.forEach(g => g.items.forEach(d => { gridFor[d.id] = '#grid-' + g.cat.id; })); }
   const noted = await notedCounts();
   for (const it of list) {
     const d = await getJSON(`designs/${it.id}/design.json`);
@@ -285,7 +305,7 @@ async function home() {
     card.querySelector('.star').onclick = async ev => { ev.stopPropagation(); const on = await toggleFav(d.id); ev.target.textContent = on ? '★' : '☆'; ev.target.style.color = on ? '#e0a400' : '#999'; if (currentCat === '__fav' && !on) card.remove(); const t = document.querySelector('.tab[data-cat="__fav"] .n'); if (t) t.textContent = favs.length; };
     card.insertAdjacentHTML('beforeend', `<div class="meta"><b>${esc(d.title)}</b><span>${noted[d.id] ? `<span class="badge noted">✓ commented${noted[d.id] > 1 ? ' (' + noted[d.id] + ')' : ''}</span> ` : ''}${d.options && d.options.length ? `<span class="badge">${d.options.length} options</span> ` : ''}<span class="badge ${d.status}">${d.status}</span></span></div>`);
     card.onclick = () => { location.hash = d.id; };
-    $('#grid').appendChild(card);
+    $(gridFor[d.id] || '#grid').appendChild(card);
   }
 }
 
@@ -493,7 +513,7 @@ async function view(id) {
   showNoted((await notedCounts())[id]);
   const drawFav = on => { $('#favSlot').innerHTML = starBtn(id, on, true); $('#favSlot .star').onclick = async () => drawFav(await toggleFav(id)); };
   drawFav((await loadFavs()).includes(id));
-  try { if (sessionStorage.getItem('cat') === '__fav') $('#nextBtn').textContent = 'Next favourite →'; } catch (e) {}
+  try { const c = sessionStorage.getItem('cat'); if (c === '__fav' || c === '__moshe') $('#nextBtn').textContent = 'Next favourite →'; } catch (e) {}
   window.onNoteSaved = () => { markNoted(id); showNoted(notedCache[id]); $('#note').value = ''; $('#nextBtn').textContent = 'Saved ✓  Next design →'; };
 }
 
