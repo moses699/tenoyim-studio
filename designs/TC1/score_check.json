@@ -1,55 +1,130 @@
 {
  "id": "TC1",
  "machine": 36,
- "eye": 53.0,
- "total": 89.0,
+ "eye": 56.0,
+ "total": 92.0,
  "pass": false,
  "hard_fails": [],
  "eye_points": {
   "V1": [
    8,
-   "Nothing that matters is cut: nib, drop, bands, parchment, wax, all text inside. The pen runs off the right edge (tail + half the clip) as a deliberate close-up crop; the gate gave 8 twice. L107.4 (3% air from the edge) would argue against, but the crop is the 'original camera' and no key part is lost."
+   "Nothing that matters is cut: nib, drop, bands, parchment, wax, all text, frame lines inside. The pen runs off the right edge as a deliberate extreme close-up (L88 camera) and the gate gave 8 twice; L107.4 (3% air) argues slightly against, no key part is lost."
   ],
   "V2": [
    10,
-   "Poster set-up: text column left, pen on a diagonal lower right (about 34% of the height, 48% of the width), parchment and wax as ground. Real, big, balanced; no text on the object (name right edge about 525, bead at 562)."
+   "Poster set-up: flush-left text column, pen on a diagonal lower right (about 34% of the height, 48% of the width), parchment + wax as ground. Real, big, balanced. No text on the object: name-1 ink right edge 523, ink-bead left edge about 562 (39 px air); nothing else near the pen."
   ],
   "V3": [
    6,
-   "Poster, no card (L127.5): the dark text area is large and calm with huge contrast, text inside the double frame. Slightly dark brown (sRGB about 43,23,16) but the amber lamp glow keeps it from reading as night (L123)."
+   "Poster, no card (L127.5): the dark text area is large, calm, huge contrast, inside the frame. The ground is a dark chocolate (about sRGB 43,23,16) but lit by the amber lamp glow and the bright parchment, so it does not read as night (L123). The open frame now reads as a deliberate vignette."
   ],
   "V4": [
    6,
-   "Calm dark chocolate ground, one family (claret, gold, parchment cream), no busy detail behind text. Allowed as a dark poster."
+   "Calm dark brown, one colour family (claret, gold, parchment cream), nothing busy behind the text. The frame no longer adds clutter."
   ],
   "V5": [
-   7,
-   "Gate gave 7.5: the ink drop reads as an amber bead on a pin, about 14px at 390px, so the ORIGINAL is carried mostly by the close lower-right angle and the gold-band mirror (L127.4 half). Pen is a clearly different second signing picture from E1 (L121.2 with Moshe's words in the idea, Dec 10). -0.5: TC1 is not yet in CONCEPT REGISTRY.md (L82). -0.5: cover the words and a fountain pen + wax seal says 'a signing / a contract', not yet 'tenoyim' (L107.1)."
+   7.5,
+   "Concept 4.5/5: TC1 is now in CONCEPT REGISTRY.md and CONCEPT LOG.md (was -0.5, fixed); E1 is a near cousin (shtar + two quills) but Moshe's words 'I like the pen idea' are in the idea (L121.2). Still -0.5: with the words covered a fountain pen + wax seal says 'a signing / a contract' more than 'tenoyim' (L107.1). Originality 3/5: the extreme lower-right close-up and the gold-band mirror in the ebony are real and clear at 390; the ink drop is unchanged - at 1:1 (3x nib crop) it is a glossy ruby bead beside the nib tip, at 390 it is a 14 px red dot (L127.4: faint effect = half). -2.5 total."
   ],
   "V6": [
-   7,
-   "Phone: headline first (huge), then by INK the name (name-1 ink 3997 px vs day line 2792 px = 1.43x; name-2 2879 vs 2792 = 1.03x; heights 46 and 28 vs 26-33), then day and hall (L116 met). Groups are clear blocks. -1: the opening Yiddish line is about 8 px high on a 390 px phone and the whole column under the huge word is small (his layout)."
+   6.5,
+   "Phone 390: the giant word is first, then the names, then day and hall (L116 by ink, measured on the render: name-1 ink 4704 px, 45 px high vs day line 3638 px, 26 px high = 1.29x ink, 1.7x height OK; name-2 ink 3415 px, 28 px high = 0.94x the day line and 1.08x height, a little under the strict L116 test, but the two-line name block is 8119 px = 2.2x the day line, so it reads second). Groups are clear blocks. Opening line is 26 px (ink 22 px high) = about 8 px ink at 390; improved from 23 px but still tiny, and the other small lines (24 px) are 8-9 px at 390. -1.5 (small text at phone, name-2 marginal)."
   ],
   "V7": [
-   3,
-   "Colours come from the picture (gold of the bands, cream of the parchment) and agree with its warmth, but the new frame is NOT clean: at 1:1 the thin gold frame lines are drawn ON TOP of the wax seal (an L-shaped line at x 97 / y 1342 through the seal, plus a loose dash at y about 1373, x 120-245) and run over the pen lacquer at x 983 and x 1015 from about y 1030 to 1300. Left lines also stop in mid-air at the parchment edge. It reads pasted on. Needs the mask redone."
+   6,
+   "Colours come from the picture (gold bands = headline gold, parchment cream = text) and agree with its warmth. Frame fix verified at 1:1 and on a 2.2x brightened copy: the gold lines (a top line plus two sides each) stay behind everything - nothing on the wax (crop 40-360 x 1180-1400 clean), nothing on the pen lacquer or bands (crop 930-1080 x 1000-1300 clean), nothing near the nib. The left lines fade out about 70 px above the parchment edge (fade ends around y 1070, clean, no stub); the right lines fade into the glow by about y 590, well clear of the pen. It no longer looks pasted."
   ],
   "V8": [
    6,
-   "Karantina Light = his tall thin slot (T4, his guitar/violin posters). Lead font differs from the last 3 (Lulav, Keter YG, Lulav). 3 families (Karantina, David Libre, Heebo). Names in heavy Heebo ExtraBold read second by ink (L116) and are clear (L137.4); no T7 script exists. Note: the main is the font nearest his own word; Moshe asked the word to look 'written by the pen' (F2-F5) - the maker may want to consider promoting F2 (L115)."
+   "Karantina Light = his thin modern dark-poster slot (T4 tbs-022; tall thin, close to his word); letter_spacing 14 gives ink width 621 px (x 229-849) vs his 640 - close. Lead font differs from the last 3 tenoyim (preflight ALL OK apart from L112.2). 3 families (Karantina, David Libre, Heebo). Names in heavy Heebo ExtraBold are clear (L137.4). Note for L115: Moshe asked the big word to look written by the pen; that is F2 (Frank Sofer) / F3 (Lulav), which T13 blocks as main - the maker's choice is acceptable, F2-F4 all render clean at 1:1."
   ]
  },
+ "machine_points": {
+  "M1": 8,
+  "M2": 3,
+  "M3": 3,
+  "M4": 8,
+  "M5": 6,
+  "M6": 4,
+  "M7": 4,
+  "M8": 0
+ },
+ "m8_ruling": "M8 scored 0/4 exactly as the tool computes it (mid lines and names 48 / 24-44 px vs headline 513 px = 0.09, want 0.26-0.40; preflight L112.2 also lists name-1/name-2 at 0.09, want 0.34). I did NOT round it up. My ruling is that it is a card rule that does not fit his poster layout, not a fault for a phone reader: his own tca-006 has a 59%-wide word with small lines (measured: word 8.5x his bold line), the names out-ink every other line (L116), and meeting 0.34 would need names about 175 px and mid lines about 135 px, which would break his column, hit the pen and kill the layout. I cannot grant the exemption myself (it is not in RULES.md / RUBRIC.md); with M8 exempt (given as 4/4 by a rule change from the manager or Moshe) the total would be 96.0 = PASS.",
  "fixes": [
-  "[V7, +3] Redo the frame mask. Frame lines must not draw over the wax (x 60-330, y 1200-1380: remove the L-shaped line at x 97 / y 1342 and the dash at y about 1373) nor over the pen (x 983 and x 1015, from y about 1030 to 1300). Easiest: stop the side lines where the parchment edge / pen begin, or mask with the real pen + wax + parchment shapes (feathered), not a box. Then check 3x crops of wax (60-340,1180-1400) and pen (940-1080,1000-1300) and give the changed picture its own quick gate (L99: yes, it needs one, because the frame was added after gate 2 and leaks).",
-  "[X11 / W2] Yiddish opening line: 'מיט גרויס שמחה לאד איך דיך איין זיך משתתף צו זיין אין מיין שמחת' - word order (verb second) is right, but the 'זיך' before 'משתתף' is not needed ('משתתף צו זיין'), and 'שמחת' (Hebrew construct) should be 'שמחה' in Yiddish. Moshe has not confirmed the line: have him or Grok confirm before it goes live. Also 'הירצקא' as a given name next to Naftali is rare (a pet form) and hall 'שע״י' alone reads as a cut-off name: ask Moshe.",
-  "[V5, +1] Add the TC1 line to CONCEPT REGISTRY.md (L82). And make the drop read at 390px (heavier teardrop, one sharp highlight; gate fix list) or accept half originality.",
-  "[M8 / L112.2, 0 given back] Ruling: for a his-layout poster whose headline is 512 px the 0.26-0.40 and 0.34 ratios cannot be met without breaking his layout. This is a rule written for cards, not a design fault: the name is 48 px (above the 34 floor) and out-inks the day/hall lines. M8 stays 0 as the tool computes; I recommend an exemption in score.py / preflight for his-layout posters (headline >= 300 px: judge by L116 ink instead). If you disagree and want it a fault, the fix would be name 60 px+ and mid lines 58 px, which makes the column wider than his and risks the pen (right edge must stay under 590).",
-  "[V6, +1] Opening line: raise to 26-28 px if it still fits between the frame lines (627 px wide now at 23).",
-  "[L115, optional] Consider promoting F2 (Frank Sofer, scribe pen) to main, since Moshe asked for the word to look pen-written and F1 is the nearest to his own thin word; F1 headline ink is 52% of the width (563 px), F2-F5 reach his 59% (640 px)."
+  "[M8 / L112.2, +4] Decision needed (not a design edit): add to RULES.md + score.py + preflight an exemption 'his-layout poster with a headline >= 300 px: judge the name by L116 ink instead of the 0.26-0.40 / 0.34 ratios'. If Moshe/manager refuses the exemption, the only fix is names 60 px+ and mid lines 58 px, which widens the column past his and risks the pen (right edge must stay under 590).",
+  "[V5, +2.5 max, realistic +1.5] Make the ink drop read at 390: a bigger, darker teardrop (hanging from the tip, black-blue ink with one sharp highlight, about 30 px at 1080), not a claret bead beside the tip. This is a picture change, so it needs its own gate (L99) and then a re-check; the maker declined (L109), so it is a judgment call: it is the only thing between this and a full originality score.",
+  "[V6, +1.5] Small lines at 390: raise small-1 26 -> 30 (width stays inside the frame: 700 px at 26 -> about 808 px, x 136-944, inside 97-983), small-3 24 -> 27, small-6 24 -> 27 (check 5 px air between rows), and name-2 48 -> 52 so its ink (3415 px) passes the day line (3638 px) under the strict L116 test. Name-1 at 52 px right edge about 548 < 562 (bead) - keep it under 590.",
+  "[X11 / W2] Yiddish opening line 'מיט גרויס פרייד לאד איך דיך איין זיך משתתף צו זיין אין מיין שמחת': grammar and word order are right (separable 'לאד ... איין', 'זיך משתתף צו זיין', and it runs into the big word as 'שמחת תנאים'). One doubt: 'דיך' is the singular 'you'; an invitation to many people normally says 'אייך' (plural / polite). Not verified online; Moshe or his Yiddish reader must confirm. Date check passed (Thursday, Dec 3, 2026 = כ״ג כסלו תשפ״ז, פרשת וישב week).",
+  "[X11 doubt for Moshe] Hall 'שע״י' alone reads like a cut-off name (it is an abbreviation of 'שעל ידי'); I could not find it in the repo rule books or on his cards available here. The given name 'הירצקא' is a rare pet form. Ask Moshe."
  ],
  "rubric_gaps": [
-  "Rubric has no check for an overlay (frame / ornament) drawn on top of the picture's objects - add a 'frame stays behind the objects' check at 1:1 on the object edges.",
-  "M8 / L112.2 have no exemption for his-layout posters with a 300+ px headline."
+  "M8 / L112.2 have no exemption for his-layout posters with a 300+ px headline (second check in a row).",
+  "Rubric has no check that an overlay (frame / ornament) stays behind the picture's objects at 1:1 (fixed here by the maker, still not a scored check).",
+  "L116 has no rule for a two-line name block (name-2 can be under the day line alone while the block is 2.2x): say 'measure the block'.",
+  "No rule for small-line size at 390 px on posters whose headline is 500+ px: the small lines are 8-9 px on the phone yet pass the 22-24 px floor."
+ ],
+ "not_checked": [
+  "The live pages of his cards (ihopetoseeyou.com) - used his measured card tca-006 (layout_compare.md) and the rule book 04/04b instead; no Design plugin critique (3b) run; Yiddish and names only by my own reading, no online check.",
+  "C2 (all gold) option not looked at 1:1 (C1 and F2-F4 were)."
+ ],
+ "previous": [
+  {
+   "id": "TC1",
+   "machine": 36,
+   "eye": 53.0,
+   "total": 89.0,
+   "pass": false,
+   "hard_fails": [],
+   "eye_points": {
+    "V1": [
+     8,
+     "Nothing that matters is cut: nib, drop, bands, parchment, wax, all text inside. The pen runs off the right edge (tail + half the clip) as a deliberate close-up crop; the gate gave 8 twice. L107.4 (3% air from the edge) would argue against, but the crop is the 'original camera' and no key part is lost."
+    ],
+    "V2": [
+     10,
+     "Poster set-up: text column left, pen on a diagonal lower right (about 34% of the height, 48% of the width), parchment and wax as ground. Real, big, balanced; no text on the object (name right edge about 525, bead at 562)."
+    ],
+    "V3": [
+     6,
+     "Poster, no card (L127.5): the dark text area is large and calm with huge contrast, text inside the double frame. Slightly dark brown (sRGB about 43,23,16) but the amber lamp glow keeps it from reading as night (L123)."
+    ],
+    "V4": [
+     6,
+     "Calm dark chocolate ground, one family (claret, gold, parchment cream), no busy detail behind text. Allowed as a dark poster."
+    ],
+    "V5": [
+     7,
+     "Gate gave 7.5: the ink drop reads as an amber bead on a pin, about 14px at 390px, so the ORIGINAL is carried mostly by the close lower-right angle and the gold-band mirror (L127.4 half). Pen is a clearly different second signing picture from E1 (L121.2 with Moshe's words in the idea, Dec 10). -0.5: TC1 is not yet in CONCEPT REGISTRY.md (L82). -0.5: cover the words and a fountain pen + wax seal says 'a signing / a contract', not yet 'tenoyim' (L107.1)."
+    ],
+    "V6": [
+     7,
+     "Phone: headline first (huge), then by INK the name (name-1 ink 3997 px vs day line 2792 px = 1.43x; name-2 2879 vs 2792 = 1.03x; heights 46 and 28 vs 26-33), then day and hall (L116 met). Groups are clear blocks. -1: the opening Yiddish line is about 8 px high on a 390 px phone and the whole column under the huge word is small (his layout)."
+    ],
+    "V7": [
+     3,
+     "Colours come from the picture (gold of the bands, cream of the parchment) and agree with its warmth, but the new frame is NOT clean: at 1:1 the thin gold frame lines are drawn ON TOP of the wax seal (an L-shaped line at x 97 / y 1342 through the seal, plus a loose dash at y about 1373, x 120-245) and run over the pen lacquer at x 983 and x 1015 from about y 1030 to 1300. Left lines also stop in mid-air at the parchment edge. It reads pasted on. Needs the mask redone."
+    ],
+    "V8": [
+     6,
+     "Karantina Light = his tall thin slot (T4, his guitar/violin posters). Lead font differs from the last 3 (Lulav, Keter YG, Lulav). 3 families (Karantina, David Libre, Heebo). Names in heavy Heebo ExtraBold read second by ink (L116) and are clear (L137.4); no T7 script exists. Note: the main is the font nearest his own word; Moshe asked the word to look 'written by the pen' (F2-F5) - the maker may want to consider promoting F2 (L115)."
+    ]
+   },
+   "fixes": [
+    "[V7, +3] Redo the frame mask. Frame lines must not draw over the wax (x 60-330, y 1200-1380: remove the L-shaped line at x 97 / y 1342 and the dash at y about 1373) nor over the pen (x 983 and x 1015, from y about 1030 to 1300). Easiest: stop the side lines where the parchment edge / pen begin, or mask with the real pen + wax + parchment shapes (feathered), not a box. Then check 3x crops of wax (60-340,1180-1400) and pen (940-1080,1000-1300) and give the changed picture its own quick gate (L99: yes, it needs one, because the frame was added after gate 2 and leaks).",
+    "[X11 / W2] Yiddish opening line: 'מיט גרויס שמחה לאד איך דיך איין זיך משתתף צו זיין אין מיין שמחת' - word order (verb second) is right, but the 'זיך' before 'משתתף' is not needed ('משתתף צו זיין'), and 'שמחת' (Hebrew construct) should be 'שמחה' in Yiddish. Moshe has not confirmed the line: have him or Grok confirm before it goes live. Also 'הירצקא' as a given name next to Naftali is rare (a pet form) and hall 'שע״י' alone reads as a cut-off name: ask Moshe.",
+    "[V5, +1] Add the TC1 line to CONCEPT REGISTRY.md (L82). And make the drop read at 390px (heavier teardrop, one sharp highlight; gate fix list) or accept half originality.",
+    "[M8 / L112.2, 0 given back] Ruling: for a his-layout poster whose headline is 512 px the 0.26-0.40 and 0.34 ratios cannot be met without breaking his layout. This is a rule written for cards, not a design fault: the name is 48 px (above the 34 floor) and out-inks the day/hall lines. M8 stays 0 as the tool computes; I recommend an exemption in score.py / preflight for his-layout posters (headline >= 300 px: judge by L116 ink instead). If you disagree and want it a fault, the fix would be name 60 px+ and mid lines 58 px, which makes the column wider than his and risks the pen (right edge must stay under 590).",
+    "[V6, +1] Opening line: raise to 26-28 px if it still fits between the frame lines (627 px wide now at 23).",
+    "[L115, optional] Consider promoting F2 (Frank Sofer, scribe pen) to main, since Moshe asked for the word to look pen-written and F1 is the nearest to his own thin word; F1 headline ink is 52% of the width (563 px), F2-F5 reach his 59% (640 px)."
+   ],
+   "rubric_gaps": [
+    "Rubric has no check for an overlay (frame / ornament) drawn on top of the picture's objects - add a 'frame stays behind the objects' check at 1:1 on the object edges.",
+    "M8 / L112.2 have no exemption for his-layout posters with a 300+ px headline."
+   ],
+   "checked_by": "[CLAUDE-PC-CHECKER]",
+   "date": "2026-12-10",
+   "note": "first check (before the open-frame fixes)"
+  }
  ],
  "checked_by": "[CLAUDE-PC-CHECKER]",
  "date": "2026-12-10"
