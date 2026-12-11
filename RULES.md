@@ -802,3 +802,10 @@ L147 (Dec 11, from the font-creator chat [CLAUDE-2] via Moshe: "WHERE OUR FONTS 
   are memorial fonts from the handwriting of people who were killed: use with respect, never on joke or silly text. (5) Still
   banned: Gveret Levin and Dana Yad (L42/L65); "Dana" from Fontshok (Dana Ben Oved) is a different font and is allowed. (6) If a
   listed font's file can't be reached, say so; never download fonts yourself.
+
+L148 (Dec 11, Moshe: "there's another website. It's called simchacard.com. I want to study that website as well and be able to start
+  using from them different designs"): SimchaCard is our SECOND competitor source. Study: rulebooks/13 SimchaCard study.md. Their
+  cards can be remade with the same his-layout method (L136-L142: his layout, our closest fonts, our words and names, our own
+  original picture, flipped where it reads too close); read their text layer with tools/fontmatch/read_svg_card.js (their card is
+  2550x3300 = 8.5 x 11 in). Their pictures stay local (/home/claude/study/simchacard/), never in the repo. New card type to add:
+  the "Zmanim" Shabbos schedule (aufruf and sheva brachos) - their best sellers there.
