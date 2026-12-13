@@ -809,3 +809,8 @@ L148 (Dec 11, Moshe: "there's another website. It's called simchacard.com. I wan
   original picture, flipped where it reads too close); read their text layer with tools/fontmatch/read_svg_card.js (their card is
   2550x3300 = 8.5 x 11 in). Their pictures stay local (/home/claude/study/simchacard/), never in the repo. New card type to add:
   the "Zmanim" Shabbos schedule (aufruf and sheva brachos) - their best sellers there.
+
+L149 (Dec 13, Moshe on the first SimchaCard remake, T-0077: "We're doing our own style with his concept."): for SimchaCard (and any
+  competitor) we take HIS CONCEPT - the set-up (e.g. a flat-lay card with the broken tenoyim plate), his layout and his line order -
+  but render it in OUR OWN style: rich, warm, chassidish (velvet, walnut, silver, gold, crystal; L139), not his plainer look.
+  "He's more simple" (L148) describes him, not what we copy.
