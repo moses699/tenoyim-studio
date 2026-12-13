@@ -810,7 +810,8 @@ L148 (Dec 11, Moshe: "there's another website. It's called simchacard.com. I wan
   2550x3300 = 8.5 x 11 in). Their pictures stay local (/home/claude/study/simchacard/), never in the repo. New card type to add:
   the "Zmanim" Shabbos schedule (aufruf and sheva brachos) - their best sellers there.
 
-L149 (Dec 13, Moshe on the first SimchaCard remake, T-0077: "We're doing our own style with his concept."): for SimchaCard (and any
-  competitor) we take HIS CONCEPT - the set-up (e.g. a flat-lay card with the broken tenoyim plate), his layout and his line order -
-  but render it in OUR OWN style: rich, warm, chassidish (velvet, walnut, silver, gold, crystal; L139), not his plainer look.
-  "He's more simple" (L148) describes him, not what we copy.
+L149 (Dec 13, Moshe on the first SimchaCard remake, T-0077: "We're doing our own style with his concept." then "No, I can't copy
+  his exact style. It's got to be like totally different. So you got to come up with some ideas."): from his card we keep ONLY the
+  text layout and line order (L136). The PICTURE must be a TOTALLY DIFFERENT idea - not his set-up with new colours (a flat-lay card
+  on an envelope with the broken plate, as he has, is a copy even in velvet and silver). Offer several new picture ideas first, in
+  our own rich chassidish style (L139), and let Moshe pick. "He's more simple" (L148) describes him, not what we copy.
