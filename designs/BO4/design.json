@@ -1,0 +1,396 @@
+{
+  "id": "BO4",
+  "title": "BO4 Shalom Zachar - Midnight Arch (website BD 116, his layout and fonts)",
+  "status": "new",
+  "category": "its-a-boy",
+  "kind": "poster",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/BO4/background.jpg",
+  "idea": "The website template BD 116 Midnight Arch (mazeltov.design b-22, Shulem Zucher) brought into the studio with the LAYOUT and FONTS of the Shalom Zachar card Yaakov sent for BD 116 (Dec 14, 2026: \"BD 116\" + screenshot). Layout of his card, in groups, every line inside the blank arched panel on one centre x 540: בס״ד; three small opening lines (between the two carved sprigs); the title שלום זכר on ONE line, by far the biggest, about three quarters of the panel's width as on his card; a small line right under it (לבננו היקר נ״י, where his card has its small שתתקיים line); the day bold with the Hebrew and English dates small; the hall bold on one line as his card, the address and the time under it; המזמינים בשמחה small and the family bold at the bottom, clear of the beer glass and the linen. His card's arched pasuk on top and the small לשמחת over the title are not in the website card's words, so they are left out. Fonts: his title is a heavy, narrow decorative STaM letter; the studio's fontmatch put Yiddishkeit Bold first by shape, and it has his letter's tall narrow heavy build, so the title is as tall as his (about an eighth of the card); it is the main, a different type from the previous design BO3 (Bona Nova Bold) and not T31's Shlomo Bold (T13). Options: Shlomo Semi Stam (STaM with the tag on the ל, but wider and lower), Stam Ashkenaz CLM (the Torah letter with its crowns), MZ Sefer 15, the thin Frank Ruhl Libre Light. Bold lines David Libre Bold (his bold lines are a sefer letter), small lines and English David Libre Medium. Colours: his card is one olive-gold hue; here the title is his olive-gold made darker for the cream panel (#5b5220) and the lines a dark olive (#3d3614). Words: the website card's own BD 116 words (the same Shulem Zucher wording as BD 115: לבננו היקר נ״י, בבית המדרש צאנז קלויזנבורג, 1420 50th Street, משפחת נוסבוים, בשעה 8:30); only the date is the studio's sample Shalom Zachar date (as BO1, BO3). Picture: the website's word-free BD 116 picture (a blank cream arched panel with two carved sprigs on a navy damask wall, a cut-crystal glass of beer and a brown bottle on the left, a pewter bowl of arbes on striped linen and two ears of wheat), scaled to 1080 wide and cut 72 px from the bottom (the top has the arch). ORIGINAL: none of our own - the picture is the website's BD 116. Beer and arbes repeats our own BO1 Arbes and Beer and BO3 (L82); accepted because the picture is the website's own, brought in at Yaakov's request (as T25-T31 and BO3). What differs: an arched panel on navy damask with a crystal goblet, where BO1 is a notched ticket card on a Friday-night table and BO3 a poster on a plaster wall.",
+  "lines": [
+    {
+      "id": "small-0",
+      "role": "small",
+      "text": "בס״ד",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 142,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "ברוב שבח והודאה להשי״ת",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 240,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "הננו מתכבדים להזמין",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 274,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "את כל ידידינו ומכירינו",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 308,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "שלום זכר",
+      "font": "Yiddishkeit Bold",
+      "size": 188,
+      "color": "#5b5220",
+      "x": 540,
+      "y": 452,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "לבננו היקר נ״י",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 606,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "בליל שב״ק פרשת מקץ",
+      "font": "David Libre Bold",
+      "size": 50,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 696,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "ב׳ טבת תשפ״ז",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 744,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Friday night, Dec. 11, 2026",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 778,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "בבית המדרש צאנז קלויזנבורג",
+      "font": "David Libre Bold",
+      "size": 50,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 860,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1420 50th Street, Brooklyn",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 908,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בשעה 8:30",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 944,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "המזמינים בשמחה",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 1020,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "big",
+      "text": "משפחת נוסבוים",
+      "font": "David Libre Bold",
+      "size": 54,
+      "color": "#3d3614",
+      "x": 540,
+      "y": 1074,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Shlomo Semi Stam (the first main, wider STaM)",
+      "note": "Title in Shlomo Semi Stam, the first main: a STaM letter with the tag on the ל, wider and lower than his",
+      "swatch": "#5b5220",
+      "set": {
+        "headline": {
+          "font": "Shlomo Semi Stam",
+          "size": 136
+        }
+      }
+    },
+    {
+      "id": "F2",
+      "label": "Stam Ashkenaz CLM (STaM with tagin)",
+      "note": "Title in Stam Ashkenaz CLM, the Torah letter with its crowns",
+      "swatch": "#5b5220",
+      "set": {
+        "headline": {
+          "font": "Stam Ashkenaz CLM",
+          "size": 136,
+          "y": 464
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "MZ Sefer 15 (our calligraphic sefer)",
+      "note": "Title in MZ Sefer 15",
+      "swatch": "#5b5220",
+      "set": {
+        "headline": {
+          "font": "MZ Sefer 15",
+          "size": 120
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Frank Ruhl Libre Light (thin)",
+      "note": "Title in the thin Frank Ruhl Libre Light",
+      "swatch": "#5b5220",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Light",
+          "size": 160
+        }
+      }
+    },
+    {
+      "id": "S1",
+      "label": "Bold lines in Hadassah Bold",
+      "note": "The day, the hall and the family in Hadassah Bold instead of David Libre Bold",
+      "swatch": "#3d3614",
+      "set": {
+        "big-2": {
+          "font": "Hadassah Bold"
+        },
+        "big-3": {
+          "font": "Hadassah Bold"
+        },
+        "script-1": {
+          "font": "Hadassah Bold"
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "All bronze brown",
+      "note": "Every line in a deep bronze brown",
+      "swatch": "#3b2a14",
+      "set": {
+        "small-0": {
+          "color": "#3b2a14"
+        },
+        "small-1": {
+          "color": "#3b2a14"
+        },
+        "small-2": {
+          "color": "#3b2a14"
+        },
+        "small-3": {
+          "color": "#3b2a14"
+        },
+        "headline": {
+          "color": "#3b2a14"
+        },
+        "small-7": {
+          "color": "#3b2a14"
+        },
+        "big-2": {
+          "color": "#3b2a14"
+        },
+        "small-4": {
+          "color": "#3b2a14"
+        },
+        "english-1": {
+          "color": "#3b2a14"
+        },
+        "big-3": {
+          "color": "#3b2a14"
+        },
+        "english-2": {
+          "color": "#3b2a14"
+        },
+        "small-6": {
+          "color": "#3b2a14"
+        },
+        "small-5": {
+          "color": "#3b2a14"
+        },
+        "script-1": {
+          "color": "#3b2a14"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "All warm black",
+      "note": "Every line in a warm near-black, the title too",
+      "swatch": "#1d1b16",
+      "set": {
+        "small-0": {
+          "color": "#1d1b16"
+        },
+        "small-1": {
+          "color": "#1d1b16"
+        },
+        "small-2": {
+          "color": "#1d1b16"
+        },
+        "small-3": {
+          "color": "#1d1b16"
+        },
+        "headline": {
+          "color": "#1d1b16"
+        },
+        "small-7": {
+          "color": "#1d1b16"
+        },
+        "big-2": {
+          "color": "#1d1b16"
+        },
+        "small-4": {
+          "color": "#1d1b16"
+        },
+        "english-1": {
+          "color": "#1d1b16"
+        },
+        "big-3": {
+          "color": "#1d1b16"
+        },
+        "english-2": {
+          "color": "#1d1b16"
+        },
+        "small-6": {
+          "color": "#1d1b16"
+        },
+        "small-5": {
+          "color": "#1d1b16"
+        },
+        "script-1": {
+          "color": "#1d1b16"
+        }
+      }
+    }
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      175,
+      110,
+      905,
+      1195
+    ],
+    "block": [
+      [
+        165,
+        125,
+        345,
+        300
+      ],
+      [
+        770,
+        125,
+        925,
+        300
+      ],
+      [
+        0,
+        905,
+        315,
+        1440
+      ],
+      [
+        640,
+        1120,
+        1080,
+        1440
+      ],
+      [
+        880,
+        1080,
+        1080,
+        1440
+      ]
+    ],
+    "cx": 540
+  },
+  "ornaments": []
+}

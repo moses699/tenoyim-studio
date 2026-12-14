@@ -1,32 +1,57 @@
 {
   "id": "BO3",
   "machine": 40,
-  "eye": 47,
-  "total": 87,
+  "eye": 51,
+  "total": 91,
   "pass": false,
   "hard_fails": [],
   "eye_points": {
-    "V1": [4, "Half: the text, the bowl, the hat and the ledge are whole, but the beer glass (the hero) is cut by the right picture edge: its rim and widest part run to x 1079, with beer colour in the last column at y 590-700. The tray runs off too. This comes from the website picture scaled to 1080 wide (P9)"],
-    "V2": [10, "Full: a poster set-up. The still life (beer, arbes on a tray, a knitted baby hat on a linen throw, a walnut ledge) fills the right half from y 640 to the bottom, with the dark window above it. It is real and big (about 55% of the height as a group, about 50% of the width, P8). The text column sits on the free wall (P2c, P3)"],
-    "V3": [6, "Full: a poster, so there is no card. The free plain wall is 0-535 px, about 50% of the width and the full height, which is P8's text side. Nothing sits behind the words"],
-    "V4": [6, "Full: an even slate-blue plaster wall with low detail behind the text, and the warm window and ledge kept to the right side. That is the Shalom Zachar code, slate + amber. The wall's median saturation is 0.185, a little above his 0.12-0.15 elsewhere, and its mild plaster mottling does not disturb the text"],
-    "V5": [5, "Half: beer + arbes + a baby hat belong to a Shalom Zachar and are dignified. The picture is the website's own BD 115 by request, and it is registered and honestly labelled 'ORIGINAL: none'. Not marked down for that, as with T25-T27. But its main objects, a beer glass and a bowl of arbes, repeat our BO1 'Arbes and Beer' (L82, near cousin). Only the set-up (poster on a wall, not a card on a table) and the palette (slate, not cream) differ, so it is not a same-picture repeat. That is the same treatment as T25's near cousins"],
-    "V6": [4, "Half: at 390 px the title reads at once, and the tiers are right: small 25 / bold 43-48 / title 162, with mid/title 0.27-0.28, the same as his card's measured ~0.23-0.25 body-height ratio. Inside a group the lines are tight, and the gaps between groups are clear. But the ORDER is not his card's (L136.1, L137.1). His opening group has a bold line in it (small / BOLD בהולדת בני למזל טוב / small / small). Under his title comes a SMALL connector (שתתקיים אי״ה), then the bold day. Ours has an all-small opening and puts the bold לבננו היקר נ״י right under זכר, with 51 px of air. His card has ~62 px to a small line and ~100 px to the first bold line, scaled to the same title height. The time line 'בשעה 8:30' at 30 px is a 4th size tier and a one-line block. That makes 7 blocks to his 5 (S5: 4-6)"],
-    "V7": [6, "Full: the lines are near-black navy #121a26 from the slate wall, and the title is walnut #3a2a1e from the ledge. That is two-tone as on his card, one accent on the title only (C1, C2, C3). Both read as printed on the wall. A light taupe title like his would fail contrast on this mid-tone wall, so the dark walnut is right"],
-    "V8": [6, "Full: real fonts loaded (checked against the font files). The title is Bona Nova Bold, a heavy wedge serif and a close match to his heavy chiselled title, with the same width/height aspect (~3.2). The bold lines are Hadassah Bold, as his clean even bold, and the small lines and English are David Libre Medium. Not the lead font of T29 (Ozrad), T30 (Noto Serif Black) or T31 (Shlomo Bold), T13. The family is in a bold face as on his card (no signature script there, L141.2)"]
+    "V1": [
+      4,
+      "Half: the text, the bowl, the hat, the ledge and the throw are whole, but the beer glass (the hero) runs off the right picture edge (rim and right side cut at x 1079, y ~540-800), and the tray runs off too. The website's own source src.jpg (1040x1456) already cuts it there, so this comes with the picture, but the rule is the same (P9). Its top is whole, so it is not an X1"
+    ],
+    "V2": [
+      10,
+      "Full: a poster set-up (P2c, P8). The still life (a beer, arbes on a tray, a knitted baby hat on a linen throw, a walnut ledge) fills the right half from y ~540 to the bottom, with the dark window above it. It is real and big (about 55% of the height as a group). The text column sits on the free wall"
+    ],
+    "V3": [
+      6,
+      "Full: a poster, so there is no card. The free plain wall is x 0-535, about half the width and the full height, which is P8's text side. Nothing sits behind the words"
+    ],
+    "V4": [
+      6,
+      "Full: an even slate-blue plaster wall (median saturation 0.18 on the text side, a little above his 0.12-0.15 but calm), low detail behind the text, warm window light and ledge kept to the right. That is the Shalom Zachar code, slate + amber (P4, P5)"
+    ],
+    "V5": [
+      5,
+      "Half: beer + arbes + a baby hat belong to a Shalom Zachar and are dignified. The picture is the website's own BD 115 by request, registered and labelled 'ORIGINAL: none', so it is not marked down for that (as T25-T31). But its main objects, a beer and a bowl of arbes, repeat our BO1 'Arbes and Beer' (L82 near cousin), now stated honestly in the idea. The set-up (poster on a wall, not a card on a table) and the palette differ, so it is not a same-picture repeat. Same treatment as T25"
+    ],
+    "V6": [
+      8,
+      "Full: at 390 px the title reads at once, then the bold day, the bold hall, the bold family; 6 clear blocks (S5). The order under the title is now his: a small connector (לבננו היקר נ״י, David Libre 27) with 75 px of air under זכר, the bold day tight under it, then the hall group. Tiers match his card: bold/title 0.25 (his ~0.23 by ink height of זכר), small about 0.58 of the bold. The time is now in the small tier, inside the address group. Left over (not costing this point, see fixes): the opening group has no bold line where his has one, and the stack sits high with an empty band at the bottom"
+    ],
+    "V7": [
+      6,
+      "Full: the lines are near-black navy #121a26 from the slate wall, the title walnut #3a2a1e from the ledge: two-tone as on his card (taupe title over slate lines), one accent on the title only (C1, C2, C3). Both read as printed on the wall; a light taupe like his would fail contrast on this mid-tone wall"
+    ],
+    "V8": [
+      6,
+      "Full: real fonts loaded (each resolves to a repo font file; the render shows Bona Nova's wedge serifs, Hadassah's even bold and David Libre). Bona Nova Bold is a heavy chiselled serif close to his title; Hadassah Bold for his clean bold lines; David Libre Medium for small lines and English. Not the lead of T29 (Ozrad CLM Bold), T30 (Noto Serif Hebrew Black) or T31 (Shlomo Bold) (T13). The family is a bold face as on his card (no signature script there, L141.2). Options F1-F4 render with their own fonts (F3 Lulav brush seen)"
+    ]
   },
   "fixes": [
-    "Order and air under the title, as his card (L136.1, L137.1-2, S5, V6): make 'לבננו היקר נ״י' a SMALL connector line (David Libre Medium ~26-28), in the slot of his 'שתתקיים אי״ה'. Put it ~65-70 px of clear air under זכר (now 51 px to a bold 46 line), and the bold day line ~20 px under it so the two are one group. Then the title has his air below, and the first bold line after the title is the day, as on his card. His opening also has a bold second line (בהולדת בני למזל טוב). The website's BD 115 words have no such line, so adding one (e.g. 'בהולדת בננו היקר נ״י' as bold line 2 of the opening) is a wording change for Yaakov to decide. Keep the present layout as an option (L151).",
-    "Time line 'בשעה 8:30' (small-6): at 30 px it is a 4th size tier and a lone one-line block between the hall and the inviters. His card has no time there, only one larger gap (a divider). Set it to the small tier (25), tight in a group (under the English date in the day group, or right under the address at the in-group pitch). Use the room it frees for the air under the title (fix 1) and for his bigger gap before 'המזמינים בשמחה' (~95 px clear on his card scaled, now 55) (S1, S5, L137.2, L141.3).",
-    "background.jpg: outpaint ~40-60 px on the right so the beer glass's rim and right side are whole with a little air (P9, V1). Keep the current picture as an option (L151, keep_old_bg). The text centre x 262 does not move.",
-    "Concept record (O2, L82, V5): the idea should say plainly that beer + arbes repeats BO1's objects and what is different (a poster on a slate wall by a dark window, a knitted baby hat on linen), or that this is accepted as the website's own BD 115 at Yaakov's request. No picture change asked.",
-    "Minor (S7): the day line 'בליל שב״ק פרשת מקץ' is 408 px wide and starts 58 px from the picture's left edge (4% inside the layout rect 40-486). It is fine against the free wall (11%), but do not widen any line further. If fix 1 adds a bold opening line, keep it under ~400 px."
+    "Vertical proportions of the stack, as his card (L137.1, S4, L136.1): measured from first to last line, his top air (tiny top line -> opening) is ~13% of the text span, ours 9% (98 px); his title runs 31-55% of the span, ours 22-48%; his last line sits at ~91% of the picture, ours at 85% (y 1223), leaving 217 px of empty wall under the family. Keep בס״ד at 112, move the opening group down ~45 px and every line from the title down ~60-65 px (same in-group pitches), so the family sits about y 1280-1290. Checked: the day line (x 58-466) and the family stay clear of the ledge and the throw. Keep the present layout as an option (L151).",
+    "English date (L142): on a his-layout remake, when HIS card has no English date, leave ours out and use the room for his spacing; his card has neither the English nor the Hebrew date line (its day group is only שתתקיים + the bold day). check_text does not require dates for its-a-boy. Offer the layout without 'Friday night, Dec. 11, 2026' as an option (or the base, if Yaakov agrees), keeping ב׳ טבת תשפ״ז small under the day; it also frees ~34 px for fix 1. Ask Yaakov, since the website card's own words have a date.",
+    "Opening group tiers (L136.1, L138.1): his opening is small / BOLD (בהולדת בני למזל טוב) / small / small; ours is three small lines, so one of his tiers is missing in the first group. The website's BD 115 words have no such line, so this is a wording choice for Yaakov: add as an option (L151) a bold Hadassah ~43 second line (e.g. 'בהולדת בננו היקר נ״י', then the connector under the title becomes 'שתתקיים אי״ה'-type wording), keep the current words as the base.",
+    "background.jpg right edge (P9, V1): the beer glass's rim and right side, and the tray, run off the right edge (already so in the website's src.jpg). Outpaint ~50-60 px on the right (or scale down a little and outpaint the left wall) so the glass is whole with a little air, as an extra background option (L151, keep_old_bg). The text centre x 262 does not need to move. This is the only way to full V1.",
+    "Minor (S8): his card has a small divider between the hall group and the inviters; ours has only a gap (76 px). A thin navy rule or tiny ornament ~120 px wide at y ~1110 (or at the moved position after fix 1) would match his group break. Optional.",
+    "Note for Yaakov: V5 stays half as long as the picture is the website's BD 115 (beer + arbes repeats BO1, L82), so with fixes 1-5 the design reaches about 95 only if V1 becomes full; it is the accepted trade-off of bringing the website picture in."
   ],
   "rubric_gaps": [
-    "No point checks a his-layout remake (L136, L137, L141) against the reference card: line ORDER, which slot is bold or small, and the air above and below the title at the same title height. BO3 passes M1-M8 at 40/40 while the bold line has moved from the opening to under the title. Suggest an eye item or a machine compare with the reference's measured bands (tools/fontmatch/read_card.js) when design.json names a reference.",
-    "M8 checks only mid/headline; a line between the tiers (here the time at 30 px between small 25 and mid 43) is not caught. Suggest: every line within +-10% of one of the 3-4 tier sizes."
+    "Still no point checks a his-layout remake against its reference card (L136, L137, L141, L142): line order, which slot is bold or small, the vertical position of each group as a share of the text span, and dropped lines (English date). BO3 is 40/40 on the machine half while the stack sits high with a 15% empty band. Suggest a machine compare with the reference's measured bands (tools/fontmatch/read_card.js) when design.json names a reference.",
+    "M6 'text fills the card' uses the layout rect (here y 80-1330) for a poster with no card; the free wall runs to 1440, so a 217 px empty band at the bottom passes. For posters, measure against the picture height (his last line ~90%)."
   ],
-  "notes": "Machine half run on Windows through C:/dev/work/win_run.py: 40/40, 7 options rendered (C:/tmp/check_BO3_*.png). preflight BO3 T31 T30 T29: clean. check_text: ALL OK. Step 2 (his live its-a-boy cards) skipped: no browser visit made and no its-a-boy study pictures on this machine; compared against Yaakov's reference card C:/dev/work/BO3/ref_x4.png (bands measured). Step 3b skipped: no Design/CoDesign plugin installed.",
+  "notes": "Re-check after the fixes in changes.md row 2. Machine half run on Windows through C:/dev/work/win_run.py: 40/40, base + phone + 8 options rendered (C:/tmp/check_BO3_*.png). preflight BO3 T31 T30 T29: clean. check_text: ALL OK. Looked at base, phone, F1, F3. Bands measured on the render and on Yaakov's reference C:/dev/work/BO3/ref_x4.png. Step 2 (his live its-a-boy cards) skipped: no browser visit made; compared against the reference card. Step 3b skipped: no Design or CoDesign plugin installed.",
   "checked_by": "[CHECKER]",
   "date": "2026-12-14"
 }

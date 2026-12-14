@@ -31,7 +31,7 @@
       "size": 25,
       "color": "#121a26",
       "x": 262,
-      "y": 224,
+      "y": 269,
       "align": "center",
       "line_height": 1.2
     },
@@ -43,7 +43,7 @@
       "size": 25,
       "color": "#121a26",
       "x": 262,
-      "y": 258,
+      "y": 303,
       "align": "center",
       "line_height": 1.2
     },
@@ -55,7 +55,7 @@
       "size": 25,
       "color": "#121a26",
       "x": 262,
-      "y": 292,
+      "y": 337,
       "align": "center",
       "line_height": 1.2
     },
@@ -67,7 +67,7 @@
       "size": 162,
       "color": "#3a2a1e",
       "x": 262,
-      "y": 500,
+      "y": 562,
       "align": "center",
       "line_height": 0.98
     },
@@ -79,7 +79,7 @@
       "size": 27,
       "color": "#121a26",
       "x": 262,
-      "y": 722,
+      "y": 784,
       "align": "center",
       "line_height": 1.2
     },
@@ -91,7 +91,7 @@
       "size": 43,
       "color": "#121a26",
       "x": 262,
-      "y": 774,
+      "y": 836,
       "align": "center",
       "line_height": 1.2
     },
@@ -103,7 +103,7 @@
       "size": 25,
       "color": "#121a26",
       "x": 262,
-      "y": 816,
+      "y": 878,
       "align": "center",
       "line_height": 1.2
     },
@@ -115,7 +115,7 @@
       "size": 27,
       "color": "#121a26",
       "x": 262,
-      "y": 850,
+      "y": 912,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -128,7 +128,7 @@
       "size": 43,
       "color": "#121a26",
       "x": 262,
-      "y": 934,
+      "y": 996,
       "align": "center",
       "line_height": 1.2
     },
@@ -140,7 +140,7 @@
       "size": 43,
       "color": "#121a26",
       "x": 262,
-      "y": 984,
+      "y": 1046,
       "align": "center",
       "line_height": 1.2
     },
@@ -152,7 +152,7 @@
       "size": 27,
       "color": "#121a26",
       "x": 262,
-      "y": 1028,
+      "y": 1090,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -165,7 +165,7 @@
       "size": 25,
       "color": "#121a26",
       "x": 262,
-      "y": 1064,
+      "y": 1126,
       "align": "center",
       "line_height": 1.2
     },
@@ -177,7 +177,7 @@
       "size": 25,
       "color": "#121a26",
       "x": 262,
-      "y": 1160,
+      "y": 1224,
       "align": "center",
       "line_height": 1.2
     },
@@ -189,7 +189,7 @@
       "size": 48,
       "color": "#121a26",
       "x": 262,
-      "y": 1214,
+      "y": 1280,
       "align": "center",
       "line_height": 1.2
     }
@@ -253,7 +253,7 @@
           "font": "Lulav CLM",
           "size": 158,
           "letter_spacing": -6,
-          "y": 512
+          "y": 574
         }
       }
     },
@@ -272,9 +272,21 @@
     {
       "id": "L1",
       "label": "First layout (the baby line bold)",
-      "note": "The first BO3 layout, kept (L151): לבננו היקר נ״י a bold line 46 under the title, the time 30 on its own",
+      "note": "The first BO3 layout, kept (L151): the lines higher on the wall, לבננו היקר נ״י a bold line 46 under the title, the time 30 on its own",
       "swatch": "#121a26",
       "set": {
+        "small-1": {
+          "y": 224
+        },
+        "small-2": {
+          "y": 258
+        },
+        "small-3": {
+          "y": 292
+        },
+        "headline": {
+          "y": 500
+        },
         "small-7": {
           "role": "big",
           "font": "Hadassah Bold",
@@ -454,5 +466,13 @@
     ],
     "cx": 262
   },
-  "ornaments": []
+  "ornaments": [
+    {
+      "type": "divider",
+      "x": 262,
+      "y": 1176,
+      "width": 150,
+      "color": "#121a26"
+    }
+  ]
 }
