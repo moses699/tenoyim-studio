@@ -173,3 +173,4 @@ Shapes used now also: ogee arch, top tab, swallowtail banner.
 - T25 (Dec 14): the website's TD 111 Sage Conservatory picture (blank deckled card on stone, orchids and roses in a white swirl vase, a green glass dish) with the layout of the card Yaakov sent (same layout as T21); no new picture idea.
 - T26 (Dec 14): the website's TD 115 Jerusalem Stone Arch picture (blank arch between carved columns, pomegranate garland, roses and wheat at the foot) with the layout of the tall card Yaakov sent; no new picture idea.
 - T27 (Dec 14): the website's TD 107 Sapphire Salon picture (blank card on navy silk, white peonies and blue delphinium in a crystal vase, a silver pen and ivory ribbon) with the layout of the tall card Yaakov sent (as T26); no new picture idea.
+- T21E (Dec 14): English version of T21 (same roses picture), with the fonts and layout of an English vort card Yaakov sent (tracked caps + script names); no new picture idea.
