@@ -1,0 +1,234 @@
+{
+  "id": "TC5",
+  "title": "TC5 Tenoyim (Chassan) - The Carved Wood Arch",
+  "status": "new",
+  "category": "tenoyim",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/TC5/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/tca-003",
+  "idea": "THE CARVED WOOD ARCH (poster, no card; a Chassan card - the chassan himself invites). One tall object with a blank face for a column of text: a carved oak arch with a pale wood panel inside; a light cream backdrop. HIS-LAYOUT REMAKE (L136-L141, L149) of his tca-003 (a flat cream page with a thin gold line frame): from him ONLY the text layout - one centred column: a small opening in two lines, one big word, the day, the date, the hall in two lines, the street, the chassan and his name in two lines. The picture is a totally different idea (L149). One of four pictures made for this layout (TC3 scroll, TC4 sefer, TC5 wood arch, TC6 stone arch); Moshe on the four ideas: \"all of them\", then one card per picture: Moshe, Dec 14: \"you gotta separate all the images into different files by Moshe favorites. So the parchment is one, the Siddur is one. You mix them all together.\" Words are our own (L138): a new opening in lashon hakodesh, a made-up name and hall, our sample date. Fonts for a traditional scene (L146): Keter YG Bold, Frank Sofer Bold or Vilna Sofer Bold for the big word; David Libre lines; Frank Ruhl Libre Bold name (not his outline name font, L141.2). Colour from the picture (L145): dark burned brown, with a wine red mix as a choice.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בשבח והודאה להשי״ת",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 333,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "הנני מתכבד להזמינך אל",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 371,
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "תנאים",
+      "font": "Keter YG Bold",
+      "size": 197,
+      "color": "#3a1d0a",
+      "x": 534,
+      "y": 499,
+      "line_height": 1
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "שיתקיים אי״ה",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 619,
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "David Libre Bold",
+      "size": 46,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 677,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז לפ״ק",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 723,
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 759,
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "באולם",
+      "font": "David Libre Bold",
+      "size": 46,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 843,
+      "line_height": 1.2
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "תפארת מרדכי",
+      "font": "David Libre Bold",
+      "size": 46,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 893,
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1315 46th Street",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 937,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-9",
+      "role": "small",
+      "text": "החתן",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 1027,
+      "letter_spacing": 12,
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "name",
+      "text": "אברהם יהושע",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 62,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 1093,
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "name",
+      "text": "ראזענבערג",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 62,
+      "color": "#3a1d0a",
+      "x": 536,
+      "y": 1159,
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Keter, brown",
+      "note": "big word in Keter; every line dark brown",
+      "swatch": "#3a1d0a",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Frank Sofer, brown",
+      "note": "big word in Frank Sofer; every line dark brown",
+      "swatch": "#3a1d0a",
+      "set": {
+        "headline": {
+          "font": "Frank Sofer Bold",
+          "size": 203,
+          "y": 515
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Vilna Sofer, brown",
+      "note": "big word in Vilna Sofer; every line dark brown",
+      "swatch": "#3a1d0a",
+      "set": {
+        "headline": {
+          "font": "Vilna Sofer Bold",
+          "size": 208,
+          "y": 513
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Keter, wine red words",
+      "note": "big word in Keter; big word, day, hall and name in wine red, small lines dark brown",
+      "swatch": "#6b1218",
+      "set": {
+        "headline": {
+          "color": "#6b1218"
+        },
+        "big-1": {
+          "color": "#6b1218"
+        },
+        "big-2": {
+          "color": "#6b1218"
+        },
+        "big-3": {
+          "color": "#6b1218"
+        },
+        "name-1": {
+          "color": "#6b1218"
+        },
+        "name-2": {
+          "color": "#6b1218"
+        }
+      }
+    }
+  ],
+  "kind": "poster",
+  "layout": {
+    "shape": [
+      "rect",
+      40,
+      60,
+      1040,
+      1400
+    ],
+    "block": [],
+    "cx": 540
+  },
+  "made_by": "[CLAUDE-PC]"
+}

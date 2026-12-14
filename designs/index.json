@@ -838,7 +838,22 @@
   },
   {
    "id": "TC3",
-   "title": "TC3 Tenoyim (Chassan) - The Scroll, the Sefer, the Wood Arch and the Stone Arch",
+   "title": "TC3 Tenoyim (Chassan) - The Parchment Scroll",
+   "category": "tenoyim"
+  },
+  {
+   "id": "TC4",
+   "title": "TC4 Tenoyim (Chassan) - The Old Leather Sefer",
+   "category": "tenoyim"
+  },
+  {
+   "id": "TC5",
+   "title": "TC5 Tenoyim (Chassan) - The Carved Wood Arch",
+   "category": "tenoyim"
+  },
+  {
+   "id": "TC6",
+   "title": "TC6 Tenoyim (Chassan) - The Stone Arch",
    "category": "tenoyim"
   }
  ],
