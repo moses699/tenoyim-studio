@@ -1,0 +1,5 @@
+# T27 change log
+
+| n | date | line id | what changed | reason |
+|---|---|---|---|---|
+| 1 | 2026-12-14 | all | new design: the website's TD 107 Sapphire Salon (mazeltov.design t-14) the same way as T26, with the layout of the tall card Yaakov sent for TD 115: 3 small opening lines (David Libre Medium 26) / the chosson 50 and kallah 40 (David Libre Bold) / headline שמחת / תנאים, Keter YG Bold 190 (y 488, 630) / day 50 bold, Hebrew date 28, English date 27 / hall 50 bold, address 28 bold, time 30 bold / המזמינים 25, the family in handwriting MZ Hand 17 46. Centred on the card (x 687), deep navy #1f2a44 from the silk. Words: the website card's own TD 107 words; title שמחת תנאים; only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 107 picture 1040x1456 -> 1080x1512, cut 36 px top and bottom. Options: F1 Keter YG Bold (main), F2 Frank Ruhl Libre Black 165, F3 MZ Display 18 175, S1 family in MZ Hand 12, C1 dark brown #3a2716 (his card), C2 near black #24201c. Machine score 40/40 | Yaakov: "TD 107 Do the same thing, use the screenshot (Follow same instructions)" - By: [YAAKOV-AI] |
