@@ -171,3 +171,4 @@ Shapes used now also: ogee arch, top tab, swallowtail banner.
 - T23 (Dec 13): simchacard T-0077 layout - parchment shtar with a long dark quill / the chassan's gifts on deckled paper (no becher, glasses, envelope or plate).
 - T24 (Dec 13): simchacard T-5002 layout - blank arched marble tablet in a Jerusalem-stone wall / gilded frame on green damask / silver filigree plaque on burgundy velvet (not his scroll, quill and inkwell).
 - T25 (Dec 14): the website's TD 111 Sage Conservatory picture (blank deckled card on stone, orchids and roses in a white swirl vase, a green glass dish) with the layout of the card Yaakov sent (same layout as T21); no new picture idea.
+- T26 (Dec 14): the website's TD 115 Jerusalem Stone Arch picture (blank arch between carved columns, pomegranate garland, roses and wheat at the foot) with the layout of the tall card Yaakov sent; no new picture idea.
