@@ -1,0 +1,424 @@
+{
+  "id": "T29",
+  "title": "T29 Tenoyim - Plum Velvet Scroll (website TD 121, his-layout)",
+  "status": "new",
+  "category": "tenoyim",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/T29/background.jpg",
+  "idea": "The website template TD 121 Plum Velvet Scroll (mazeltov.design t-28) brought into the studio with the text layout of the tall card Yaakov sent for TD 121 (Dec 14, 2026: \"TD 121\" with the screenshot; earlier: \"There's a layout. You're supposed to copy the layout\", \"I gave you screenshots for each one to make it look different\", \"find something unique\"). His card, measured as shares of the card height: 3 small bold opening lines 6-12% / שמחת over תנאים, big, in a calligraphy-pen letter 21-28% / the couple in bold 38-48% / the day bold at 57%, the dates small under it / the hall bold at 67%, the address / the time medium bold at 77% / a small line, then the family in handwriting at 86%. Our lines sit at the same order and steps on the scroll (y 180-1054 between the rollers). Fonts by eye: Ozrad CLM Bold for the title (his title is a slanted pen calligraphy with thick-thin strokes and a tailed נ; no other tenoyim design uses it - T13), MZ Hand 04 for the family (his family line is a thin slanted hand), David Libre for every other line (bold for the opening lines, as his). Words: the website card's own TD 121 words (Avrohom and Raizel, Rottenberg and Klein, אולם פאפא); only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 121 picture, cut 36 px top and bottom. Ink: the website's TD 121 ink #2b2024, the title in its plum #4a1746 (one accent). ORIGINAL: none of our own - the picture is the website's TD 121 (asked: bring the website template into the studio with his layout).",
+  "lines": [
+    {
+      "id": "small-0",
+      "role": "small",
+      "text": "בס״ד",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 170,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בשבח והודאה להשי״ת הננו",
+      "font": "David Libre Bold",
+      "size": 25,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 204,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "מתכבדים להזמינכם להשתתף",
+      "font": "David Libre Bold",
+      "size": 25,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 234,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "בשמחת קישורי התנאים של ילדינו",
+      "font": "David Libre Bold",
+      "size": 25,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 264,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-0",
+      "role": "headline",
+      "text": "שמחת",
+      "font": "Ozrad CLM Bold",
+      "size": 158,
+      "color": "#4a1746",
+      "x": 535,
+      "y": 374,
+      "align": "center",
+      "line_height": 1.0
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "תנאים",
+      "font": "Ozrad CLM Bold",
+      "size": 158,
+      "color": "#4a1746",
+      "x": 535,
+      "y": 496,
+      "align": "center",
+      "line_height": 1.0
+    },
+    {
+      "id": "name-1",
+      "role": "big",
+      "text": "החתן אברהם נ״י",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 590,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "big",
+      "text": "עב״ג הכלה רייזל תחי׳",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 638,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 710,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 748,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3, 2026",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 778,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "אולם פאפא",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 838,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "15 Widman Court, Spring Valley",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 876,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בשעה 8:30 בערב",
+      "font": "David Libre Bold",
+      "size": 34,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 930,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "המזמינים בשמחה",
+      "font": "David Libre Medium",
+      "size": 24,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 980,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "big",
+      "text": "משפחות ראטענבערג קליין",
+      "font": "MZ Hand 04",
+      "size": 46,
+      "color": "#2b2024",
+      "x": 535,
+      "y": 1024,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Ozrad CLM Bold (calligraphy pen)",
+      "note": "The studio font closest to the pen-calligraphy title on his TD 121 card: slanted thick-thin strokes, the נ with a tail",
+      "swatch": "#4a1746",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "E Yehoash Esther (old calligraphy)",
+      "note": "Title in E Yehoash Esther",
+      "swatch": "#4a1746",
+      "set": {
+        "script-0": {
+          "font": "E Yehoash Esther",
+          "size": 158,
+          "letter_spacing": 0
+        },
+        "headline": {
+          "font": "E Yehoash Esther",
+          "size": 158,
+          "letter_spacing": 0
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Ellinia CLM Bold (soft round)",
+      "note": "Title in Ellinia CLM Bold",
+      "swatch": "#4a1746",
+      "set": {
+        "script-0": {
+          "font": "Ellinia CLM Bold",
+          "size": 158,
+          "letter_spacing": 0
+        },
+        "headline": {
+          "font": "Ellinia CLM Bold",
+          "size": 158,
+          "letter_spacing": 0
+        }
+      }
+    },
+    {
+      "id": "S1",
+      "label": "Family in MZ Hand 12",
+      "note": "The family name in a rounder handwriting",
+      "swatch": "#2b2024",
+      "set": {
+        "script-1": {
+          "font": "MZ Hand 12",
+          "size": 42
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Warm brown (as his card)",
+      "note": "all text the warm brown of his card",
+      "swatch": "#5a3a1e",
+      "set": {
+        "small-0": {
+          "color": "#5a3a1e"
+        },
+        "small-1": {
+          "color": "#5a3a1e"
+        },
+        "small-2": {
+          "color": "#5a3a1e"
+        },
+        "small-3": {
+          "color": "#5a3a1e"
+        },
+        "script-0": {
+          "color": "#5a3a1e"
+        },
+        "headline": {
+          "color": "#5a3a1e"
+        },
+        "name-1": {
+          "color": "#5a3a1e"
+        },
+        "name-2": {
+          "color": "#5a3a1e"
+        },
+        "big-3": {
+          "color": "#5a3a1e"
+        },
+        "small-5": {
+          "color": "#5a3a1e"
+        },
+        "english-1": {
+          "color": "#5a3a1e"
+        },
+        "big-4": {
+          "color": "#5a3a1e"
+        },
+        "english-2": {
+          "color": "#5a3a1e"
+        },
+        "small-6": {
+          "color": "#5a3a1e"
+        },
+        "small-7": {
+          "color": "#5a3a1e"
+        },
+        "script-1": {
+          "color": "#5a3a1e"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "All plum",
+      "note": "all text the plum of the velvet",
+      "swatch": "#4a1746",
+      "set": {
+        "small-0": {
+          "color": "#4a1746"
+        },
+        "small-1": {
+          "color": "#4a1746"
+        },
+        "small-2": {
+          "color": "#4a1746"
+        },
+        "small-3": {
+          "color": "#4a1746"
+        },
+        "script-0": {
+          "color": "#4a1746"
+        },
+        "headline": {
+          "color": "#4a1746"
+        },
+        "name-1": {
+          "color": "#4a1746"
+        },
+        "name-2": {
+          "color": "#4a1746"
+        },
+        "big-3": {
+          "color": "#4a1746"
+        },
+        "small-5": {
+          "color": "#4a1746"
+        },
+        "english-1": {
+          "color": "#4a1746"
+        },
+        "big-4": {
+          "color": "#4a1746"
+        },
+        "english-2": {
+          "color": "#4a1746"
+        },
+        "small-6": {
+          "color": "#4a1746"
+        },
+        "small-7": {
+          "color": "#4a1746"
+        },
+        "script-1": {
+          "color": "#4a1746"
+        }
+      }
+    }
+  ],
+  "card_size": [
+    0.546,
+    0.667
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      262,
+      160,
+      808,
+      1080
+    ],
+    "block": [
+      [
+        0,
+        0,
+        240,
+        1440
+      ],
+      [
+        830,
+        0,
+        1080,
+        1440
+      ],
+      [
+        0,
+        0,
+        1080,
+        150
+      ],
+      [
+        0,
+        1110,
+        1080,
+        1440
+      ],
+      [
+        560,
+        1080,
+        720,
+        1440
+      ]
+    ],
+    "cx": 535
+  },
+  "ornaments": []
+}
