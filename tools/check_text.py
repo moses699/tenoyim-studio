@@ -42,6 +42,7 @@ DATES = {'tenoyim': ('כ״ג כסלו תשפ״ז', 'ביום ה׳ פרשת וי�
          'bavarfen': ('ב׳ טבת תשפ״ז', 'שבת קודש פרשת מקץ')}   # English date optional (L142, Moshe on B28)
 for must in (() if EN else DATES.get(d.get('category', 'tenoyim'), ())):
     if d.get('no_hebrew_date') and must == 'ב׳ טבת תשפ״ז': continue   # L144: only where Moshe himself said to take the date out
+    if d.get('no_english_date') and must.isascii(): continue   # L150: only where Moshe himself said to take the English date out
     if must not in texts: fail('MISSING/WRONG DATE TEXT', must)
 print('ALL OK' if ok else 'FIX THE ABOVE')
 sys.exit(0 if ok else 1)

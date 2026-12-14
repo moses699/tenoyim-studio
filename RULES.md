@@ -815,3 +815,8 @@ L149 (Dec 13, Moshe on the first SimchaCard remake, T-0077: "We're doing our own
   text layout and line order (L136). The PICTURE must be a TOTALLY DIFFERENT idea - not his set-up with new colours (a flat-lay card
   on an envelope with the broken plate, as he has, is a copy even in velvet and silver). Offer several new picture ideas first, in
   our own rich chassidish style (L139), and let Moshe pick. "He's more simple" (L148) describes him, not what we copy.
+
+L150 (Dec 13, Moshe on the pen card TC1, via [CLAUDE-PC]: "the English date got to be removed on this card, please. Only on this
+  card."): a design whose design.json has "no_english_date": true is not required to have the English date (the "Dec" / English
+  line that tools/check_text.py asks for). The Hebrew date and parsha stay required. Like L144: set the field ONLY on a card where
+  Moshe himself said to take the English date out, and write his words in that design's changes.md.
