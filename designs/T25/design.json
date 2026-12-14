@@ -1,0 +1,370 @@
+{
+  "id": "T25",
+  "title": "T25 Tenoyim - Sage Conservatory (website TD 111, his-layout)",
+  "status": "new",
+  "category": "tenoyim",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/T25/background.jpg",
+  "idea": "The website template TD 111 Sage Conservatory (mazeltov.design t-18) brought into the studio with the text layout and tiers of the card Yaakov sent (Dec 14, 2026: \"Make the layout and font should be like the attached, (don't change the words that we have on this one)\", then \"Put it onto the studio, you can use the closest fonts that we have\"). His card is the same layout T21 was matched to (L136): small opening lines / the couple bold / a huge headline / the day bold, Hebrew and English date small / the hall bold, the address bold, the time small / the family signs at the bottom. Fonts as matched for T21: Keter YG Bold headline, Hadassah Bold bold lines, David Libre for the light lines. Words: the website card's own words for TD 111 (bsd, the three invitation lines, the chosson and kallah, the hall, address, time, inviters, family); only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 111 picture, 1040x1456 scaled to 1080 wide and cut 36 px top and bottom to 1080x1440. One ink: the website's dark sage #2e3a28.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-0",
+      "role": "small",
+      "text": "בס״ד",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#2e3a28",
+      "x": 652,
+      "y": 196,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בשבח והודאה להשי״ת הננו",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 262,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "מתכבדים להזמינכם להשתתף",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 300,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "בשמחת קישורי התנאים של ילדינו",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 338,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "big",
+      "text": "החתן שמואל נ״י",
+      "font": "Hadassah Bold",
+      "size": 54,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 414,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "big",
+      "text": "עב״ג הכלה חיה תחי׳",
+      "font": "Hadassah Bold",
+      "size": 44,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 476,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "תנאים",
+      "font": "Keter YG Bold",
+      "size": 220,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 625,
+      "align": "center",
+      "line_height": 0.9
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "Hadassah Bold",
+      "size": 46,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 770,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 815,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3, 2026",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 852,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "אולם עטרת חנה",
+      "font": "Hadassah Bold",
+      "size": 46,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 922,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "350 Courtney Road, Lakewood",
+      "font": "David Libre Bold",
+      "size": 28,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 967,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בשעה 8:30 בערב",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 1008,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "המזמינים בשמחה",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 1092,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "big",
+      "text": "משפחות פערלשטיין לעפקאוויץ",
+      "font": "Hadassah Bold",
+      "size": 40,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 1142,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Keter YG Bold (calligraphic serif)",
+      "note": "The studio font closest to the headline on his card (as T21)",
+      "swatch": "#2e3a28",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "MZ Mix 060 (heavy modern block)",
+      "note": "Heavy block headline, close to his thick letters",
+      "swatch": "#2e3a28",
+      "set": {
+        "headline": {
+          "font": "MZ Mix 060",
+          "size": 165
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Bona Nova Bold (calligraphic serif)",
+      "note": "Second closest calligraphic serif",
+      "swatch": "#2e3a28",
+      "set": {
+        "headline": {
+          "font": "Bona Nova Bold",
+          "size": 205
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "MZ Display 18 (display)",
+      "note": "Display headline",
+      "swatch": "#2e3a28",
+      "set": {
+        "headline": {
+          "font": "MZ Display 18",
+          "size": 200
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Near black",
+      "note": "all text near black, as on his card",
+      "swatch": "#24201c",
+      "set": {
+        "small-0": {
+          "color": "#24201c"
+        },
+        "small-1": {
+          "color": "#24201c"
+        },
+        "small-2": {
+          "color": "#24201c"
+        },
+        "small-3": {
+          "color": "#24201c"
+        },
+        "name-1": {
+          "color": "#24201c"
+        },
+        "name-2": {
+          "color": "#24201c"
+        },
+        "headline": {
+          "color": "#24201c"
+        },
+        "big-3": {
+          "color": "#24201c"
+        },
+        "small-5": {
+          "color": "#24201c"
+        },
+        "english-1": {
+          "color": "#24201c"
+        },
+        "big-4": {
+          "color": "#24201c"
+        },
+        "english-2": {
+          "color": "#24201c"
+        },
+        "small-6": {
+          "color": "#24201c"
+        },
+        "small-7": {
+          "color": "#24201c"
+        },
+        "script-1": {
+          "color": "#24201c"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Deep sage",
+      "note": "all text the deep sage of the leaves (the website colour of TD 111)",
+      "swatch": "#3d4b35",
+      "set": {
+        "small-0": {
+          "color": "#3d4b35"
+        },
+        "small-1": {
+          "color": "#3d4b35"
+        },
+        "small-2": {
+          "color": "#3d4b35"
+        },
+        "small-3": {
+          "color": "#3d4b35"
+        },
+        "name-1": {
+          "color": "#3d4b35"
+        },
+        "name-2": {
+          "color": "#3d4b35"
+        },
+        "headline": {
+          "color": "#3d4b35"
+        },
+        "big-3": {
+          "color": "#3d4b35"
+        },
+        "small-5": {
+          "color": "#3d4b35"
+        },
+        "english-1": {
+          "color": "#3d4b35"
+        },
+        "big-4": {
+          "color": "#3d4b35"
+        },
+        "english-2": {
+          "color": "#3d4b35"
+        },
+        "small-6": {
+          "color": "#3d4b35"
+        },
+        "small-7": {
+          "color": "#3d4b35"
+        },
+        "script-1": {
+          "color": "#3d4b35"
+        }
+      }
+    }
+  ],
+  "card_size": [
+    0.622,
+    0.739
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      95,
+      180,
+      657,
+      1170
+    ],
+    "block": [
+      [
+        712,
+        40,
+        1080,
+        1440
+      ]
+    ],
+    "cx": 376
+  }
+}
