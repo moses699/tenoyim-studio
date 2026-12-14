@@ -1,0 +1,385 @@
+{
+  "id": "T28",
+  "title": "T28 Tenoyim - Silk Atelier (website TD 108, his-layout)",
+  "status": "new",
+  "category": "tenoyim",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/T28/background.jpg",
+  "idea": "The website template TD 108 Silk Atelier (mazeltov.design t-15) brought into the studio with the text layout of the card Yaakov sent for TD 108 (Dec 14, 2026: \"TD 108 Use the screenshot\"; earlier: \"There's a layout. You're supposed to copy the layout\", \"I gave you screenshots for each one to make it look different\"). His card, measured as shares of the card height: small opening lines 10-16% / the couple in medium bold 19-31% / one line שמחת תנאים at 37% in a brown stam letter / the day bold at 49%, the dates small under it / the hall bold at 59%, the address / the time small bold at 67% / the family in handwriting at 78%. Our lines sit at the same shares of the blank card (y 112-852 on a card 20-1010). Fonts by eye: Shlomo Semi Stam for the title (his title has the stam ח and א, no crowns; not Lulav or Shlomo Bold, which T26 and T27 lead with - T13), MZ Hand 12 for the family (his family line is a cursive hand), David Libre for every other line. Words: the website card's own TD 108 words (Michoel and Golda, Steinberg and Lang, אולם סקווירא); the title שמחת תנאים on one line as on his card; only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 108 picture, cut 36 px top and bottom. Ink: the website's TD 108 brown #3a2a26, the title in the website's TD 108 rose brown #67443e (one accent). ORIGINAL: none of our own - the picture is the website's TD 108 (asked: bring the website template into the studio with his layout).",
+  "lines": [
+    {
+      "id": "small-0",
+      "role": "small",
+      "text": "בס״ד",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 112,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בשבח והודאה להשי״ת הננו",
+      "font": "David Libre Medium",
+      "size": 24,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 152,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "מתכבדים להזמינכם להשתתף",
+      "font": "David Libre Medium",
+      "size": 24,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 182,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "בשמחת קישורי התנאים של ילדינו",
+      "font": "David Libre Medium",
+      "size": 24,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 212,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "big",
+      "text": "החתן מיכאל נ״י",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 266,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "big",
+      "text": "עב״ג הכלה גולדא תחי׳",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 318,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "שמחת תנאים",
+      "font": "Shlomo Semi Stam",
+      "size": 112,
+      "color": "#67443e",
+      "x": 424,
+      "y": 410,
+      "align": "center",
+      "line_height": 1.0,
+      "letter_spacing": -6
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "David Libre Bold",
+      "size": 42,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 504,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 544,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3, 2026",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 576,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "אולם סקווירא",
+      "font": "David Libre Bold",
+      "size": 42,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 634,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "4716 17th Avenue, Brooklyn",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 674,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בשעה 8:30 בערב",
+      "font": "David Libre Bold",
+      "size": 32,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 734,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "המזמינים בשמחה",
+      "font": "David Libre Medium",
+      "size": 24,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 800,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "big",
+      "text": "משפחות שטיינבערג לאנג",
+      "font": "MZ Hand 12",
+      "size": 50,
+      "color": "#3a2a26",
+      "x": 424,
+      "y": 852,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Shlomo Semi Stam (stam letter, his ח)",
+      "note": "The studio font closest to the title on his TD 108 card: the stam ח and א, no crowns",
+      "swatch": "#67443e",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Sofer Stam Ashkenaz (with crowns)",
+      "note": "Title in a sofer's stam letter with tagin",
+      "swatch": "#67443e",
+      "set": {
+        "headline": {
+          "font": "Sofer Stam Ashkenaz",
+          "size": 110,
+          "letter_spacing": -10
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Vilna Sofer Bold",
+      "note": "Title in Vilna Sofer Bold",
+      "swatch": "#67443e",
+      "set": {
+        "headline": {
+          "font": "Vilna Sofer Bold",
+          "size": 116,
+          "letter_spacing": 0
+        }
+      }
+    },
+    {
+      "id": "S1",
+      "label": "Family in MZ Hand 17 (bolder hand)",
+      "note": "The family name in a heavier handwriting",
+      "swatch": "#3a2a26",
+      "set": {
+        "script-1": {
+          "font": "MZ Hand 17",
+          "size": 48
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Dark brown",
+      "note": "all text one dark brown",
+      "swatch": "#2e211d",
+      "set": {
+        "small-0": {
+          "color": "#2e211d"
+        },
+        "small-1": {
+          "color": "#2e211d"
+        },
+        "small-2": {
+          "color": "#2e211d"
+        },
+        "small-3": {
+          "color": "#2e211d"
+        },
+        "name-1": {
+          "color": "#2e211d"
+        },
+        "name-2": {
+          "color": "#2e211d"
+        },
+        "headline": {
+          "color": "#2e211d"
+        },
+        "big-3": {
+          "color": "#2e211d"
+        },
+        "small-5": {
+          "color": "#2e211d"
+        },
+        "english-1": {
+          "color": "#2e211d"
+        },
+        "big-4": {
+          "color": "#2e211d"
+        },
+        "english-2": {
+          "color": "#2e211d"
+        },
+        "small-6": {
+          "color": "#2e211d"
+        },
+        "small-7": {
+          "color": "#2e211d"
+        },
+        "script-1": {
+          "color": "#2e211d"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Rose brown",
+      "note": "all text the rose brown of the website's TD 108",
+      "swatch": "#67443e",
+      "set": {
+        "small-0": {
+          "color": "#67443e"
+        },
+        "small-1": {
+          "color": "#67443e"
+        },
+        "small-2": {
+          "color": "#67443e"
+        },
+        "small-3": {
+          "color": "#67443e"
+        },
+        "name-1": {
+          "color": "#67443e"
+        },
+        "name-2": {
+          "color": "#67443e"
+        },
+        "headline": {
+          "color": "#67443e"
+        },
+        "big-3": {
+          "color": "#67443e"
+        },
+        "small-5": {
+          "color": "#67443e"
+        },
+        "english-1": {
+          "color": "#67443e"
+        },
+        "big-4": {
+          "color": "#67443e"
+        },
+        "english-2": {
+          "color": "#67443e"
+        },
+        "small-6": {
+          "color": "#67443e"
+        },
+        "small-7": {
+          "color": "#67443e"
+        },
+        "script-1": {
+          "color": "#67443e"
+        }
+      }
+    }
+  ],
+  "card_size": [
+    0.648,
+    0.688
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      120,
+      92,
+      728,
+      960
+    ],
+    "block": [
+      [
+        0,
+        0,
+        74,
+        1440
+      ],
+      [
+        774,
+        0,
+        1080,
+        1440
+      ],
+      [
+        0,
+        1010,
+        1080,
+        1440
+      ]
+    ],
+    "cx": 424
+  },
+  "ornaments": []
+}
