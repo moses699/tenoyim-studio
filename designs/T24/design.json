@@ -1,0 +1,1698 @@
+{
+ "id": "T24",
+ "title": "T24 Tenoyim - Stone Tablet, Gilded Frame, Silver on Velvet (his SimchaCard T-5002 layout)",
+ "status": "new",
+ "category": "tenoyim",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/T24/background.jpg",
+ "competitor_link": "https://simchacard.com/card/sbFecXkxD4",
+ "competitor_image": "https://images.simchacard.com/thumbs/sbFecXkxD4.png?width=480&format=auto",
+ "idea": "HIS simchacard T-5002 TEXT LAYOUT (L148): four opening lines, a two-line headline, day / date / hall / address / time, and the two sides' names in two columns (chassan side right, kallah side left). Our pictures are a totally different idea from his scroll with quill and inkwell (L149): (1) a blank arched marble tablet in a Jerusalem-stone wall with a brass lantern and an olive tree, (2) a carved gilded frame on a deep green damask wall with a picture light and silver candlesticks, (3) a silver filigree plaque on burgundy velvet with a silver box and gold leaves. Our own words, made-up names, another hall (L138); text in one deep colour from each picture (L145). All 9 versions in one card (Moshe Dec 13: 'all of them'), his card on the side.",
+ "ornaments": [],
+ "options": [
+  {
+   "id": "T24a-P1",
+   "label": "stone P1: Romm Vilna Title + Frank Ruhl",
+   "note": "editable",
+   "swatch": "#4a3220",
+   "background": "designs/T24/bg_T24a.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 283,
+     "color": "#4a3220",
+     "text": "בשבח והודאה לה׳ יתברך על כל החסד"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 317,
+     "color": "#4a3220",
+     "text": "אשר עשה עמנו עד הלום"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 350,
+     "color": "#4a3220",
+     "text": "ולרגל אירוסי צאצאינו היקרים למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 384,
+     "color": "#4a3220",
+     "text": "הננו מתכבדים להזמינכם להשתתף בשמחתנו"
+    },
+    "script-0": {
+     "font": "Romm Vilna Title",
+     "size": 172,
+     "x": 539,
+     "y": 503,
+     "color": "#4a3220",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Romm Vilna Title",
+     "size": 172,
+     "x": 539,
+     "y": 608,
+     "color": "#4a3220",
+     "text": "תנאים"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 539,
+     "y": 716,
+     "color": "#4a3220",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 539,
+     "y": 752,
+     "color": "#4a3220",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 789,
+     "color": "#4a3220",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 817,
+     "color": "#4a3220",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 539,
+     "y": 911,
+     "color": "#4a3220",
+     "text": "באולם עטרת חיה"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 951,
+     "color": "#4a3220",
+     "text": "1365 39th Street"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 980,
+     "color": "#4a3220",
+     "text": "משעה 8:00"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 686,
+     "y": 1059,
+     "color": "#4a3220",
+     "text": "צד החתן"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 392,
+     "y": 1059,
+     "color": "#4a3220",
+     "text": "צד הכלה"
+    },
+    "name-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 686,
+     "y": 1102,
+     "color": "#4a3220",
+     "text": "אליעזר דוד"
+    },
+    "name-3": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 392,
+     "y": 1102,
+     "color": "#4a3220",
+     "text": "שמואל זאנוויל"
+    },
+    "name-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 686,
+     "y": 1152,
+     "color": "#4a3220",
+     "text": "גרינפעלד"
+    },
+    "name-4": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 392,
+     "y": 1152,
+     "color": "#4a3220",
+     "text": "שטיינער"
+    }
+   }
+  },
+  {
+   "id": "T24a-P2",
+   "label": "stone P2: Keter YG + David",
+   "note": "editable",
+   "swatch": "#4a3220",
+   "background": "designs/T24/bg_T24a.jpg",
+   "set": {
+    "small-1": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 283,
+     "color": "#4a3220",
+     "text": "בשבח והודאה לה׳ יתברך על כל החסד"
+    },
+    "small-2": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 315,
+     "color": "#4a3220",
+     "text": "אשר עשה עמנו עד הלום"
+    },
+    "small-3": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 344,
+     "color": "#4a3220",
+     "text": "ולרגל אירוסי צאצאינו היקרים למז״ט"
+    },
+    "small-4": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 376,
+     "color": "#4a3220",
+     "text": "הננו מתכבדים להזמינכם להשתתף בשמחתנו"
+    },
+    "script-0": {
+     "font": "Keter YG Bold",
+     "size": 158,
+     "x": 539,
+     "y": 503,
+     "color": "#4a3220",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Keter YG Bold",
+     "size": 158,
+     "x": 539,
+     "y": 613,
+     "color": "#4a3220",
+     "text": "תנאים"
+    },
+    "small-5": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 539,
+     "y": 729,
+     "color": "#4a3220",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "David Libre Bold",
+     "size": 46,
+     "x": 539,
+     "y": 765,
+     "color": "#4a3220",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-6": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 798,
+     "color": "#4a3220",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 829,
+     "color": "#4a3220",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "big-2": {
+     "font": "David Libre Bold",
+     "size": 46,
+     "x": 539,
+     "y": 925,
+     "color": "#4a3220",
+     "text": "באולם עטרת חיה"
+    },
+    "english-2": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 964,
+     "color": "#4a3220",
+     "text": "1365 39th Street"
+    },
+    "small-7": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 988,
+     "color": "#4a3220",
+     "text": "משעה 8:00"
+    },
+    "small-8": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 686,
+     "y": 1070,
+     "color": "#4a3220",
+     "text": "צד החתן"
+    },
+    "small-9": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 392,
+     "y": 1070,
+     "color": "#4a3220",
+     "text": "צד הכלה"
+    },
+    "name-1": {
+     "font": "David Libre Bold",
+     "size": 44,
+     "x": 686,
+     "y": 1109,
+     "color": "#4a3220",
+     "text": "אליעזר דוד"
+    },
+    "name-3": {
+     "font": "David Libre Bold",
+     "size": 44,
+     "x": 392,
+     "y": 1109,
+     "color": "#4a3220",
+     "text": "שמואל זאנוויל"
+    },
+    "name-2": {
+     "font": "David Libre Bold",
+     "size": 44,
+     "x": 686,
+     "y": 1152,
+     "color": "#4a3220",
+     "text": "גרינפעלד"
+    },
+    "name-4": {
+     "font": "David Libre Bold",
+     "size": 44,
+     "x": 392,
+     "y": 1152,
+     "color": "#4a3220",
+     "text": "שטיינער"
+    }
+   }
+  },
+  {
+   "id": "T24a-P3",
+   "label": "stone P3: Drugulin CLM + Frank Ruhl",
+   "note": "editable",
+   "swatch": "#4a3220",
+   "background": "designs/T24/bg_T24a.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 283,
+     "color": "#4a3220",
+     "text": "בשבח והודאה לה׳ יתברך על כל החסד"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 317,
+     "color": "#4a3220",
+     "text": "אשר עשה עמנו עד הלום"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 350,
+     "color": "#4a3220",
+     "text": "ולרגל אירוסי צאצאינו היקרים למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 539,
+     "y": 384,
+     "color": "#4a3220",
+     "text": "הננו מתכבדים להזמינכם להשתתף בשמחתנו"
+    },
+    "script-0": {
+     "font": "Drugulin CLM Bold",
+     "size": 173,
+     "x": 539,
+     "y": 499,
+     "color": "#4a3220",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Drugulin CLM Bold",
+     "size": 173,
+     "x": 539,
+     "y": 603,
+     "color": "#4a3220",
+     "text": "תנאים"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 539,
+     "y": 715,
+     "color": "#4a3220",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 539,
+     "y": 750,
+     "color": "#4a3220",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 787,
+     "color": "#4a3220",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 816,
+     "color": "#4a3220",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 539,
+     "y": 910,
+     "color": "#4a3220",
+     "text": "באולם עטרת חיה"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 950,
+     "color": "#4a3220",
+     "text": "1365 39th Street"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 539,
+     "y": 979,
+     "color": "#4a3220",
+     "text": "משעה 8:00"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 686,
+     "y": 1059,
+     "color": "#4a3220",
+     "text": "צד החתן"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 392,
+     "y": 1059,
+     "color": "#4a3220",
+     "text": "צד הכלה"
+    },
+    "name-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 686,
+     "y": 1102,
+     "color": "#4a3220",
+     "text": "אליעזר דוד"
+    },
+    "name-3": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 392,
+     "y": 1102,
+     "color": "#4a3220",
+     "text": "שמואל זאנוויל"
+    },
+    "name-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 686,
+     "y": 1152,
+     "color": "#4a3220",
+     "text": "גרינפעלד"
+    },
+    "name-4": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 392,
+     "y": 1152,
+     "color": "#4a3220",
+     "text": "שטיינער"
+    }
+   }
+  },
+  {
+   "id": "T24b-P1",
+   "label": "frame P1: Romm Vilna Title + Frank Ruhl",
+   "note": "editable",
+   "swatch": "#1f3a2a",
+   "background": "designs/T24/bg_T24b.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 312,
+     "color": "#1f3a2a",
+     "text": "בשבח והודאה לה׳ יתברך על כל החסד"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 343,
+     "color": "#1f3a2a",
+     "text": "אשר עשה עמנו עד הלום"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 372,
+     "color": "#1f3a2a",
+     "text": "ולרגל אירוסי צאצאינו היקרים למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 402,
+     "color": "#1f3a2a",
+     "text": "הננו מתכבדים להזמינכם להשתתף בשמחתנו"
+    },
+    "script-0": {
+     "font": "Romm Vilna Title",
+     "size": 160,
+     "x": 525,
+     "y": 475,
+     "color": "#1f3a2a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Romm Vilna Title",
+     "size": 160,
+     "x": 525,
+     "y": 573,
+     "color": "#1f3a2a",
+     "text": "תנאים"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 635,
+     "color": "#1f3a2a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 525,
+     "y": 667,
+     "color": "#1f3a2a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 23,
+     "x": 525,
+     "y": 702,
+     "color": "#1f3a2a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 525,
+     "y": 729,
+     "color": "#1f3a2a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 525,
+     "y": 778,
+     "color": "#1f3a2a",
+     "text": "באולם עטרת חיה"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 525,
+     "y": 817,
+     "color": "#1f3a2a",
+     "text": "1365 39th Street"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 23,
+     "x": 525,
+     "y": 846,
+     "color": "#1f3a2a",
+     "text": "משעה 8:00"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 691,
+     "y": 878,
+     "color": "#1f3a2a",
+     "text": "צד החתן"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 359,
+     "y": 878,
+     "color": "#1f3a2a",
+     "text": "צד הכלה"
+    },
+    "name-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 38,
+     "x": 691,
+     "y": 919,
+     "color": "#1f3a2a",
+     "text": "אליעזר דוד"
+    },
+    "name-3": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 38,
+     "x": 359,
+     "y": 919,
+     "color": "#1f3a2a",
+     "text": "שמואל זאנוויל"
+    },
+    "name-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 38,
+     "x": 691,
+     "y": 963,
+     "color": "#1f3a2a",
+     "text": "גרינפעלד"
+    },
+    "name-4": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 38,
+     "x": 359,
+     "y": 963,
+     "color": "#1f3a2a",
+     "text": "שטיינער"
+    }
+   }
+  },
+  {
+   "id": "T24b-P2",
+   "label": "frame P2: Keter YG + David",
+   "note": "editable",
+   "swatch": "#1f3a2a",
+   "background": "designs/T24/bg_T24b.jpg",
+   "set": {
+    "small-1": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 312,
+     "color": "#1f3a2a",
+     "text": "בשבח והודאה לה׳ יתברך על כל החסד"
+    },
+    "small-2": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 341,
+     "color": "#1f3a2a",
+     "text": "אשר עשה עמנו עד הלום"
+    },
+    "small-3": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 368,
+     "color": "#1f3a2a",
+     "text": "ולרגל אירוסי צאצאינו היקרים למז״ט"
+    },
+    "small-4": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 396,
+     "color": "#1f3a2a",
+     "text": "הננו מתכבדים להזמינכם להשתתף בשמחתנו"
+    },
+    "script-0": {
+     "font": "Keter YG Bold",
+     "size": 160,
+     "x": 525,
+     "y": 474,
+     "color": "#1f3a2a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Keter YG Bold",
+     "size": 160,
+     "x": 525,
+     "y": 584,
+     "color": "#1f3a2a",
+     "text": "תנאים"
+    },
+    "small-5": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 655,
+     "color": "#1f3a2a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "David Libre Bold",
+     "size": 42,
+     "x": 525,
+     "y": 688,
+     "color": "#1f3a2a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-6": {
+     "font": "David Libre Medium",
+     "size": 23,
+     "x": 525,
+     "y": 720,
+     "color": "#1f3a2a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 525,
+     "y": 748,
+     "color": "#1f3a2a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "big-2": {
+     "font": "David Libre Bold",
+     "size": 42,
+     "x": 525,
+     "y": 795,
+     "color": "#1f3a2a",
+     "text": "באולם עטרת חיה"
+    },
+    "english-2": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 525,
+     "y": 832,
+     "color": "#1f3a2a",
+     "text": "1365 39th Street"
+    },
+    "small-7": {
+     "font": "David Libre Medium",
+     "size": 23,
+     "x": 525,
+     "y": 857,
+     "color": "#1f3a2a",
+     "text": "משעה 8:00"
+    },
+    "small-8": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 691,
+     "y": 889,
+     "color": "#1f3a2a",
+     "text": "צד החתן"
+    },
+    "small-9": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 359,
+     "y": 889,
+     "color": "#1f3a2a",
+     "text": "צד הכלה"
+    },
+    "name-1": {
+     "font": "David Libre Bold",
+     "size": 38,
+     "x": 691,
+     "y": 925,
+     "color": "#1f3a2a",
+     "text": "אליעזר דוד"
+    },
+    "name-3": {
+     "font": "David Libre Bold",
+     "size": 38,
+     "x": 359,
+     "y": 925,
+     "color": "#1f3a2a",
+     "text": "שמואל זאנוויל"
+    },
+    "name-2": {
+     "font": "David Libre Bold",
+     "size": 38,
+     "x": 691,
+     "y": 963,
+     "color": "#1f3a2a",
+     "text": "גרינפעלד"
+    },
+    "name-4": {
+     "font": "David Libre Bold",
+     "size": 38,
+     "x": 359,
+     "y": 963,
+     "color": "#1f3a2a",
+     "text": "שטיינער"
+    }
+   }
+  },
+  {
+   "id": "T24b-P3",
+   "label": "frame P3: Drugulin CLM + Frank Ruhl",
+   "note": "editable",
+   "swatch": "#1f3a2a",
+   "background": "designs/T24/bg_T24b.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 312,
+     "color": "#1f3a2a",
+     "text": "בשבח והודאה לה׳ יתברך על כל החסד"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 343,
+     "color": "#1f3a2a",
+     "text": "אשר עשה עמנו עד הלום"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 372,
+     "color": "#1f3a2a",
+     "text": "ולרגל אירוסי צאצאינו היקרים למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 402,
+     "color": "#1f3a2a",
+     "text": "הננו מתכבדים להזמינכם להשתתף בשמחתנו"
+    },
+    "script-0": {
+     "font": "Drugulin CLM Bold",
+     "size": 160,
+     "x": 525,
+     "y": 470,
+     "color": "#1f3a2a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Drugulin CLM Bold",
+     "size": 160,
+     "x": 525,
+     "y": 567,
+     "color": "#1f3a2a",
+     "text": "תנאים"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 525,
+     "y": 633,
+     "color": "#1f3a2a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 525,
+     "y": 665,
+     "color": "#1f3a2a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 23,
+     "x": 525,
+     "y": 700,
+     "color": "#1f3a2a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 525,
+     "y": 727,
+     "color": "#1f3a2a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 525,
+     "y": 777,
+     "color": "#1f3a2a",
+     "text": "באולם עטרת חיה"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 525,
+     "y": 816,
+     "color": "#1f3a2a",
+     "text": "1365 39th Street"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 23,
+     "x": 525,
+     "y": 845,
+     "color": "#1f3a2a",
+     "text": "משעה 8:00"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 691,
+     "y": 878,
+     "color": "#1f3a2a",
+     "text": "צד החתן"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 359,
+     "y": 878,
+     "color": "#1f3a2a",
+     "text": "צד הכלה"
+    },
+    "name-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 38,
+     "x": 691,
+     "y": 919,
+     "color": "#1f3a2a",
+     "text": "אליעזר דוד"
+    },
+    "name-3": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 38,
+     "x": 359,
+     "y": 919,
+     "color": "#1f3a2a",
+     "text": "שמואל זאנוויל"
+    },
+    "name-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 38,
+     "x": 691,
+     "y": 963,
+     "color": "#1f3a2a",
+     "text": "גרינפעלד"
+    },
+    "name-4": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 38,
+     "x": 359,
+     "y": 963,
+     "color": "#1f3a2a",
+     "text": "שטיינער"
+    }
+   }
+  },
+  {
+   "id": "T24c-P1",
+   "label": "velvet P1: Romm Vilna Title + Frank Ruhl",
+   "note": "editable",
+   "swatch": "#5a1a24",
+   "background": "designs/T24/bg_T24c.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 273,
+     "color": "#5a1a24",
+     "text": "בשבח והודאה לה׳ יתברך על כל החסד"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 307,
+     "color": "#5a1a24",
+     "text": "אשר עשה עמנו עד הלום"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 340,
+     "color": "#5a1a24",
+     "text": "ולרגל אירוסי צאצאינו היקרים למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 374,
+     "color": "#5a1a24",
+     "text": "הננו מתכבדים להזמינכם להשתתף בשמחתנו"
+    },
+    "script-0": {
+     "font": "Romm Vilna Title",
+     "size": 190,
+     "x": 533,
+     "y": 490,
+     "color": "#5a1a24",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Romm Vilna Title",
+     "size": 190,
+     "x": 533,
+     "y": 604,
+     "color": "#5a1a24",
+     "text": "תנאים"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 533,
+     "y": 709,
+     "color": "#5a1a24",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 533,
+     "y": 744,
+     "color": "#5a1a24",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 780,
+     "color": "#5a1a24",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 810,
+     "color": "#5a1a24",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 533,
+     "y": 894,
+     "color": "#5a1a24",
+     "text": "באולם עטרת חיה"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 934,
+     "color": "#5a1a24",
+     "text": "1365 39th Street"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 963,
+     "color": "#5a1a24",
+     "text": "משעה 8:00"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 701,
+     "y": 1034,
+     "color": "#5a1a24",
+     "text": "צד החתן"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 365,
+     "y": 1034,
+     "color": "#5a1a24",
+     "text": "צד הכלה"
+    },
+    "name-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 701,
+     "y": 1077,
+     "color": "#5a1a24",
+     "text": "אליעזר דוד"
+    },
+    "name-3": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 365,
+     "y": 1077,
+     "color": "#5a1a24",
+     "text": "שמואל זאנוויל"
+    },
+    "name-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 701,
+     "y": 1127,
+     "color": "#5a1a24",
+     "text": "גרינפעלד"
+    },
+    "name-4": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 365,
+     "y": 1127,
+     "color": "#5a1a24",
+     "text": "שטיינער"
+    }
+   }
+  },
+  {
+   "id": "T24c-P2",
+   "label": "velvet P2: Keter YG + David",
+   "note": "editable",
+   "swatch": "#5a1a24",
+   "background": "designs/T24/bg_T24c.jpg",
+   "set": {
+    "small-1": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 273,
+     "color": "#5a1a24",
+     "text": "בשבח והודאה לה׳ יתברך על כל החסד"
+    },
+    "small-2": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 305,
+     "color": "#5a1a24",
+     "text": "אשר עשה עמנו עד הלום"
+    },
+    "small-3": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 334,
+     "color": "#5a1a24",
+     "text": "ולרגל אירוסי צאצאינו היקרים למז״ט"
+    },
+    "small-4": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 366,
+     "color": "#5a1a24",
+     "text": "הננו מתכבדים להזמינכם להשתתף בשמחתנו"
+    },
+    "script-0": {
+     "font": "Keter YG Bold",
+     "size": 172,
+     "x": 533,
+     "y": 491,
+     "color": "#5a1a24",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Keter YG Bold",
+     "size": 172,
+     "x": 533,
+     "y": 607,
+     "color": "#5a1a24",
+     "text": "תנאים"
+    },
+    "small-5": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 533,
+     "y": 720,
+     "color": "#5a1a24",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "David Libre Bold",
+     "size": 46,
+     "x": 533,
+     "y": 756,
+     "color": "#5a1a24",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-6": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 789,
+     "color": "#5a1a24",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 820,
+     "color": "#5a1a24",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "big-2": {
+     "font": "David Libre Bold",
+     "size": 46,
+     "x": 533,
+     "y": 908,
+     "color": "#5a1a24",
+     "text": "באולם עטרת חיה"
+    },
+    "english-2": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 947,
+     "color": "#5a1a24",
+     "text": "1365 39th Street"
+    },
+    "small-7": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 971,
+     "color": "#5a1a24",
+     "text": "משעה 8:00"
+    },
+    "small-8": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 701,
+     "y": 1045,
+     "color": "#5a1a24",
+     "text": "צד החתן"
+    },
+    "small-9": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 365,
+     "y": 1045,
+     "color": "#5a1a24",
+     "text": "צד הכלה"
+    },
+    "name-1": {
+     "font": "David Libre Bold",
+     "size": 44,
+     "x": 701,
+     "y": 1084,
+     "color": "#5a1a24",
+     "text": "אליעזר דוד"
+    },
+    "name-3": {
+     "font": "David Libre Bold",
+     "size": 44,
+     "x": 365,
+     "y": 1084,
+     "color": "#5a1a24",
+     "text": "שמואל זאנוויל"
+    },
+    "name-2": {
+     "font": "David Libre Bold",
+     "size": 44,
+     "x": 701,
+     "y": 1127,
+     "color": "#5a1a24",
+     "text": "גרינפעלד"
+    },
+    "name-4": {
+     "font": "David Libre Bold",
+     "size": 44,
+     "x": 365,
+     "y": 1127,
+     "color": "#5a1a24",
+     "text": "שטיינער"
+    }
+   }
+  },
+  {
+   "id": "T24c-P3",
+   "label": "velvet P3: Drugulin CLM + Frank Ruhl",
+   "note": "editable",
+   "swatch": "#5a1a24",
+   "background": "designs/T24/bg_T24c.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 273,
+     "color": "#5a1a24",
+     "text": "בשבח והודאה לה׳ יתברך על כל החסד"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 307,
+     "color": "#5a1a24",
+     "text": "אשר עשה עמנו עד הלום"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 340,
+     "color": "#5a1a24",
+     "text": "ולרגל אירוסי צאצאינו היקרים למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 533,
+     "y": 374,
+     "color": "#5a1a24",
+     "text": "הננו מתכבדים להזמינכם להשתתף בשמחתנו"
+    },
+    "script-0": {
+     "font": "Drugulin CLM Bold",
+     "size": 190,
+     "x": 533,
+     "y": 485,
+     "color": "#5a1a24",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Drugulin CLM Bold",
+     "size": 190,
+     "x": 533,
+     "y": 598,
+     "color": "#5a1a24",
+     "text": "תנאים"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 533,
+     "y": 707,
+     "color": "#5a1a24",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 533,
+     "y": 742,
+     "color": "#5a1a24",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 778,
+     "color": "#5a1a24",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 808,
+     "color": "#5a1a24",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 533,
+     "y": 893,
+     "color": "#5a1a24",
+     "text": "באולם עטרת חיה"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 933,
+     "color": "#5a1a24",
+     "text": "1365 39th Street"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 533,
+     "y": 962,
+     "color": "#5a1a24",
+     "text": "משעה 8:00"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 701,
+     "y": 1034,
+     "color": "#5a1a24",
+     "text": "צד החתן"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 365,
+     "y": 1034,
+     "color": "#5a1a24",
+     "text": "צד הכלה"
+    },
+    "name-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 701,
+     "y": 1077,
+     "color": "#5a1a24",
+     "text": "אליעזר דוד"
+    },
+    "name-3": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 365,
+     "y": 1077,
+     "color": "#5a1a24",
+     "text": "שמואל זאנוויל"
+    },
+    "name-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 701,
+     "y": 1127,
+     "color": "#5a1a24",
+     "text": "גרינפעלד"
+    },
+    "name-4": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "x": 365,
+     "y": 1127,
+     "color": "#5a1a24",
+     "text": "שטיינער"
+    }
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "בשבח והודאה לה׳ יתברך על כל החסד",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 25,
+   "color": "#4a3220",
+   "x": 539,
+   "y": 283,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "אשר עשה עמנו עד הלום",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 25,
+   "color": "#4a3220",
+   "x": 539,
+   "y": 317,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "ולרגל אירוסי צאצאינו היקרים למז״ט",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 25,
+   "color": "#4a3220",
+   "x": 539,
+   "y": 350,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "הננו מתכבדים להזמינכם להשתתף בשמחתנו",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 25,
+   "color": "#4a3220",
+   "x": 539,
+   "y": 384,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "script-0",
+   "role": "headline",
+   "text": "שמחת",
+   "font": "Romm Vilna Title",
+   "size": 172,
+   "color": "#4a3220",
+   "line_height": 0.9,
+   "x": 539,
+   "y": 503,
+   "align": "center"
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "תנאים",
+   "font": "Romm Vilna Title",
+   "size": 172,
+   "color": "#4a3220",
+   "line_height": 0.9,
+   "x": 539,
+   "y": 608,
+   "align": "center"
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "שתתקיים אי״ה",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 24,
+   "color": "#4a3220",
+   "x": 539,
+   "y": 716,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "ביום ה׳ פרשת וישב",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 46,
+   "color": "#4a3220",
+   "x": 539,
+   "y": 752,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "כ״ג כסלו תשפ״ז",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#4a3220",
+   "x": 539,
+   "y": 789,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "Thursday, Dec 3, 2026",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#4a3220",
+   "dir": "ltr",
+   "x": 539,
+   "y": 817,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "באולם עטרת חיה",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 46,
+   "color": "#4a3220",
+   "x": 539,
+   "y": 911,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "1365 39th Street",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#4a3220",
+   "dir": "ltr",
+   "x": 539,
+   "y": 951,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-7",
+   "role": "small",
+   "text": "משעה 8:00",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#4a3220",
+   "x": 539,
+   "y": 980,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-8",
+   "role": "small",
+   "text": "צד החתן",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 24,
+   "color": "#4a3220",
+   "x": 686,
+   "y": 1059,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "small-9",
+   "role": "small",
+   "text": "צד הכלה",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 24,
+   "color": "#4a3220",
+   "x": 392,
+   "y": 1059,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "name-1",
+   "role": "name",
+   "text": "אליעזר דוד",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 44,
+   "color": "#4a3220",
+   "x": 686,
+   "y": 1102,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "name-3",
+   "role": "name",
+   "text": "שמואל זאנוויל",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 44,
+   "color": "#4a3220",
+   "x": 392,
+   "y": 1102,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "name-2",
+   "role": "name",
+   "text": "גרינפעלד",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 44,
+   "color": "#4a3220",
+   "x": 686,
+   "y": 1152,
+   "align": "center",
+   "line_height": 1.2
+  },
+  {
+   "id": "name-4",
+   "role": "name",
+   "text": "שטיינער",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 44,
+   "color": "#4a3220",
+   "x": 392,
+   "y": 1152,
+   "align": "center",
+   "line_height": 1.2
+  }
+ ]
+}
