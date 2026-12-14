@@ -209,6 +209,19 @@
       }
     },
     {
+      "id": "F4",
+      "label": "Keter YG Bold (softer heavy)",
+      "note": "Title in Keter YG Bold",
+      "swatch": "#3e1430",
+      "set": {
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 112,
+          "letter_spacing": 0
+        }
+      }
+    },
+    {
       "id": "S1",
       "label": "Family in MZ Hand 12 (rounder hand)",
       "note": "The family name in a rounder handwriting",
