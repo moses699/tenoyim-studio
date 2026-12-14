@@ -820,3 +820,8 @@ L150 (Dec 13, Moshe on the pen card TC1, via [CLAUDE-PC]: "the English date got 
   card."): a design whose design.json has "no_english_date": true is not required to have the English date (the "Dec" / English
   line that tools/check_text.py asks for). The Hebrew date and parsha stay required. Like L144: set the field ONLY on a card where
   Moshe himself said to take the English date out, and write his words in that design's changes.md.
+
+L151 (Dec 13, Moshe: "Every time I ask you to make a change, don't delete, just make add-ons so we could mix and match between all
+  of them."): a requested change is an ADD-ON, never a replacement. Keep every earlier version (pictures, layouts, font mixes,
+  colours) and show the new one next to them; on the studio the new look goes in as an extra option or a new numbered version,
+  and the old ones stay (see also keep_old_bg and "nothing removed" on B25/B27).
