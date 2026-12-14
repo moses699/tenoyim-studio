@@ -8,7 +8,7 @@
     1440
   ],
   "background": "designs/T28/background.jpg",
-  "idea": "The website template TD 108 Silk Atelier (mazeltov.design t-15) brought into the studio with the text layout of the card Yaakov sent for TD 108 (Dec 14, 2026: \"TD 108 Use the screenshot\"; earlier: \"There's a layout. You're supposed to copy the layout\", \"I gave you screenshots for each one to make it look different\"). His card, measured as shares of the card height: small opening lines 10-16% / the couple in medium bold 19-31% / one line שמחת תנאים at 37% in a brown stam letter / the day bold at 49%, the dates small under it / the hall bold at 59%, the address / the time small bold at 67% / the family in handwriting at 78%. Our lines sit at the same shares of the blank card (y 112-852 on a card 20-1010). Fonts by eye: Vilna Sofer Bold for the title (a sofer letter like his; Shlomo Semi Stam, with his stam ח, was the first main, but its ש looked smaller than the tall stam ח and א beside it - Yaakov: \"It looks funny, it has to look better\"; not Lulav or Shlomo Bold, which T26 and T27 lead with - T13), MZ Hand 12 for the family (his family line is a cursive hand), David Libre for every other line. Words: the website card's own TD 108 words (Michoel and Golda, Steinberg and Lang, אולם סקווירא); the title שמחת תנאים on one line as on his card; only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 108 picture, cut 36 px top and bottom. Ink: the website's TD 108 brown #3a2a26, the title in the website's TD 108 rose brown #67443e (one accent). ORIGINAL: none of our own - the picture is the website's TD 108 (asked: bring the website template into the studio with his layout).",
+  "idea": "The website template TD 108 Silk Atelier (mazeltov.design t-15) brought into the studio with the text layout of the card Yaakov sent for TD 108 (Dec 14, 2026: \"TD 108 Use the screenshot\"; earlier: \"There's a layout. You're supposed to copy the layout\", \"I gave you screenshots for each one to make it look different\"). His card, measured as shares of the card height: small opening lines 10-16% / the couple in medium bold 19-31% / one line שמחת תנאים at 37% in a brown stam letter / the day bold at 49%, the dates small under it / the hall bold at 59%, the address / the time small bold at 67% / the family in handwriting at 78%. Our lines sit at the same shares of the blank card (y 112-852 on a card 20-1010). Fonts by eye: Noa Shalev Regular for the title (a calligraphic brush letter with sharp thick-thin strokes and a long נ, the closest to his, used by no other studio design - Yaakov: \"it looks too similar to the rest, find something unique\"; Vilna Sofer Bold was the second main; Shlomo Semi Stam, with his stam ח, was the first main, but its ש looked smaller than the tall stam ח and א beside it - Yaakov: \"It looks funny, it has to look better\"; not Lulav or Shlomo Bold, which T26 and T27 lead with - T13), MZ Hand 12 for the family (his family line is a cursive hand), David Libre for every other line. Words: the website card's own TD 108 words (Michoel and Golda, Steinberg and Lang, אולם סקווירא); the title שמחת תנאים on one line as on his card; only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 108 picture, cut 36 px top and bottom. Ink: the website's TD 108 brown #3a2a26, the title in the website's TD 108 rose brown #67443e (one accent). ORIGINAL: none of our own - the picture is the website's TD 108 (asked: bring the website template into the studio with his layout).",
   "lines": [
     {
       "id": "small-0",
@@ -86,14 +86,14 @@
       "id": "headline",
       "role": "headline",
       "text": "שמחת תנאים",
-      "font": "Vilna Sofer Bold",
-      "size": 120,
+      "font": "Noa Shalev Regular",
+      "size": 112,
       "color": "#67443e",
       "x": 424,
       "y": 412,
       "align": "center",
       "line_height": 1.0,
-      "letter_spacing": 0
+      "letter_spacing": -6
     },
     {
       "id": "big-3",
@@ -197,28 +197,41 @@
   "options": [
     {
       "id": "F1",
-      "label": "Vilna Sofer Bold (sofer letter)",
-      "note": "A sofer letter with even heights, close to the title on his TD 108 card",
+      "label": "Noa Shalev (calligraphic brush)",
+      "note": "A brush letter with sharp thick-thin strokes and a long נ, the closest to the title on his TD 108 card; no other studio design uses it",
       "swatch": "#67443e",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "Sofer Stam Ashkenaz (with crowns)",
-      "note": "Title in a sofer's stam letter with tagin",
+      "label": "Drugulin CLM Bold (old sefer letter)",
+      "note": "Title in the classic sefarim letter",
       "swatch": "#67443e",
       "set": {
         "headline": {
-          "font": "Sofer Stam Ashkenaz",
-          "size": 110,
-          "letter_spacing": -10
+          "font": "Drugulin CLM Bold",
+          "size": 120,
+          "letter_spacing": 0
         }
       }
     },
     {
       "id": "F3",
+      "label": "Vilna Sofer Bold (the second)",
+      "note": "The title T28 had second",
+      "swatch": "#67443e",
+      "set": {
+        "headline": {
+          "font": "Vilna Sofer Bold",
+          "size": 120,
+          "letter_spacing": 0
+        }
+      }
+    },
+    {
+      "id": "F4",
       "label": "Shlomo Semi Stam (the first, stam ח)",
-      "note": "The title T28 had first: the stam ח and א",
+      "note": "The title T28 had first",
       "swatch": "#67443e",
       "set": {
         "headline": {
