@@ -1,0 +1,502 @@
+{
+  "id": "TC2",
+  "title": "TC2 Tenoyim (Chassan) - The Barrel Opened for the Simcha",
+  "status": "new",
+  "category": "tenoyim",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/TC2/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/tca-005",
+  "idea": "THE BARREL OPENED FOR THE SIMCHA (poster, no card; a Chassan card - the chassan himself invites). One old oak wine barrel on a low carved walnut cradle, seen straight from the front so its round end fills the card; a light cream backdrop. All the words sit on the barrel end like burned into the wood; the name under it on the floor. HIS-LAYOUT REMAKE (L136-L141, L149) of his tca-005 (a drum seen from above with the words on the drum skin): from him ONLY the text layout - a small opening line, two big words, the day on one side and the hall on the other, the chassan and his name at the bottom. The picture is a totally different idea (L149): Moshe, Dec 13, on nine background ideas: \"I don't like any of them. Maybe the barrel, but it's too small to put in the invitation ... make it a little bigger ... let's stick with that one\", then on the big barrel draft: \"Let's do it. Let's do a few different fonts, a few different options, a few different colors.\" Words are our own (L138): a new opening line in lashon hakodesh, a made-up name, our sample date, a different hall. Fonts for a traditional scene (L146): Keter YG Bold main with five other classic choices; David Libre lines; Frank Ruhl Libre Bold name (not his script signature, L141.2). Colour from the picture (L145): the dark brown of burned oak, with wine red / bottle green / cream mixes as choices.",
+  "ornaments": [],
+  "lines": [
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בשבח והודאה להשי״ת הנני מתכבד להזמינך אל",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#3a1d0a",
+      "x": 540,
+      "y": 262,
+      "line_height": 1.2
+    },
+    {
+      "id": "headline-0",
+      "role": "headline",
+      "text": "שמחת",
+      "font": "Keter YG Bold",
+      "size": 225,
+      "color": "#3a1d0a",
+      "x": 542,
+      "y": 423,
+      "line_height": 1
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "תנאים",
+      "font": "Keter YG Bold",
+      "size": 225,
+      "color": "#3a1d0a",
+      "x": 538,
+      "y": 606,
+      "line_height": 1
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "שתתקיים אי״ה בשעה טובה ומוצלחת",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3a1d0a",
+      "x": 540,
+      "y": 742,
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#3a1d0a",
+      "x": 745,
+      "y": 822,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז לפ״ק",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#3a1d0a",
+      "x": 745,
+      "y": 864,
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3a1d0a",
+      "x": 745,
+      "y": 899,
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "באולם שע״י",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#3a1d0a",
+      "x": 335,
+      "y": 822,
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1420 51st Street",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#3a1d0a",
+      "x": 335,
+      "y": 864,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-9",
+      "role": "small",
+      "text": "החתן",
+      "font": "David Libre Medium",
+      "size": 30,
+      "color": "#3a1d0a",
+      "x": 540,
+      "y": 1283,
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "name",
+      "text": "יעקב יוסף גרינפעלד",
+      "font": "Frank Ruhl Libre Bold",
+      "size": 66,
+      "color": "#3a1d0a",
+      "x": 540,
+      "y": 1350,
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Keter (classic sefer title)",
+      "note": "Heavy classic letters, like a sefer title page",
+      "swatch": "#3a1d0a",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Frank Sofer (scribe pen)",
+      "note": "Scribe-pen letters with thick and thin strokes",
+      "swatch": "#3a1d0a",
+      "set": {
+        "headline-0": {
+          "font": "Frank Sofer Bold",
+          "size": 224,
+          "x": 541,
+          "y": 439
+        },
+        "headline": {
+          "font": "Frank Sofer Bold",
+          "size": 224,
+          "y": 624
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Shlomo (wide classic)",
+      "note": "Wide classic letters",
+      "swatch": "#3a1d0a",
+      "set": {
+        "headline-0": {
+          "font": "Shlomo Bold",
+          "size": 192,
+          "x": 543,
+          "y": 422
+        },
+        "headline": {
+          "font": "Shlomo Bold",
+          "size": 192,
+          "x": 539,
+          "y": 604
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Drugulin (old print)",
+      "note": "Old European print letters",
+      "swatch": "#3a1d0a",
+      "set": {
+        "headline-0": {
+          "font": "Drugulin CLM Bold",
+          "size": 253,
+          "y": 416
+        },
+        "headline": {
+          "font": "Drugulin CLM Bold",
+          "size": 253,
+          "y": 600
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Suez (bold modern serif)",
+      "note": "Bold, a little modern",
+      "swatch": "#3a1d0a",
+      "set": {
+        "headline-0": {
+          "font": "Suez One",
+          "size": 204,
+          "x": 540,
+          "y": 409
+        },
+        "headline": {
+          "font": "Suez One",
+          "size": 204,
+          "x": 540,
+          "y": 592
+        }
+      }
+    },
+    {
+      "id": "F6",
+      "label": "Vilna Sofer (Vilna print)",
+      "note": "The Vilna print look",
+      "swatch": "#3a1d0a",
+      "set": {
+        "headline-0": {
+          "font": "Vilna Sofer Bold",
+          "size": 237,
+          "y": 439
+        },
+        "headline": {
+          "font": "Vilna Sofer Bold",
+          "size": 237,
+          "y": 622
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Burned brown (all one colour)",
+      "note": "every line in the dark brown of burned wood",
+      "swatch": "#3a1d0a",
+      "set": {
+        "small-1": {
+          "color": "#3a1d0a"
+        },
+        "headline-0": {
+          "color": "#3a1d0a"
+        },
+        "headline": {
+          "color": "#3a1d0a"
+        },
+        "small-3": {
+          "color": "#3a1d0a"
+        },
+        "big-1": {
+          "color": "#3a1d0a"
+        },
+        "small-6": {
+          "color": "#3a1d0a"
+        },
+        "english-1": {
+          "color": "#3a1d0a"
+        },
+        "big-2": {
+          "color": "#3a1d0a"
+        },
+        "english-2": {
+          "color": "#3a1d0a"
+        },
+        "small-9": {
+          "color": "#3a1d0a"
+        },
+        "name-1": {
+          "color": "#3a1d0a"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Mix: wine red words + brown lines",
+      "note": "big words, day, hall and name in deep wine red; small lines dark brown",
+      "swatch": "#6b1218",
+      "set": {
+        "small-1": {
+          "color": "#3a1d0a"
+        },
+        "headline-0": {
+          "color": "#6b1218"
+        },
+        "headline": {
+          "color": "#6b1218"
+        },
+        "small-3": {
+          "color": "#3a1d0a"
+        },
+        "big-1": {
+          "color": "#6b1218"
+        },
+        "small-6": {
+          "color": "#3a1d0a"
+        },
+        "english-1": {
+          "color": "#3a1d0a"
+        },
+        "big-2": {
+          "color": "#6b1218"
+        },
+        "english-2": {
+          "color": "#3a1d0a"
+        },
+        "small-9": {
+          "color": "#3a1d0a"
+        },
+        "name-1": {
+          "color": "#6b1218"
+        }
+      }
+    },
+    {
+      "id": "C3",
+      "label": "Mix: deep green words + brown lines",
+      "note": "big words, day, hall and name in deep bottle green; small lines dark brown",
+      "swatch": "#1e3d26",
+      "set": {
+        "small-1": {
+          "color": "#3a1d0a"
+        },
+        "headline-0": {
+          "color": "#1e3d26"
+        },
+        "headline": {
+          "color": "#1e3d26"
+        },
+        "small-3": {
+          "color": "#3a1d0a"
+        },
+        "big-1": {
+          "color": "#1e3d26"
+        },
+        "small-6": {
+          "color": "#3a1d0a"
+        },
+        "english-1": {
+          "color": "#3a1d0a"
+        },
+        "big-2": {
+          "color": "#1e3d26"
+        },
+        "english-2": {
+          "color": "#3a1d0a"
+        },
+        "small-9": {
+          "color": "#3a1d0a"
+        },
+        "name-1": {
+          "color": "#1e3d26"
+        }
+      }
+    },
+    {
+      "id": "C4",
+      "label": "Black ink",
+      "note": "every line in soft black",
+      "swatch": "#1a1410",
+      "set": {
+        "small-1": {
+          "color": "#1a1410"
+        },
+        "headline-0": {
+          "color": "#1a1410"
+        },
+        "headline": {
+          "color": "#1a1410"
+        },
+        "small-3": {
+          "color": "#1a1410"
+        },
+        "big-1": {
+          "color": "#1a1410"
+        },
+        "small-6": {
+          "color": "#1a1410"
+        },
+        "english-1": {
+          "color": "#1a1410"
+        },
+        "big-2": {
+          "color": "#1a1410"
+        },
+        "english-2": {
+          "color": "#1a1410"
+        },
+        "small-9": {
+          "color": "#1a1410"
+        },
+        "name-1": {
+          "color": "#1a1410"
+        }
+      }
+    },
+    {
+      "id": "C5",
+      "label": "Mix: wine red big words only",
+      "note": "only the two big words in wine red, everything else dark brown",
+      "swatch": "#6b1218",
+      "set": {
+        "small-1": {
+          "color": "#3a1d0a"
+        },
+        "headline-0": {
+          "color": "#6b1218"
+        },
+        "headline": {
+          "color": "#6b1218"
+        },
+        "small-3": {
+          "color": "#3a1d0a"
+        },
+        "big-1": {
+          "color": "#3a1d0a"
+        },
+        "small-6": {
+          "color": "#3a1d0a"
+        },
+        "english-1": {
+          "color": "#3a1d0a"
+        },
+        "big-2": {
+          "color": "#3a1d0a"
+        },
+        "english-2": {
+          "color": "#3a1d0a"
+        },
+        "small-9": {
+          "color": "#3a1d0a"
+        },
+        "name-1": {
+          "color": "#3a1d0a"
+        }
+      }
+    },
+    {
+      "id": "C6",
+      "label": "Mix: cream painted words with a dark edge",
+      "note": "the two big words in cream paint with a dark brown edge; the rest dark brown",
+      "swatch": "#fff3d6",
+      "set": {
+        "small-1": {
+          "color": "#3a1d0a"
+        },
+        "headline-0": {
+          "color": "#fff3d6",
+          "stroke": "5px #3a1d0a"
+        },
+        "headline": {
+          "color": "#fff3d6",
+          "stroke": "5px #3a1d0a"
+        },
+        "small-3": {
+          "color": "#3a1d0a"
+        },
+        "big-1": {
+          "color": "#3a1d0a"
+        },
+        "small-6": {
+          "color": "#3a1d0a"
+        },
+        "english-1": {
+          "color": "#3a1d0a"
+        },
+        "big-2": {
+          "color": "#3a1d0a"
+        },
+        "english-2": {
+          "color": "#3a1d0a"
+        },
+        "small-9": {
+          "color": "#3a1d0a"
+        },
+        "name-1": {
+          "color": "#3a1d0a"
+        }
+      }
+    }
+  ],
+  "kind": "poster",
+  "layout": {
+    "shape": [
+      "rect",
+      40,
+      60,
+      1040,
+      1400
+    ],
+    "block": [],
+    "cx": 540
+  },
+  "made_by": "[CLAUDE-PC]"
+}
