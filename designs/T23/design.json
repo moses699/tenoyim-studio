@@ -1,0 +1,2199 @@
+{
+ "id": "T23",
+ "title": "T23 Tenoyim - The Shtar and the Gifts (all font options, his SimchaCard T-0077 layout)",
+ "status": "new",
+ "category": "tenoyim",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/T23/background.jpg",
+ "competitor_link": "https://simchacard.com/card/3Oc35p8NZh",
+ "competitor_image": "https://images.simchacard.com/thumbs/3Oc35p8NZh.png?width=480&format=auto",
+ "idea": "HIS simchacard T-0077 TEXT LAYOUT (L148) on two pictures of OUR OWN totally different idea (L149): T23b a parchment shtar on deckled paper with a long dark quill, silver inkwell, sefer, rolled scrolls and olive branches; T23a the chassan's gifts (sefer, gold watch in a navy box, wrapped gift, gypsophila, navy ribbon). Only his clean light feel and the torn-edge paper carried over; no becher, no l'chaim glasses, no envelope, no broken plate (Moshe). Our own words, made-up names, a different hall (L138). ALL font options in one card (Moshe Dec 13: 'put them all in one', his card on the side): 12 with the NEW fonts (sofer Stam fonts, Fontona, Jimbory, Haim Classic, one Ot Chaim handwriting name used with respect) shown as pictures because those font files stay on Moshe's computer (L147), then the 12 earlier studio-font mixes, editable.",
+ "ornaments": [],
+ "options": [
+  {
+   "id": "T23b-S1",
+   "label": "shtar S1: Stam Black + Stam Kav name (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/opt_T23b_S1.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23b-S2",
+   "label": "shtar S2: Stam Kav + Stam Black name (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/opt_T23b_S2.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23b-S3",
+   "label": "shtar S3: Stam Black + handwriting name (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/opt_T23b_S3.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23b-M1",
+   "label": "shtar M1: Fontona + Haim Classic (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/opt_T23b_M1.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23b-M2",
+   "label": "shtar M2: Jimbory + Varela Extra (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/opt_T23b_M2.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23b-M3",
+   "label": "shtar M3: Stam Black + Haim + handwriting name (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/opt_T23b_M3.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23a-S1",
+   "label": "gifts S1: Stam Black + Stam Kav name (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/opt_T23a_S1.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23a-S2",
+   "label": "gifts S2: Stam Kav + Stam Black name (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/opt_T23a_S2.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23a-S3",
+   "label": "gifts S3: Stam Black + handwriting name (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/opt_T23a_S3.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23a-M1",
+   "label": "gifts M1: Fontona + Haim Classic (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/opt_T23a_M1.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23a-M2",
+   "label": "gifts M2: Jimbory + Varela Extra (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/opt_T23a_M2.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23a-M3",
+   "label": "gifts M3: Stam Black + Haim + handwriting name (NEW font)",
+   "note": "New font kept only on Moshe's computer (L147): text is in the picture, not editable here",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/opt_T23a_M3.jpg",
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
+  },
+  {
+   "id": "T23b-P1",
+   "label": "shtar P1: Romm Vilna Title + Frank Ruhl",
+   "note": "editable, studio fonts",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/bg_T23b.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 290,
+     "color": "#3b2a1a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 321,
+     "color": "#3b2a1a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "Romm Vilna Title",
+     "size": 158,
+     "x": 622,
+     "y": 402,
+     "color": "#3b2a1a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Romm Vilna Title",
+     "size": 189,
+     "x": 622,
+     "y": 506,
+     "color": "#3b2a1a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 591,
+     "color": "#3b2a1a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 619,
+     "color": "#3b2a1a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 646,
+     "color": "#3b2a1a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 689,
+     "color": "#3b2a1a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 622,
+     "y": 720,
+     "color": "#3b2a1a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "x": 622,
+     "y": 755,
+     "color": "#3b2a1a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 781,
+     "color": "#3b2a1a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 831,
+     "color": "#3b2a1a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 622,
+     "y": 869,
+     "color": "#3b2a1a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 909,
+     "color": "#3b2a1a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 950,
+     "color": "#3b2a1a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 991,
+     "color": "#3b2a1a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "Frank Sofer Bold",
+     "size": 64,
+     "x": 622,
+     "y": 1031,
+     "color": "#3b2a1a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 1072,
+     "color": "#3b2a1a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  },
+  {
+   "id": "T23b-P2",
+   "label": "shtar P2: Noto Serif Black + MZ Brush 02",
+   "note": "editable, studio fonts",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/bg_T23b.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 290,
+     "color": "#3b2a1a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 321,
+     "color": "#3b2a1a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "Noto Serif Hebrew Black",
+     "size": 158,
+     "x": 622,
+     "y": 402,
+     "color": "#3b2a1a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Noto Serif Hebrew Black",
+     "size": 158,
+     "x": 622,
+     "y": 504,
+     "color": "#3b2a1a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 590,
+     "color": "#3b2a1a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 618,
+     "color": "#3b2a1a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 645,
+     "color": "#3b2a1a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 688,
+     "color": "#3b2a1a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 622,
+     "y": 720,
+     "color": "#3b2a1a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "x": 622,
+     "y": 754,
+     "color": "#3b2a1a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 780,
+     "color": "#3b2a1a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 831,
+     "color": "#3b2a1a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 622,
+     "y": 869,
+     "color": "#3b2a1a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 909,
+     "color": "#3b2a1a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 951,
+     "color": "#3b2a1a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 992,
+     "color": "#3b2a1a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "MZ Brush 02",
+     "size": 64,
+     "x": 622,
+     "y": 1018,
+     "color": "#3b2a1a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 1072,
+     "color": "#3b2a1a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  },
+  {
+   "id": "T23b-P3",
+   "label": "shtar P3: Keter YG + Vilna Sofer",
+   "note": "editable, studio fonts",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/bg_T23b.jpg",
+   "set": {
+    "small-1": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 290,
+     "color": "#3b2a1a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 319,
+     "color": "#3b2a1a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "Keter YG Bold",
+     "size": 158,
+     "x": 622,
+     "y": 401,
+     "color": "#3b2a1a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Keter YG Bold",
+     "size": 165,
+     "x": 622,
+     "y": 504,
+     "color": "#3b2a1a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 589,
+     "color": "#3b2a1a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 615,
+     "color": "#3b2a1a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 643,
+     "color": "#3b2a1a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 689,
+     "color": "#3b2a1a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "David Libre Bold",
+     "size": 42,
+     "x": 622,
+     "y": 721,
+     "color": "#3b2a1a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "David Libre Medium",
+     "size": 26,
+     "x": 622,
+     "y": 752,
+     "color": "#3b2a1a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 780,
+     "color": "#3b2a1a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 830,
+     "color": "#3b2a1a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "David Libre Bold",
+     "size": 46,
+     "x": 622,
+     "y": 865,
+     "color": "#3b2a1a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 906,
+     "color": "#3b2a1a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 947,
+     "color": "#3b2a1a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 989,
+     "color": "#3b2a1a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "Vilna Sofer Bold",
+     "size": 64,
+     "x": 622,
+     "y": 1026,
+     "color": "#3b2a1a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 1072,
+     "color": "#3b2a1a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  },
+  {
+   "id": "T23b-P4",
+   "label": "shtar P4: Drugulin CLM + Lulav",
+   "note": "editable, studio fonts",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/bg_T23b.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 290,
+     "color": "#3b2a1a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 321,
+     "color": "#3b2a1a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "Drugulin CLM Bold",
+     "size": 158,
+     "x": 622,
+     "y": 396,
+     "color": "#3b2a1a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Drugulin CLM Bold",
+     "size": 190,
+     "x": 622,
+     "y": 497,
+     "color": "#3b2a1a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 585,
+     "color": "#3b2a1a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 613,
+     "color": "#3b2a1a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 640,
+     "color": "#3b2a1a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 680,
+     "color": "#3b2a1a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 622,
+     "y": 712,
+     "color": "#3b2a1a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "x": 622,
+     "y": 746,
+     "color": "#3b2a1a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 772,
+     "color": "#3b2a1a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 820,
+     "color": "#3b2a1a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 622,
+     "y": 858,
+     "color": "#3b2a1a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 898,
+     "color": "#3b2a1a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 938,
+     "color": "#3b2a1a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 977,
+     "color": "#3b2a1a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "Lulav CLM",
+     "size": 64,
+     "x": 622,
+     "y": 1018,
+     "color": "#3b2a1a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 1072,
+     "color": "#3b2a1a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  },
+  {
+   "id": "T23b-P5",
+   "label": "shtar P5: Hadassah + MZ Ktav 15",
+   "note": "editable, studio fonts",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/bg_T23b.jpg",
+   "set": {
+    "small-1": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 290,
+     "color": "#3b2a1a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 319,
+     "color": "#3b2a1a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "Hadassah Bold",
+     "size": 158,
+     "x": 622,
+     "y": 408,
+     "color": "#3b2a1a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Hadassah Bold",
+     "size": 158,
+     "x": 622,
+     "y": 506,
+     "color": "#3b2a1a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 575,
+     "color": "#3b2a1a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 601,
+     "color": "#3b2a1a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 629,
+     "color": "#3b2a1a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 676,
+     "color": "#3b2a1a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "David Libre Bold",
+     "size": 42,
+     "x": 622,
+     "y": 708,
+     "color": "#3b2a1a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "David Libre Medium",
+     "size": 26,
+     "x": 622,
+     "y": 740,
+     "color": "#3b2a1a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 768,
+     "color": "#3b2a1a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 819,
+     "color": "#3b2a1a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "David Libre Bold",
+     "size": 46,
+     "x": 622,
+     "y": 854,
+     "color": "#3b2a1a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 895,
+     "color": "#3b2a1a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 937,
+     "color": "#3b2a1a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 980,
+     "color": "#3b2a1a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "MZ Ktav 15",
+     "size": 64,
+     "x": 622,
+     "y": 1011,
+     "color": "#3b2a1a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 1072,
+     "color": "#3b2a1a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  },
+  {
+   "id": "T23b-P6",
+   "label": "shtar P6: MZ Heavy 30 + MZ Brush 04",
+   "note": "editable, studio fonts",
+   "swatch": "#3b2a1a",
+   "background": "designs/T23/bg_T23b.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 290,
+     "color": "#3b2a1a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 321,
+     "color": "#3b2a1a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "MZ Heavy 30",
+     "size": 158,
+     "x": 622,
+     "y": 405,
+     "color": "#3b2a1a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "MZ Heavy 30",
+     "size": 159,
+     "x": 622,
+     "y": 521,
+     "color": "#3b2a1a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 612,
+     "color": "#3b2a1a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 640,
+     "color": "#3b2a1a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 622,
+     "y": 667,
+     "color": "#3b2a1a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 704,
+     "color": "#3b2a1a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 622,
+     "y": 735,
+     "color": "#3b2a1a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "x": 622,
+     "y": 770,
+     "color": "#3b2a1a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 796,
+     "color": "#3b2a1a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 622,
+     "y": 840,
+     "color": "#3b2a1a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 622,
+     "y": 878,
+     "color": "#3b2a1a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 918,
+     "color": "#3b2a1a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 622,
+     "y": 955,
+     "color": "#3b2a1a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 990,
+     "color": "#3b2a1a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "MZ Brush 04",
+     "size": 64,
+     "x": 622,
+     "y": 1017,
+     "color": "#3b2a1a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 622,
+     "y": 1072,
+     "color": "#3b2a1a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  },
+  {
+   "id": "T23a-P1",
+   "label": "gifts P1: Romm Vilna Title + Frank Ruhl",
+   "note": "editable, studio fonts",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/bg_T23a.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 296,
+     "color": "#1d2b4a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 327,
+     "color": "#1d2b4a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "Romm Vilna Title",
+     "size": 163,
+     "x": 612,
+     "y": 415,
+     "color": "#1d2b4a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Romm Vilna Title",
+     "size": 199,
+     "x": 612,
+     "y": 523,
+     "color": "#1d2b4a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 617,
+     "color": "#1d2b4a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 645,
+     "color": "#1d2b4a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 672,
+     "color": "#1d2b4a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 720,
+     "color": "#1d2b4a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 612,
+     "y": 751,
+     "color": "#1d2b4a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "x": 612,
+     "y": 786,
+     "color": "#1d2b4a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 813,
+     "color": "#1d2b4a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 868,
+     "color": "#1d2b4a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 612,
+     "y": 906,
+     "color": "#1d2b4a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 946,
+     "color": "#1d2b4a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 993,
+     "color": "#1d2b4a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1039,
+     "color": "#1d2b4a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "Frank Sofer Bold",
+     "size": 64,
+     "x": 612,
+     "y": 1079,
+     "color": "#1d2b4a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1120,
+     "color": "#1d2b4a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  },
+  {
+   "id": "T23a-P2",
+   "label": "gifts P2: Noto Serif Black + MZ Brush 02",
+   "note": "editable, studio fonts",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/bg_T23a.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 296,
+     "color": "#1d2b4a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 327,
+     "color": "#1d2b4a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "Noto Serif Hebrew Black",
+     "size": 158,
+     "x": 612,
+     "y": 415,
+     "color": "#1d2b4a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Noto Serif Hebrew Black",
+     "size": 158,
+     "x": 612,
+     "y": 517,
+     "color": "#1d2b4a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 610,
+     "color": "#1d2b4a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 638,
+     "color": "#1d2b4a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 665,
+     "color": "#1d2b4a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 716,
+     "color": "#1d2b4a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 612,
+     "y": 746,
+     "color": "#1d2b4a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "x": 612,
+     "y": 782,
+     "color": "#1d2b4a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 808,
+     "color": "#1d2b4a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 865,
+     "color": "#1d2b4a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 612,
+     "y": 903,
+     "color": "#1d2b4a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 943,
+     "color": "#1d2b4a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 992,
+     "color": "#1d2b4a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1040,
+     "color": "#1d2b4a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "MZ Brush 02",
+     "size": 64,
+     "x": 612,
+     "y": 1066,
+     "color": "#1d2b4a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1120,
+     "color": "#1d2b4a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  },
+  {
+   "id": "T23a-P3",
+   "label": "gifts P3: Keter YG + Vilna Sofer",
+   "note": "editable, studio fonts",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/bg_T23a.jpg",
+   "set": {
+    "small-1": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 296,
+     "color": "#1d2b4a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 325,
+     "color": "#1d2b4a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "Keter YG Bold",
+     "size": 158,
+     "x": 612,
+     "y": 415,
+     "color": "#1d2b4a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Keter YG Bold",
+     "size": 175,
+     "x": 612,
+     "y": 523,
+     "color": "#1d2b4a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 616,
+     "color": "#1d2b4a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 642,
+     "color": "#1d2b4a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 670,
+     "color": "#1d2b4a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 722,
+     "color": "#1d2b4a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "David Libre Bold",
+     "size": 42,
+     "x": 612,
+     "y": 754,
+     "color": "#1d2b4a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "David Libre Medium",
+     "size": 26,
+     "x": 612,
+     "y": 784,
+     "color": "#1d2b4a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 812,
+     "color": "#1d2b4a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 868,
+     "color": "#1d2b4a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "David Libre Bold",
+     "size": 46,
+     "x": 612,
+     "y": 903,
+     "color": "#1d2b4a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 944,
+     "color": "#1d2b4a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 990,
+     "color": "#1d2b4a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1037,
+     "color": "#1d2b4a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "Vilna Sofer Bold",
+     "size": 64,
+     "x": 612,
+     "y": 1074,
+     "color": "#1d2b4a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1120,
+     "color": "#1d2b4a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  },
+  {
+   "id": "T23a-P4",
+   "label": "gifts P4: Drugulin CLM + Lulav",
+   "note": "editable, studio fonts",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/bg_T23a.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 296,
+     "color": "#1d2b4a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 327,
+     "color": "#1d2b4a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "Drugulin CLM Bold",
+     "size": 164,
+     "x": 612,
+     "y": 408,
+     "color": "#1d2b4a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Drugulin CLM Bold",
+     "size": 200,
+     "x": 612,
+     "y": 515,
+     "color": "#1d2b4a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 611,
+     "color": "#1d2b4a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 639,
+     "color": "#1d2b4a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 666,
+     "color": "#1d2b4a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 712,
+     "color": "#1d2b4a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 612,
+     "y": 744,
+     "color": "#1d2b4a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "x": 612,
+     "y": 778,
+     "color": "#1d2b4a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 804,
+     "color": "#1d2b4a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 858,
+     "color": "#1d2b4a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 612,
+     "y": 896,
+     "color": "#1d2b4a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 936,
+     "color": "#1d2b4a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 981,
+     "color": "#1d2b4a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1025,
+     "color": "#1d2b4a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "Lulav CLM",
+     "size": 64,
+     "x": 612,
+     "y": 1066,
+     "color": "#1d2b4a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1120,
+     "color": "#1d2b4a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  },
+  {
+   "id": "T23a-P5",
+   "label": "gifts P5: Hadassah + MZ Ktav 15",
+   "note": "editable, studio fonts",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/bg_T23a.jpg",
+   "set": {
+    "small-1": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 296,
+     "color": "#1d2b4a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 325,
+     "color": "#1d2b4a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "Hadassah Bold",
+     "size": 158,
+     "x": 612,
+     "y": 421,
+     "color": "#1d2b4a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "Hadassah Bold",
+     "size": 158,
+     "x": 612,
+     "y": 519,
+     "color": "#1d2b4a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 595,
+     "color": "#1d2b4a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 621,
+     "color": "#1d2b4a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "David Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 649,
+     "color": "#1d2b4a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 704,
+     "color": "#1d2b4a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "David Libre Bold",
+     "size": 42,
+     "x": 612,
+     "y": 736,
+     "color": "#1d2b4a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "David Libre Medium",
+     "size": 26,
+     "x": 612,
+     "y": 766,
+     "color": "#1d2b4a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 794,
+     "color": "#1d2b4a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "David Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 853,
+     "color": "#1d2b4a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "David Libre Bold",
+     "size": 46,
+     "x": 612,
+     "y": 888,
+     "color": "#1d2b4a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 929,
+     "color": "#1d2b4a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "David Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 978,
+     "color": "#1d2b4a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1028,
+     "color": "#1d2b4a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "MZ Ktav 15",
+     "size": 64,
+     "x": 612,
+     "y": 1059,
+     "color": "#1d2b4a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "David Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1120,
+     "color": "#1d2b4a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  },
+  {
+   "id": "T23a-P6",
+   "label": "gifts P6: MZ Heavy 30 + MZ Brush 04",
+   "note": "editable, studio fonts",
+   "swatch": "#1d2b4a",
+   "background": "designs/T23/bg_T23a.jpg",
+   "set": {
+    "small-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 296,
+     "color": "#1d2b4a",
+     "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין"
+    },
+    "small-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 327,
+     "color": "#1d2b4a",
+     "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל"
+    },
+    "script-0": {
+     "font": "MZ Heavy 30",
+     "size": 158,
+     "x": 612,
+     "y": 419,
+     "color": "#1d2b4a",
+     "text": "שמחת"
+    },
+    "headline": {
+     "font": "MZ Heavy 30",
+     "size": 168,
+     "x": 612,
+     "y": 542,
+     "color": "#1d2b4a",
+     "text": "תנאים"
+    },
+    "small-3": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 641,
+     "color": "#1d2b4a",
+     "text": "לרגל אירוסי בתי שתחי׳ למז״ט"
+    },
+    "small-4": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 669,
+     "color": "#1d2b4a",
+     "text": "עב״ג כמר החתן שמואל צבי נ״י"
+    },
+    "small-5": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 25,
+     "x": 612,
+     "y": 696,
+     "color": "#1d2b4a",
+     "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו"
+    },
+    "small-6": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 738,
+     "color": "#1d2b4a",
+     "text": "שתתקיים אי״ה"
+    },
+    "big-1": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 42,
+     "x": 612,
+     "y": 769,
+     "color": "#1d2b4a",
+     "text": "ביום ה׳ פרשת וישב"
+    },
+    "small-7": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "x": 612,
+     "y": 804,
+     "color": "#1d2b4a",
+     "text": "כ״ג כסלו תשפ״ז"
+    },
+    "english-1": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 830,
+     "color": "#1d2b4a",
+     "text": "Thursday, Dec 3, 2026"
+    },
+    "small-8": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 24,
+     "x": 612,
+     "y": 879,
+     "color": "#1d2b4a",
+     "text": "באולם"
+    },
+    "big-2": {
+     "font": "Frank Ruhl Libre Bold",
+     "size": 46,
+     "x": 612,
+     "y": 917,
+     "color": "#1d2b4a",
+     "text": "פאר המלך"
+    },
+    "english-2": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 957,
+     "color": "#1d2b4a",
+     "text": "4510 16th Avenue"
+    },
+    "small-9": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "x": 612,
+     "y": 998,
+     "color": "#1d2b4a",
+     "text": "משעה 8:00"
+    },
+    "small-10": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1038,
+     "color": "#1d2b4a",
+     "text": "ידידכם"
+    },
+    "name-1": {
+     "font": "MZ Brush 04",
+     "size": 64,
+     "x": 612,
+     "y": 1065,
+     "color": "#1d2b4a",
+     "text": "יעקב מאיר ווייס"
+    },
+    "small-11": {
+     "font": "Frank Ruhl Libre Medium",
+     "size": 22,
+     "x": 612,
+     "y": 1120,
+     "color": "#1d2b4a",
+     "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו"
+    }
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "בשבח והודאה לה׳ יתברך הננו מתכבדים להזמין",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 24,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 290,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "את קרובינו ומכרינו להשתתף בשמחתנו אצל",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 24,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 321,
+   "line_height": 1.2
+  },
+  {
+   "id": "script-0",
+   "role": "headline",
+   "text": "שמחת",
+   "font": "Romm Vilna Title",
+   "size": 158,
+   "color": "#3b2a1a",
+   "line_height": 0.92,
+   "x": 622,
+   "y": 402
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "תנאים",
+   "font": "Romm Vilna Title",
+   "size": 189,
+   "color": "#3b2a1a",
+   "line_height": 0.92,
+   "x": 622,
+   "y": 506
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "לרגל אירוסי בתי שתחי׳ למז״ט",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 591,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "עב״ג כמר החתן שמואל צבי נ״י",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 25,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 619,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "בן מחותני ר׳ אברהם יהושע גרין הי״ו",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 25,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 646,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "שתתקיים אי״ה",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 24,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 689,
+   "line_height": 1.2
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "ביום ה׳ פרשת וישב",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 42,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 720,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-7",
+   "role": "small",
+   "text": "כ״ג כסלו תשפ״ז",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 755,
+   "line_height": 1.2
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "Thursday, Dec 3, 2026",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#3b2a1a",
+   "dir": "ltr",
+   "x": 622,
+   "y": 781,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-8",
+   "role": "small",
+   "text": "באולם",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 24,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 831,
+   "line_height": 1.2
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "פאר המלך",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 46,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 869,
+   "line_height": 1.2
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "4510 16th Avenue",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#3b2a1a",
+   "dir": "ltr",
+   "x": 622,
+   "y": 909,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-9",
+   "role": "small",
+   "text": "משעה 8:00",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 950,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-10",
+   "role": "small",
+   "text": "ידידכם",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 22,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 991,
+   "line_height": 1.2
+  },
+  {
+   "id": "name-1",
+   "role": "name",
+   "text": "יעקב מאיר ווייס",
+   "font": "Frank Sofer Bold",
+   "size": 64,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 1031,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-11",
+   "role": "small",
+   "text": "ב״ר משה הי״ו חתן ר׳ אהרן קליין הי״ו",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 22,
+   "color": "#3b2a1a",
+   "x": 622,
+   "y": 1072,
+   "line_height": 1.2
+  }
+ ]
+}
