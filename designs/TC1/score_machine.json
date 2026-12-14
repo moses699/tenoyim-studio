@@ -1,18 +1,28 @@
 {
  "id": "TC1",
- "machine": 36,
+ "machine": 26,
  "of": 40,
  "points": {
   "M1 gate": 8,
   "M2 options": 3,
   "M3 centred": 3,
-  "M4 inside + clear of prop": 8,
+  "M4 inside + clear of prop": 0,
   "M5 no overlaps": 6,
-  "M6 fills the card": 4,
+  "M6 fills the card": 2,
   "M7 colour discipline": 4,
   "M8 size tiers": 0
  },
  "lost": [
+  "base: name-2 outside the card",
+  "F1: name-2 outside the card",
+  "C1: name-2 outside the card",
+  "C2: name-2 outside the card",
+  "M1: name-2 outside the card",
+  "M2: name-2 outside the card",
+  "M3: name-2 outside the card",
+  "M4: name-2 outside the card",
+  "M5: name-2 outside the card",
+  "M2: text uses 99% of the card height, biggest gap 48% (L68 fill the card)",
   "mid lines are 0.09 of the headline (want 0.26-0.40, S1)"
  ]
 }
