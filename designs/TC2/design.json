@@ -652,6 +652,174 @@
           "color": "#1a1410"
         }
       }
+    },
+    {
+      "id": "R1",
+      "label": "Light front, dark rim - burned brown",
+      "note": "the round front in pale light wood, the rim and stand in the darker wood of the first picture; every line dark brown",
+      "swatch": "#ecd3ad",
+      "background": "designs/TC2/background_mix.jpg",
+      "set": {
+        "small-1": {
+          "color": "#3a1d0a"
+        },
+        "headline-0": {
+          "color": "#3a1d0a"
+        },
+        "headline": {
+          "color": "#3a1d0a"
+        },
+        "small-3": {
+          "color": "#3a1d0a"
+        },
+        "big-1": {
+          "color": "#3a1d0a"
+        },
+        "small-6": {
+          "color": "#3a1d0a"
+        },
+        "english-1": {
+          "color": "#3a1d0a"
+        },
+        "big-2": {
+          "color": "#3a1d0a"
+        },
+        "english-2": {
+          "color": "#3a1d0a"
+        },
+        "small-9": {
+          "color": "#3a1d0a"
+        },
+        "name-1": {
+          "color": "#3a1d0a"
+        }
+      }
+    },
+    {
+      "id": "R2",
+      "label": "Light front, dark rim - wine red words",
+      "note": "light front with the darker rim; big words, day, hall and name in wine red, small lines brown",
+      "swatch": "#6b1218",
+      "background": "designs/TC2/background_mix.jpg",
+      "set": {
+        "small-1": {
+          "color": "#3a1d0a"
+        },
+        "headline-0": {
+          "color": "#6b1218"
+        },
+        "headline": {
+          "color": "#6b1218"
+        },
+        "small-3": {
+          "color": "#3a1d0a"
+        },
+        "big-1": {
+          "color": "#6b1218"
+        },
+        "small-6": {
+          "color": "#3a1d0a"
+        },
+        "english-1": {
+          "color": "#3a1d0a"
+        },
+        "big-2": {
+          "color": "#6b1218"
+        },
+        "english-2": {
+          "color": "#3a1d0a"
+        },
+        "small-9": {
+          "color": "#3a1d0a"
+        },
+        "name-1": {
+          "color": "#6b1218"
+        }
+      }
+    },
+    {
+      "id": "R3",
+      "label": "Light front, dark rim - deep green words",
+      "note": "light front with the darker rim; big words, day, hall and name in deep green, small lines brown",
+      "swatch": "#1e3d26",
+      "background": "designs/TC2/background_mix.jpg",
+      "set": {
+        "small-1": {
+          "color": "#3a1d0a"
+        },
+        "headline-0": {
+          "color": "#1e3d26"
+        },
+        "headline": {
+          "color": "#1e3d26"
+        },
+        "small-3": {
+          "color": "#3a1d0a"
+        },
+        "big-1": {
+          "color": "#1e3d26"
+        },
+        "small-6": {
+          "color": "#3a1d0a"
+        },
+        "english-1": {
+          "color": "#3a1d0a"
+        },
+        "big-2": {
+          "color": "#1e3d26"
+        },
+        "english-2": {
+          "color": "#3a1d0a"
+        },
+        "small-9": {
+          "color": "#3a1d0a"
+        },
+        "name-1": {
+          "color": "#1e3d26"
+        }
+      }
+    },
+    {
+      "id": "R4",
+      "label": "Light front, dark rim - black ink",
+      "note": "light front with the darker rim; every line in soft black",
+      "swatch": "#1a1410",
+      "background": "designs/TC2/background_mix.jpg",
+      "set": {
+        "small-1": {
+          "color": "#1a1410"
+        },
+        "headline-0": {
+          "color": "#1a1410"
+        },
+        "headline": {
+          "color": "#1a1410"
+        },
+        "small-3": {
+          "color": "#1a1410"
+        },
+        "big-1": {
+          "color": "#1a1410"
+        },
+        "small-6": {
+          "color": "#1a1410"
+        },
+        "english-1": {
+          "color": "#1a1410"
+        },
+        "big-2": {
+          "color": "#1a1410"
+        },
+        "english-2": {
+          "color": "#1a1410"
+        },
+        "small-9": {
+          "color": "#1a1410"
+        },
+        "name-1": {
+          "color": "#1a1410"
+        }
+      }
     }
   ],
   "kind": "poster",
