@@ -360,6 +360,22 @@
       }
     },
     {
+      "id": "P1",
+      "label": "Picture: whole glass, version 1",
+      "note": "The website's BD 115 picture extended on the right in ChatGPT so the beer glass is whole (version 1: the tray ends about 10 px from the edge)",
+      "swatch": "#8a9bb0",
+      "background": "designs/BO3/bg_whole_glass_1.jpg",
+      "set": {}
+    },
+    {
+      "id": "P2",
+      "label": "Picture: whole glass, version 2",
+      "note": "The website's BD 115 picture extended on the right in ChatGPT so the beer glass is whole (version 2: the tray has about 3% air at the edge)",
+      "swatch": "#8a9bb0",
+      "background": "designs/BO3/bg_whole_glass_2.jpg",
+      "set": {}
+    },
+    {
       "id": "S1",
       "label": "Family in David Libre Bold",
       "note": "The family line in David Libre Bold instead of Hadassah Bold",
