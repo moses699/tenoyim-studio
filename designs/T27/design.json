@@ -8,7 +8,7 @@
     1440
   ],
   "background": "designs/T27/background.jpg",
-  "idea": "The website template TD 107 Sapphire Salon (mazeltov.design t-14) brought into the studio with the text layout and tiers of the card Yaakov sent for TD 107 (Dec 14, 2026: \"TD 107 Do the same thing, use the screenshot (Follow same instructions)\"; the screenshot did not arrive the first time and the first T27 followed his TD 115 card; then \"TD 107 was supposed to have this attached, please redo it\"). His card: 3 small opening lines / the couple and parents bold / one big line שמחת תנאים in a heavy chiselled black letter / the day bold, the dates small / the hall bold, the address / the time bold / the family signs in the headline's heavy letter on two lines. Fonts by eye (his card came as a screenshot only, no file for tools/fontmatch): Frank Ruhl Libre Black for the headline and the family (heavy, sharp; not Keter, which T25 leads with, nor Lulav, which T26 leads with - T13), Hadassah Bold for the bold lines (as his FbOriya-style bold lines on T21), David Libre Medium for the small ones. Words: the website card's own TD 107 words; the title שמחת תנאים on one line as on his card; the family name split over two lines as on his card; only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 107 picture. Ink: near black #22252e (the website's TD 107 ink), as on his card. ORIGINAL: none of our own - the picture is the website's TD 107 (asked: bring the website template into the studio with his layout).",
+  "idea": "The website template TD 107 Sapphire Salon (mazeltov.design t-14) brought into the studio with the text layout and tiers of the card Yaakov sent for TD 107 (Dec 14, 2026: \"TD 107 Do the same thing, use the screenshot (Follow same instructions)\"; the screenshot did not arrive the first time and the first T27 followed his TD 115 card; then \"TD 107 was supposed to have this attached, please redo it\"). His card: 3 small opening lines / the couple and parents bold / one big line שמחת תנאים in a heavy chiselled black letter / the day bold, the dates small / the hall bold, the address / the time bold / the family signs in the headline's heavy letter on two lines. Fonts by eye (his card came as a screenshot only, no file for tools/fontmatch): Shlomo Bold, a heavy stam letter, for the headline and the family (Yaakov: Frank Ruhl Libre Black looked the same as T25 and T26; not Keter, which T25 leads with, nor Lulav, which T26 leads with - T13), Hadassah Bold for the bold lines (as his FbOriya-style bold lines on T21), David Libre Medium for the small ones. Words: the website card's own TD 107 words; the title שמחת תנאים on one line as on his card; the family name split over two lines as on his card; only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 107 picture. Ink: near black #22252e (the website's TD 107 ink), as on his card. ORIGINAL: none of our own - the picture is the website's TD 107 (asked: bring the website template into the studio with his layout). Dec 14, second redo (Yaakov: \"There's a layout. You're supposed to copy the layout. T27 is not good\"): every group placed at the same share of the card height as on his card - opening 4-11%, couple 16-21%, headline 37%, day and dates 46-53%, hall and address 60-64%, time 70%, inviters 76%, family 80-89%.",
   "ornaments": [],
   "lines": [
     {
@@ -19,7 +19,7 @@
       "size": 22,
       "color": "#22252e",
       "x": 687,
-      "y": 148,
+      "y": 128,
       "align": "center",
       "line_height": 1.2
     },
@@ -28,10 +28,10 @@
       "role": "small",
       "text": "בשבח והודאה להשי״ת הננו",
       "font": "David Libre Medium",
-      "size": 25,
+      "size": 24,
       "color": "#22252e",
       "x": 687,
-      "y": 194,
+      "y": 162,
       "align": "center",
       "line_height": 1.2
     },
@@ -40,10 +40,10 @@
       "role": "small",
       "text": "מתכבדים להזמינכם להשתתף",
       "font": "David Libre Medium",
-      "size": 25,
+      "size": 24,
       "color": "#22252e",
       "x": 687,
-      "y": 225,
+      "y": 190,
       "align": "center",
       "line_height": 1.2
     },
@@ -52,10 +52,10 @@
       "role": "small",
       "text": "בשמחת קישורי התנאים של ילדינו",
       "font": "David Libre Medium",
-      "size": 25,
+      "size": 24,
       "color": "#22252e",
       "x": 687,
-      "y": 256,
+      "y": 218,
       "align": "center",
       "line_height": 1.2
     },
@@ -64,10 +64,10 @@
       "role": "big",
       "text": "החתן גדליה נ״י",
       "font": "Hadassah Bold",
-      "size": 50,
+      "size": 42,
       "color": "#22252e",
       "x": 687,
-      "y": 320,
+      "y": 268,
       "align": "center",
       "line_height": 1.2
     },
@@ -76,10 +76,10 @@
       "role": "big",
       "text": "עב״ג הכלה לבנה תחי׳",
       "font": "Hadassah Bold",
-      "size": 40,
+      "size": 38,
       "color": "#22252e",
       "x": 687,
-      "y": 374,
+      "y": 322,
       "align": "center",
       "line_height": 1.2
     },
@@ -87,23 +87,24 @@
       "id": "headline",
       "role": "headline",
       "text": "שמחת תנאים",
-      "font": "Frank Ruhl Libre Black",
-      "size": 112,
+      "font": "Shlomo Bold",
+      "size": 110,
       "color": "#22252e",
       "x": 687,
-      "y": 494,
+      "y": 478,
       "align": "center",
-      "line_height": 1.0
+      "line_height": 1.0,
+      "letter_spacing": -8
     },
     {
       "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
       "font": "Hadassah Bold",
-      "size": 44,
+      "size": 42,
       "color": "#22252e",
       "x": 687,
-      "y": 612,
+      "y": 570,
       "align": "center",
       "line_height": 1.2
     },
@@ -112,10 +113,10 @@
       "role": "small",
       "text": "כ״ג כסלו תשפ״ז",
       "font": "David Libre Medium",
-      "size": 28,
+      "size": 26,
       "color": "#22252e",
       "x": 687,
-      "y": 654,
+      "y": 608,
       "align": "center",
       "line_height": 1.2
     },
@@ -127,7 +128,7 @@
       "size": 27,
       "color": "#22252e",
       "x": 687,
-      "y": 688,
+      "y": 640,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -140,7 +141,7 @@
       "size": 44,
       "color": "#22252e",
       "x": 687,
-      "y": 756,
+      "y": 712,
       "align": "center",
       "line_height": 1.2
     },
@@ -149,10 +150,10 @@
       "role": "english",
       "text": "790 North Main Street, Spring Valley",
       "font": "David Libre Medium",
-      "size": 28,
+      "size": 27,
       "color": "#22252e",
       "x": 687,
-      "y": 798,
+      "y": 752,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -162,10 +163,10 @@
       "role": "small",
       "text": "בשעה 8:30 בערב",
       "font": "Hadassah Bold",
-      "size": 34,
+      "size": 32,
       "color": "#22252e",
       "x": 687,
-      "y": 856,
+      "y": 808,
       "align": "center",
       "line_height": 1.2
     },
@@ -174,10 +175,10 @@
       "role": "small",
       "text": "המזמינים בשמחה",
       "font": "David Libre Medium",
-      "size": 25,
+      "size": 24,
       "color": "#22252e",
       "x": 687,
-      "y": 924,
+      "y": 872,
       "align": "center",
       "line_height": 1.2
     },
@@ -185,66 +186,70 @@
       "id": "script-1",
       "role": "big",
       "text": "משפחות\nליכטענשטיין האלפערן",
-      "font": "Frank Ruhl Libre Black",
+      "font": "Shlomo Bold",
       "size": 44,
       "color": "#22252e",
       "x": 687,
-      "y": 1004,
+      "y": 950,
       "align": "center",
-      "line_height": 1.1
+      "line_height": 1.15
     }
   ],
   "options": [
     {
       "id": "F1",
-      "label": "Frank Ruhl Libre Black (heavy, sharp)",
-      "note": "The studio font closest to the heavy chiselled headline and family name on his TD 107 card",
+      "label": "Shlomo Bold (heavy stam letter)",
+      "note": "The studio font closest to the heavy, sharp stam-style headline and family name on his TD 107 card",
       "swatch": "#22252e",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "Frank Ruhl Libre Black, bigger headline",
-      "note": "Headline 112 -> 124",
+      "label": "Frank Ruhl Libre Black (the version before)",
+      "note": "Headline and family in Frank Ruhl Libre Black",
       "swatch": "#22252e",
       "set": {
         "headline": {
-          "size": 124
+          "font": "Frank Ruhl Libre Black",
+          "size": 112,
+          "letter_spacing": 0
+        },
+        "script-1": {
+          "font": "Frank Ruhl Libre Black"
         }
       }
     },
     {
       "id": "F3",
-      "label": "Keter YG Bold (softer)",
-      "note": "Headline and family in Keter YG Bold",
+      "label": "Frank Sofer Bold (sofer letter)",
+      "note": "Headline and family in Frank Sofer Bold",
       "swatch": "#22252e",
       "set": {
         "headline": {
-          "font": "Keter YG Bold",
-          "size": 118
+          "font": "Frank Sofer Bold",
+          "size": 112,
+          "letter_spacing": 0
         },
         "script-1": {
-          "font": "Keter YG Bold",
-          "size": 46
+          "font": "Frank Sofer Bold"
         }
       }
     },
     {
       "id": "S1",
       "label": "Family in Hadassah Bold",
-      "note": "The family name in the bold-line font instead of the headline font",
+      "note": "The family name in the bold-line font",
       "swatch": "#22252e",
       "set": {
         "script-1": {
-          "font": "Hadassah Bold",
-          "size": 44
+          "font": "Hadassah Bold"
         }
       }
     },
     {
       "id": "C1",
       "label": "Deep navy",
-      "note": "all text the deep navy of the silk (the first T27 colour)",
+      "note": "all text the deep navy of the silk",
       "swatch": "#1f2a44",
       "set": {
         "small-0": {
