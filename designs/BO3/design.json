@@ -9,7 +9,7 @@
     1440
   ],
   "background": "designs/BO3/background.jpg",
-  "idea": "The website template BD 115 Blue Window Nook (mazeltov.design b-21, Shulem Zucher) brought into the studio with the LAYOUT and FONTS of the Shalom Zachar card Yaakov sent for BD 115 (Dec 14, 2026: \"BD 115\" + screenshot). Layout of his card, in groups: בס״ד on top; three small opening lines; the title שלום / זכר on two lines, by far the biggest, heavy, with air above and below; the baby line bold and big; the day bold with the Hebrew and English dates small under it; the hall bold on two lines (בבית המדרש / צאנז קלויזנבורג, as his card splits its hall) with the address under it; the time; המזמינים בשמחה small and the family bold at the bottom. Fonts: his title is a heavy chiselled serif - the studio's fontmatch ranked Keter YG Bold, Bona Nova Bold and Frank Ruhl Libre Bold/Black closest; the main is Bona Nova Bold (its type is not the sefer type of the previous design T31's Shlomo Bold, T13/L105), Frank Ruhl Libre Black, Keter YG Bold and Frank Sofer Bold are options. Bold lines Hadassah Bold (his bold lines are a clean, even bold), small lines and English David Libre Medium. Colours: his card is two-tone (a warm taupe title over slate-blue lines); on the website's blue-grey wall the title is a deep walnut brown (the ledge's wood) and the lines a near-black navy, dark enough for the darker lower wall. Words: the website card's own BD 115 words (לבננו היקר נ״י, בבית המדרש צאנז קלויזנבורג, 1420 50th Street, משפחת נוסבוים, בשעה 8:30); only the date is the studio's sample Shalom Zachar date (as BO1). Picture: the website's word-free BD 115 picture (a blue-grey plaster wall beside a dark window, a walnut ledge with a beer and a bowl of arbes, a knitted baby hat on a linen throw), scaled to 1080 wide and cut 72 px from the top (plain wall only). Every line centred on the blank wall at x 262. ORIGINAL: none of our own - the picture is the website's BD 115.",
+  "idea": "The website template BD 115 Blue Window Nook (mazeltov.design b-21, Shulem Zucher) brought into the studio with the LAYOUT and FONTS of the Shalom Zachar card Yaakov sent for BD 115 (Dec 14, 2026: \"BD 115\" + screenshot). Layout of his card, in groups: בס״ד on top; three small opening lines; the title שלום / זכר on two lines, by far the biggest, heavy, with air above and below; the baby line small right under the title (where his card has its small שתתקיים line), with the bold day tight under it and the Hebrew and English dates small; the hall bold on two lines (בבית המדרש / צאנז קלויזנבורג, as his card splits its hall) with the address and the time small under it; המזמינים בשמחה small and the family bold at the bottom. Fonts: his title is a heavy chiselled serif - the studio's fontmatch ranked Keter YG Bold, Bona Nova Bold and Frank Ruhl Libre Bold/Black closest; the main is Bona Nova Bold (its type is not the sefer type of the previous design T31's Shlomo Bold, T13/L105), Frank Ruhl Libre Black, Keter YG Bold, the brush Lulav CLM and the thin Frank Ruhl Libre Light are options. Bold lines Hadassah Bold (his bold lines are a clean, even bold), small lines and English David Libre Medium. Colours: his card is two-tone (a warm taupe title over slate-blue lines); on the website's blue-grey wall the title is a deep walnut brown (the ledge's wood) and the lines a near-black navy, dark enough for the darker lower wall. Words: the website card's own BD 115 words (לבננו היקר נ״י, בבית המדרש צאנז קלויזנבורג, 1420 50th Street, משפחת נוסבוים, בשעה 8:30); only the date is the studio's sample Shalom Zachar date (as BO1). Picture: the website's word-free BD 115 picture (a blue-grey plaster wall beside a dark window, a walnut ledge with a beer and a bowl of arbes, a knitted baby hat on a linen throw), scaled to 1080 wide and cut 72 px from the top (plain wall only). Every line centred on the blank wall at x 262. ORIGINAL: none of our own - the picture is the website's BD 115. Beer and arbes repeats our own BO1 Arbes and Beer (L82); accepted because the picture is the website's own BD 115 picture, brought in at Yaakov's request (as T25-T31). What differs from BO1: a poster with no card, the text on a slate-blue plaster wall by a dark window, a walnut ledge and a knitted baby hat, where BO1 is a notched ticket card on a Friday-night table.",
   "lines": [
     {
       "id": "small-0",
@@ -72,14 +72,14 @@
       "line_height": 0.98
     },
     {
-      "id": "big-1",
-      "role": "big",
+      "id": "small-7",
+      "role": "small",
       "text": "לבננו היקר נ״י",
-      "font": "Hadassah Bold",
-      "size": 46,
+      "font": "David Libre Medium",
+      "size": 27,
       "color": "#121a26",
       "x": 262,
-      "y": 716,
+      "y": 722,
       "align": "center",
       "line_height": 1.2
     },
@@ -91,7 +91,7 @@
       "size": 43,
       "color": "#121a26",
       "x": 262,
-      "y": 808,
+      "y": 774,
       "align": "center",
       "line_height": 1.2
     },
@@ -103,7 +103,7 @@
       "size": 25,
       "color": "#121a26",
       "x": 262,
-      "y": 852,
+      "y": 816,
       "align": "center",
       "line_height": 1.2
     },
@@ -115,7 +115,7 @@
       "size": 27,
       "color": "#121a26",
       "x": 262,
-      "y": 886,
+      "y": 850,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -128,7 +128,7 @@
       "size": 43,
       "color": "#121a26",
       "x": 262,
-      "y": 966,
+      "y": 934,
       "align": "center",
       "line_height": 1.2
     },
@@ -140,7 +140,7 @@
       "size": 43,
       "color": "#121a26",
       "x": 262,
-      "y": 1016,
+      "y": 984,
       "align": "center",
       "line_height": 1.2
     },
@@ -152,7 +152,7 @@
       "size": 27,
       "color": "#121a26",
       "x": 262,
-      "y": 1062,
+      "y": 1028,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -162,10 +162,10 @@
       "role": "small",
       "text": "בשעה 8:30",
       "font": "David Libre Medium",
-      "size": 30,
+      "size": 25,
       "color": "#121a26",
       "x": 262,
-      "y": 1120,
+      "y": 1064,
       "align": "center",
       "line_height": 1.2
     },
@@ -177,7 +177,7 @@
       "size": 25,
       "color": "#121a26",
       "x": 262,
-      "y": 1190,
+      "y": 1160,
       "align": "center",
       "line_height": 1.2
     },
@@ -189,7 +189,7 @@
       "size": 48,
       "color": "#121a26",
       "x": 262,
-      "y": 1240,
+      "y": 1214,
       "align": "center",
       "line_height": 1.2
     }
@@ -204,9 +204,6 @@
         "headline": {
           "font": "Frank Ruhl Libre Black",
           "size": 160
-        },
-        "big-1": {
-          "font": "David Libre Bold"
         },
         "big-2": {
           "font": "David Libre Bold"
@@ -231,9 +228,6 @@
         "headline": {
           "font": "Keter YG Bold",
           "size": 166
-        },
-        "big-1": {
-          "font": "David Libre Bold"
         },
         "big-2": {
           "font": "David Libre Bold"
@@ -276,6 +270,48 @@
       }
     },
     {
+      "id": "L1",
+      "label": "First layout (the baby line bold)",
+      "note": "The first BO3 layout, kept (L151): לבננו היקר נ״י a bold line 46 under the title, the time 30 on its own",
+      "swatch": "#121a26",
+      "set": {
+        "small-7": {
+          "role": "big",
+          "font": "Hadassah Bold",
+          "size": 46,
+          "y": 716
+        },
+        "big-2": {
+          "y": 808
+        },
+        "small-4": {
+          "y": 852
+        },
+        "english-1": {
+          "y": 886
+        },
+        "big-3": {
+          "y": 966
+        },
+        "big-4": {
+          "y": 1016
+        },
+        "english-2": {
+          "y": 1062
+        },
+        "small-6": {
+          "size": 30,
+          "y": 1120
+        },
+        "small-5": {
+          "y": 1190
+        },
+        "script-1": {
+          "y": 1240
+        }
+      }
+    },
+    {
       "id": "S1",
       "label": "Family in David Libre Bold",
       "note": "The family line in David Libre Bold instead of Hadassah Bold",
@@ -308,7 +344,7 @@
         "headline": {
           "color": "#18181b"
         },
-        "big-1": {
+        "small-7": {
           "color": "#18181b"
         },
         "big-2": {
@@ -361,7 +397,7 @@
         "headline": {
           "color": "#22170f"
         },
-        "big-1": {
+        "small-7": {
           "color": "#22170f"
         },
         "big-2": {
