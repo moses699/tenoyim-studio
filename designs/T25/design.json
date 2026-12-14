@@ -8,7 +8,7 @@
     1440
   ],
   "background": "designs/T25/background.jpg",
-  "idea": "The website template TD 111 Sage Conservatory (mazeltov.design t-18) brought into the studio with the text layout and tiers of the card Yaakov sent (Dec 14, 2026: \"Make the layout and font should be like the attached, (don't change the words that we have on this one)\", then \"Put it onto the studio, you can use the closest fonts that we have\"). His card is the same layout T21 was matched to (L136): small opening lines / the couple bold / a huge headline / the day bold, Hebrew and English date small / the hall bold, the address bold, the time small / the family signs at the bottom. Fonts as matched for T21: Keter YG Bold headline, Hadassah Bold bold lines, David Libre for the light lines. Words: the website card's own words for TD 111 (bsd, the three invitation lines, the chosson and kallah, the hall, address, time, inviters, family); only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 111 picture, 1040x1456 scaled to 1080 wide and cut 36 px top and bottom to 1080x1440. One ink: the website's dark sage #2e3a28.",
+  "idea": "The website template TD 111 Sage Conservatory (mazeltov.design t-18) brought into the studio with the text layout and tiers of the card Yaakov sent (Dec 14, 2026: \"Make the layout and font should be like the attached, (don't change the words that we have on this one)\", then \"Put it onto the studio, you can use the closest fonts that we have\"). His card is the same layout T21 was matched to (L136): small opening lines / the couple bold / a huge headline / the day bold, Hebrew and English date small / the hall bold, the address bold, the time small / the family signs at the bottom. Fonts as matched for T21: Keter YG Bold headline, Hadassah Bold bold lines, David Libre for the light lines. Words: the website card's own words for TD 111 (bsd, the three invitation lines, the chosson and kallah, the hall, address, time, inviters, family); only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 111 picture, 1040x1456 scaled to 1080 wide and cut 36 px top and bottom to 1080x1440. One ink: the website's dark sage #2e3a28. Dec 14: the headline is שמחת / תנאים on two lines, as on his card (Yaakov: \"The main words should be 'Simchas Tenoim'\"); the one-word first version stays as option T1.",
   "ornaments": [],
   "lines": [
     {
@@ -43,7 +43,7 @@
       "size": 28,
       "color": "#2e3a28",
       "x": 376,
-      "y": 300,
+      "y": 298,
       "align": "center",
       "line_height": 1.2
     },
@@ -55,7 +55,7 @@
       "size": 28,
       "color": "#2e3a28",
       "x": 376,
-      "y": 338,
+      "y": 334,
       "align": "center",
       "line_height": 1.2
     },
@@ -67,7 +67,7 @@
       "size": 54,
       "color": "#2e3a28",
       "x": 376,
-      "y": 414,
+      "y": 400,
       "align": "center",
       "line_height": 1.2
     },
@@ -79,19 +79,31 @@
       "size": 44,
       "color": "#2e3a28",
       "x": 376,
-      "y": 476,
+      "y": 456,
       "align": "center",
       "line_height": 1.2
+    },
+    {
+      "id": "script-0",
+      "role": "headline",
+      "text": "שמחת",
+      "font": "Keter YG Bold",
+      "size": 175,
+      "color": "#2e3a28",
+      "x": 376,
+      "y": 562,
+      "align": "center",
+      "line_height": 0.9
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "תנאים",
       "font": "Keter YG Bold",
-      "size": 220,
+      "size": 175,
       "color": "#2e3a28",
       "x": 376,
-      "y": 625,
+      "y": 682,
       "align": "center",
       "line_height": 0.9
     },
@@ -103,7 +115,7 @@
       "size": 46,
       "color": "#2e3a28",
       "x": 376,
-      "y": 770,
+      "y": 804,
       "align": "center",
       "line_height": 1.2
     },
@@ -115,7 +127,7 @@
       "size": 30,
       "color": "#2e3a28",
       "x": 376,
-      "y": 815,
+      "y": 846,
       "align": "center",
       "line_height": 1.2
     },
@@ -127,7 +139,7 @@
       "size": 27,
       "color": "#2e3a28",
       "x": 376,
-      "y": 852,
+      "y": 880,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -140,7 +152,7 @@
       "size": 46,
       "color": "#2e3a28",
       "x": 376,
-      "y": 922,
+      "y": 940,
       "align": "center",
       "line_height": 1.2
     },
@@ -152,7 +164,7 @@
       "size": 28,
       "color": "#2e3a28",
       "x": 376,
-      "y": 967,
+      "y": 982,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -165,7 +177,7 @@
       "size": 30,
       "color": "#2e3a28",
       "x": 376,
-      "y": 1008,
+      "y": 1020,
       "align": "center",
       "line_height": 1.2
     },
@@ -189,7 +201,7 @@
       "size": 40,
       "color": "#2e3a28",
       "x": 376,
-      "y": 1142,
+      "y": 1140,
       "align": "center",
       "line_height": 1.2
     }
@@ -211,6 +223,10 @@
         "headline": {
           "font": "MZ Mix 060",
           "size": 165
+        },
+        "script-0": {
+          "font": "MZ Mix 060",
+          "size": 165
         }
       }
     },
@@ -222,7 +238,11 @@
       "set": {
         "headline": {
           "font": "Bona Nova Bold",
-          "size": 205
+          "size": 175
+        },
+        "script-0": {
+          "font": "Bona Nova Bold",
+          "size": 175
         }
       }
     },
@@ -234,7 +254,11 @@
       "set": {
         "headline": {
           "font": "MZ Display 18",
-          "size": 200
+          "size": 175
+        },
+        "script-0": {
+          "font": "MZ Display 18",
+          "size": 175
         }
       }
     },
@@ -287,6 +311,9 @@
           "color": "#24201c"
         },
         "script-1": {
+          "color": "#24201c"
+        },
+        "script-0": {
           "color": "#24201c"
         }
       }
@@ -341,6 +368,80 @@
         },
         "script-1": {
           "color": "#3d4b35"
+        },
+        "script-0": {
+          "color": "#3d4b35"
+        }
+      }
+    },
+    {
+      "id": "T1",
+      "label": "Only תנאים (the first version)",
+      "note": "One-word headline, as T25 was before Dec 14 (kept as an add-on, L151)",
+      "swatch": "#2e3a28",
+      "set": {
+        "small-0": {
+          "y": 196,
+          "size": 22
+        },
+        "small-1": {
+          "y": 262,
+          "size": 28
+        },
+        "small-2": {
+          "y": 300,
+          "size": 28
+        },
+        "small-3": {
+          "y": 338,
+          "size": 28
+        },
+        "name-1": {
+          "y": 414,
+          "size": 54
+        },
+        "name-2": {
+          "y": 476,
+          "size": 44
+        },
+        "headline": {
+          "y": 625,
+          "size": 220
+        },
+        "big-3": {
+          "y": 770,
+          "size": 46
+        },
+        "small-5": {
+          "y": 815,
+          "size": 30
+        },
+        "english-1": {
+          "y": 852,
+          "size": 27
+        },
+        "big-4": {
+          "y": 922,
+          "size": 46
+        },
+        "english-2": {
+          "y": 967,
+          "size": 28
+        },
+        "small-6": {
+          "y": 1008,
+          "size": 30
+        },
+        "small-7": {
+          "y": 1092,
+          "size": 27
+        },
+        "script-1": {
+          "y": 1142,
+          "size": 40
+        },
+        "script-0": {
+          "text": ""
         }
       }
     }
