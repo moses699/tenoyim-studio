@@ -12,5 +12,7 @@ commit and push it, THEN start - so two chats never take the same card. Update t
 | simchacard T-0077 (tenoyim) | T23 | [CLAUDE-MAIN] | posted Dec 13 to Moshe's Favorites, 24 options (no checker yet) | his concept (flat-lay card, broken plate), our own chassidish style (L149) |
 | i-104 (bar mitzvah) | BM3-1 ... BM9-6 (42 font samples) | [CLAUDE-MAIN] | samples posted Dec 11 for Moshe to pick (no checker yet) | his layout flipped: tefillin + new bag at the lower LEFT, text on a cream card on the right; 7 set-ups (gilt frame, silver tray, walnut box, cushion, black marble, navy studio, green + white marble) |
 | bfm-006 | B28-B31 | [CLAUDE-MAIN] | posted Dec 11 (4 font versions, Moshe's Favorites) | his layout flipped: our whiskey bottle on the RIGHT, text on the left; B28 Horev, B29 Romm Vilna, B30 Karantina, B31 Ptilnarrow (L139-L142) |
+| tca-005 | TC2 | [CLAUDE-PC] | posted Dec 13-14 (no checker yet) | Chassan card; his drum layout, our barrel (L149); 6 fonts, 6 colours, light wood and light front + dark rim add-ons - Moshe: "1 Good" |
+| tca-003 | TC3 | [CLAUDE-PC] | started Dec 14 (picture ideas to Moshe) | Chassan card; his one-column layout in a line frame; our own picture idea (L149) |
 
 Reserved IDs: T21, T22, T23 (simchacard T-0077), T24 (simchacard T-5002), B25, B26, B27, B28, B29, B30, B31, BM3-BM9 = [CLAUDE-MAIN]. TC1, TC2, TC3 (Chassan cards) = [CLAUDE-PC].
