@@ -1,0 +1,36 @@
+{
+  "id": "T27",
+  "machine": 40,
+  "eye": 37,
+  "total": 77,
+  "pass": false,
+  "hard_fails": [],
+  "eye_points": {
+    "V1": [8, "Nothing that matters is cut: card, vase, pen and ribbon are whole; only peony heads run off the left edge (allowed, P9)."],
+    "V2": [5, "Half: the peony vase is big and real and overlaps the card edge a little, but it is one object on one side; the right side has only silk drape, and the pen, pearls and ribbon lie as separate items on the table below (P2, L117). The hero reaches ~80% of the height, above the 30-60% band (P3)."],
+    "V3": [3, "Half: the card is big (about 66% wide, 70% tall) but a plain blank rectangle with no shape or detail (P6, L143.4)."],
+    "V4": [3, "Half: calm in shape, but saturation is high (background median 0.20 against his tenoyim 0.12): deep saturated navy satin plus warm gold bokeh and sparkling reflections on the wood, a warm/cool mix (P4, L87.2)."],
+    "V5": [5, "Half: flowers in a vase with a pen (the signing) belong to tenoyim and are dignified. Not marked down for the picture being the website's own TD 107 (not asked to be new). But no ORIGINAL: idea is named, a vase of peonies beside an upright card is his common set-up (tbs-040, tcs-002) and close to our T19 (peony vase left, card right; different palette, so not a same-picture repeat); pearl earrings + satin ribbon lean feminine (L30). T25, T26 and T27 are not in CONCEPT REGISTRY.md."],
+    "V6": [4, "Half: at 390 px the headline reads first and the blocks are clear, but the names do not read second: name-1 (David Libre Bold 50) has less ink than the day line big-3 (same face, same size; ink 2655 vs 3270 px), against L116; the thin family handwriting is faint at phone size."],
+    "V7": [6, "Full: deep navy #1f2a44 is taken from the silk and the delphiniums, one hue on every line, nothing looks pasted on (C1, C3). C1 dark brown also sits well and matches his card."],
+    "V8": [3, "Half: Keter YG Bold is a heavy sefer headline that fits tenoyim and is the closest studio face to his heavy brush headline, but it is the lead font of T25, T26 and now T27 (T13: never the same lead font on the last 3). The family line in MZ Hand 17 is a thin, casual ballpoint hand with a lean, not a refined T7 signature like his calligraphic pen name (T7, T12, L137.4)."]
+  },
+  "layout_vs_his_card": "Close in order and tiers: 3 small opening lines, the couple bold, a huge two-line שמחת / תנאים with tight leading, the day bold with Hebrew and English date small, the hall bold, address bold, time, then the family in handwriting. Differences: his headline is wider and heavier (about 85% of his card width, brush thick-thin, dark brown) while T27's is about 61% of the card width in Keter YG; his family signature is a calligraphic pen hand at about 55-60% of the card width with two small lines under it, T27's is a thin casual hand stretched to about 85% of the card width (at the S7 limit, about 6% from the card's left edge). His kallah and fathers lines are tiny; T27 keeps the website's words, so it has no fathers lines (fine). Ink: navy main, his brown is option C1.",
+  "fixes": [
+    "script-1 (family line): replace MZ Hand 17 with a refined, upright signature/calligraphic face closer to his pen hand (or a clear tall face, L137.4), and shrink it to about 55-65% of the card width (now ~85%, ~6% from the card's left edge) - T7, T10, T12, S7, L137.4.",
+    "script-0 + headline: Keter YG Bold is the third lead headline in a row (T25, T26, T27) - promote F2 Frank Ruhl Libre Black (heavy classic, also close to his heavy headline) to the main with tools/promote.py, and widen the headline toward 70-75% of the card width like his - T13, L105, S2, L115.",
+    "name-1 / name-2 (couple lines): make the names out-ink the day and hall lines (ink height >= 1.15x and more pixels than big-3/big-4): a heavier different face such as Frank Ruhl Libre Black ~58-64 for name-1, or bring big-3/big-4 down toward ~46 - L116, S1, V6.",
+    "Picture (if Moshe wants it to pass, not asked for now): calmer, less saturated back and a real echo object on the right (or the pen/ribbon tucked under the card's corner) so it reads as one composition; drop the pearl earrings (feminine for a chassidish crowd) - P2, P4, L117, L30.",
+    "Write an ORIGINAL: line in the idea and add T25/T26/T27 to CONCEPT REGISTRY.md (website imports) - L88, L106."
+  ],
+  "rubric_gaps": [
+    "RUBRIC has no rule for website-template imports (a picture the person brought in on purpose): V5 originality should say how to score a picture that was not asked to be new.",
+    "RUBRIC has no 'match the reference card' axis for his-layout remakes (L136-L137): headline width, signature size and family-line width versus the card followed are not checked by machine or eye items.",
+    "M8 passes when names and day/hall lines are the same face and size; L116 (names out-ink day/hall) should be a machine check."
+  ],
+  "step2_his_cards": "Tried https://ihopetoseeyou.com/category/tenoyim: the product listings did not load (script-built page), so no cards were viewed; relied on rulebooks/04b (flower cards tbs-040, tcs-002, tbs-048, tbs-020) and the person's reference card.",
+  "step3b_second_opinion": "Design / CoDesign plugins are not installed on this machine; skipped.",
+  "fonts_note": "All fonts rendered (no stand-in seen).",
+  "checked_by": "[CHECKER]",
+  "date": "2026-12-14"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "T25",
+  "machine": 40,
+  "eye": 48,
+  "total": 88,
+  "pass": false,
+  "hard_fails": [],
+  "eye_points": {
+    "V1": [4, "card and all text whole; but the hero vase's body runs off the right picture edge (its right contour is cut), not only flowers (P9) - it is cut in the website's own TD 111 picture"],
+    "V2": [10, "big real object: orchid/rose/ranunculus spray in a swirl vase the full height on the right, the card on the left (poster-side balance), dish + silk drape echo low right, nothing over the text"],
+    "V3": [6, "deckled ivory paper, about 62% of the width and 74% of the height, straight on, soft shadow"],
+    "V4": [3, "light and blurred, but the sunlit garden greenery is loud: measured median saturation of the background areas 0.24 against his tenoyim median 0.12 (P4, L87.2); leaf shadows dapple the card's top-left corner"],
+    "V5": [5, "flowers belong to tenoyim and it is dignified; the picture idea is the website's own TD 111 (not asked to be new, scored fairly), but the idea has no ORIGINAL: line, T25 is not in CONCEPT REGISTRY.md, and a flower spray in a vase is a near cousin of our T19 and T21 (L82)"],
+    "V6": [8, "at 390px: שמחת / תנאים reads at once, then the chosson/kallah, then day and hall; five clear blocks, one ink"],
+    "V7": [6, "one dark sage ink #2e3a28 taken from the leaves; agrees with the green-and-cream picture; reads as printed on the paper"],
+    "V8": [6, "Keter YG Bold is a close match to the heavy sefer headline on the card Yaakov sent (wedge serifs slightly softer); Hadassah Bold bold lines and David Libre light lines match his tiers; family in a clear bold face as on his card (L137.4); not the lead font of T22-T24"]
+  },
+  "layout_vs_his_card": "Close. Same tier order and sizes: small opening lines / bold couple / huge two-line שמחת תנאים (about 59% of the card width, his about 55%) / bold day, small Hebrew date, small English date / bold hall, address, small time / family bold at the bottom. Differences: his couple lines are all one size, ours chosson 54 and kallah 44; his time line has clear air under the address, ours sits tight (about 10px of air); his card has no בס״ד and ends with 2 tiny lines under the family, ours has המזמינים בשמחה above it (the website's TD 111 words, kept as asked).",
+  "fixes": [
+    "name-2 (עב״ג הכלה חיה תחי׳): size 44 -> 54, the same as name-1, and move script-0, headline and the lines under them down about 10px to keep about 40px of air above שמחת. Now the kallah line is smaller than the 46px day/hall lines in the same Hadassah Bold, so it does not read second by ink. His card has every couple line at one size. Rules: L116 (name ink >= 1.15x the day/hall line), L136.1, S1.",
+    "background.jpg: outpaint about 60-80px on the right so the swirl vase's right side is whole (P9, V1), and calm the sunlit garden behind (lower saturation and a little more blur on the greenery and the leaf shadows on the card's top-left, toward his median 0.12; P4, L87.2, V4). Keep the old picture as an option (L151).",
+    "Concept record: add T25 to CONCEPT REGISTRY.md, and write an ORIGINAL: line in the idea saying what is new compared with T19 and T21 (orchids, swirl vase, conservatory light, pearls). If nothing is new, say plainly that this is the website's TD 111 picture brought in on Yaakov's request. Rules: O2, L82, V5.",
+    "small-6 (בשעה 8:30 בערב): y 1020 -> about 1032 so the time has clear air under the address, as on his card (L137.2). Keep at least 50px above המזמינים בשמחה.",
+    "Note for the batch: T26, made right after T25, also leads with Keter YG Bold, so two designs in a row share a headline font (T13). Fix this in T26 or in the order they are shown."
+  ],
+  "rubric_gaps": [
+    "M6 and S4 use the layout box, which is narrower than the real paper. The machine cannot see that the text block sits higher or lower on the paper than his card does. Measure the paper's real edges from the picture.",
+    "Nothing in the machine half checks L116 (names out-ink day/hall). A kallah line smaller than the day line in the same face passed at 40/40, so add it to M8.",
+    "The rubric has no rule for a website template imported 'as is' on the person's request (picture idea not ours to change). V5 should say how to score originality then."
+  ],
+  "step2_his_cards": "ihopetoseeyou.com loads its cards with JavaScript, so a plain fetch got no card pictures and none were viewed. The check relied on rulebooks/04b (all 87 tenoyim cards) and the card Yaakov sent (2.png).",
+  "step3b_second_opinion": "Skipped: neither the Design plugin nor CoDesign is installed on this computer. CoDesign shows only in the plugin directory listing.",
+  "renders_used": "C:/tmp/check_T25_base.png, C:/tmp/check_T25_phone.png, C:/tmp/check_T25_F2.png, C:/tmp/check_T25_T1.png, plus headline crops of F1-F4 next to his card",
+  "checked_by": "[CHECKER]",
+  "date": "2026-12-14"
+}

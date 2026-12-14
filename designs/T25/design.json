@@ -8,7 +8,7 @@
     1440
   ],
   "background": "designs/T25/background.jpg",
-  "idea": "The website template TD 111 Sage Conservatory (mazeltov.design t-18) brought into the studio with the text layout and tiers of the card Yaakov sent (Dec 14, 2026: \"Make the layout and font should be like the attached, (don't change the words that we have on this one)\", then \"Put it onto the studio, you can use the closest fonts that we have\"). His card is the same layout T21 was matched to (L136): small opening lines / the couple bold / a huge headline / the day bold, Hebrew and English date small / the hall bold, the address bold, the time small / the family signs at the bottom. Fonts as matched for T21: Keter YG Bold headline, Hadassah Bold bold lines, David Libre for the light lines. Words: the website card's own words for TD 111 (bsd, the three invitation lines, the chosson and kallah, the hall, address, time, inviters, family); only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 111 picture, 1040x1456 scaled to 1080 wide and cut 36 px top and bottom to 1080x1440. One ink: the website's dark sage #2e3a28. Dec 14: the headline is שמחת / תנאים on two lines, as on his card (Yaakov: \"The main words should be 'Simchas Tenoim'\"); the one-word first version stays as option T1.",
+  "idea": "The website template TD 111 Sage Conservatory (mazeltov.design t-18) brought into the studio with the text layout and tiers of the card Yaakov sent (Dec 14, 2026: \"Make the layout and font should be like the attached, (don't change the words that we have on this one)\", then \"Put it onto the studio, you can use the closest fonts that we have\"). His card is the same layout T21 was matched to (L136): small opening lines / the couple bold / a huge headline / the day bold, Hebrew and English date small / the hall bold, the address bold, the time small / the family signs at the bottom. Fonts as matched for T21: Keter YG Bold headline, Hadassah Bold bold lines, David Libre for the light lines. Words: the website card's own words for TD 111 (bsd, the three invitation lines, the chosson and kallah, the hall, address, time, inviters, family); only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 111 picture, 1040x1456 scaled to 1080 wide and cut 36 px top and bottom to 1080x1440. One ink: the website's dark sage #2e3a28. Dec 14: the headline is שמחת / תנאים on two lines, as on his card (Yaakov: \"The main words should be 'Simchas Tenoim'\"); the one-word first version stays as option T1. ORIGINAL: none of our own - the picture is the website's TD 111 (asked: bring the website template into the studio with his layout).",
   "ornaments": [],
   "lines": [
     {
@@ -76,10 +76,10 @@
       "role": "big",
       "text": "עב״ג הכלה חיה תחי׳",
       "font": "Hadassah Bold",
-      "size": 44,
+      "size": 54,
       "color": "#2e3a28",
       "x": 376,
-      "y": 456,
+      "y": 462,
       "align": "center",
       "line_height": 1.2
     },
@@ -91,7 +91,7 @@
       "size": 175,
       "color": "#2e3a28",
       "x": 376,
-      "y": 562,
+      "y": 572,
       "align": "center",
       "line_height": 0.9
     },
@@ -103,7 +103,7 @@
       "size": 175,
       "color": "#2e3a28",
       "x": 376,
-      "y": 682,
+      "y": 692,
       "align": "center",
       "line_height": 0.9
     },
@@ -115,7 +115,7 @@
       "size": 46,
       "color": "#2e3a28",
       "x": 376,
-      "y": 804,
+      "y": 814,
       "align": "center",
       "line_height": 1.2
     },
@@ -127,7 +127,7 @@
       "size": 30,
       "color": "#2e3a28",
       "x": 376,
-      "y": 846,
+      "y": 856,
       "align": "center",
       "line_height": 1.2
     },
@@ -139,7 +139,7 @@
       "size": 27,
       "color": "#2e3a28",
       "x": 376,
-      "y": 880,
+      "y": 890,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -152,7 +152,7 @@
       "size": 46,
       "color": "#2e3a28",
       "x": 376,
-      "y": 940,
+      "y": 950,
       "align": "center",
       "line_height": 1.2
     },
@@ -164,7 +164,7 @@
       "size": 28,
       "color": "#2e3a28",
       "x": 376,
-      "y": 982,
+      "y": 992,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -177,7 +177,7 @@
       "size": 30,
       "color": "#2e3a28",
       "x": 376,
-      "y": 1020,
+      "y": 1044,
       "align": "center",
       "line_height": 1.2
     },
@@ -189,7 +189,7 @@
       "size": 27,
       "color": "#2e3a28",
       "x": 376,
-      "y": 1092,
+      "y": 1110,
       "align": "center",
       "line_height": 1.2
     },
@@ -201,7 +201,7 @@
       "size": 40,
       "color": "#2e3a28",
       "x": 376,
-      "y": 1140,
+      "y": 1156,
       "align": "center",
       "line_height": 1.2
     }
@@ -456,7 +456,7 @@
       95,
       180,
       657,
-      1170
+      1195
     ],
     "block": [
       [

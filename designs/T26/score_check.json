@@ -1,0 +1,35 @@
+{
+ "id": "T26",
+ "machine": 40,
+ "eye": 46,
+ "total": 86,
+ "pass": false,
+ "hard_fails": [],
+ "eye_points": {
+  "V1": [4, "Half: the arch's keystone and crown molding run off the top edge (the 36 px cut from the top). The card opening and the text are whole, and the roses may run off at the bottom (P9)"],
+  "V2": [10, "Full: a symmetric FRAME. Triple columns left and right, a pomegranate arch, roses and wheat at both lower corners. Big and real (P2, P7)"],
+  "V3": [3, "Half: the arch opening has a real shape, but it is only about 40% of the picture width (card_size 0.437 x 0.694, P1 asks 60-80% x 70-88%). This comes from the website's TD 115 picture, not from this build"],
+  "V4": [6, "Full: calm cream Jerusalem stone with low saturation, light, one warm family. No busy detail behind the text (P4, P5)"],
+  "V5": [10, "Full, scored fairly as asked. The picture idea is the website's own TD 115 (Yaakov asked for it to be brought in, not for a new concept). Arches and columns belong to tenoyim (his ~25 arch/column cards). Pomegranates and wheat carry a one-line meaning, and it is dignified. Not a repeat of ours: T22's walnut columns with an onyx slice differ in object, material and palette. Paperwork only: the idea has no 'ORIGINAL:' line and the design has no CONCEPT REGISTRY row yet"],
+  "V6": [4, "Half: at 390 px the headline, then the couple, then day/hall read in order. But the bottom third is one even run (hall 1098, address 1140, time 1180, המזמינים 1224, family 1268: a 40-44 px pitch), with no air before the time or before the family as on his card and L137.2 (S5). The thin family line is the weakest thing at phone size"],
+  "V7": [6, "Full: one dark warm brown #3a2716 taken from the stone, warm with warm, one hue (C1, C3, C7). Nothing looks pasted on"],
+  "V8": [3, "Half: Keter YG Bold (heavy sefer, T2) fits tenoyim and is close to the soft heavy headline on his card. But it is the same lead font as T25 and T27 (and T21) (T13). The family line MZ Hand 17 is a thin monoline pen hand, lighter and more casual than his bolder brush-pen family signature (L42 'refined, never a marker hand', L137.4 'never a thin scribbly handwriting')"]
+ },
+ "reference_match": "Against the card Yaakov sent (images/3.png), the tier order matches line for line: 3 small opening lines / couple bold / huge two-line שמחת תנאים / day bold + Hebrew date + English date small / hall bold + address bold + time bold / family in handwriting. The ink is the same dark brown, and the headline is the same heavy, soft sefer type. Differences: (1) his groups breathe, with clear gaps before the time and before the family, while ours run evenly; (2) his family hand is bolder, a brush pen, about the size of the hall line, while ours is a thin pen hand; (3) his card is a full-width tall card, while ours is the narrow arch opening, so our headline (396 px) and family line (407 px) fill 92-95% of the 430 px opening, against S7's 80% / 85%; (4) the words are the website's TD 115 words as asked (no 'שתתקיים אי״ה' line, no grandparent lines under the family), which is correct and not marked down",
+ "his_cards_step2": "Could not see his cards. https://ihopetoseeyou.com/category/tenoyim fetched as text only (the cards are images, and no card codes came back). This check relies on rulebooks/04b (his ~25 column/arch/frame tenoyim cards: tbs-055, tbs-049..053, tks-009, tks-013 ...) and on the reference card Yaakov sent",
+ "second_opinion_3b": "Skipped: the Design / CoDesign plugins are not installed on this computer",
+ "fixes": [
+  "small-6, small-7, script-1 (and big-4, english-2): open the bottom into blocks as on his card (S5, L137.2). Keep hall + address tight (about 36 px pitch), leave about 50 px of air before the time line, and about 60 px before the המזמינים + family pair. Example: big-4 1090, english-2 1128, small-6 1172, small-7 1232, script-1 1278. The family bottom must stay above the opening's floor at about 1320 (or about 1356 after fix 2)",
+  "background: crop the website picture's 72 extra px all from the BOTTOM instead of 36 top + 36 bottom. That keeps the keystone and the arch crown whole (P9 / V1). The roses may run off the bottom. Move every line down 36 px with the picture",
+  "script-1: the family signature is a thin monoline hand at 40 px and 407 px wide (95% of the 430 px opening). Use a bolder, more refined brush-pen hand closer to his signature (L42, L137.4, T10), sized so it is at most 85% of the opening (about 365 px) (S7). MZ Hand 12 in option S1 is one candidate; check it at phone size",
+  "script-0 / headline: שמחת is 396 px, 92% of the opening (S7 at most 80%, S2 55-75%). About 160 px (still at or above the 158 minimum) gives breathing room from the columns. The same Keter YG Bold lead as T25 and T27 breaks T13: if Yaakov keeps Keter for closeness to his card, write his words in changes.md as the reason",
+  "idea / CONCEPT REGISTRY.md: add an 'ORIGINAL:' line (the arch opening of a carved Jerusalem-stone portal with a pomegranate garland as the card itself) and a registry row for T26 (L82, L88)"
+ ],
+ "rubric_gaps": [
+  "RUBRIC has no rule for website-template imports (TD xxx brought into the studio with the text layout of a card the person sent). V3 card width and V5 concept are then fixed by a picture nobody asked us to change. A note saying how to score these would stop such designs from losing points the designer cannot fix",
+  "M4/M6 passed while the headline and family line fill 92-95% of the card width: score.py does not check S7 (headline at most 80%, small lines at most 85% of the card width)",
+  "M6 does not check S5 grouping (an even pitch with no gaps between groups passes 'fills the card')"
+ ],
+ "checked_by": "[CHECKER]",
+ "date": "2026-12-14"
+}

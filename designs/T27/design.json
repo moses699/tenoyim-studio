@@ -8,7 +8,7 @@
     1440
   ],
   "background": "designs/T27/background.jpg",
-  "idea": "The website template TD 107 Sapphire Salon (mazeltov.design t-14) brought into the studio the same way as T26 (Yaakov, Dec 14, 2026: \"TD 107 Do the same thing, use the screenshot (Follow same instructions)\"): the text layout and tiers of the tall card he sent for TD 115 - 3 small opening lines / the couple bold / a huge two-line שמחת תנאים / the day bold, Hebrew and English date small / the hall bold, the address bold, the time / the family signs in handwriting at the bottom. Fonts as T26: Keter YG Bold headline, David Libre Bold and Medium, MZ Hand 17 for the handwritten family line. Words: the website card's own TD 107 words; title שמחת תנאים; only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 107 picture, 1040x1456 scaled to 1080 wide and cut 36 px top and bottom. Ink: deep navy #1f2a44 from the silk (the website's TD 107 is navy); his dark brown is option C1.",
+  "idea": "The website template TD 107 Sapphire Salon (mazeltov.design t-14) brought into the studio with the text layout and tiers of the card Yaakov sent for TD 107 (Dec 14, 2026: \"TD 107 Do the same thing, use the screenshot (Follow same instructions)\"; the screenshot did not arrive the first time and the first T27 followed his TD 115 card; then \"TD 107 was supposed to have this attached, please redo it\"). His card: 3 small opening lines / the couple and parents bold / one big line שמחת תנאים in a heavy chiselled black letter / the day bold, the dates small / the hall bold, the address / the time bold / the family signs in the headline's heavy letter on two lines. Fonts by eye (his card came as a screenshot only, no file for tools/fontmatch): Frank Ruhl Libre Black for the headline and the family (heavy, sharp; not Keter, which T25 leads with, nor Lulav, which T26 leads with - T13), Hadassah Bold for the bold lines (as his FbOriya-style bold lines on T21), David Libre Medium for the small ones. Words: the website card's own TD 107 words; the title שמחת תנאים on one line as on his card; the family name split over two lines as on his card; only the date is the studio's standard sample date (check_text). Picture: the website's word-free TD 107 picture. Ink: near black #22252e (the website's TD 107 ink), as on his card. ORIGINAL: none of our own - the picture is the website's TD 107 (asked: bring the website template into the studio with his layout).",
   "ornaments": [],
   "lines": [
     {
@@ -17,9 +17,9 @@
       "text": "בס״ד",
       "font": "David Libre Medium",
       "size": 22,
-      "color": "#1f2a44",
+      "color": "#22252e",
       "x": 687,
-      "y": 146,
+      "y": 148,
       "align": "center",
       "line_height": 1.2
     },
@@ -28,10 +28,10 @@
       "role": "small",
       "text": "בשבח והודאה להשי״ת הננו",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#1f2a44",
+      "size": 25,
+      "color": "#22252e",
       "x": 687,
-      "y": 196,
+      "y": 194,
       "align": "center",
       "line_height": 1.2
     },
@@ -40,10 +40,10 @@
       "role": "small",
       "text": "מתכבדים להזמינכם להשתתף",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#1f2a44",
+      "size": 25,
+      "color": "#22252e",
       "x": 687,
-      "y": 230,
+      "y": 225,
       "align": "center",
       "line_height": 1.2
     },
@@ -52,10 +52,10 @@
       "role": "small",
       "text": "בשמחת קישורי התנאים של ילדינו",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#1f2a44",
+      "size": 25,
+      "color": "#22252e",
       "x": 687,
-      "y": 264,
+      "y": 256,
       "align": "center",
       "line_height": 1.2
     },
@@ -63,11 +63,11 @@
       "id": "name-1",
       "role": "big",
       "text": "החתן גדליה נ״י",
-      "font": "David Libre Bold",
+      "font": "Hadassah Bold",
       "size": 50,
-      "color": "#1f2a44",
+      "color": "#22252e",
       "x": 687,
-      "y": 324,
+      "y": 320,
       "align": "center",
       "line_height": 1.2
     },
@@ -75,47 +75,35 @@
       "id": "name-2",
       "role": "big",
       "text": "עב״ג הכלה לבנה תחי׳",
-      "font": "David Libre Bold",
+      "font": "Hadassah Bold",
       "size": 40,
-      "color": "#1f2a44",
+      "color": "#22252e",
       "x": 687,
-      "y": 378,
+      "y": 374,
       "align": "center",
       "line_height": 1.2
     },
     {
-      "id": "script-0",
-      "role": "headline",
-      "text": "שמחת",
-      "font": "Keter YG Bold",
-      "size": 190,
-      "color": "#1f2a44",
-      "x": 687,
-      "y": 488,
-      "align": "center",
-      "line_height": 0.9
-    },
-    {
       "id": "headline",
       "role": "headline",
-      "text": "תנאים",
-      "font": "Keter YG Bold",
-      "size": 190,
-      "color": "#1f2a44",
+      "text": "שמחת תנאים",
+      "font": "Frank Ruhl Libre Black",
+      "size": 112,
+      "color": "#22252e",
       "x": 687,
-      "y": 630,
+      "y": 494,
       "align": "center",
-      "line_height": 0.9
+      "line_height": 1.0
     },
     {
       "id": "big-3",
       "role": "big",
       "text": "ביום ה׳ פרשת וישב",
-      "font": "David Libre Bold",
-      "size": 50,
-      "color": "#1f2a44",
+      "font": "Hadassah Bold",
+      "size": 44,
+      "color": "#22252e",
       "x": 687,
-      "y": 748,
+      "y": 612,
       "align": "center",
       "line_height": 1.2
     },
@@ -125,9 +113,9 @@
       "text": "כ״ג כסלו תשפ״ז",
       "font": "David Libre Medium",
       "size": 28,
-      "color": "#1f2a44",
+      "color": "#22252e",
       "x": 687,
-      "y": 790,
+      "y": 654,
       "align": "center",
       "line_height": 1.2
     },
@@ -137,9 +125,9 @@
       "text": "Thursday, December 3, 2026",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#1f2a44",
+      "color": "#22252e",
       "x": 687,
-      "y": 822,
+      "y": 688,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -148,11 +136,11 @@
       "id": "big-4",
       "role": "big",
       "text": "אולם עטרת טשארנא",
-      "font": "David Libre Bold",
-      "size": 50,
-      "color": "#1f2a44",
+      "font": "Hadassah Bold",
+      "size": 44,
+      "color": "#22252e",
       "x": 687,
-      "y": 878,
+      "y": 756,
       "align": "center",
       "line_height": 1.2
     },
@@ -160,11 +148,11 @@
       "id": "english-2",
       "role": "english",
       "text": "790 North Main Street, Spring Valley",
-      "font": "David Libre Bold",
+      "font": "David Libre Medium",
       "size": 28,
-      "color": "#1f2a44",
+      "color": "#22252e",
       "x": 687,
-      "y": 918,
+      "y": 798,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -173,11 +161,11 @@
       "id": "small-6",
       "role": "small",
       "text": "בשעה 8:30 בערב",
-      "font": "David Libre Bold",
-      "size": 30,
-      "color": "#1f2a44",
+      "font": "Hadassah Bold",
+      "size": 34,
+      "color": "#22252e",
       "x": 687,
-      "y": 956,
+      "y": 856,
       "align": "center",
       "line_height": 1.2
     },
@@ -187,80 +175,129 @@
       "text": "המזמינים בשמחה",
       "font": "David Libre Medium",
       "size": 25,
-      "color": "#1f2a44",
+      "color": "#22252e",
       "x": 687,
-      "y": 998,
+      "y": 924,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "script-1",
       "role": "big",
-      "text": "משפחות ליכטענשטיין האלפערן",
-      "font": "MZ Hand 17",
-      "size": 46,
-      "color": "#1f2a44",
+      "text": "משפחות\nליכטענשטיין האלפערן",
+      "font": "Frank Ruhl Libre Black",
+      "size": 44,
+      "color": "#22252e",
       "x": 687,
-      "y": 1046,
+      "y": 1004,
       "align": "center",
-      "line_height": 1.2
+      "line_height": 1.1
     }
   ],
   "options": [
     {
       "id": "F1",
-      "label": "Keter YG Bold (calligraphic serif)",
-      "note": "The studio font closest to the heavy headline on his card",
-      "swatch": "#1f2a44",
+      "label": "Frank Ruhl Libre Black (heavy, sharp)",
+      "note": "The studio font closest to the heavy chiselled headline and family name on his TD 107 card",
+      "swatch": "#22252e",
       "set": {}
     },
     {
       "id": "F2",
-      "label": "Frank Ruhl Libre Black (heavy classic)",
-      "note": "Heavy classic serif headline",
-      "swatch": "#1f2a44",
+      "label": "Frank Ruhl Libre Black, bigger headline",
+      "note": "Headline 112 -> 124",
+      "swatch": "#22252e",
       "set": {
-        "script-0": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 165
-        },
         "headline": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 165
+          "size": 124
         }
       }
     },
     {
       "id": "F3",
-      "label": "MZ Display 18 (display)",
-      "note": "Display headline",
-      "swatch": "#1f2a44",
+      "label": "Keter YG Bold (softer)",
+      "note": "Headline and family in Keter YG Bold",
+      "swatch": "#22252e",
       "set": {
-        "script-0": {
-          "font": "MZ Display 18",
-          "size": 175
-        },
         "headline": {
-          "font": "MZ Display 18",
-          "size": 175
+          "font": "Keter YG Bold",
+          "size": 118
+        },
+        "script-1": {
+          "font": "Keter YG Bold",
+          "size": 46
         }
       }
     },
     {
       "id": "S1",
-      "label": "Family in MZ Hand 12",
-      "note": "Another handwriting for the family line",
-      "swatch": "#1f2a44",
+      "label": "Family in Hadassah Bold",
+      "note": "The family name in the bold-line font instead of the headline font",
+      "swatch": "#22252e",
       "set": {
         "script-1": {
-          "font": "MZ Hand 12"
+          "font": "Hadassah Bold",
+          "size": 44
         }
       }
     },
     {
       "id": "C1",
+      "label": "Deep navy",
+      "note": "all text the deep navy of the silk (the first T27 colour)",
+      "swatch": "#1f2a44",
+      "set": {
+        "small-0": {
+          "color": "#1f2a44"
+        },
+        "small-1": {
+          "color": "#1f2a44"
+        },
+        "small-2": {
+          "color": "#1f2a44"
+        },
+        "small-3": {
+          "color": "#1f2a44"
+        },
+        "name-1": {
+          "color": "#1f2a44"
+        },
+        "name-2": {
+          "color": "#1f2a44"
+        },
+        "headline": {
+          "color": "#1f2a44"
+        },
+        "big-3": {
+          "color": "#1f2a44"
+        },
+        "small-5": {
+          "color": "#1f2a44"
+        },
+        "english-1": {
+          "color": "#1f2a44"
+        },
+        "big-4": {
+          "color": "#1f2a44"
+        },
+        "english-2": {
+          "color": "#1f2a44"
+        },
+        "small-6": {
+          "color": "#1f2a44"
+        },
+        "small-7": {
+          "color": "#1f2a44"
+        },
+        "script-1": {
+          "color": "#1f2a44"
+        }
+      }
+    },
+    {
+      "id": "C2",
       "label": "Dark brown",
-      "note": "all text dark brown, as on his card",
+      "note": "all text dark brown",
       "swatch": "#3a2716",
       "set": {
         "small-0": {
@@ -281,9 +318,6 @@
         "name-2": {
           "color": "#3a2716"
         },
-        "script-0": {
-          "color": "#3a2716"
-        },
         "headline": {
           "color": "#3a2716"
         },
@@ -310,62 +344,6 @@
         },
         "script-1": {
           "color": "#3a2716"
-        }
-      }
-    },
-    {
-      "id": "C2",
-      "label": "Near black",
-      "note": "all text near black",
-      "swatch": "#24201c",
-      "set": {
-        "small-0": {
-          "color": "#24201c"
-        },
-        "small-1": {
-          "color": "#24201c"
-        },
-        "small-2": {
-          "color": "#24201c"
-        },
-        "small-3": {
-          "color": "#24201c"
-        },
-        "name-1": {
-          "color": "#24201c"
-        },
-        "name-2": {
-          "color": "#24201c"
-        },
-        "script-0": {
-          "color": "#24201c"
-        },
-        "headline": {
-          "color": "#24201c"
-        },
-        "big-3": {
-          "color": "#24201c"
-        },
-        "small-5": {
-          "color": "#24201c"
-        },
-        "english-1": {
-          "color": "#24201c"
-        },
-        "big-4": {
-          "color": "#24201c"
-        },
-        "english-2": {
-          "color": "#24201c"
-        },
-        "small-6": {
-          "color": "#24201c"
-        },
-        "small-7": {
-          "color": "#24201c"
-        },
-        "script-1": {
-          "color": "#24201c"
         }
       }
     }

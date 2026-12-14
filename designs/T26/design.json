@@ -8,7 +8,7 @@
     1440
   ],
   "background": "designs/T26/background.jpg",
-  "idea": "The website template TD 115 Jerusalem Stone Arch (mazeltov.design t-22) brought into the studio with the text layout and tiers of the tall card Yaakov sent (Dec 14, 2026: \"Do the same thing to TD 115. Make the font and layout very similar to the attached. The title in the center of the page should be שמחת תנאים instead of תנאים\"). His card: 3 small opening lines / the couple bold / a huge two-line שמחת תנאים / the day bold, Hebrew and English date small / the hall bold, the address bold, the time / the family signs in handwriting at the bottom. The narrow stone arch opening has about his card's shape. Fonts: Keter YG Bold headline (as T21/T25), David Libre Bold for the bold lines and David Libre Medium for the small ones (3 families with the handwriting), MZ Hand 17 for his handwritten family line. Words: the website card's own TD 115 words (bsd, the invitation lines, the chosson and kallah, the hall, address, time, inviters, family); only the date is the studio's standard sample date (check_text) and the title is שמחת תנאים as Yaakov asked. Picture: the website's word-free TD 115 picture, 1040x1456 scaled to 1080 wide and cut 36 px top and bottom. Ink: dark brown #3a2716 as on his card.",
+  "idea": "The website template TD 115 Jerusalem Stone Arch (mazeltov.design t-22) brought into the studio with the text layout and tiers of the tall card Yaakov sent (Dec 14, 2026: \"Do the same thing to TD 115. Make the font and layout very similar to the attached. The title in the center of the page should be שמחת תנאים instead of תנאים\"). His card: 3 small opening lines / the couple bold / a huge two-line שמחת תנאים / the day bold, Hebrew and English date small / the hall bold, the address bold, the time / the family signs in handwriting at the bottom. The narrow stone arch opening has about his card's shape. Fonts: Lulav CLM headline (his headline is a heavy brush with sharp thick-thin strokes and long tails; tools/fontmatch could not rank it, by eye Lulav is closest; not Keter, which T25 leads with - T13), David Libre Bold for the bold lines and David Libre Medium for the small ones (3 families with the handwriting), MZ Brush 02 for his bold brush-pen family line. Words: the website card's own TD 115 words (bsd, the invitation lines, the chosson and kallah, the hall, address, time, inviters, family); only the date is the studio's standard sample date (check_text) and the title is שמחת תנאים as Yaakov asked. Picture: the website's word-free TD 115 picture, 1040x1456 scaled to 1080 wide and cut 72 px from the bottom only (the keystone and arch top stay whole, P9). Ink: dark brown #3a2716 as on his card. ORIGINAL: none of our own - the picture is the website's TD 115 (asked: bring the website template into the studio with his layout).",
   "ornaments": [],
   "lines": [
     {
@@ -19,7 +19,7 @@
       "size": 22,
       "color": "#3a2716",
       "x": 540,
-      "y": 382,
+      "y": 418,
       "align": "center",
       "line_height": 1.2
     },
@@ -31,7 +31,7 @@
       "size": 25,
       "color": "#3a2716",
       "x": 540,
-      "y": 428,
+      "y": 464,
       "align": "center",
       "line_height": 1.2
     },
@@ -43,7 +43,7 @@
       "size": 25,
       "color": "#3a2716",
       "x": 540,
-      "y": 460,
+      "y": 496,
       "align": "center",
       "line_height": 1.2
     },
@@ -55,7 +55,7 @@
       "size": 25,
       "color": "#3a2716",
       "x": 540,
-      "y": 492,
+      "y": 528,
       "align": "center",
       "line_height": 1.2
     },
@@ -67,7 +67,7 @@
       "size": 44,
       "color": "#3a2716",
       "x": 540,
-      "y": 552,
+      "y": 588,
       "align": "center",
       "line_height": 1.2
     },
@@ -79,7 +79,7 @@
       "size": 36,
       "color": "#3a2716",
       "x": 540,
-      "y": 602,
+      "y": 638,
       "align": "center",
       "line_height": 1.2
     },
@@ -87,25 +87,27 @@
       "id": "script-0",
       "role": "headline",
       "text": "שמחת",
-      "font": "Keter YG Bold",
-      "size": 178,
+      "font": "Lulav CLM",
+      "size": 158,
       "color": "#3a2716",
       "x": 540,
-      "y": 718,
+      "y": 756,
       "align": "center",
-      "line_height": 0.9
+      "line_height": 0.9,
+      "letter_spacing": -11
     },
     {
       "id": "headline",
       "role": "headline",
       "text": "תנאים",
-      "font": "Keter YG Bold",
-      "size": 178,
+      "font": "Lulav CLM",
+      "size": 158,
       "color": "#3a2716",
       "x": 540,
-      "y": 852,
+      "y": 882,
       "align": "center",
-      "line_height": 0.9
+      "line_height": 0.9,
+      "letter_spacing": -11
     },
     {
       "id": "big-3",
@@ -115,7 +117,7 @@
       "size": 47,
       "color": "#3a2716",
       "x": 540,
-      "y": 970,
+      "y": 1006,
       "align": "center",
       "line_height": 1.2
     },
@@ -127,7 +129,7 @@
       "size": 26,
       "color": "#3a2716",
       "x": 540,
-      "y": 1010,
+      "y": 1046,
       "align": "center",
       "line_height": 1.2
     },
@@ -139,7 +141,7 @@
       "size": 27,
       "color": "#3a2716",
       "x": 540,
-      "y": 1042,
+      "y": 1078,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -152,7 +154,7 @@
       "size": 47,
       "color": "#3a2716",
       "x": 540,
-      "y": 1098,
+      "y": 1128,
       "align": "center",
       "line_height": 1.2
     },
@@ -164,7 +166,7 @@
       "size": 28,
       "color": "#3a2716",
       "x": 540,
-      "y": 1140,
+      "y": 1166,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -177,7 +179,7 @@
       "size": 30,
       "color": "#3a2716",
       "x": 540,
-      "y": 1180,
+      "y": 1212,
       "align": "center",
       "line_height": 1.2
     },
@@ -189,7 +191,7 @@
       "size": 24,
       "color": "#3a2716",
       "x": 540,
-      "y": 1224,
+      "y": 1272,
       "align": "center",
       "line_height": 1.2
     },
@@ -197,11 +199,11 @@
       "id": "script-1",
       "role": "big",
       "text": "משפחות מאנדעל קאליש",
-      "font": "MZ Hand 17",
+      "font": "MZ Brush 02",
       "size": 40,
       "color": "#3a2716",
       "x": 540,
-      "y": 1268,
+      "y": 1318,
       "align": "center",
       "line_height": 1.2
     }
@@ -209,51 +211,74 @@
   "options": [
     {
       "id": "F1",
-      "label": "Keter YG Bold (calligraphic serif)",
-      "note": "The studio font closest to the heavy headline on his card",
+      "label": "Lulav CLM (heavy brush)",
+      "note": "The studio font closest to the brush headline on his card (fontmatch, by eye)",
       "swatch": "#3a2716",
       "set": {}
     },
     {
       "id": "F2",
       "label": "Frank Ruhl Libre Black (heavy classic)",
-      "note": "Heavy classic serif headline",
+      "note": "Heavy thick-thin classic headline",
       "swatch": "#3a2716",
       "set": {
         "script-0": {
           "font": "Frank Ruhl Libre Black",
-          "size": 158
+          "size": 165,
+          "letter_spacing": 0
         },
         "headline": {
           "font": "Frank Ruhl Libre Black",
-          "size": 158
+          "size": 165,
+          "letter_spacing": 0
         }
       }
     },
     {
       "id": "F3",
-      "label": "MZ Display 18 (display)",
-      "note": "Display headline",
+      "label": "Keter YG Bold (the first main)",
+      "note": "The headline T26 had first",
       "swatch": "#3a2716",
       "set": {
         "script-0": {
-          "font": "MZ Display 18",
-          "size": 165
+          "font": "Keter YG Bold",
+          "size": 160,
+          "letter_spacing": 0
         },
         "headline": {
-          "font": "MZ Display 18",
-          "size": 165
+          "font": "Keter YG Bold",
+          "size": 160,
+          "letter_spacing": 0
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Shlomo Bold (heavy soft serif)",
+      "note": "Heavy soft headline",
+      "swatch": "#3a2716",
+      "set": {
+        "script-0": {
+          "font": "Shlomo Bold",
+          "size": 158,
+          "letter_spacing": 0
+        },
+        "headline": {
+          "font": "Shlomo Bold",
+          "size": 158,
+          "letter_spacing": 0
         }
       }
     },
     {
       "id": "S1",
-      "label": "Family in MZ Hand 12",
-      "note": "Another handwriting for the family line",
+      "label": "Family in MZ Hand 17 (handwriting)",
+      "note": "The handwriting T26 had first",
       "swatch": "#3a2716",
       "set": {
         "script-1": {
-          "font": "MZ Hand 12"
+          "font": "MZ Hand 17",
+          "size": 40
         }
       }
     },
@@ -377,10 +402,10 @@
   "layout": {
     "shape": [
       "rect",
-      325,
-      370,
-      755,
-      1320
+      318,
+      400,
+      762,
+      1356
     ],
     "block": [
       [
