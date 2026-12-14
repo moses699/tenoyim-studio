@@ -12,6 +12,7 @@ for _k, _v in _CAT.items():
     if not _v.startswith('google:'):
         _v = _v[6:] if _v.startswith('fonts/') else _v
         if os.path.exists(f'{_R}/fonts/{_v}'): H[_k] = f'{_R}/fonts/{_v}'
+H.update(cfg.get('FONT_FILES', {}))   # fonts kept only on Moshe's computer (L147): name -> local path, never committed
 FONTS = {}
 for k in {f for p in cfg['PAIR'].values() for f in p} | set(cfg.get('EXTRA_FONTS', [])):
     src = H[k]; dst = k.replace(' ', '') + os.path.splitext(src)[1]
