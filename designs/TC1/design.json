@@ -135,60 +135,6 @@
       "set": {}
     },
     {
-      "id": "F2",
-      "label": "Frank Sofer Bold (scribe pen)",
-      "note": "The big word in scribe-pen letters, as if the pen wrote it",
-      "swatch": "#e3ad66",
-      "set": {
-        "small-1": {
-          "y": 319,
-          "x": 549
-        },
-        "headline": {
-          "font": "Frank Sofer Bold",
-          "size": 276,
-          "y": 499,
-          "x": 553
-        }
-      }
-    },
-    {
-      "id": "F3",
-      "label": "Lulav CLM (brush pen)",
-      "note": "The big word written with a brush pen",
-      "swatch": "#e3ad66",
-      "set": {
-        "small-1": {
-          "y": 336,
-          "x": 548
-        },
-        "headline": {
-          "font": "Lulav CLM",
-          "size": 198,
-          "y": 485,
-          "x": 552
-        }
-      }
-    },
-    {
-      "id": "F4",
-      "label": "Frank Ruhl Libre Black (heavy sefer)",
-      "note": "Heavy sefer word",
-      "swatch": "#e3ad66",
-      "set": {
-        "small-1": {
-          "y": 323,
-          "x": 549
-        },
-        "headline": {
-          "font": "Frank Ruhl Libre Black",
-          "size": 258,
-          "y": 471,
-          "x": 558
-        }
-      }
-    },
-    {
       "id": "C1",
       "label": "All cream",
       "note": "every line warm cream from the parchment, one hue",
