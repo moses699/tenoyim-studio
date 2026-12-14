@@ -69,18 +69,6 @@
       "col": 1
     },
     {
-      "id": "english-1",
-      "role": "english",
-      "text": "Thursday, December 3",
-      "font": "David Libre Medium",
-      "size": 27,
-      "color": "#ffffff",
-      "x": 359,
-      "y": 760,
-      "dir": "ltr",
-      "col": 1
-    },
-    {
       "id": "big-2",
       "role": "big",
       "text": "באולם שע״י",
@@ -88,7 +76,7 @@
       "size": 44,
       "color": "#f8c64a",
       "x": 331,
-      "y": 832,
+      "y": 800,
       "col": 1
     },
     {
@@ -99,7 +87,7 @@
       "size": 27,
       "color": "#ffffff",
       "x": 319,
-      "y": 869,
+      "y": 837,
       "dir": "ltr",
       "col": 1
     },
@@ -111,7 +99,7 @@
       "size": 50,
       "color": "#f8c64a",
       "x": 373,
-      "y": 966,
+      "y": 934,
       "col": 1
     },
     {
@@ -122,7 +110,7 @@
       "size": 50,
       "color": "#f8c64a",
       "x": 337,
-      "y": 1022,
+      "y": 990,
       "col": 1
     }
   ],
@@ -153,9 +141,6 @@
           "color": "#f3e2c2"
         },
         "small-6": {
-          "color": "#f3e2c2"
-        },
-        "english-1": {
           "color": "#f3e2c2"
         },
         "big-2": {
@@ -191,9 +176,6 @@
           "color": "#e3ad66"
         },
         "small-6": {
-          "color": "#e3ad66"
-        },
-        "english-1": {
           "color": "#e3ad66"
         },
         "big-2": {
@@ -234,9 +216,6 @@
         "small-1": {
           "color": "#ffffff"
         },
-        "english-1": {
-          "color": "#ffffff"
-        },
         "english-2": {
           "color": "#ffffff"
         },
@@ -268,9 +247,6 @@
           "color": "#b59f86"
         },
         "small-6": {
-          "color": "#b59f86"
-        },
-        "english-1": {
           "color": "#b59f86"
         },
         "english-2": {
@@ -317,9 +293,6 @@
         "small-1": {
           "color": "#f3e2c2"
         },
-        "english-1": {
-          "color": "#f3e2c2"
-        },
         "english-2": {
           "color": "#f3e2c2"
         }
@@ -344,9 +317,6 @@
           "color": "#f3e2c2"
         },
         "small-6": {
-          "color": "#f3e2c2"
-        },
-        "english-1": {
           "color": "#f3e2c2"
         },
         "big-2": {
@@ -394,9 +364,6 @@
         "small-1": {
           "color": "#f8c64a"
         },
-        "english-1": {
-          "color": "#f8c64a"
-        },
         "english-2": {
           "color": "#f8c64a"
         }
@@ -428,5 +395,6 @@
     ],
     "cx": 229
   },
-  "made_by": "[CLAUDE-PC]"
+  "made_by": "[CLAUDE-PC]",
+  "no_english_date": "Moshe, Dec 13 2026: \"we got to take out the English date. We don't need the English date in it.\""
 }
