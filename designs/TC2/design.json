@@ -484,6 +484,174 @@
           "color": "#3a1d0a"
         }
       }
+    },
+    {
+      "id": "W1",
+      "label": "Light wood - burned brown",
+      "note": "the same barrel in a pale light wood; every line dark brown",
+      "swatch": "#ecd3ad",
+      "background": "designs/TC2/background_light.jpg",
+      "set": {
+        "small-1": {
+          "color": "#3a1d0a"
+        },
+        "headline-0": {
+          "color": "#3a1d0a"
+        },
+        "headline": {
+          "color": "#3a1d0a"
+        },
+        "small-3": {
+          "color": "#3a1d0a"
+        },
+        "big-1": {
+          "color": "#3a1d0a"
+        },
+        "small-6": {
+          "color": "#3a1d0a"
+        },
+        "english-1": {
+          "color": "#3a1d0a"
+        },
+        "big-2": {
+          "color": "#3a1d0a"
+        },
+        "english-2": {
+          "color": "#3a1d0a"
+        },
+        "small-9": {
+          "color": "#3a1d0a"
+        },
+        "name-1": {
+          "color": "#3a1d0a"
+        }
+      }
+    },
+    {
+      "id": "W2",
+      "label": "Light wood - wine red words",
+      "note": "pale light wood; big words, day, hall and name in wine red, small lines brown",
+      "swatch": "#6b1218",
+      "background": "designs/TC2/background_light.jpg",
+      "set": {
+        "small-1": {
+          "color": "#3a1d0a"
+        },
+        "headline-0": {
+          "color": "#6b1218"
+        },
+        "headline": {
+          "color": "#6b1218"
+        },
+        "small-3": {
+          "color": "#3a1d0a"
+        },
+        "big-1": {
+          "color": "#6b1218"
+        },
+        "small-6": {
+          "color": "#3a1d0a"
+        },
+        "english-1": {
+          "color": "#3a1d0a"
+        },
+        "big-2": {
+          "color": "#6b1218"
+        },
+        "english-2": {
+          "color": "#3a1d0a"
+        },
+        "small-9": {
+          "color": "#3a1d0a"
+        },
+        "name-1": {
+          "color": "#6b1218"
+        }
+      }
+    },
+    {
+      "id": "W3",
+      "label": "Light wood - deep green words",
+      "note": "pale light wood; big words, day, hall and name in deep green, small lines brown",
+      "swatch": "#1e3d26",
+      "background": "designs/TC2/background_light.jpg",
+      "set": {
+        "small-1": {
+          "color": "#3a1d0a"
+        },
+        "headline-0": {
+          "color": "#1e3d26"
+        },
+        "headline": {
+          "color": "#1e3d26"
+        },
+        "small-3": {
+          "color": "#3a1d0a"
+        },
+        "big-1": {
+          "color": "#1e3d26"
+        },
+        "small-6": {
+          "color": "#3a1d0a"
+        },
+        "english-1": {
+          "color": "#3a1d0a"
+        },
+        "big-2": {
+          "color": "#1e3d26"
+        },
+        "english-2": {
+          "color": "#3a1d0a"
+        },
+        "small-9": {
+          "color": "#3a1d0a"
+        },
+        "name-1": {
+          "color": "#1e3d26"
+        }
+      }
+    },
+    {
+      "id": "W4",
+      "label": "Light wood - black ink",
+      "note": "pale light wood; every line in soft black",
+      "swatch": "#1a1410",
+      "background": "designs/TC2/background_light.jpg",
+      "set": {
+        "small-1": {
+          "color": "#1a1410"
+        },
+        "headline-0": {
+          "color": "#1a1410"
+        },
+        "headline": {
+          "color": "#1a1410"
+        },
+        "small-3": {
+          "color": "#1a1410"
+        },
+        "big-1": {
+          "color": "#1a1410"
+        },
+        "small-6": {
+          "color": "#1a1410"
+        },
+        "english-1": {
+          "color": "#1a1410"
+        },
+        "big-2": {
+          "color": "#1a1410"
+        },
+        "english-2": {
+          "color": "#1a1410"
+        },
+        "small-9": {
+          "color": "#1a1410"
+        },
+        "name-1": {
+          "color": "#1a1410"
+        }
+      }
     }
   ],
   "kind": "poster",
