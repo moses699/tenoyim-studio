@@ -8,7 +8,7 @@
     1440
   ],
   "background": "designs/T31/background.jpg",
-  "idea": "The website template TD 131 Kinyan Handkerchief (mazeltov.design t-38) brought into the studio keeping the website card's own layout, with the fonts of the card Yaakov sent (Dec 14, 2026: \"TD 131. I like the layout. Change the font (Screenshot). Words should not be on the napkin that comes in on the bottom right (Move that line left)\"). Layout: the website's lines in the website's order and places (בס״ד, two small opening lines, the title, the chosson and kallah big, the time, the hall big, the address, המזמינים, the family), with the day and dates added under the couple (check_text needs them); the title שמחת תנאים on one line where the website has תנאים. Fonts from his card: the title in Lulav CLM (his heavy brush title with long tails; the closest studio font, by eye), the bold lines in David Libre Bold, the family in MZ Hand 04 (his family line is a slanted hand). The napkin: on the website card the family line runs onto the handkerchief; here המזמינים and the family sit 60 px left of the other lines (x 470), clear of it, as Yaakov asked - the one place the lines leave the centre x (L43). Words: the website card's own TD 131 words (Chaim Tzvi and Chaya Rivky, Glancz and Ullman, אולם עמעראלד); only the date is the studio's standard sample date. Picture: the website's word-free TD 131 picture, cut 36 px top and bottom. Ink: the website's #2e2420, the title in its plum #3e1430. ORIGINAL: none of our own - the picture and layout are the website's TD 131.",
+  "idea": "The website template TD 131 Kinyan Handkerchief (mazeltov.design t-38) brought into the studio keeping the website card's own layout, with the fonts of the card Yaakov sent (Dec 14, 2026: \"TD 131. I like the layout. Change the font (Screenshot). Words should not be on the napkin that comes in on the bottom right (Move that line left)\"). Layout: the website's lines in the website's order and places (בס״ד, two small opening lines, the title, the chosson and kallah big, the time, the hall big, the address, המזמינים, the family), with the day and dates added under the couple (check_text needs them); the title שמחת תנאים on one line where the website has תנאים. Fonts from his card: the title in Shlomo Bold (Yaakov picked option 2 on the studio: \"Actually, I see that this is good, option 2\"; Lulav CLM, the first main, is option P0), the bold lines in David Libre Bold, the family in MZ Hand 04 (his family line is a slanted hand). The napkin: on the website card the family line runs onto the handkerchief; here המזמינים and the family sit 60 px left of the other lines (x 470), clear of it, as Yaakov asked - the one place the lines leave the centre x (L43). Words: the website card's own TD 131 words (Chaim Tzvi and Chaya Rivky, Glancz and Ullman, אולם עמעראלד); only the date is the studio's standard sample date. Picture: the website's word-free TD 131 picture, cut 36 px top and bottom. Ink: the website's #2e2420, the title in its plum #3e1430. ORIGINAL: none of our own - the picture and layout are the website's TD 131.",
   "lines": [
     {
       "id": "small-0",
@@ -50,14 +50,14 @@
       "id": "headline",
       "role": "headline",
       "text": "שמחת תנאים",
-      "font": "Lulav CLM",
+      "font": "Shlomo Bold",
       "size": 112,
       "color": "#3e1430",
       "x": 530,
       "y": 404,
       "align": "center",
       "line_height": 1.0,
-      "letter_spacing": -6
+      "letter_spacing": -4
     },
     {
       "id": "name-1",
@@ -185,21 +185,13 @@
   "options": [
     {
       "id": "F1",
-      "label": "Lulav CLM (heavy brush, his title)",
+      "label": "Lulav CLM (the first main, heavy brush)",
       "note": "The studio font closest to the title on the card Yaakov sent for TD 131: heavy brush strokes with long tails",
-      "swatch": "#3e1430",
-      "set": {}
-    },
-    {
-      "id": "F2",
-      "label": "Shlomo Bold (heavy soft serif)",
-      "note": "Title in Shlomo Bold",
       "swatch": "#3e1430",
       "set": {
         "headline": {
-          "font": "Shlomo Bold",
-          "size": 112,
-          "letter_spacing": -4
+          "font": "Lulav CLM",
+          "letter_spacing": -6
         }
       }
     },
