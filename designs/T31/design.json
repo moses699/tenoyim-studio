@@ -8,7 +8,7 @@
     1440
   ],
   "background": "designs/T31/background.jpg",
-  "idea": "The website template TD 131 Kinyan Handkerchief (mazeltov.design t-38) brought into the studio keeping the website card's own layout, with the fonts of the card Yaakov sent (Dec 14, 2026: \"TD 131. I like the layout. Change the font (Screenshot). Words should not be on the napkin that comes in on the bottom right (Move that line left)\"). Layout: the website's lines in the website's order and places (בס״ד, two small opening lines, the title, the chosson and kallah big, the time, the hall big, the address, המזמינים, the family), with the day and dates added under the couple (check_text needs them); the title שמחת תנאים on one line where the website has תנאים. Fonts from his card: the title in Shlomo Bold (Yaakov picked option 2 on the studio: \"Actually, I see that this is good, option 2\"; Lulav CLM, the first main, is option P0), the bold lines in David Libre Bold, the family in MZ Hand 04 (his family line is a slanted hand). The napkin: on the website card the family line runs onto the handkerchief; here המזמינים and the family sit 60 px left of the other lines (x 470), clear of it, as Yaakov asked - the one place the lines leave the centre x (L43). Words: the website card's own TD 131 words (Chaim Tzvi and Chaya Rivky, Glancz and Ullman, אולם עמעראלד); only the date is the studio's standard sample date. Picture: the website's word-free TD 131 picture, cut 36 px top and bottom. Ink: the website's #2e2420, the title in its plum #3e1430. ORIGINAL: none of our own - the picture and layout are the website's TD 131.",
+  "idea": "The website template TD 131 Kinyan Handkerchief (mazeltov.design t-38) brought into the studio keeping the website card's own layout, with the fonts of the card Yaakov sent (Dec 14, 2026: \"TD 131. I like the layout. Change the font (Screenshot). Words should not be on the napkin that comes in on the bottom right (Move that line left)\"). Layout: the website's lines in the website's order and places (בס״ד, two small opening lines, the title, the chosson and kallah big, the time, the hall big, the address, המזמינים, the family), with the day and dates added under the couple (check_text needs them); the title שמחת תנאים on one line where the website has תנאים. Fonts from his card: the title in Shlomo Bold (Yaakov picked option 2 on the studio: \"Actually, I see that this is good, option 2\"; Lulav CLM, the first main, is option P0), the bold lines in David Libre Bold, the family in MZ Brush 02, a brush-pen letter that reads like a signature (Yaakov: \"Change the font of the signature\"; MZ Hand 04, his slanted hand, was the first and is option S1). The napkin: on the website card the family line runs onto the handkerchief; here המזמינים and the family sit 60 px left of the other lines (x 470), clear of it, as Yaakov asked - the one place the lines leave the centre x (L43). Words: the website card's own TD 131 words (Chaim Tzvi and Chaya Rivky, Glancz and Ullman, אולם עמעראלד); only the date is the studio's standard sample date. Picture: the website's word-free TD 131 picture, cut 36 px top and bottom. Ink: the website's #2e2420, the title in its plum #3e1430. ORIGINAL: none of our own - the picture and layout are the website's TD 131.",
   "lines": [
     {
       "id": "small-0",
@@ -173,8 +173,8 @@
       "id": "script-1",
       "role": "big",
       "text": "משפחות גלאנץ אולמאן",
-      "font": "MZ Hand 04",
-      "size": 48,
+      "font": "MZ Brush 02",
+      "size": 50,
       "color": "#2e2420",
       "x": 470,
       "y": 1080,
@@ -223,13 +223,13 @@
     },
     {
       "id": "S1",
-      "label": "Family in MZ Hand 12 (rounder hand)",
-      "note": "The family name in a rounder handwriting",
+      "label": "Family in MZ Hand 04 (the first, handwriting)",
+      "note": "The family name in the slanted handwriting T31 had first",
       "swatch": "#2e2420",
       "set": {
         "script-1": {
-          "font": "MZ Hand 12",
-          "size": 44
+          "font": "MZ Hand 04",
+          "size": 48
         }
       }
     },
