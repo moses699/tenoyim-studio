@@ -1,0 +1,58 @@
+{
+  "id": "BO4",
+  "machine": 40,
+  "eye": 48,
+  "total": 88,
+  "pass": false,
+  "hard_fails": [],
+  "eye_points": {
+    "V1": [
+      8,
+      "Full: the arched panel, its top and every line are whole; the goblet (foot ends ~10 px above the bottom edge), the arbes bowl and the bottle's neck are whole. Only the bottle's left side, the linen and the wheat run off the edge, which P9 allows"
+    ],
+    "V2": [
+      10,
+      "Full: a low pair - cut-crystal goblet + brown bottle on the left (from y ~715, about 50% of the height), pewter bowl of arbes on striped linen on the right, wheat between them. Real, big and balanced (P2a, P3). The goblet covers ~19% of the panel's width (P3 says 5-15%), but it touches no text"
+    ],
+    "V3": [
+      6,
+      "Full: the cream arched panel is about 74% of the width and 80% of the height, with an arch top, an inner rule and two carved sprigs (P1, P6)"
+    ],
+    "V4": [
+      6,
+      "Full: the area behind the text is a calm cream panel (median saturation 0.17). The surround is a dark navy damask, which is calm in shape. Navy + amber fits the Shalom Zachar code (P4, P5)"
+    ],
+    "V5": [
+      5,
+      "Half: beer + arbes belong to a Shalom Zachar and are dignified. The picture is the website's own BD 116, brought in by request and registered with 'ORIGINAL: none', so it is not marked down for that (as T25-T31, BO3). But its main objects, a beer and arbes, repeat our BO1 and BO3 (L82 near cousin; this is now the third beer + arbes design). The set-up differs from both (arched panel on navy damask vs BO1's ticket card on a table and BO3's poster on a wall), so it is not a same-picture repeat"
+    ],
+    "V6": [
+      4,
+      "Half: at 390 px the read order is right (title, then the bold day, the bold hall, the bold family) and the blocks are clear. But the size tiers and groups do not follow his card (L136.1, L137, L141.3, L142), which is what this job is about. (1) The title is 60% of the panel's width and only 0.83 of the hall line's width; his title is ~80% of the card and 1.22 times his hall line, so here the title dominates much less. (2) His day and hall are one tight bold pair; ours are split into two groups by the Hebrew date and an English date, and his card has no dates at all. (3) The space under the title is 64 px (4.4% of the height); his is ~9%. (4) The gap before המזמינים is 59 px; his is ~6% of the height"
+    ],
+    "V7": [
+      3,
+      "Half: one hue with one darker version (#5b5220 title, #3d3614 lines), so C1/C2 pass and the contrast is good. But that hue (about 50 degrees, olive) comes from his reference card, not from this picture: the beer, arbes, wheat and panel are 27-31 degrees (amber/bronze) and the wall is navy. That is about 20 degrees off, more than C3's ~15. On the warm cream panel next to the amber beer, the olive reads slightly green"
+    ],
+    "V8": [
+      6,
+      "Full: the real fonts loaded. Each one resolves to a repo file (Yiddishkeit Bold more/YiddishkeitAlefAlefAlef-Bold.otf; David Libre Bold, and David Libre Medium from fonts/google), and the render shows Yiddishkeit's heavy, narrow letter with the flag on the ל and David Libre lines. The tall, heavy, narrow title matches his decorative heavy letter by build (fontmatch ranked it first), though it has none of his curled tags. It is not the lead font of BO3 (Bona Nova Bold), T31 (Shlomo Bold) or T30 (Noto Serif Hebrew Black) (T13). The family is in a bold face, as on his card (no script there, L141.2). Options F1-F4 and S1 render in their own fonts (F2's crowns and F4's thin letter can be seen)"
+    ]
+  },
+  "fixes": [
+    "Groups as his card: leave the English date out (L142, his card has no English date and no Hebrew date). Then the bold day and the bold hall sit as his tight bold pair, with the address and the time under them (L136.1, L141.3). The website's words include a date, so keep the present layout as an option (L151), or keep ב׳ טבת תשפ״ז small under the day if Yaakov wants a date. This frees ~34-50 px for the next fix.",
+    "Vertical rhythm as his card (L137.1-2, S5): use the room from fix 1. Make the air under the title about 100-110 px (now 64; his is ~9% of the height). Make the gap before המזמינים about 80 px (now 59). Keep the family at or above y ~1095 so it stays clear of the linen (block from x 640, y 1120).",
+    "Title dominance, his tiers (L136.1, S1, S2): his title is ~80% of the card and 1.22 times as wide as his bold hall line; ours is 60% of the panel and 0.83 of the hall line (481 vs 579 px). Either raise Yiddishkeit Bold to about 215-225 (ink ~550-575 px, ~70% of the panel), which needs the space from fix 1, or shorten the hall to his own abbreviation style 'בביהמ״ד צאנז קלויזנבורג' (his card writes ביהמ״ד) so the bold line is narrower than the title. Best is both. Add it as an option (L151) if the website wording must stay the base.",
+    "Text colour from THIS picture (C3, C7, L145): the base olive (hue ~50) is his card's colour; this picture's warm hue is 27-31 (beer, arbes, wheat). Make the bronze-brown of option C1 (#3b2a14) the base lines, with a deeper amber-bronze title (around #5a3c14), and keep the olive as an option (L151). Navy from the wall (#1d2433-type) is the other on-picture choice.",
+    "Opening group tiers (L136.1, L138.1): his opening is small / BOLD (בהולדת בני נ״י) / small. Ours is three small lines, so his bold line in that group is missing. The website's BD 116 words have no such line, so this is a wording choice: add an option with a bold David Libre ~44 second line (e.g. 'בהולדת בננו היקר נ״י'), and the connector under the title becomes a שתתקיים-type small line.",
+    "Note for Yaakov: V5 stays half while the picture is the website's BD 116 (beer + arbes is now the third time, after BO1 and BO3, L82). With fixes 1-4 the design can reach exactly 95 and no more. This is the accepted cost of bringing the website picture in."
+  ],
+  "rubric_gaps": [
+    "Same as BO3: no point checks a his-layout remake against its reference card (L136, L137, L141, L142). Missing checks: the title's width as a share of the card and against the widest bold line, which lines form a bold pair, the air after the title as a share of the height, and dropped lines such as the English date. BO4 is 40/40 on the machine half although its title-to-bold width ratio is 0.83 where his is 1.22.",
+    "M8 measures tiers by font-size, but a condensed headline (Yiddishkeit) passes M8 while it reads narrower than the bold lines. For his-layout remakes, compare ink widths, not only font sizes.",
+    "C3's hue check ('within about 15 degrees of the picture's main hue') is not on the machine half; M7 only counts colours. A text hue taken from the reference card instead of the picture passes."
+  ],
+  "notes": "Machine half run on Windows through C:/dev/work/win_run.py: 40/40, base + phone + 7 options rendered (C:/tmp/check_BO4_*.png). preflight BO4 BO3 T31 T30: clean. check_text: ALL OK. Looked at the base, the phone, F1, F2, and F3/F4/S1/C1 side by side. Line bands were measured on the render (diff against background.jpg) and on Yaakov's reference C:/dev/work/BO4/ref_x3.png. Date checked: 5787 is a regular leap year (Kislev has 30 days), so Shabbos Dec 12, 2026 = 2 Tevet, Shabbos Chanukah, Miketz; leil Shabbos Dec 11 = ב׳ טבת is correct. Step 2 (his live its-a-boy cards) skipped: no browser visit was made; compared against the reference card. Step 3b skipped: no Design or CoDesign plugin installed.",
+  "checked_by": "[CHECKER]",
+  "date": "2026-12-14"
+}

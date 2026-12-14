@@ -17,7 +17,7 @@
       "text": "בס״ד",
       "font": "David Libre Medium",
       "size": 22,
-      "color": "#3d3614",
+      "color": "#3b2a14",
       "x": 540,
       "y": 142,
       "align": "center",
@@ -29,7 +29,7 @@
       "text": "ברוב שבח והודאה להשי״ת",
       "font": "David Libre Medium",
       "size": 26,
-      "color": "#3d3614",
+      "color": "#3b2a14",
       "x": 540,
       "y": 240,
       "align": "center",
@@ -41,7 +41,7 @@
       "text": "הננו מתכבדים להזמין",
       "font": "David Libre Medium",
       "size": 26,
-      "color": "#3d3614",
+      "color": "#3b2a14",
       "x": 540,
       "y": 274,
       "align": "center",
@@ -53,7 +53,7 @@
       "text": "את כל ידידינו ומכירינו",
       "font": "David Libre Medium",
       "size": 26,
-      "color": "#3d3614",
+      "color": "#3b2a14",
       "x": 540,
       "y": 308,
       "align": "center",
@@ -64,10 +64,10 @@
       "role": "headline",
       "text": "שלום זכר",
       "font": "Yiddishkeit Bold",
-      "size": 188,
-      "color": "#5b5220",
+      "size": 212,
+      "color": "#5a3c14",
       "x": 540,
-      "y": 452,
+      "y": 448,
       "align": "center",
       "line_height": 1.2
     },
@@ -77,9 +77,9 @@
       "text": "לבננו היקר נ״י",
       "font": "David Libre Medium",
       "size": 28,
-      "color": "#3d3614",
+      "color": "#3b2a14",
       "x": 540,
-      "y": 606,
+      "y": 628,
       "align": "center",
       "line_height": 1.2
     },
@@ -88,10 +88,10 @@
       "role": "big",
       "text": "בליל שב״ק פרשת מקץ",
       "font": "David Libre Bold",
-      "size": 50,
-      "color": "#3d3614",
+      "size": 56,
+      "color": "#3b2a14",
       "x": 540,
-      "y": 696,
+      "y": 700,
       "align": "center",
       "line_height": 1.2
     },
@@ -101,9 +101,9 @@
       "text": "ב׳ טבת תשפ״ז",
       "font": "David Libre Medium",
       "size": 26,
-      "color": "#3d3614",
+      "color": "#3b2a14",
       "x": 540,
-      "y": 744,
+      "y": 746,
       "align": "center",
       "line_height": 1.2
     },
@@ -113,7 +113,7 @@
       "text": "Friday night, Dec. 11, 2026",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#3d3614",
+      "color": "#3b2a14",
       "x": 540,
       "y": 778,
       "align": "center",
@@ -125,10 +125,10 @@
       "role": "big",
       "text": "בבית המדרש צאנז קלויזנבורג",
       "font": "David Libre Bold",
-      "size": 50,
-      "color": "#3d3614",
+      "size": 56,
+      "color": "#3b2a14",
       "x": 540,
-      "y": 860,
+      "y": 850,
       "align": "center",
       "line_height": 1.2
     },
@@ -138,9 +138,9 @@
       "text": "1420 50th Street, Brooklyn",
       "font": "David Libre Medium",
       "size": 28,
-      "color": "#3d3614",
+      "color": "#3b2a14",
       "x": 540,
-      "y": 908,
+      "y": 898,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -151,9 +151,9 @@
       "text": "בשעה 8:30",
       "font": "David Libre Medium",
       "size": 26,
-      "color": "#3d3614",
+      "color": "#3b2a14",
       "x": 540,
-      "y": 944,
+      "y": 932,
       "align": "center",
       "line_height": 1.2
     },
@@ -163,9 +163,9 @@
       "text": "המזמינים בשמחה",
       "font": "David Libre Medium",
       "size": 26,
-      "color": "#3d3614",
+      "color": "#3b2a14",
       "x": 540,
-      "y": 1020,
+      "y": 1010,
       "align": "center",
       "line_height": 1.2
     },
@@ -174,10 +174,10 @@
       "role": "big",
       "text": "משפחת נוסבוים",
       "font": "David Libre Bold",
-      "size": 54,
-      "color": "#3d3614",
+      "size": 58,
+      "color": "#3b2a14",
       "x": 540,
-      "y": 1074,
+      "y": 1064,
       "align": "center",
       "line_height": 1.2
     }
@@ -187,11 +187,11 @@
       "id": "F1",
       "label": "Shlomo Semi Stam (the first main, wider STaM)",
       "note": "Title in Shlomo Semi Stam, the first main: a STaM letter with the tag on the ל, wider and lower than his",
-      "swatch": "#5b5220",
+      "swatch": "#5a3c14",
       "set": {
         "headline": {
           "font": "Shlomo Semi Stam",
-          "size": 136
+          "size": 150
         }
       }
     },
@@ -199,12 +199,12 @@
       "id": "F2",
       "label": "Stam Ashkenaz CLM (STaM with tagin)",
       "note": "Title in Stam Ashkenaz CLM, the Torah letter with its crowns",
-      "swatch": "#5b5220",
+      "swatch": "#5a3c14",
       "set": {
         "headline": {
           "font": "Stam Ashkenaz CLM",
-          "size": 136,
-          "y": 464
+          "size": 150,
+          "y": 460
         }
       }
     },
@@ -212,11 +212,11 @@
       "id": "F3",
       "label": "MZ Sefer 15 (our calligraphic sefer)",
       "note": "Title in MZ Sefer 15",
-      "swatch": "#5b5220",
+      "swatch": "#5a3c14",
       "set": {
         "headline": {
           "font": "MZ Sefer 15",
-          "size": 120
+          "size": 132
         }
       }
     },
@@ -224,11 +224,81 @@
       "id": "F4",
       "label": "Frank Ruhl Libre Light (thin)",
       "note": "Title in the thin Frank Ruhl Libre Light",
-      "swatch": "#5b5220",
+      "swatch": "#5a3c14",
       "set": {
         "headline": {
           "font": "Frank Ruhl Libre Light",
-          "size": 160
+          "size": 176
+        }
+      }
+    },
+    {
+      "id": "L1",
+      "label": "First layout (smaller title, olive)",
+      "note": "The first BO4: title 188, bold lines 50, the family 54, closer spacing, in his olive, kept (L151)",
+      "swatch": "#5b5220",
+      "set": {
+        "headline": {
+          "size": 188,
+          "y": 452,
+          "color": "#5b5220"
+        },
+        "small-7": {
+          "size": 28,
+          "y": 606,
+          "color": "#3d3614"
+        },
+        "big-2": {
+          "size": 50,
+          "y": 696,
+          "color": "#3d3614"
+        },
+        "small-4": {
+          "size": 26,
+          "y": 744,
+          "color": "#3d3614"
+        },
+        "english-1": {
+          "size": 27,
+          "y": 778,
+          "color": "#3d3614"
+        },
+        "big-3": {
+          "size": 50,
+          "y": 860,
+          "color": "#3d3614"
+        },
+        "english-2": {
+          "size": 28,
+          "y": 908,
+          "color": "#3d3614"
+        },
+        "small-6": {
+          "size": 26,
+          "y": 944,
+          "color": "#3d3614"
+        },
+        "small-5": {
+          "size": 26,
+          "y": 1020,
+          "color": "#3d3614"
+        },
+        "script-1": {
+          "size": 54,
+          "y": 1074,
+          "color": "#3d3614"
+        },
+        "small-0": {
+          "color": "#3d3614"
+        },
+        "small-1": {
+          "color": "#3d3614"
+        },
+        "small-2": {
+          "color": "#3d3614"
+        },
+        "small-3": {
+          "color": "#3d3614"
         }
       }
     },
@@ -236,7 +306,7 @@
       "id": "S1",
       "label": "Bold lines in Hadassah Bold",
       "note": "The day, the hall and the family in Hadassah Bold instead of David Libre Bold",
-      "swatch": "#3d3614",
+      "swatch": "#3b2a14",
       "set": {
         "big-2": {
           "font": "Hadassah Bold"
@@ -251,51 +321,51 @@
     },
     {
       "id": "C1",
-      "label": "All bronze brown",
-      "note": "Every line in a deep bronze brown",
-      "swatch": "#3b2a14",
+      "label": "Olive (his card)",
+      "note": "His olive-gold: the title #5b5220, the lines #3d3614 (the first colours)",
+      "swatch": "#5b5220",
       "set": {
         "small-0": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "small-1": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "small-2": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "small-3": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "headline": {
-          "color": "#3b2a14"
+          "color": "#5b5220"
         },
         "small-7": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "big-2": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "small-4": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "english-1": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "big-3": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "english-2": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "small-6": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "small-5": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         },
         "script-1": {
-          "color": "#3b2a14"
+          "color": "#3d3614"
         }
       }
     },

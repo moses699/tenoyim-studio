@@ -69,7 +69,7 @@
       "x": 262,
       "y": 562,
       "align": "center",
-      "line_height": 0.98
+      "line_height": 0.75
     },
     {
       "id": "small-7",
@@ -324,6 +324,17 @@
       }
     },
     {
+      "id": "T1",
+      "label": "Title lines apart (the first spacing)",
+      "note": "שלום and זכר with the first, wider space between them (line height 0.98), kept (L151)",
+      "swatch": "#3a2a1e",
+      "set": {
+        "headline": {
+          "line_height": 0.98
+        }
+      }
+    },
+    {
       "id": "S1",
       "label": "Family in David Libre Bold",
       "note": "The family line in David Libre Bold instead of Hadassah Bold",
@@ -470,7 +481,7 @@
     {
       "type": "divider",
       "x": 262,
-      "y": 1176,
+      "y": 1162,
       "width": 150,
       "color": "#121a26"
     }
