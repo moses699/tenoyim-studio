@@ -303,6 +303,45 @@
       }
     },
     {
+      "id": "O1",
+      "label": "Opening with a bold line (as his card)",
+      "note": "His opening: a small line, the bold בהולדת בננו היקר נ״י, then the invitation small on one line; under the title שיתקיים אי״ה (as his card) instead of לבננו היקר נ״י, so the son is not named twice",
+      "swatch": "#3b2a14",
+      "set": {
+        "small-1": {
+          "y": 232
+        },
+        "small-2": {
+          "text": "בהולדת בננו היקר נ״י",
+          "font": "David Libre Bold",
+          "size": 44,
+          "y": 276
+        },
+        "small-3": {
+          "text": "הננו מתכבדים להזמין את כל ידידינו ומכירינו",
+          "y": 322
+        },
+        "small-7": {
+          "text": "שיתקיים אי״ה"
+        }
+      }
+    },
+    {
+      "id": "H1",
+      "label": "Hall as his card (בביהמ״ד), bigger title",
+      "note": "The hall written בביהמ״ד צאנז קלויזנבורג as his card writes it, so the title (Yiddishkeit Bold 240) is wider than every bold line, as on his card",
+      "swatch": "#5a3c14",
+      "set": {
+        "big-3": {
+          "text": "בביהמ״ד צאנז קלויזנבורג"
+        },
+        "headline": {
+          "size": 240,
+          "y": 456
+        }
+      }
+    },
+    {
       "id": "S1",
       "label": "Bold lines in Hadassah Bold",
       "note": "The day, the hall and the family in Hadassah Bold instead of David Libre Bold",

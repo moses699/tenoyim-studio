@@ -335,6 +335,31 @@
       }
     },
     {
+      "id": "O1",
+      "label": "Opening with a bold line (as his card)",
+      "note": "His opening: a small line, the bold בהולדת בננו היקר נ״י, then the invitation small; under the title שיתקיים אי״ה (as his card) instead of לבננו היקר נ״י, so the son is not named twice",
+      "swatch": "#121a26",
+      "set": {
+        "small-1": {
+          "y": 250
+        },
+        "small-2": {
+          "text": "בהולדת בננו היקר נ״י",
+          "font": "Hadassah Bold",
+          "size": 40,
+          "y": 298
+        },
+        "small-3": {
+          "text": "הננו מתכבדים להזמין\nאת כל ידידינו ומכירינו",
+          "y": 364,
+          "line_height": 1.3
+        },
+        "small-7": {
+          "text": "שיתקיים אי״ה"
+        }
+      }
+    },
+    {
       "id": "S1",
       "label": "Family in David Libre Bold",
       "note": "The family line in David Libre Bold instead of Hadassah Bold",
