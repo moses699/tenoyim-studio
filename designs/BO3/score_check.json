@@ -8,52 +8,51 @@
   "eye_points": {
     "V1": [
       4,
-      "Half: the text, the bowl, the hat, the ledge and the throw are fine, but the beer glass (the hero) runs off the right picture edge: its rim and right side touch x 1079 at y ~540-800 (zoomed), and the tray runs off too. It is already so in the website's own BD 115 picture, but P9 is the same. The glass top is whole, so not an X1"
+      "Half: the text, bowl, hat, ledge and throw are whole, but the beer glass (the hero) touches and is clipped by the right picture edge (its rim and right wall run to x 1079 from y ~540 to ~800, zoomed) and the tray runs off too. It is so in the website's own BD 115 picture (extending it waits for Yaakov), but P9 is the same. The glass top is whole, so not an X1"
     ],
     "V2": [
       10,
-      "Full: a poster set-up (P2c, P8). The still life (beer, arbes on a tray, a knitted baby hat on a linen throw, a walnut ledge under a dark window) fills the right half from y ~540 to the bottom, real and big; the text column stands on the free wall on the left"
+      "Full: poster set-up (P2c, P8). The still life (beer, arbes on a steel tray, a knitted blue baby hat on a linen throw, walnut ledge under a dark window) fills the right side from y ~540 to the bottom (~62% of the height), real and big; the text column stands on the free wall on the left, nothing overlaps it"
     ],
     "V3": [
       6,
-      "Full: a poster, so no card; the free plain wall x 0-535 runs the full height and holds the whole column with margins (widest line, the day, x 58-466)"
+      "Full: a poster, so no card; the plain wall x 0-535 runs the full height and holds the whole column with margins (widest line, the day, x 58-466)"
     ],
     "V4": [
       6,
-      "Full: an even slate-blue plaster wall, calm and muted behind the words; warm window light and wood kept to the right. Shalom Zachar code slate + amber (P4, P5)"
+      "Full: an even, muted slate-blue plaster wall behind every word; the warm window light and wood stay on the right. Shalom Zachar code slate + amber (P4, P5)"
     ],
     "V5": [
       5,
-      "Half: beer + arbes + a baby hat belong to a Shalom Zachar and are dignified; the picture is the website's own BD 115 by request ('ORIGINAL: none', registered, as T25-T31), so not marked down for that. But beer + a bowl of arbes repeats our BO1 'Arbes and Beer' (L82 near cousin), stated in the idea; the set-up (poster on a wall, not a card on a table) and palette differ, so not a same-picture repeat"
+      "Half: beer + arbes + a baby hat belong to a Shalom Zachar and are dignified; the picture is the website's own BD 115 by request ('ORIGINAL: none', registered as BO3, as T25-T31), not marked down for that. But beer + a bowl of arbes is a near cousin of our BO1 'Arbes and Beer' (L82), stated in the idea; set-up (poster on a wall vs ticket card on a table) and palette differ, so not a same-picture repeat"
     ],
     "V6": [
       8,
-      "Full: at 390 px the title reads at once, then the bold day, the bold hall, the bold family (48, out-inks day/hall 43); 6 clear blocks (S5): opening 3 small, title, baby line + day + dates, hall + address + time, inviters + family. Measured gaps: title to baby line 79 px, baby line to day 19, day group to hall 55, hall group to inviters 86 (the divider sits in the middle of it on the studio). Last line ends at 89% of the height, as his card (~90%)"
+      "Full: at 390 px the title reads at once, then the bold day, the bold two-line hall and the family (48, out-inks day/hall 43); 6 clear blocks (S5). Measured ink: opening 261-343, title 431-678 (25 px between שלום and זכר, now tight as his card), baby line 776, day 809-851, dates to 924, hall 979-1059 with address and time to 1132, inviters 1218, family 1261-1288 (89% of the height, his ~90%)"
     ],
     "V7": [
       6,
-      "Full: lines near-black navy #121a26 from the slate wall, title walnut #3a2a1e from the ledge; one accent on the title only, two-tone as on his card (taupe title over slate lines) (C1, C2, C3). Nothing looks pasted on"
+      "Full: lines near-black navy #121a26 from the slate wall, title walnut #3a2a1e from the ledge; one accent on the title only, two-tone as his card (taupe title over slate lines) (C1-C3, C7). Nothing looks pasted on"
     ],
     "V8": [
       6,
-      "Full: real fonts loaded (Bona Nova Bold, Hadassah Bold, David Libre Medium and the option fonts all resolve to files in fonts/; the render shows Bona Nova's wedge serifs, Hadassah's even bold, David Libre's English). Bona Nova Bold is the heavy chiselled serif closest to his title (fontmatch, L136.2), not the lead of T29 (Ozrad CLM Bold), T30 (Noto Serif Hebrew Black) or T31 (Shlomo Bold) (T13). Family in a clean bold as on his card. Options F1-F4 render in their own fonts (F1 Frank Ruhl Black, F3 Lulav brush seen)"
+      "Full: real fonts loaded (Bona Nova Bold, David Libre Medium, Frank Ruhl Libre Light from fonts/google; Hadassah Bold, David Libre Bold, Frank Ruhl Libre Black, Keter YG Bold, Lulav CLM from fonts/; the render shows Bona Nova's wedge serifs, F1 Frank Ruhl Black, F3 Lulav brush). Bona Nova Bold is fontmatch's pick for his heavy chiselled title (L136.2) and not the lead of T29-T31 or BO4 (T13). The family in a clean bold as on his card (no T7 script font exists yet, L137.4)"
     ]
   },
   "fixes": [
-    "Option L1 now gets the divider in the wrong place (S5, M5's 6 px air, L151): the studio draws design.json 'ornaments' for every option (index.html only applies option 'set' to lines), so in L1 the divider line at y 1176 and its 8 px diamond (1172-1180) sit 4 px above the ink of המזמינים בשמחה (1184-1196 in L1). L1 is meant to be the first layout whole, which had no divider. Fix: let an option override or drop ornaments (index.html and score.py), and give L1 no divider (or one at ~y 1155, between its time line ink 1128 and המזמינים 1184).",
-    "Title lines too far apart (S2 'the lines almost touch', L137 keep his rhythm): measured, his שלום and זכר have ~1.5% of the text span between them (about 19 px on our scale); ours have 63 px of clear air (5.3% of the span; line_height 0.98 with Bona Nova). Set the headline line_height to about 0.74-0.76 (pitch ~120 px, 15-25 px air; no lamed in זכר, so nothing collides), and recheck each title option's own line_height (F1/F2 the same; F3 Lulav is already tighter). Use the freed ~40 px for the air under the title. Keep the present spacing as an option if Yaakov wants it (L151).",
-    "English date (L142), still open from the last check: his card has neither the English nor the Hebrew date line (its day group is only שתתקיים + the bold day). Offer the layout without 'Friday night, Dec. 11, 2026' as an option (or the base, if Yaakov agrees), keeping ב׳ טבת תשפ״ז small under the day; check_text does not need it for its-a-boy. Ask Yaakov, since the website card's own words have a date.",
-    "Opening group tiers (L136.1, L138.1), still open: his opening is small / BOLD (בהולדת בני למזל טוב) / small / small; ours is three small lines, so his bold tier is missing at the top. The website's BD 115 words have no such line: an add-on option (L151) with a bold Hadassah ~43 second line (e.g. 'בהולדת בננו היקר נ״י') and a connector under the title like 'שתתקיים אי״ה', keeping the website's words as the base. Yaakov's choice.",
-    "background.jpg right edge (P9, V1): the beer glass's rim and right side and the tray run off the right edge (already so in the website's picture). Outpaint ~50-60 px on the right (or scale down a little and outpaint the left wall) so the glass is whole with a little air, as an extra background option (L151, keep_old_bg); the text centre x 262 need not move. This is the only way to a full V1.",
-    "Note for Yaakov: V5 stays half while the picture is the website's BD 115 (beer + arbes repeats BO1, L82), so the design can reach 95 only if V1 becomes full (fix 5); that is the accepted trade-off of bringing the website picture in."
+    "background.jpg right edge (P9, V1 - the only point between 91 and 95): the beer glass's rim and right wall and the tray are clipped by the right edge (already so in the website's picture; waiting for Yaakov). Outpaint ~50-60 px on the right (or scale the picture down a little and outpaint the left wall) so the glass is whole with a little air, as an extra background option (L151, keep_old_bg); the text centre x 262 need not move. With V5 held at half by the BO1 repeat, this is the only way to 95.",
+    "Divider sits off-centre in its gap (S5, S8, his card has it midway): its diamond (1156-1168) is 24 px under the time line's ink (ends 1132) but 50 px above המזמינים בשמחה (ink from 1218), so it reads as part of the hall group. Centre it at about y 1175 in the base. It was set to 1162 only because option L1 cannot move ornaments (L1's inviters start ~1184): let an option override or drop ornaments in index.html and score.py, then give the base 1175 and L1 its own place (~1155).",
+    "English date (L142), Yaakov's call: his card has no English date (its day group is only a small line + the bold day). Offer the layout without 'Friday night, Dec. 11, 2026' as an add-on option (L151), using the 34 px for air under the day group; the website card's own words have it, so keep the base until Yaakov decides.",
+    "Opening tiers (L136.1), Yaakov's call: his opening is small / BOLD (בהולדת בני למזל טוב) / small / small and has a connector (שתתקיים אי״ה) above the day; ours is three small lines and the website's baby line. An add-on option with a bold Hadassah ~43 second opening line would give his bold tier at the top; keep the website's words as the base.",
+    "Note for Yaakov: V5 stays half while the picture is the website's BD 115 (beer + arbes repeats BO1, L82); that is the accepted cost of bringing the website picture in, so 95 needs the edge fix (fix 1)."
   ],
   "rubric_gaps": [
-    "score.py does not draw design.json 'ornaments', and options cannot move or drop them, so M5 never sees a divider touching a line in an option (BO3 L1: 4 px). Draw ornaments in score.py's render and check them in M5 per option.",
-    "No point checks the headline's line gap against S2 or the reference card (BO3: 63 px between שלום and זכר where his lines almost touch). Suggest a machine check: clear air between the two headline lines <= ~0.2 of the headline size.",
-    "Still no point checks a his-layout remake against its reference card (L136, L137, L141, L142): line order, which slot is bold or small, group positions as a share of the text span, dropped lines (English date). Suggest a machine compare with the reference's measured bands (tools/fontmatch/read_card.js) when design.json names a reference.",
-    "fonts/meta.json tags Bona Nova Bold, Shlomo Bold, Noto Serif Hebrew Black and Ozrad CLM Bold all 'Classic / serif', so T13's 'never the same headline slot on two designs in a row' cannot be checked by machine (the last four designs are all in that one tag). Tag fonts with the T1-T8 slots of the master brain."
+    "score.py does not draw design.json 'ornaments' and options cannot move or drop them, so M5 never checks a divider against lines per option, and a divider's place is forced by the worst option (BO3: off-centre in the base to stay clear in L1). Draw ornaments in score.py and allow per-option ornament overrides.",
+    "No machine point checks a divider (or any ornament) sits near the middle of the gap it separates (S5/S8).",
+    "No point compares a his-layout remake with its reference card (L136, L137, L141, L142): line order, bold/small slots, group positions as a share of the text span, dropped lines (English date). Suggest a compare with the reference's measured bands when design.json names a reference.",
+    "fonts/meta.json tags Bona Nova Bold, Shlomo Bold, Noto Serif Hebrew Black and Ozrad CLM Bold all 'Classic / serif', and fonts/types.json (master brain T slots) does not exist, so T13's 'never the same headline slot twice in a row' cannot be checked by machine."
   ],
-  "notes": "Third independent check, after changes.md rows 2-3. Machine half on Windows through C:/dev/work/win_run.py: 40/40, base + phone + 8 options rendered (C:/tmp/check_BO3_*.png). preflight BO3 T31 T30 T29: clean. check_text: ALL OK. Looked at base, phone, F1, F3, L1 and an edge zoom. Ink bands measured on the render and on Yaakov's reference C:/dev/work/BO3/ref_x4.png. The divider is not in the render; checked from index.html's drawing code and the coordinates (base: 44 px above, 42 px below, fine). Row 3's fixes landed: the stack now ends at 89% (his ~90%), divider added. Step 2 (his live its-a-boy cards) skipped: no browser visit made; compared against the reference card. Step 3b skipped: no Design or CoDesign plugin installed.",
+  "notes": "Fourth independent check, fresh, after changes.md rows 2-4. Machine half on Windows through C:/dev/work/win_run.py: 40/40, base + phone + 9 options rendered (C:/tmp/check_BO3_*.png). preflight BO3 T31 T30 T29: clean. check_text: ALL OK. Looked at base, phone, F1, F3, L1, a right-edge zoom and Yaakov's reference C:/dev/work/BO3/ref_x4.png; ink bands measured on the render. Row 4 landed: the title lines are 25 px apart (was 63), and L1's divider now has air (about 28 px above, 16 px below by coordinates). The divider is not in score.py's render; checked from index.html's drawing code (line 169) and the coordinates. Step 2 (his live its-a-boy cards) skipped: no browser visit made; compared against the reference card. Step 3b skipped: no Design or CoDesign plugin installed. Word changes (English date, bold opening) noted, not scored, as asked.",
   "checked_by": "[CHECKER]",
   "date": "2026-12-14"
 }
