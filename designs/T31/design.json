@@ -1,0 +1,379 @@
+{
+  "id": "T31",
+  "title": "T31 Tenoyim - Kinyan Handkerchief (website TD 131, its own layout, his fonts)",
+  "status": "new",
+  "category": "tenoyim",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/T31/background.jpg",
+  "idea": "The website template TD 131 Kinyan Handkerchief (mazeltov.design t-38) brought into the studio keeping the website card's own layout, with the fonts of the card Yaakov sent (Dec 14, 2026: \"TD 131. I like the layout. Change the font (Screenshot). Words should not be on the napkin that comes in on the bottom right (Move that line left)\"). Layout: the website's lines in the website's order and places (בס״ד, two small opening lines, the title, the chosson and kallah big, the time, the hall big, the address, המזמינים, the family), with the day and dates added under the couple (check_text needs them); the title שמחת תנאים on one line where the website has תנאים. Fonts from his card: the title in Lulav CLM (his heavy brush title with long tails; the closest studio font, by eye), the bold lines in David Libre Bold, the family in MZ Hand 04 (his family line is a slanted hand). The napkin: on the website card the family line runs onto the handkerchief; here המזמינים and the family sit 60 px left of the other lines (x 470), clear of it, as Yaakov asked - the one place the lines leave the centre x (L43). Words: the website card's own TD 131 words (Chaim Tzvi and Chaya Rivky, Glancz and Ullman, אולם עמעראלד); only the date is the studio's standard sample date. Picture: the website's word-free TD 131 picture, cut 36 px top and bottom. Ink: the website's #2e2420, the title in its plum #3e1430. ORIGINAL: none of our own - the picture and layout are the website's TD 131.",
+  "lines": [
+    {
+      "id": "small-0",
+      "role": "small",
+      "text": "בס״ד",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#2e2420",
+      "x": 530,
+      "y": 186,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בשבח והודאה להשי״ת הננו מתכבדים להזמינכם",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#2e2420",
+      "x": 530,
+      "y": 236,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "להשתתף בשמחת קישורי התנאים של ילדינו",
+      "font": "David Libre Medium",
+      "size": 26,
+      "color": "#2e2420",
+      "x": 530,
+      "y": 274,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "שמחת תנאים",
+      "font": "Lulav CLM",
+      "size": 112,
+      "color": "#3e1430",
+      "x": 530,
+      "y": 404,
+      "align": "center",
+      "line_height": 1.0,
+      "letter_spacing": -6
+    },
+    {
+      "id": "name-1",
+      "role": "big",
+      "text": "החתן חיים צבי נ״י",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#2e2420",
+      "x": 530,
+      "y": 536,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "big",
+      "text": "עב״ג הכלה חיה רבקה תחי׳",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#2e2420",
+      "x": 530,
+      "y": 600,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#2e2420",
+      "x": 530,
+      "y": 690,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "כ״ג כסלו תשפ״ז",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#2e2420",
+      "x": 530,
+      "y": 730,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Thursday, December 3, 2026",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#2e2420",
+      "x": 530,
+      "y": 762,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בשעה 8:30 בערב",
+      "font": "David Libre Bold",
+      "size": 32,
+      "color": "#2e2420",
+      "x": 530,
+      "y": 828,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "אולם עמעראלד",
+      "font": "David Libre Bold",
+      "size": 44,
+      "color": "#2e2420",
+      "x": 530,
+      "y": 900,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1455 51st Street, Brooklyn",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#2e2420",
+      "x": 530,
+      "y": 942,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "המזמינים בשמחה",
+      "font": "David Libre Medium",
+      "size": 24,
+      "color": "#2e2420",
+      "x": 470,
+      "y": 1028,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "big",
+      "text": "משפחות גלאנץ אולמאן",
+      "font": "MZ Hand 04",
+      "size": 48,
+      "color": "#2e2420",
+      "x": 470,
+      "y": 1080,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Lulav CLM (heavy brush, his title)",
+      "note": "The studio font closest to the title on the card Yaakov sent for TD 131: heavy brush strokes with long tails",
+      "swatch": "#3e1430",
+      "set": {}
+    },
+    {
+      "id": "F2",
+      "label": "Shlomo Bold (heavy soft serif)",
+      "note": "Title in Shlomo Bold",
+      "swatch": "#3e1430",
+      "set": {
+        "headline": {
+          "font": "Shlomo Bold",
+          "size": 112,
+          "letter_spacing": -4
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Frank Ruhl Libre Black (heavy classic)",
+      "note": "Title in Frank Ruhl Libre Black",
+      "swatch": "#3e1430",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 112,
+          "letter_spacing": 0
+        }
+      }
+    },
+    {
+      "id": "S1",
+      "label": "Family in MZ Hand 12 (rounder hand)",
+      "note": "The family name in a rounder handwriting",
+      "swatch": "#2e2420",
+      "set": {
+        "script-1": {
+          "font": "MZ Hand 12",
+          "size": 44
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "Dark brown (as his card)",
+      "note": "all text the dark brown of his card",
+      "swatch": "#2f2117",
+      "set": {
+        "small-0": {
+          "color": "#2f2117"
+        },
+        "small-1": {
+          "color": "#2f2117"
+        },
+        "small-2": {
+          "color": "#2f2117"
+        },
+        "headline": {
+          "color": "#2f2117"
+        },
+        "name-1": {
+          "color": "#2f2117"
+        },
+        "name-2": {
+          "color": "#2f2117"
+        },
+        "big-3": {
+          "color": "#2f2117"
+        },
+        "small-5": {
+          "color": "#2f2117"
+        },
+        "english-1": {
+          "color": "#2f2117"
+        },
+        "small-6": {
+          "color": "#2f2117"
+        },
+        "big-4": {
+          "color": "#2f2117"
+        },
+        "english-2": {
+          "color": "#2f2117"
+        },
+        "small-7": {
+          "color": "#2f2117"
+        },
+        "script-1": {
+          "color": "#2f2117"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "All plum",
+      "note": "all text the plum of the website's TD 131",
+      "swatch": "#3e1430",
+      "set": {
+        "small-0": {
+          "color": "#3e1430"
+        },
+        "small-1": {
+          "color": "#3e1430"
+        },
+        "small-2": {
+          "color": "#3e1430"
+        },
+        "headline": {
+          "color": "#3e1430"
+        },
+        "name-1": {
+          "color": "#3e1430"
+        },
+        "name-2": {
+          "color": "#3e1430"
+        },
+        "big-3": {
+          "color": "#3e1430"
+        },
+        "small-5": {
+          "color": "#3e1430"
+        },
+        "english-1": {
+          "color": "#3e1430"
+        },
+        "small-6": {
+          "color": "#3e1430"
+        },
+        "big-4": {
+          "color": "#3e1430"
+        },
+        "english-2": {
+          "color": "#3e1430"
+        },
+        "small-7": {
+          "color": "#3e1430"
+        },
+        "script-1": {
+          "color": "#3e1430"
+        }
+      }
+    }
+  ],
+  "card_size": [
+    0.77,
+    0.8
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      150,
+      140,
+      915,
+      1235
+    ],
+    "block": [
+      [
+        0,
+        0,
+        116,
+        1440
+      ],
+      [
+        948,
+        0,
+        1080,
+        1440
+      ],
+      [
+        700,
+        1150,
+        1080,
+        1440
+      ],
+      [
+        800,
+        1020,
+        1080,
+        1150
+      ],
+      [
+        880,
+        950,
+        1080,
+        1020
+      ]
+    ],
+    "cx": 530
+  },
+  "ornaments": []
+}

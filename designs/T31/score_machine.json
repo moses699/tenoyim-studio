@@ -1,0 +1,18 @@
+{
+ "id": "T31",
+ "machine": 37,
+ "of": 40,
+ "points": {
+  "M1 gate": 8,
+  "M2 options": 3,
+  "M3 centred": 0,
+  "M4 inside + clear of prop": 8,
+  "M5 no overlaps": 6,
+  "M6 fills the card": 4,
+  "M7 colour discipline": 4,
+  "M8 size tiers": 4
+ },
+ "lost": [
+  "lines not on one centre x: [470, 530] (L43)"
+ ]
+}
