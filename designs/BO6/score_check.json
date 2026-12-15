@@ -1,0 +1,58 @@
+{
+  "id": "BO6",
+  "machine": 40,
+  "eye": 47,
+  "raw_total": 87,
+  "total": 80,
+  "pass": false,
+  "hard_fails": [
+    "X4 (repeated concept, L82): BO6 is BO3 (registry row BO3, Blue Window Nook) with the same words, lines, fonts, colours and options on a wider crop of the same picture, and BO5 is the same again. As a stand-alone design it is one concept used three times. This is the declared purpose (a picture variant to compare, Yaakov Dec 15), so it clears the moment one picture is chosen and the other two stay as BO3 background options only (L151) instead of separate designs. Capped at 80 until then."
+  ],
+  "eye_points": {
+    "V1": [
+      8,
+      "Full: the beer glass is whole now, rim and right wall clear of the edge, and the round tray ends about 30 px before the right edge (zoomed); bowl, hat and every text line are whole. Only the throw, the ledge and the window run off the edge (cloth and architecture, allowed by P9)"
+    ],
+    "V2": [
+      10,
+      "Full: poster set-up (P2c, P8). The still life (beer glass, arbes bowl on a steel tray, knitted blue hat on a linen throw, walnut ledge under the dark window) fills the right side from the glass top y 583 to the bottom, about 59% of the height, real and big; the text column stands on the free wall, nothing overlaps it"
+    ],
+    "V3": [
+      6,
+      "Full: a poster, so no card; the free wall is x 0-616 above the ledge and 0-~510 below it, the column (widest line, the day, ink x 58-466) is centred in it at x 262 with about 58 px air on the left and 43-70 px before the ledge's shadow on the right"
+    ],
+    "V4": [
+      6,
+      "Full: an even, muted slate-blue plaster wall behind every word, a soft warm glow only at the top near the window; the wood and window light stay on the right. Shalom Zachar code slate + amber (P4, P5). The ChatGPT redraw kept the photo look of BO3's picture (glass, arbes and tray compared side by side)"
+    ],
+    "V5": [
+      0,
+      "Zero: concept and picture are BO3's (the idea itself says 'ORIGINAL: none of our own'); side by side at phone size BO6, BO3 and BO5 are the same card (same objects, same layout, same palette), which the rubric names as the case that loses these points; beer + arbes is also the near cousin of BO1 'Arbes and Beer' noted on BO3. Belongs to a Shalom Zachar and is dignified, but neither new nor original"
+    ],
+    "V6": [
+      8,
+      "Full: at 390 px the title reads at once, then the bold day, the two-line bold hall and the family (48 out-inks day/hall 43); 6 clear blocks (S5). Measured ink: opening 259-344, title 430-679, baby line 773-795, day 809-852, dates to 924, hall 978-1061 with address and time to 1134, inviters 1217-1231, family 1260-1288 (82% of the height)"
+    ],
+    "V7": [
+      6,
+      "Full: lines near-black navy #121a26 from the slate wall, title walnut #3a2a1e from the ledge, one accent on the title only (C1, C2, C3, C7); nothing looks pasted on. C1 and C2 options give a one-hue version"
+    ],
+    "V8": [
+      3,
+      "Half: the type fits a Shalom Zachar (heavy chiselled serif title, plain David Libre body, Hadassah bold mid lines) and the real fonts loaded (Bona Nova's wedge serifs in the base, Frank Ruhl Black in F1, Lulav brush in F3 seen in the renders). But Bona Nova Bold is the lead font of BO3 and BO5 too, the same lead font on the last 3 designs (T13; preflight flags it and the idea accepts it). No T7 signature script exists yet (family in a clean bold, as BO3)"
+    ]
+  },
+  "fixes": [
+    "Picture choice, not a third design (X4, V5, L82, L151): BO3/BO5/BO6 are one concept. When Yaakov picks, set the chosen whole-glass picture as BO3's background (BO3 already has it as option P2), keep the others as picture options, and retire BO5 and BO6 as separate designs. For the picture alone BO6 is the better of BO3's: V1 goes from half (4) to full (8) because the glass and tray are whole, so BO3 on this picture would score 95 on its own numbers (BO3 was 91 with V1 at 4).",
+    "Headline lead font (T13, O3, line 'headline'): if BO6 stays a stand-alone design it needs a lead other than Bona Nova Bold (BO3's and BO5's). Promote option F1 (Frank Ruhl Libre Black 160, bold lines David Libre Bold) or F2 (Keter YG Bold 166) to the base and keep Bona Nova Bold as an option; that gives V8 full.",
+    "Day line near the ledge (S7, V3, line 'big-2'): this crop moves the ledge in by about 30 px, so the widest line 'בליל שב״ק פרשת מקץ' (ink to x 466) now has about 43 px to the ledge's dark side at x ~509 (BO3 had about 100) against 58 px on the left; it is at the 8% minimum and reads close at phone size. Move layout cx (every line's x) from 262 to about 255 so both sides have about 50 px; do not shrink big-2 (43, the day/hall minimum is 42); check L1 and O1 too."
+  ],
+  "rubric_gaps": [
+    "A picture variant made only to compare backgrounds (variant_of a parent design) is scored as a new design, so X4 and V5 cap it at 80 whatever the picture's quality. Suggest design.json 'variant_of': 'BO3' and a variant mode that scores only the picture points (V1-V4, V7) against the parent's check.",
+    "No machine point measures the air between the text column and the object or block edge (S7 margins against layout.block); M4 checks only inside / not under.",
+    "As on BO3: score.py does not draw design.json 'ornaments' and options cannot move them, so the divider (y 1170) is not checked against lines in any option. By coordinates it now sits near the middle of its gap in the base (about 30 px under the time's ink, 40 px over the inviters) and about 25 px each side in L1."
+  ],
+  "notes": "Independent check. Machine half on Windows through C:/dev/work/win_run.py: 40/40, base + phone + 10 options rendered (C:/tmp/check_BO6_*.png). Looked at base, phone, F1, F3, L1, O1 (montage), a zoom of the glass and tray, the window, and BO3's and BO6's still life side by side; ink bands and the wall/ledge edge measured on the render and background. design.json lines and options are identical to BO3's (BO3's P1/P2 picture options left out). No notes/ folder. Step 2 (his live its-a-boy cards) skipped: no browser visit; compared with Yaakov's reference C:/dev/work/BO3/ref.png. Step 3b skipped: no Design or CoDesign plugin installed.",
+  "checked_by": "[CHECKER]",
+  "date": "2026-12-15"
+}

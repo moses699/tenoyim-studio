@@ -360,6 +360,20 @@
       }
     },
     {
+      "id": "H1",
+      "label": "Hall lines bigger",
+      "note": "The two hall lines בבית המדרש / צאנז קלויזנבורג Hadassah Bold 43 -> 47 (0.29 of the title), the day line stays 43",
+      "swatch": "#121a26",
+      "set": {
+        "big-3": {
+          "size": 47
+        },
+        "big-4": {
+          "size": 47
+        }
+      }
+    },
+    {
       "id": "S1",
       "label": "Family in David Libre Bold",
       "note": "The family line in David Libre Bold instead of Hadassah Bold",

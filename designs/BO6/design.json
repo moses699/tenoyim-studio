@@ -18,7 +18,7 @@
       "font": "David Libre Medium",
       "size": 22,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 112,
       "align": "center",
       "line_height": 1.2
@@ -30,7 +30,7 @@
       "font": "David Libre Medium",
       "size": 25,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 269,
       "align": "center",
       "line_height": 1.2
@@ -42,7 +42,7 @@
       "font": "David Libre Medium",
       "size": 25,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 303,
       "align": "center",
       "line_height": 1.2
@@ -54,7 +54,7 @@
       "font": "David Libre Medium",
       "size": 25,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 337,
       "align": "center",
       "line_height": 1.2
@@ -66,7 +66,7 @@
       "font": "Bona Nova Bold",
       "size": 162,
       "color": "#3a2a1e",
-      "x": 262,
+      "x": 255,
       "y": 562,
       "align": "center",
       "line_height": 0.75
@@ -78,7 +78,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 784,
       "align": "center",
       "line_height": 1.2
@@ -90,7 +90,7 @@
       "font": "Hadassah Bold",
       "size": 43,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 836,
       "align": "center",
       "line_height": 1.2
@@ -102,7 +102,7 @@
       "font": "David Libre Medium",
       "size": 25,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 878,
       "align": "center",
       "line_height": 1.2
@@ -114,7 +114,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 912,
       "align": "center",
       "line_height": 1.2,
@@ -127,7 +127,7 @@
       "font": "Hadassah Bold",
       "size": 43,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 996,
       "align": "center",
       "line_height": 1.2
@@ -139,7 +139,7 @@
       "font": "Hadassah Bold",
       "size": 43,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 1046,
       "align": "center",
       "line_height": 1.2
@@ -151,7 +151,7 @@
       "font": "David Libre Medium",
       "size": 27,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 1090,
       "align": "center",
       "line_height": 1.2,
@@ -164,7 +164,7 @@
       "font": "David Libre Medium",
       "size": 25,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 1126,
       "align": "center",
       "line_height": 1.2
@@ -176,7 +176,7 @@
       "font": "David Libre Medium",
       "size": 25,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 1224,
       "align": "center",
       "line_height": 1.2
@@ -188,7 +188,7 @@
       "font": "Hadassah Bold",
       "size": 48,
       "color": "#121a26",
-      "x": 262,
+      "x": 255,
       "y": 1280,
       "align": "center",
       "line_height": 1.2
@@ -360,6 +360,20 @@
       }
     },
     {
+      "id": "H1",
+      "label": "Hall lines bigger",
+      "note": "The two hall lines בבית המדרש / צאנז קלויזנבורג Hadassah Bold 43 -> 47 (0.29 of the title), the day line stays 43",
+      "swatch": "#121a26",
+      "set": {
+        "big-3": {
+          "size": 47
+        },
+        "big-4": {
+          "size": 47
+        }
+      }
+    },
+    {
       "id": "S1",
       "label": "Family in David Libre Bold",
       "note": "The family line in David Libre Bold instead of Hadassah Bold",
@@ -483,7 +497,7 @@
       "rect",
       40,
       80,
-      486,
+      479,
       1330
     ],
     "block": [
@@ -500,12 +514,12 @@
         1440
       ]
     ],
-    "cx": 262
+    "cx": 255
   },
   "ornaments": [
     {
       "type": "divider",
-      "x": 262,
+      "x": 255,
       "y": 1170,
       "width": 150,
       "color": "#121a26"

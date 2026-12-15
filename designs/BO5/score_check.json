@@ -1,0 +1,55 @@
+{
+  "id": "BO5",
+  "machine": 40,
+  "eye": 47,
+  "total": 87,
+  "pass": false,
+  "hard_fails": [],
+  "eye_points": {
+    "V1": [
+      8,
+      "Full: the ChatGPT extension made the beer glass whole with air (rim and walls inside, right wall ~x 1013) and the round tray whole, its rim ending ~10 px from the right edge; text, bowl, hat and the ledge top are whole; only the ledge front and the throw run off the right/bottom, like a branch (P9). No seam or smear in the extended window or tray (zoomed). Tight but not cut - see fix 2"
+    ],
+    "V2": [
+      10,
+      "Full: poster set-up (P2c, P8): still life (beer on a steel tray, bowl of arbes, knitted blue hat on a linen throw, walnut ledge) from the glass top y ~583 to the bottom (~60% of the height), real proportions; a little smaller than in BO3 but whole; the text column stands on the free wall on the left, nothing overlaps it"
+    ],
+    "V3": [
+      6,
+      "Full: a poster, no card; the plain wall (x 0-600 above the ledge, 0-488 below) holds the whole column with margins (widest line, the day, x ~58-466; the ledge front at that height starts ~x 520)"
+    ],
+    "V4": [
+      6,
+      "Full: even muted slate-blue plaster behind every word, the warm window glow at the top right stays off the text; Shalom Zachar code slate + amber (P4, P5)"
+    ],
+    "V5": [
+      0,
+      "Zero: concept belongs (beer + arbes + baby hat, dignified), but it is BO3 on a wider crop of the same website picture - side by side at phone size the same object kind, layout and palette as our BO3 (and BO6), the idea says 'ORIGINAL: none', and beer + arbes is already a near cousin of BO1 (L82, L88). Not marked X4 only because it is a picture variant made to choose between, not a separate design (see fix 1)"
+    ],
+    "V6": [
+      8,
+      "Full: at 390 px the title reads at once, then the bold day, the two-line hall and the family; 6 clear blocks (S5), text from 100 to ~1300 (about 83% of the height) - same as BO3"
+    ],
+    "V7": [
+      6,
+      "Full: lines navy-black #121a26 from the slate wall, title walnut #3a2a1e from the ledge, one accent on the title only (C1-C3, C7); C1/C2 options one hue; nothing looks pasted on"
+    ],
+    "V8": [
+      3,
+      "Half: real fonts load (Bona Nova Bold wedge serifs, Hadassah Bold, David Libre; F1 Frank Ruhl Black, F2 Keter YG, F3 Lulav brush, F4 Frank Ruhl Light render as themselves) and the heavy sefer title fits a Shalom Zachar, but the lead font Bona Nova Bold is the same as BO3 (and BO6) - T13 (never the same lead font on the last 3 designs); preflight flags it too, accepted by the maker as a variant"
+    ]
+  },
+  "fixes": [
+    "Keep only one of BO3 / BO5 / BO6 once Yaakov picks the picture (V5 O1/L88 same picture side by side; V8 T13 same lead font Bona Nova Bold; if two are kept as separate designs, X4 applies). This is the only thing between 87 and 95: as the one kept version (BO3's V5 half for the BO1 cousin, V8 full) BO5 scores 40 + 55 = 95, because its picture removes BO3's only remaining fault (the glass cut by the right edge, V1).",
+    "background.jpg right edge (P9, V1): the tray rim ends only ~10 px from the right edge, which at phone size reads as touching. If this picture is chosen, give it 2-3% air (scale the still life a little or extend ~30 px more), or prefer BO6 (~3% air) if the two are otherwise equal - as an add-on picture option (L151), the text need not move.",
+    "Mid lines a little small (S1, target 0.28-0.33 H): day and hall lines are 43 under a 162 title (0.27 H). The hall lines (בבית המדרש, צאנז קלויזנבורג) have room on the wall to go 46-48 (widest would end ~x 480, the ledge front starts ~x 520); the day line is the widest and can stay 43-44. Offer as an add-on option (L151)."
+  ],
+  "rubric_gaps": [
+    "V5/X4 have no rule for a deliberate picture variant of one of our designs made to compare (BO3/BO5/BO6): the rubric scores it as a repeat. Suggest: a 'variant_of' field in design.json; the checker scores the variant as if it replaced the original, and the loser is retired.",
+    "score.py still does not draw 'ornaments' (the divider at y 1170): checked by coordinates only - base: ~30 px under the time line ink, ~40 px over המזמינים בשמחה; L1: ~32 / ~26 px. Same gap as noted on BO3.",
+    "No machine point checks how close an object comes to the picture edge (P9 air, e.g. the tray here at ~10 px); suggest a minimum-air check from a mask of the hero object when the picture is extended/outpainted."
+  ],
+  "notes": "Independent check, fresh. Machine half on Windows through C:/dev/work/win_run.py: 40/40, base + phone + 10 options rendered (C:/tmp/check_BO5_*.png; the script exited 2 after writing score_machine.json and the renders). Looked at base, phone, all 10 options in a sheet, a zoom of the glass/tray/right edge and of the extended window (no ChatGPT seam), the F3 title and the bottom group, BO3's base render and Yaakov's reference ref.png. Step 2 (his live its-a-boy cards) skipped: no browser visit made; compared against the reference card and BO3. Step 3b skipped: no Design or CoDesign plugin installed.",
+  "checked_by": "[CHECKER]",
+  "date": "2026-12-15"
+}
