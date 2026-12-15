@@ -1,0 +1,556 @@
+{
+  "id": "BO7",
+  "title": "BO7 Shalom Zachar - Blue Window Nook, lavender card (website BD 115, the layout and fonts of his second card)",
+  "status": "new",
+  "category": "its-a-boy",
+  "kind": "poster",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/BO7/background.jpg",
+  "idea": "The website template BD 115 Blue Window Nook (mazeltov.design b-21, Shulem Zucher) with the FONTS, LAYOUT and COLOURING of the second card Yaakov sent for BD 115 (Dec 15, 2026: a lavender Shalom Zachar card, one plum ink, \"take the font ... and basically the layout ... use mostly our words, but you can add another line\"). BO3 is the same picture with his first BD 115 card (the scroll); this is the second look, made beside it. Layout of his card, in groups: small opening lines; the title שלום / זכר on two lines, tall and narrow, by far the biggest, the two lines close; a small letter-spaced line under it (his שתתקיים אי״ה); the bold day; the bold hall with the street small under it; the time in the title's tall letter; the family at the bottom in the title's tall letter, the second-biggest line. Fonts: his title and name are a tall, narrow, hand-cut letter - the studio's fontmatch ranked our own MZ Tall 10 closest (same width and weight), MZ Tall 07 (bolder) and MZ Tall 08 (lighter) are options, with the heavy Yiddishkeit Bold; his bold lines Heebo ExtraBold, his small lines Heebo Medium (the same family, so the card keeps three families), his time line the title's MZ Tall 10; his English is a round sans, but the house gate allows English only in David or Frank Ruhl, so it is David Libre Medium. Colours: his card is all one muted plum (#5b4f6c) on pale lavender; on the website's blue-grey wall that plum reads at only 2:1, so every line is the same plum deepened to #2a2236, the two lowest lines #1d1726 where the wall is darkest; his lighter plum and BO3's navy and walnut are options. Words: the website card's own BD 115 words, as BO3 (לבננו היקר נ״י, בבית המדרש צאנז קלויזנבורג, 1420 50th Street, משפחת נוסבוים, בשעה 8:30), with one line added from his card: שיתקיים אי״ה, small and letter-spaced under the baby line; only the date is the studio's sample Shalom Zachar date (as BO1, BO3). Picture: the website's word-free BD 115 picture as BO3 (the glass cut by the right edge as on the website; options P1/P2 use the ChatGPT-extended whole-glass pictures of BO5/BO6) (a blue-grey plaster wall beside a dark window, a walnut ledge with a beer and a bowl of arbes, a knitted baby hat on a linen throw). Every line centred on the blank wall at x 262. ORIGINAL: none of our own - the picture is the website's BD 115 and the look is his card's. Repeats BO3's picture on purpose (Yaakov asked for this card's look on the BD 115 picture); what differs from BO3: a tall narrow hand-cut title and family where BO3 has a heavy chiselled serif, one plum ink where BO3 is navy and walnut, sans lines where BO3 has sefer-type lines, and the letter-spaced שיתקיים אי״ה line.",
+  "lines": [
+    {
+      "id": "small-0",
+      "role": "small",
+      "text": "בס״ד",
+      "font": "Heebo Medium",
+      "size": 24,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 112,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "ברוב שבח והודאה להשי״ת",
+      "font": "Heebo Medium",
+      "size": 30,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 230,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "הננו מתכבדים להזמין",
+      "font": "Heebo Medium",
+      "size": 30,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 272,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "את כל ידידינו ומכירינו",
+      "font": "Heebo Medium",
+      "size": 30,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 314,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "שלום\nזכר",
+      "font": "MZ Tall 10",
+      "size": 180,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 512,
+      "align": "center",
+      "line_height": 0.8
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "לבננו היקר נ״י",
+      "font": "Heebo Medium",
+      "size": 32,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 708,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-8",
+      "role": "small",
+      "text": "שיתקיים אי״ה",
+      "font": "Heebo Medium",
+      "size": 24,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 752,
+      "align": "center",
+      "line_height": 1.2,
+      "letter_spacing": 10
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "בליל שב״ק פר׳ מקץ",
+      "font": "Heebo ExtraBold",
+      "size": 48,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 812,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "ב׳ טבת תשפ״ז",
+      "font": "Heebo Medium",
+      "size": 28,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 862,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Friday night, Dec. 11, 2026",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 898,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "בבית המדרש\nצאנז קלויזנבורג",
+      "font": "Heebo ExtraBold",
+      "size": 48,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 990,
+      "align": "center",
+      "line_height": 1.12
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1420 50th Street, Brooklyn",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 1064,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בשעה 8:30",
+      "font": "MZ Tall 10",
+      "size": 48,
+      "color": "#2a2236",
+      "x": 262,
+      "y": 1138,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "המזמינים בשמחה",
+      "font": "Heebo Medium",
+      "size": 28,
+      "color": "#1d1726",
+      "x": 262,
+      "y": 1212,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "big",
+      "text": "משפחת נוסבוים",
+      "font": "MZ Tall 10",
+      "size": 86,
+      "color": "#1d1726",
+      "x": 262,
+      "y": 1270,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "MZ Tall 07 (the same tall letter, bolder)",
+      "note": "The title, the time and the family in MZ Tall 07, a heavier cut of the same tall narrow letter",
+      "swatch": "#2a2236",
+      "set": {
+        "headline": {
+          "font": "MZ Tall 07",
+          "size": 172
+        },
+        "script-1": {
+          "font": "MZ Tall 07",
+          "size": 70
+        },
+        "small-6": {
+          "font": "MZ Tall 07"
+        }
+      }
+    },
+    {
+      "id": "F2",
+      "label": "MZ Tall 08 (the same tall letter, lighter)",
+      "note": "The title, the time and the family in MZ Tall 08, a lighter cut",
+      "swatch": "#2a2236",
+      "set": {
+        "headline": {
+          "font": "MZ Tall 08",
+          "size": 176
+        },
+        "script-1": {
+          "font": "MZ Tall 08",
+          "size": 80
+        },
+        "small-6": {
+          "font": "MZ Tall 08"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Yiddishkeit Bold (heavy STaM)",
+      "note": "The title, the time and the family in the heavy Yiddishkeit Bold",
+      "swatch": "#2a2236",
+      "set": {
+        "headline": {
+          "font": "Yiddishkeit Bold",
+          "size": 170
+        },
+        "script-1": {
+          "font": "Yiddishkeit Bold",
+          "size": 70
+        },
+        "small-6": {
+          "font": "Yiddishkeit Bold",
+          "size": 40
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Karantina Light (really thin tall)",
+      "note": "The title, the time and the family in the really thin, tall Karantina Light (L90.4, L106.3)",
+      "swatch": "#2a2236",
+      "set": {
+        "headline": {
+          "font": "Karantina Light",
+          "size": 214
+        },
+        "script-1": {
+          "font": "Karantina Light",
+          "size": 96
+        },
+        "small-6": {
+          "font": "Karantina Light",
+          "size": 52
+        }
+      }
+    },
+    {
+      "id": "F5",
+      "label": "Lulav CLM title (brush)",
+      "note": "The title in the brush letter Lulav CLM (L110.4); Lulav has no digits and runs wide, so the time is Heebo ExtraBold and the family David Libre Bold",
+      "swatch": "#2a2236",
+      "set": {
+        "headline": {
+          "font": "Lulav CLM",
+          "size": 160,
+          "letter_spacing": -8
+        },
+        "small-6": {
+          "font": "Heebo ExtraBold",
+          "size": 38
+        },
+        "script-1": {
+          "font": "David Libre Bold",
+          "size": 60
+        }
+      }
+    },
+    {
+      "id": "N1",
+      "label": "Family in David Libre Bold (house rule)",
+      "note": "His card sets the family in the title letter; this option follows the house rule instead (L90.3, L95.5): the family in David Libre Bold, a second face, narrower than the title",
+      "swatch": "#2a2236",
+      "set": {
+        "script-1": {
+          "font": "David Libre Bold",
+          "size": 60
+        }
+      }
+    },
+    {
+      "id": "T1",
+      "label": "Bigger title",
+      "note": "שלום זכר bigger (180 -> 220), nearer how much of his card the title fills; the lines under it lower",
+      "swatch": "#2a2236",
+      "set": {
+        "small-1": {
+          "y": 214
+        },
+        "small-2": {
+          "y": 254
+        },
+        "small-3": {
+          "y": 294
+        },
+        "headline": {
+          "size": 220,
+          "y": 528
+        },
+        "small-7": {
+          "y": 742
+        },
+        "small-8": {
+          "y": 782
+        },
+        "big-2": {
+          "y": 836
+        },
+        "small-4": {
+          "y": 882
+        },
+        "english-1": {
+          "y": 916
+        },
+        "big-3": {
+          "y": 1000
+        },
+        "english-2": {
+          "y": 1072
+        },
+        "small-6": {
+          "y": 1140
+        }
+      }
+    },
+    {
+      "id": "O1",
+      "label": "Opening with a bold line (as his card)",
+      "note": "His opening: a small line, the bold בהולדת בננו היקר נ״י, then the invitation small; under the title only שיתקיים אי״ה, so the son is not named twice",
+      "swatch": "#2a2236",
+      "set": {
+        "small-1": {
+          "y": 218
+        },
+        "small-2": {
+          "text": "בהולדת בננו היקר נ״י",
+          "font": "Heebo ExtraBold",
+          "size": 34,
+          "y": 264
+        },
+        "small-3": {
+          "text": "הננו מתכבדים להזמין\nאת כל ידידינו ומכירינו",
+          "y": 330,
+          "line_height": 1.3
+        },
+        "headline": {
+          "y": 548
+        },
+        "small-7": {
+          "text": ""
+        },
+        "small-8": {
+          "y": 744
+        }
+      }
+    },
+    {
+      "id": "S2",
+      "label": "Bold lines smaller (as his card)",
+      "note": "The day and the hall 48 -> 44, so the bold lines sit under the title as on his card (their letters about 0.31 of a title line there; 0.41 at 48)",
+      "swatch": "#2a2236",
+      "set": {
+        "big-2": {
+          "size": 44
+        },
+        "big-3": {
+          "size": 44
+        }
+      }
+    },
+    {
+      "id": "P1",
+      "label": "Picture: whole glass, version 1",
+      "note": "The website's BD 115 picture extended on the right in ChatGPT so the beer glass is whole (as BO5)",
+      "swatch": "#8a9bb0",
+      "background": "designs/BO3/bg_whole_glass_1.jpg",
+      "set": {}
+    },
+    {
+      "id": "P2",
+      "label": "Picture: whole glass, version 2",
+      "note": "The website's BD 115 picture extended in ChatGPT, about 3% air right of the tray (as BO6)",
+      "swatch": "#8a9bb0",
+      "background": "designs/BO3/bg_whole_glass_2.jpg",
+      "set": {}
+    },
+    {
+      "id": "C1",
+      "label": "Black-plum",
+      "note": "Every line a darker black-plum (#1d1726), stronger on the darker lower wall",
+      "swatch": "#1d1726",
+      "set": {
+        "small-0": {
+          "color": "#1d1726"
+        },
+        "small-1": {
+          "color": "#1d1726"
+        },
+        "small-2": {
+          "color": "#1d1726"
+        },
+        "small-3": {
+          "color": "#1d1726"
+        },
+        "headline": {
+          "color": "#1d1726"
+        },
+        "small-7": {
+          "color": "#1d1726"
+        },
+        "small-8": {
+          "color": "#1d1726"
+        },
+        "big-2": {
+          "color": "#1d1726"
+        },
+        "small-4": {
+          "color": "#1d1726"
+        },
+        "english-1": {
+          "color": "#1d1726"
+        },
+        "big-3": {
+          "color": "#1d1726"
+        },
+        "english-2": {
+          "color": "#1d1726"
+        },
+        "small-6": {
+          "color": "#1d1726"
+        },
+        "small-5": {
+          "color": "#1d1726"
+        },
+        "script-1": {
+          "color": "#1d1726"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "Navy, walnut title (as BO3)",
+      "note": "The navy lines and the walnut title of BO3",
+      "swatch": "#121a26",
+      "set": {
+        "small-0": {
+          "color": "#121a26"
+        },
+        "small-1": {
+          "color": "#121a26"
+        },
+        "small-2": {
+          "color": "#121a26"
+        },
+        "small-3": {
+          "color": "#121a26"
+        },
+        "headline": {
+          "color": "#3a2a1e"
+        },
+        "small-7": {
+          "color": "#121a26"
+        },
+        "small-8": {
+          "color": "#121a26"
+        },
+        "big-2": {
+          "color": "#121a26"
+        },
+        "small-4": {
+          "color": "#121a26"
+        },
+        "english-1": {
+          "color": "#121a26"
+        },
+        "big-3": {
+          "color": "#121a26"
+        },
+        "english-2": {
+          "color": "#121a26"
+        },
+        "small-6": {
+          "color": "#121a26"
+        },
+        "small-5": {
+          "color": "#121a26"
+        },
+        "script-1": {
+          "color": "#121a26"
+        }
+      }
+    }
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      40,
+      80,
+      486,
+      1330
+    ],
+    "block": [
+      [
+        640,
+        0,
+        1080,
+        700
+      ],
+      [
+        500,
+        700,
+        1080,
+        1440
+      ]
+    ],
+    "cx": 262
+  },
+  "ornaments": [
+    {
+      "type": "divider",
+      "x": 262,
+      "y": 1178,
+      "width": 120,
+      "color": "#2a2236"
+    }
+  ]
+}
