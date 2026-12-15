@@ -14,72 +14,72 @@
     {
       "id": "small-0",
       "role": "small",
-      "text": "בס״ד",
-      "font": "David Libre Medium",
-      "size": 22,
-      "color": "#3b2a14",
+      "text": "אודה ד׳ מאד בפי\nובתוך רבים אהללנו",
+      "font": "Lulav CLM",
+      "size": 34,
+      "color": "#7a4e0e",
       "x": 540,
-      "y": 142,
+      "y": 205,
       "align": "center",
-      "line_height": 1.2
+      "line_height": 1.25
     },
     {
       "id": "small-1",
       "role": "small",
-      "text": "ברוב שבח והודאה להשי״ת",
+      "text": "ברוב שבח והודאה להשי״ת על כל הטוב אשר גמלנו",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#3b2a14",
+      "size": 24,
+      "color": "#33404f",
       "x": 540,
-      "y": 240,
+      "y": 312,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "small-2",
       "role": "small",
-      "text": "הננו מתכבדים להזמין",
-      "font": "David Libre Medium",
-      "size": 26,
-      "color": "#3b2a14",
+      "text": "בהולדת בננו נ״י",
+      "font": "Lulav CLM",
+      "size": 44,
+      "color": "#1e3448",
       "x": 540,
-      "y": 274,
+      "y": 366,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "small-3",
       "role": "small",
-      "text": "את כל ידידינו ומכירינו",
+      "text": "הננו בזה להזמין את כל קרובינו ומכירינו שיחיו",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#3b2a14",
+      "size": 24,
+      "color": "#33404f",
       "x": 540,
-      "y": 308,
+      "y": 418,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "headline",
       "role": "headline",
-      "text": "שלום זכר",
-      "font": "Yiddishkeit Bold",
-      "size": 212,
-      "color": "#5a3c14",
+      "text": "השלום זכר",
+      "font": "Lulav CLM",
+      "size": 120,
+      "color": "#1e3448",
       "x": 540,
-      "y": 448,
+      "y": 562,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "small-7",
       "role": "small",
-      "text": "לבננו היקר נ״י",
-      "font": "David Libre Medium",
-      "size": 28,
-      "color": "#3b2a14",
+      "text": "לשמחת",
+      "font": "Lulav CLM",
+      "size": 34,
+      "color": "#1e3448",
       "x": 540,
-      "y": 628,
+      "y": 462,
       "align": "center",
       "line_height": 1.2
     },
@@ -87,48 +87,48 @@
       "id": "big-2",
       "role": "big",
       "text": "בליל שב״ק פרשת מקץ",
-      "font": "David Libre Bold",
-      "size": 56,
-      "color": "#3b2a14",
+      "font": "Lulav CLM",
+      "size": 46,
+      "color": "#1e3448",
       "x": 540,
-      "y": 700,
+      "y": 714,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "small-4",
       "role": "small",
-      "text": "ב׳ טבת תשפ״ז",
+      "text": "שתתקיים אי״ה",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#3b2a14",
+      "size": 24,
+      "color": "#33404f",
       "x": 540,
-      "y": 746,
+      "y": 660,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "english-1",
       "role": "english",
-      "text": "Friday night, Dec. 11, 2026",
+      "text": "ב׳ טבת תשפ״ז",
       "font": "David Libre Medium",
       "size": 27,
-      "color": "#3b2a14",
+      "color": "#33404f",
       "x": 540,
-      "y": 778,
+      "y": 772,
       "align": "center",
       "line_height": 1.2,
-      "dir": "ltr"
+      "dir": "rtl"
     },
     {
       "id": "big-3",
       "role": "big",
-      "text": "בבית המדרש צאנז קלויזנבורג",
-      "font": "David Libre Bold",
-      "size": 56,
-      "color": "#3b2a14",
+      "text": "בביהמ״ד צאנז קלויזנבורג",
+      "font": "Lulav CLM",
+      "size": 46,
+      "color": "#1e3448",
       "x": 540,
-      "y": 850,
+      "y": 828,
       "align": "center",
       "line_height": 1.2
     },
@@ -136,11 +136,11 @@
       "id": "english-2",
       "role": "english",
       "text": "1420 50th Street, Brooklyn",
-      "font": "David Libre Medium",
+      "font": "David Libre Bold",
       "size": 28,
-      "color": "#3b2a14",
+      "color": "#7a4e0e",
       "x": 540,
-      "y": 898,
+      "y": 880,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -148,36 +148,36 @@
     {
       "id": "small-6",
       "role": "small",
-      "text": "בשעה 8:30",
+      "text": "בן מו״ה אברהם יצחק הי״ו\nחתן מו״ה ברוך ווייס הי״ו",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#3b2a14",
+      "size": 24,
+      "color": "#33404f",
       "x": 540,
-      "y": 932,
+      "y": 1062,
       "align": "center",
-      "line_height": 1.2
+      "line_height": 1.4
     },
     {
       "id": "small-5",
       "role": "small",
-      "text": "המזמינים בשמחה",
+      "text": "ידידיכם המצפים לקבל פניכם",
       "font": "David Libre Medium",
-      "size": 26,
-      "color": "#3b2a14",
+      "size": 24,
+      "color": "#33404f",
       "x": 540,
-      "y": 1030,
+      "y": 944,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "script-1",
       "role": "big",
-      "text": "משפחת נוסבוים",
-      "font": "David Libre Bold",
-      "size": 58,
-      "color": "#3b2a14",
+      "text": "שמואל יוסף פריעדמאן",
+      "font": "Lulav CLM",
+      "size": 38,
+      "color": "#1e3448",
       "x": 540,
-      "y": 1082,
+      "y": 992,
       "align": "center",
       "line_height": 1.2
     }
@@ -191,7 +191,94 @@
       "set": {
         "headline": {
           "font": "Shlomo Semi Stam",
-          "size": 150
+          "size": 150,
+          "text": "שלום זכר",
+          "color": "#5a3c14",
+          "y": 448
+        },
+        "small-0": {
+          "text": "בס״ד",
+          "font": "David Libre Medium",
+          "size": 22,
+          "color": "#3b2a14",
+          "y": 142,
+          "line_height": 1.2
+        },
+        "small-1": {
+          "text": "ברוב שבח והודאה להשי״ת",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 240
+        },
+        "small-2": {
+          "text": "הננו מתכבדים להזמין",
+          "font": "David Libre Medium",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 274
+        },
+        "small-3": {
+          "text": "את כל ידידינו ומכירינו",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 308
+        },
+        "small-7": {
+          "text": "לבננו היקר נ״י",
+          "font": "David Libre Medium",
+          "size": 28,
+          "color": "#3b2a14",
+          "y": 628
+        },
+        "big-2": {
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 700
+        },
+        "small-4": {
+          "text": "ב׳ טבת תשפ״ז",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 746
+        },
+        "english-1": {
+          "text": "Friday night, Dec. 11, 2026",
+          "color": "#3b2a14",
+          "y": 778,
+          "dir": "ltr"
+        },
+        "big-3": {
+          "text": "בבית המדרש צאנז קלויזנבורג",
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 850
+        },
+        "english-2": {
+          "font": "David Libre Medium",
+          "color": "#3b2a14",
+          "y": 898
+        },
+        "small-6": {
+          "text": "בשעה 8:30",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 932,
+          "line_height": 1.2
+        },
+        "small-5": {
+          "text": "המזמינים בשמחה",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 1030
+        },
+        "script-1": {
+          "text": "משפחת נוסבוים",
+          "font": "David Libre Bold",
+          "size": 58,
+          "color": "#3b2a14",
+          "y": 1082
         }
       }
     },
@@ -204,7 +291,93 @@
         "headline": {
           "font": "Stam Ashkenaz CLM",
           "size": 150,
-          "y": 460
+          "y": 460,
+          "text": "שלום זכר",
+          "color": "#5a3c14"
+        },
+        "small-0": {
+          "text": "בס״ד",
+          "font": "David Libre Medium",
+          "size": 22,
+          "color": "#3b2a14",
+          "y": 142,
+          "line_height": 1.2
+        },
+        "small-1": {
+          "text": "ברוב שבח והודאה להשי״ת",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 240
+        },
+        "small-2": {
+          "text": "הננו מתכבדים להזמין",
+          "font": "David Libre Medium",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 274
+        },
+        "small-3": {
+          "text": "את כל ידידינו ומכירינו",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 308
+        },
+        "small-7": {
+          "text": "לבננו היקר נ״י",
+          "font": "David Libre Medium",
+          "size": 28,
+          "color": "#3b2a14",
+          "y": 628
+        },
+        "big-2": {
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 700
+        },
+        "small-4": {
+          "text": "ב׳ טבת תשפ״ז",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 746
+        },
+        "english-1": {
+          "text": "Friday night, Dec. 11, 2026",
+          "color": "#3b2a14",
+          "y": 778,
+          "dir": "ltr"
+        },
+        "big-3": {
+          "text": "בבית המדרש צאנז קלויזנבורג",
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 850
+        },
+        "english-2": {
+          "font": "David Libre Medium",
+          "color": "#3b2a14",
+          "y": 898
+        },
+        "small-6": {
+          "text": "בשעה 8:30",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 932,
+          "line_height": 1.2
+        },
+        "small-5": {
+          "text": "המזמינים בשמחה",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 1030
+        },
+        "script-1": {
+          "text": "משפחת נוסבוים",
+          "font": "David Libre Bold",
+          "size": 58,
+          "color": "#3b2a14",
+          "y": 1082
         }
       }
     },
@@ -216,7 +389,94 @@
       "set": {
         "headline": {
           "font": "MZ Sefer 15",
-          "size": 132
+          "size": 132,
+          "text": "שלום זכר",
+          "color": "#5a3c14",
+          "y": 448
+        },
+        "small-0": {
+          "text": "בס״ד",
+          "font": "David Libre Medium",
+          "size": 22,
+          "color": "#3b2a14",
+          "y": 142,
+          "line_height": 1.2
+        },
+        "small-1": {
+          "text": "ברוב שבח והודאה להשי״ת",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 240
+        },
+        "small-2": {
+          "text": "הננו מתכבדים להזמין",
+          "font": "David Libre Medium",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 274
+        },
+        "small-3": {
+          "text": "את כל ידידינו ומכירינו",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 308
+        },
+        "small-7": {
+          "text": "לבננו היקר נ״י",
+          "font": "David Libre Medium",
+          "size": 28,
+          "color": "#3b2a14",
+          "y": 628
+        },
+        "big-2": {
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 700
+        },
+        "small-4": {
+          "text": "ב׳ טבת תשפ״ז",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 746
+        },
+        "english-1": {
+          "text": "Friday night, Dec. 11, 2026",
+          "color": "#3b2a14",
+          "y": 778,
+          "dir": "ltr"
+        },
+        "big-3": {
+          "text": "בבית המדרש צאנז קלויזנבורג",
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 850
+        },
+        "english-2": {
+          "font": "David Libre Medium",
+          "color": "#3b2a14",
+          "y": 898
+        },
+        "small-6": {
+          "text": "בשעה 8:30",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 932,
+          "line_height": 1.2
+        },
+        "small-5": {
+          "text": "המזמינים בשמחה",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 1030
+        },
+        "script-1": {
+          "text": "משפחת נוסבוים",
+          "font": "David Libre Bold",
+          "size": 58,
+          "color": "#3b2a14",
+          "y": 1082
         }
       }
     },
@@ -228,7 +488,94 @@
       "set": {
         "headline": {
           "font": "Frank Ruhl Libre Light",
-          "size": 176
+          "size": 176,
+          "text": "שלום זכר",
+          "color": "#5a3c14",
+          "y": 448
+        },
+        "small-0": {
+          "text": "בס״ד",
+          "font": "David Libre Medium",
+          "size": 22,
+          "color": "#3b2a14",
+          "y": 142,
+          "line_height": 1.2
+        },
+        "small-1": {
+          "text": "ברוב שבח והודאה להשי״ת",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 240
+        },
+        "small-2": {
+          "text": "הננו מתכבדים להזמין",
+          "font": "David Libre Medium",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 274
+        },
+        "small-3": {
+          "text": "את כל ידידינו ומכירינו",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 308
+        },
+        "small-7": {
+          "text": "לבננו היקר נ״י",
+          "font": "David Libre Medium",
+          "size": 28,
+          "color": "#3b2a14",
+          "y": 628
+        },
+        "big-2": {
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 700
+        },
+        "small-4": {
+          "text": "ב׳ טבת תשפ״ז",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 746
+        },
+        "english-1": {
+          "text": "Friday night, Dec. 11, 2026",
+          "color": "#3b2a14",
+          "y": 778,
+          "dir": "ltr"
+        },
+        "big-3": {
+          "text": "בבית המדרש צאנז קלויזנבורג",
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 850
+        },
+        "english-2": {
+          "font": "David Libre Medium",
+          "color": "#3b2a14",
+          "y": 898
+        },
+        "small-6": {
+          "text": "בשעה 8:30",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 932,
+          "line_height": 1.2
+        },
+        "small-5": {
+          "text": "המזמינים בשמחה",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 1030
+        },
+        "script-1": {
+          "text": "משפחת נוסבוים",
+          "font": "David Libre Bold",
+          "size": 58,
+          "color": "#3b2a14",
+          "y": 1082
         }
       }
     },
@@ -241,64 +588,95 @@
         "headline": {
           "size": 188,
           "y": 452,
-          "color": "#5b5220"
+          "color": "#5b5220",
+          "text": "שלום זכר",
+          "font": "Yiddishkeit Bold"
         },
         "small-7": {
           "size": 28,
           "y": 606,
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "text": "לבננו היקר נ״י",
+          "font": "David Libre Medium"
         },
         "big-2": {
           "size": 50,
           "y": 696,
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "font": "David Libre Bold"
         },
         "small-4": {
           "size": 26,
           "y": 744,
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "text": "ב׳ טבת תשפ״ז"
         },
         "english-1": {
           "size": 27,
           "y": 778,
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "text": "Friday night, Dec. 11, 2026",
+          "dir": "ltr"
         },
         "big-3": {
           "size": 50,
           "y": 860,
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "text": "בבית המדרש צאנז קלויזנבורג",
+          "font": "David Libre Bold"
         },
         "english-2": {
           "size": 28,
           "y": 908,
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "font": "David Libre Medium"
         },
         "small-6": {
           "size": 26,
           "y": 944,
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "text": "בשעה 8:30",
+          "line_height": 1.2
         },
         "small-5": {
           "size": 26,
           "y": 1020,
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "text": "המזמינים בשמחה"
         },
         "script-1": {
           "size": 54,
           "y": 1074,
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "text": "משפחת נוסבוים",
+          "font": "David Libre Bold"
         },
         "small-0": {
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "text": "בס״ד",
+          "font": "David Libre Medium",
+          "size": 22,
+          "y": 142,
+          "line_height": 1.2
         },
         "small-1": {
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "text": "ברוב שבח והודאה להשי״ת",
+          "size": 26,
+          "y": 240
         },
         "small-2": {
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "text": "הננו מתכבדים להזמין",
+          "font": "David Libre Medium",
+          "size": 26,
+          "y": 274
         },
         "small-3": {
-          "color": "#3d3614"
+          "color": "#3d3614",
+          "text": "את כל ידידינו ומכירינו",
+          "size": 26,
+          "y": 308
         }
       }
     },
@@ -309,20 +687,95 @@
       "swatch": "#3b2a14",
       "set": {
         "small-1": {
-          "y": 232
+          "y": 232,
+          "text": "ברוב שבח והודאה להשי״ת",
+          "size": 26,
+          "color": "#3b2a14"
         },
         "small-2": {
           "text": "בהולדת בננו היקר נ״י",
           "font": "David Libre Bold",
           "size": 44,
-          "y": 276
+          "y": 276,
+          "color": "#3b2a14"
         },
         "small-3": {
           "text": "הננו מתכבדים להזמין את כל ידידינו ומכירינו",
-          "y": 322
+          "y": 322,
+          "size": 26,
+          "color": "#3b2a14"
         },
         "small-7": {
-          "text": "שיתקיים אי״ה"
+          "text": "שיתקיים אי״ה",
+          "font": "David Libre Medium",
+          "size": 28,
+          "color": "#3b2a14",
+          "y": 628
+        },
+        "small-0": {
+          "text": "בס״ד",
+          "font": "David Libre Medium",
+          "size": 22,
+          "color": "#3b2a14",
+          "y": 142,
+          "line_height": 1.2
+        },
+        "headline": {
+          "text": "שלום זכר",
+          "font": "Yiddishkeit Bold",
+          "size": 212,
+          "color": "#5a3c14",
+          "y": 448
+        },
+        "big-2": {
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 700
+        },
+        "small-4": {
+          "text": "ב׳ טבת תשפ״ז",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 746
+        },
+        "english-1": {
+          "text": "Friday night, Dec. 11, 2026",
+          "color": "#3b2a14",
+          "y": 778,
+          "dir": "ltr"
+        },
+        "big-3": {
+          "text": "בבית המדרש צאנז קלויזנבורג",
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 850
+        },
+        "english-2": {
+          "font": "David Libre Medium",
+          "color": "#3b2a14",
+          "y": 898
+        },
+        "small-6": {
+          "text": "בשעה 8:30",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 932,
+          "line_height": 1.2
+        },
+        "small-5": {
+          "text": "המזמינים בשמחה",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 1030
+        },
+        "script-1": {
+          "text": "משפחת נוסבוים",
+          "font": "David Libre Bold",
+          "size": 58,
+          "color": "#3b2a14",
+          "y": 1082
         }
       }
     },
@@ -333,11 +786,95 @@
       "swatch": "#5a3c14",
       "set": {
         "big-3": {
-          "text": "בביהמ״ד צאנז קלויזנבורג"
+          "text": "בביהמ״ד צאנז קלויזנבורג",
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 850
         },
         "headline": {
           "size": 240,
-          "y": 456
+          "y": 456,
+          "text": "שלום זכר",
+          "font": "Yiddishkeit Bold",
+          "color": "#5a3c14"
+        },
+        "small-0": {
+          "text": "בס״ד",
+          "font": "David Libre Medium",
+          "size": 22,
+          "color": "#3b2a14",
+          "y": 142,
+          "line_height": 1.2
+        },
+        "small-1": {
+          "text": "ברוב שבח והודאה להשי״ת",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 240
+        },
+        "small-2": {
+          "text": "הננו מתכבדים להזמין",
+          "font": "David Libre Medium",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 274
+        },
+        "small-3": {
+          "text": "את כל ידידינו ומכירינו",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 308
+        },
+        "small-7": {
+          "text": "לבננו היקר נ״י",
+          "font": "David Libre Medium",
+          "size": 28,
+          "color": "#3b2a14",
+          "y": 628
+        },
+        "big-2": {
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 700
+        },
+        "small-4": {
+          "text": "ב׳ טבת תשפ״ז",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 746
+        },
+        "english-1": {
+          "text": "Friday night, Dec. 11, 2026",
+          "color": "#3b2a14",
+          "y": 778,
+          "dir": "ltr"
+        },
+        "english-2": {
+          "font": "David Libre Medium",
+          "color": "#3b2a14",
+          "y": 898
+        },
+        "small-6": {
+          "text": "בשעה 8:30",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 932,
+          "line_height": 1.2
+        },
+        "small-5": {
+          "text": "המזמינים בשמחה",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 1030
+        },
+        "script-1": {
+          "text": "משפחת נוסבוים",
+          "font": "David Libre Bold",
+          "size": 58,
+          "color": "#3b2a14",
+          "y": 1082
         }
       }
     },
@@ -348,13 +885,95 @@
       "swatch": "#3b2a14",
       "set": {
         "big-2": {
-          "font": "Hadassah Bold"
+          "font": "Hadassah Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 700
         },
         "big-3": {
-          "font": "Hadassah Bold"
+          "font": "Hadassah Bold",
+          "text": "בבית המדרש צאנז קלויזנבורג",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 850
         },
         "script-1": {
-          "font": "Hadassah Bold"
+          "font": "Hadassah Bold",
+          "text": "משפחת נוסבוים",
+          "size": 58,
+          "color": "#3b2a14",
+          "y": 1082
+        },
+        "small-0": {
+          "text": "בס״ד",
+          "font": "David Libre Medium",
+          "size": 22,
+          "color": "#3b2a14",
+          "y": 142,
+          "line_height": 1.2
+        },
+        "small-1": {
+          "text": "ברוב שבח והודאה להשי״ת",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 240
+        },
+        "small-2": {
+          "text": "הננו מתכבדים להזמין",
+          "font": "David Libre Medium",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 274
+        },
+        "small-3": {
+          "text": "את כל ידידינו ומכירינו",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 308
+        },
+        "headline": {
+          "text": "שלום זכר",
+          "font": "Yiddishkeit Bold",
+          "size": 212,
+          "color": "#5a3c14",
+          "y": 448
+        },
+        "small-7": {
+          "text": "לבננו היקר נ״י",
+          "font": "David Libre Medium",
+          "size": 28,
+          "color": "#3b2a14",
+          "y": 628
+        },
+        "small-4": {
+          "text": "ב׳ טבת תשפ״ז",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 746
+        },
+        "english-1": {
+          "text": "Friday night, Dec. 11, 2026",
+          "color": "#3b2a14",
+          "y": 778,
+          "dir": "ltr"
+        },
+        "english-2": {
+          "font": "David Libre Medium",
+          "color": "#3b2a14",
+          "y": 898
+        },
+        "small-6": {
+          "text": "בשעה 8:30",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 932,
+          "line_height": 1.2
+        },
+        "small-5": {
+          "text": "המזמינים בשמחה",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 1030
         }
       }
     },
@@ -455,6 +1074,105 @@
         },
         "script-1": {
           "color": "#1d1b16"
+        }
+      }
+    },
+    {
+      "id": "P0",
+      "label": "Previous main (Yiddishkeit Bold)",
+      "note": "The main look before it was changed",
+      "swatch": "#5a3c14",
+      "set": {
+        "small-0": {
+          "text": "בס״ד",
+          "font": "David Libre Medium",
+          "size": 22,
+          "color": "#3b2a14",
+          "y": 142,
+          "line_height": 1.2
+        },
+        "small-1": {
+          "text": "ברוב שבח והודאה להשי״ת",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 240
+        },
+        "small-2": {
+          "text": "הננו מתכבדים להזמין",
+          "font": "David Libre Medium",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 274
+        },
+        "small-3": {
+          "text": "את כל ידידינו ומכירינו",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 308
+        },
+        "headline": {
+          "text": "שלום זכר",
+          "font": "Yiddishkeit Bold",
+          "size": 212,
+          "color": "#5a3c14",
+          "y": 448
+        },
+        "small-7": {
+          "text": "לבננו היקר נ״י",
+          "font": "David Libre Medium",
+          "size": 28,
+          "color": "#3b2a14",
+          "y": 628
+        },
+        "big-2": {
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 700
+        },
+        "small-4": {
+          "text": "ב׳ טבת תשפ״ז",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 746
+        },
+        "english-1": {
+          "text": "Friday night, Dec. 11, 2026",
+          "color": "#3b2a14",
+          "y": 778,
+          "dir": "ltr"
+        },
+        "big-3": {
+          "text": "בבית המדרש צאנז קלויזנבורג",
+          "font": "David Libre Bold",
+          "size": 56,
+          "color": "#3b2a14",
+          "y": 850
+        },
+        "english-2": {
+          "font": "David Libre Medium",
+          "color": "#3b2a14",
+          "y": 898
+        },
+        "small-6": {
+          "text": "בשעה 8:30",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 932,
+          "line_height": 1.2
+        },
+        "small-5": {
+          "text": "המזמינים בשמחה",
+          "size": 26,
+          "color": "#3b2a14",
+          "y": 1030
+        },
+        "script-1": {
+          "text": "משפחת נוסבוים",
+          "font": "David Libre Bold",
+          "size": 58,
+          "color": "#3b2a14",
+          "y": 1082
         }
       }
     }
