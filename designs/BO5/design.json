@@ -1,0 +1,514 @@
+{
+  "id": "BO5",
+  "title": "BO5 Shalom Zachar - Blue Window Nook, whole glass 1 (BO3 on the ChatGPT-extended BD 115 picture)",
+  "status": "new",
+  "category": "its-a-boy",
+  "kind": "poster",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/BO5/background.jpg",
+  "idea": "BO3 (website BD 115 Blue Window Nook, the layout and fonts of Yaakov's BD 115 card) on its own picture: the website's BD 115 picture extended on the right in ChatGPT so the beer glass and the round tray are whole (version 1: the tray ends about 10 px from the right edge). Yaakov, Dec 15, 2026, asked to make each whole-glass picture (BO3 options P1 and P2) its own design with all of BO3's options (\"Make all options\" -> \"3 options\"). Same words, lines, fonts and options as BO3 (F1-F4, L1, T1, O1, S1, C1, C2). Picture: ChatGPT's 1086x1448 (already 3:4) scaled to 1080x1440, no cut. The wall now ends at x 600-616 above the ledge and 488-560 below it, so the block is set from this picture. ORIGINAL: none of our own - BO3 with a wider crop of the website's picture; the headline font is BO3's on purpose (a picture variant to compare with BO3, T13 accepted).",
+  "lines": [
+    {
+      "id": "small-0",
+      "role": "small",
+      "text": "בס״ד",
+      "font": "David Libre Medium",
+      "size": 22,
+      "color": "#121a26",
+      "x": 262,
+      "y": 112,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "ברוב שבח והודאה להשי״ת",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#121a26",
+      "x": 262,
+      "y": 269,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "הננו מתכבדים להזמין",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#121a26",
+      "x": 262,
+      "y": 303,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "את כל ידידינו ומכירינו",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#121a26",
+      "x": 262,
+      "y": 337,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "שלום\nזכר",
+      "font": "Bona Nova Bold",
+      "size": 162,
+      "color": "#3a2a1e",
+      "x": 262,
+      "y": 562,
+      "align": "center",
+      "line_height": 0.75
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "לבננו היקר נ״י",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#121a26",
+      "x": 262,
+      "y": 784,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "בליל שב״ק פרשת מקץ",
+      "font": "Hadassah Bold",
+      "size": 43,
+      "color": "#121a26",
+      "x": 262,
+      "y": 836,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "ב׳ טבת תשפ״ז",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#121a26",
+      "x": 262,
+      "y": 878,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "Friday night, Dec. 11, 2026",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#121a26",
+      "x": 262,
+      "y": 912,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "big-3",
+      "role": "big",
+      "text": "בבית המדרש",
+      "font": "Hadassah Bold",
+      "size": 43,
+      "color": "#121a26",
+      "x": 262,
+      "y": 996,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "big-4",
+      "role": "big",
+      "text": "צאנז קלויזנבורג",
+      "font": "Hadassah Bold",
+      "size": 43,
+      "color": "#121a26",
+      "x": 262,
+      "y": 1046,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "english-2",
+      "role": "english",
+      "text": "1420 50th Street, Brooklyn",
+      "font": "David Libre Medium",
+      "size": 27,
+      "color": "#121a26",
+      "x": 262,
+      "y": 1090,
+      "align": "center",
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בשעה 8:30",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#121a26",
+      "x": 262,
+      "y": 1126,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "המזמינים בשמחה",
+      "font": "David Libre Medium",
+      "size": 25,
+      "color": "#121a26",
+      "x": 262,
+      "y": 1224,
+      "align": "center",
+      "line_height": 1.2
+    },
+    {
+      "id": "script-1",
+      "role": "big",
+      "text": "משפחת נוסבוים",
+      "font": "Hadassah Bold",
+      "size": 48,
+      "color": "#121a26",
+      "x": 262,
+      "y": 1280,
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "options": [
+    {
+      "id": "F1",
+      "label": "Frank Ruhl Libre Black (heavy chiselled, closest to his title)",
+      "note": "Title in Frank Ruhl Libre Black; the bold lines in David Libre Bold so two heavy sefer faces do not meet",
+      "swatch": "#3a2a1e",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Black",
+          "size": 160
+        },
+        "big-2": {
+          "font": "David Libre Bold"
+        },
+        "big-3": {
+          "font": "David Libre Bold"
+        },
+        "big-4": {
+          "font": "David Libre Bold"
+        },
+        "script-1": {
+          "font": "David Libre Bold"
+        }
+      }
+    },
+    {
+      "id": "F2",
+      "label": "Keter YG Bold (softer heavy serif)",
+      "note": "Title in Keter YG Bold; the bold lines in David Libre Bold",
+      "swatch": "#3a2a1e",
+      "set": {
+        "headline": {
+          "font": "Keter YG Bold",
+          "size": 166
+        },
+        "big-2": {
+          "font": "David Libre Bold"
+        },
+        "big-3": {
+          "font": "David Libre Bold"
+        },
+        "big-4": {
+          "font": "David Libre Bold"
+        },
+        "script-1": {
+          "font": "David Libre Bold"
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "label": "Lulav CLM (heavy brush)",
+      "note": "Title in Lulav CLM, a brush letter",
+      "swatch": "#3a2a1e",
+      "set": {
+        "headline": {
+          "font": "Lulav CLM",
+          "size": 158,
+          "letter_spacing": -6,
+          "y": 574
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "label": "Frank Ruhl Libre Light (thin)",
+      "note": "Title in the thin Frank Ruhl Libre Light",
+      "swatch": "#3a2a1e",
+      "set": {
+        "headline": {
+          "font": "Frank Ruhl Libre Light",
+          "size": 172
+        }
+      }
+    },
+    {
+      "id": "L1",
+      "label": "First layout (the baby line bold)",
+      "note": "The first BO3 layout, kept (L151): the lines higher on the wall, לבננו היקר נ״י a bold line 46 under the title, the time 30 on its own",
+      "swatch": "#121a26",
+      "set": {
+        "small-1": {
+          "y": 224
+        },
+        "small-2": {
+          "y": 258
+        },
+        "small-3": {
+          "y": 292
+        },
+        "headline": {
+          "y": 500
+        },
+        "small-7": {
+          "role": "big",
+          "font": "Hadassah Bold",
+          "size": 46,
+          "y": 716
+        },
+        "big-2": {
+          "y": 808
+        },
+        "small-4": {
+          "y": 852
+        },
+        "english-1": {
+          "y": 886
+        },
+        "big-3": {
+          "y": 966
+        },
+        "big-4": {
+          "y": 1016
+        },
+        "english-2": {
+          "y": 1062
+        },
+        "small-6": {
+          "size": 30,
+          "y": 1120
+        },
+        "small-5": {
+          "y": 1206
+        },
+        "script-1": {
+          "y": 1258
+        }
+      }
+    },
+    {
+      "id": "T1",
+      "label": "Title lines apart (the first spacing)",
+      "note": "שלום and זכר with the first, wider space between them (line height 0.98), kept (L151)",
+      "swatch": "#3a2a1e",
+      "set": {
+        "headline": {
+          "line_height": 0.98
+        }
+      }
+    },
+    {
+      "id": "O1",
+      "label": "Opening with a bold line (as his card)",
+      "note": "His opening: a small line, the bold בהולדת בננו היקר נ״י, then the invitation small; under the title שיתקיים אי״ה (as his card) instead of לבננו היקר נ״י, so the son is not named twice",
+      "swatch": "#121a26",
+      "set": {
+        "small-1": {
+          "y": 250
+        },
+        "small-2": {
+          "text": "בהולדת בננו היקר נ״י",
+          "font": "Hadassah Bold",
+          "size": 40,
+          "y": 298
+        },
+        "small-3": {
+          "text": "הננו מתכבדים להזמין\nאת כל ידידינו ומכירינו",
+          "y": 364,
+          "line_height": 1.3
+        },
+        "small-7": {
+          "text": "שיתקיים אי״ה"
+        }
+      }
+    },
+    {
+      "id": "S1",
+      "label": "Family in David Libre Bold",
+      "note": "The family line in David Libre Bold instead of Hadassah Bold",
+      "swatch": "#121a26",
+      "set": {
+        "script-1": {
+          "font": "David Libre Bold",
+          "size": 50
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "label": "All charcoal",
+      "note": "Every line in a soft charcoal black, the title too",
+      "swatch": "#18181b",
+      "set": {
+        "small-0": {
+          "color": "#18181b"
+        },
+        "small-1": {
+          "color": "#18181b"
+        },
+        "small-2": {
+          "color": "#18181b"
+        },
+        "small-3": {
+          "color": "#18181b"
+        },
+        "headline": {
+          "color": "#18181b"
+        },
+        "small-7": {
+          "color": "#18181b"
+        },
+        "big-2": {
+          "color": "#18181b"
+        },
+        "small-4": {
+          "color": "#18181b"
+        },
+        "english-1": {
+          "color": "#18181b"
+        },
+        "big-3": {
+          "color": "#18181b"
+        },
+        "big-4": {
+          "color": "#18181b"
+        },
+        "english-2": {
+          "color": "#18181b"
+        },
+        "small-6": {
+          "color": "#18181b"
+        },
+        "small-5": {
+          "color": "#18181b"
+        },
+        "script-1": {
+          "color": "#18181b"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "All walnut brown",
+      "note": "Every line in the walnut brown of the ledge",
+      "swatch": "#22170f",
+      "set": {
+        "small-0": {
+          "color": "#22170f"
+        },
+        "small-1": {
+          "color": "#22170f"
+        },
+        "small-2": {
+          "color": "#22170f"
+        },
+        "small-3": {
+          "color": "#22170f"
+        },
+        "headline": {
+          "color": "#22170f"
+        },
+        "small-7": {
+          "color": "#22170f"
+        },
+        "big-2": {
+          "color": "#22170f"
+        },
+        "small-4": {
+          "color": "#22170f"
+        },
+        "english-1": {
+          "color": "#22170f"
+        },
+        "big-3": {
+          "color": "#22170f"
+        },
+        "big-4": {
+          "color": "#22170f"
+        },
+        "english-2": {
+          "color": "#22170f"
+        },
+        "small-6": {
+          "color": "#22170f"
+        },
+        "small-5": {
+          "color": "#22170f"
+        },
+        "script-1": {
+          "color": "#22170f"
+        }
+      }
+    }
+  ],
+  "layout": {
+    "shape": [
+      "rect",
+      40,
+      80,
+      486,
+      1330
+    ],
+    "block": [
+      [
+        598,
+        0,
+        1080,
+        690
+      ],
+      [
+        484,
+        690,
+        1080,
+        1440
+      ]
+    ],
+    "cx": 262
+  },
+  "ornaments": [
+    {
+      "type": "divider",
+      "x": 262,
+      "y": 1170,
+      "width": 150,
+      "color": "#121a26"
+    }
+  ]
+}

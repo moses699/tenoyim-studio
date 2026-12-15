@@ -1,0 +1,5 @@
+# BO6 change log
+
+| n | date | line id | what changed | reason |
+|---|---|---|---|---|
+| 1 | 2026-12-15 | all | new: BO3 (website BD 115 Blue Window Nook with the layout and fonts of Yaakov's BD 115 card) on its own picture, BO3's picture option P2 (designs/BO3/bg_whole_glass_2.jpg): the website's BD 115 picture extended on the right in ChatGPT so the beer glass and the round tray are whole, version 2 (the tray keeps about 30 px (3%) of air at the right edge); ChatGPT's 1086x1448 (already 3:4) scaled to 1080x1440, no cut. Same words, lines, sizes, fonts and colours as BO3 and all of BO3's options (F1-F4, L1, T1, O1, S1, C1, C2); layout block set from this picture (the wall ends at x 598 above the ledge and 484 below it). check_text ALL OK, machine 40/40; preflight flags only T13 (the headline font is BO3's Bona Nova Bold): accepted, this design is BO3 on a wider picture, made to compare with BO3 | Yaakov: "Make all options", then "3 options" (each whole-glass picture its own design with all of BO3's options) - By: [YAAKOV-AI] |
