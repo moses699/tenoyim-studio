@@ -161,6 +161,28 @@ function weightOf(name, fallback) {
   return m ? m[1] : fallback;
 }
 
+// A curved line (Yaakov, Dec 16: "The top words should be rounded"): line "arc" = how many px the two ends sit lower than the
+// middle (an arch; a minus number bends it the other way). One line of text only. arcRadius: the circle for a text w px long.
+function arcRadius(w, sag) {
+  let lo = 1e-4, hi = Math.PI;
+  for (let i = 0; i < 40; i++) { const t = (lo + hi) / 2; if ((w / t) * (1 - Math.cos(t / 2)) < Math.abs(sag)) lo = t; else hi = t; }
+  return w / ((lo + hi) / 2);
+}
+function bendLine(p, sag) {
+  const spans = [...p.textContent].map(ch => { const s = document.createElement('span'); s.textContent = ch; s.style.cssText = 'display:inline-block;white-space:pre'; return s; });
+  p.textContent = ''; spans.forEach(s => p.appendChild(s));
+  const bend = () => {
+    const at = spans.map(s => [s.offsetLeft, s.offsetWidth]); const min = Math.min(...at.map(a => a[0])), max = Math.max(...at.map(a => a[0] + a[1]));
+    if (!(max > min)) return;                                       // not on the page yet: bent when it gets its size
+    const R = arcRadius(max - min, sag), mid = (min + max) / 2, sg = Math.sign(sag);
+    spans.forEach((s, i) => { const dx = at[i][0] + at[i][1] / 2 - mid, a = dx / R;
+      s.style.transform = `translate(${(R * Math.sin(a) - dx).toFixed(2)}px,${(sg * R * (1 - Math.cos(a))).toFixed(2)}px) rotate(${(sg * a).toFixed(4)}rad)`; });
+  };
+  if (window.ResizeObserver) new ResizeObserver(bend).observe(p);
+  if (document.fonts) document.fonts.addEventListener('loadingdone', bend);
+  requestAnimationFrame(bend);
+}
+
 function renderCanvas(d, scale, opts = {}) {
   const stage = document.createElement('div'); stage.className = 'stage';
   stage.style.width = W * scale + 'px'; stage.style.height = H * scale + 'px';
@@ -192,6 +214,7 @@ function renderCanvas(d, scale, opts = {}) {
     if (L.gradient) css += `background:${L.gradient};-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;` + (L.filter && L.filter !== 'none' ? `filter:${L.filter};` : '');
     p.style.cssText = css;
     p.textContent = L.text;
+    if (L.arc && !String(L.text).includes('\n')) bendLine(p, +L.arc);
     if (opts.onPick) p.addEventListener('click', ev => { ev.stopPropagation(); opts.onPick(L, p); });
     c.appendChild(p);
   });

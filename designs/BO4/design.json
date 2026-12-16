@@ -14,24 +14,25 @@
     {
       "id": "small-0",
       "role": "small",
-      "text": "אודה ד׳ מאד בפי\nובתוך רבים אהללנו",
+      "text": "אודה ד׳ מאד בפי ובתוך רבים אהללנו",
       "font": "Lulav CLM",
       "size": 34,
-      "color": "#7a4e0e",
+      "color": "#1e3448",
       "x": 540,
-      "y": 205,
+      "y": 314,
       "align": "center",
-      "line_height": 1.25
+      "line_height": 1.2,
+      "arc": 52
     },
     {
       "id": "small-1",
       "role": "small",
       "text": "ברוב שבח והודאה להשי״ת על כל הטוב אשר גמלנו",
       "font": "David Libre Medium",
-      "size": 24,
-      "color": "#33404f",
+      "size": 22,
+      "color": "#3f4d5e",
       "x": 540,
-      "y": 312,
+      "y": 391,
       "align": "center",
       "line_height": 1.2
     },
@@ -40,10 +41,10 @@
       "role": "small",
       "text": "בהולדת בננו נ״י",
       "font": "Lulav CLM",
-      "size": 44,
+      "size": 28,
       "color": "#1e3448",
       "x": 540,
-      "y": 366,
+      "y": 433,
       "align": "center",
       "line_height": 1.2
     },
@@ -52,10 +53,10 @@
       "role": "small",
       "text": "הננו בזה להזמין את כל קרובינו ומכירינו שיחיו",
       "font": "David Libre Medium",
-      "size": 24,
-      "color": "#33404f",
+      "size": 22,
+      "color": "#3f4d5e",
       "x": 540,
-      "y": 418,
+      "y": 487,
       "align": "center",
       "line_height": 1.2
     },
@@ -64,10 +65,10 @@
       "role": "headline",
       "text": "השלום זכר",
       "font": "Lulav CLM",
-      "size": 120,
+      "size": 110,
       "color": "#1e3448",
       "x": 540,
-      "y": 562,
+      "y": 628,
       "align": "center",
       "line_height": 1.2
     },
@@ -76,10 +77,10 @@
       "role": "small",
       "text": "לשמחת",
       "font": "Lulav CLM",
-      "size": 34,
+      "size": 26,
       "color": "#1e3448",
       "x": 540,
-      "y": 462,
+      "y": 532,
       "align": "center",
       "line_height": 1.2
     },
@@ -88,10 +89,10 @@
       "role": "big",
       "text": "בליל שב״ק פרשת מקץ",
       "font": "Lulav CLM",
-      "size": 46,
+      "size": 42,
       "color": "#1e3448",
       "x": 540,
-      "y": 714,
+      "y": 773,
       "align": "center",
       "line_height": 1.2
     },
@@ -100,22 +101,22 @@
       "role": "small",
       "text": "שתתקיים אי״ה",
       "font": "David Libre Medium",
-      "size": 24,
-      "color": "#33404f",
+      "size": 22,
+      "color": "#3f4d5e",
       "x": 540,
-      "y": 660,
+      "y": 714,
       "align": "center",
       "line_height": 1.2
     },
     {
       "id": "english-1",
-      "role": "english",
-      "text": "ב׳ טבת תשפ״ז",
+      "role": "small",
+      "text": "בס״ד",
       "font": "David Libre Medium",
-      "size": 27,
-      "color": "#33404f",
+      "size": 22,
+      "color": "#3f4d5e",
       "x": 540,
-      "y": 772,
+      "y": 170,
       "align": "center",
       "line_height": 1.2,
       "dir": "rtl"
@@ -125,10 +126,10 @@
       "role": "big",
       "text": "בביהמ״ד צאנז קלויזנבורג",
       "font": "Lulav CLM",
-      "size": 46,
+      "size": 42,
       "color": "#1e3448",
       "x": 540,
-      "y": 828,
+      "y": 845,
       "align": "center",
       "line_height": 1.2
     },
@@ -137,10 +138,10 @@
       "role": "english",
       "text": "1420 50th Street, Brooklyn",
       "font": "David Libre Bold",
-      "size": 28,
-      "color": "#7a4e0e",
+      "size": 27,
+      "color": "#1e3448",
       "x": 540,
-      "y": 880,
+      "y": 898,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -150,22 +151,22 @@
       "role": "small",
       "text": "בן מו״ה אברהם יצחק הי״ו\nחתן מו״ה ברוך ווייס הי״ו",
       "font": "David Libre Medium",
-      "size": 24,
-      "color": "#33404f",
+      "size": 22,
+      "color": "#3f4d5e",
       "x": 540,
-      "y": 1062,
+      "y": 1094,
       "align": "center",
-      "line_height": 1.4
+      "line_height": 1.45
     },
     {
       "id": "small-5",
       "role": "small",
       "text": "ידידיכם המצפים לקבל פניכם",
       "font": "David Libre Medium",
-      "size": 24,
-      "color": "#33404f",
+      "size": 22,
+      "color": "#3f4d5e",
       "x": 540,
-      "y": 944,
+      "y": 974,
       "align": "center",
       "line_height": 1.2
     },
@@ -177,7 +178,7 @@
       "size": 38,
       "color": "#1e3448",
       "x": 540,
-      "y": 992,
+      "y": 1032,
       "align": "center",
       "line_height": 1.2
     }
@@ -202,7 +203,8 @@
           "size": 22,
           "color": "#3b2a14",
           "y": 142,
-          "line_height": 1.2
+          "line_height": 1.2,
+          "arc": null
         },
         "small-1": {
           "text": "ברוב שבח והודאה להשי״ת",
@@ -246,7 +248,9 @@
           "text": "Friday night, Dec. 11, 2026",
           "color": "#3b2a14",
           "y": 778,
-          "dir": "ltr"
+          "dir": "ltr",
+          "role": "english",
+          "size": 27
         },
         "big-3": {
           "text": "בבית המדרש צאנז קלויזנבורג",
@@ -258,7 +262,8 @@
         "english-2": {
           "font": "David Libre Medium",
           "color": "#3b2a14",
-          "y": 898
+          "y": 898,
+          "size": 28
         },
         "small-6": {
           "text": "בשעה 8:30",
@@ -301,7 +306,8 @@
           "size": 22,
           "color": "#3b2a14",
           "y": 142,
-          "line_height": 1.2
+          "line_height": 1.2,
+          "arc": null
         },
         "small-1": {
           "text": "ברוב שבח והודאה להשי״ת",
@@ -345,7 +351,9 @@
           "text": "Friday night, Dec. 11, 2026",
           "color": "#3b2a14",
           "y": 778,
-          "dir": "ltr"
+          "dir": "ltr",
+          "role": "english",
+          "size": 27
         },
         "big-3": {
           "text": "בבית המדרש צאנז קלויזנבורג",
@@ -357,7 +365,8 @@
         "english-2": {
           "font": "David Libre Medium",
           "color": "#3b2a14",
-          "y": 898
+          "y": 898,
+          "size": 28
         },
         "small-6": {
           "text": "בשעה 8:30",
@@ -400,7 +409,8 @@
           "size": 22,
           "color": "#3b2a14",
           "y": 142,
-          "line_height": 1.2
+          "line_height": 1.2,
+          "arc": null
         },
         "small-1": {
           "text": "ברוב שבח והודאה להשי״ת",
@@ -444,7 +454,9 @@
           "text": "Friday night, Dec. 11, 2026",
           "color": "#3b2a14",
           "y": 778,
-          "dir": "ltr"
+          "dir": "ltr",
+          "role": "english",
+          "size": 27
         },
         "big-3": {
           "text": "בבית המדרש צאנז קלויזנבורג",
@@ -456,7 +468,8 @@
         "english-2": {
           "font": "David Libre Medium",
           "color": "#3b2a14",
-          "y": 898
+          "y": 898,
+          "size": 28
         },
         "small-6": {
           "text": "בשעה 8:30",
@@ -499,7 +512,8 @@
           "size": 22,
           "color": "#3b2a14",
           "y": 142,
-          "line_height": 1.2
+          "line_height": 1.2,
+          "arc": null
         },
         "small-1": {
           "text": "ברוב שבח והודאה להשי״ת",
@@ -543,7 +557,9 @@
           "text": "Friday night, Dec. 11, 2026",
           "color": "#3b2a14",
           "y": 778,
-          "dir": "ltr"
+          "dir": "ltr",
+          "role": "english",
+          "size": 27
         },
         "big-3": {
           "text": "בבית המדרש צאנז קלויזנבורג",
@@ -555,7 +571,8 @@
         "english-2": {
           "font": "David Libre Medium",
           "color": "#3b2a14",
-          "y": 898
+          "y": 898,
+          "size": 28
         },
         "small-6": {
           "text": "בשעה 8:30",
@@ -616,7 +633,8 @@
           "y": 778,
           "color": "#3d3614",
           "text": "Friday night, Dec. 11, 2026",
-          "dir": "ltr"
+          "dir": "ltr",
+          "role": "english"
         },
         "big-3": {
           "size": 50,
@@ -657,7 +675,8 @@
           "font": "David Libre Medium",
           "size": 22,
           "y": 142,
-          "line_height": 1.2
+          "line_height": 1.2,
+          "arc": null
         },
         "small-1": {
           "color": "#3d3614",
@@ -718,7 +737,8 @@
           "size": 22,
           "color": "#3b2a14",
           "y": 142,
-          "line_height": 1.2
+          "line_height": 1.2,
+          "arc": null
         },
         "headline": {
           "text": "שלום זכר",
@@ -743,7 +763,9 @@
           "text": "Friday night, Dec. 11, 2026",
           "color": "#3b2a14",
           "y": 778,
-          "dir": "ltr"
+          "dir": "ltr",
+          "role": "english",
+          "size": 27
         },
         "big-3": {
           "text": "בבית המדרש צאנז קלויזנבורג",
@@ -755,7 +777,8 @@
         "english-2": {
           "font": "David Libre Medium",
           "color": "#3b2a14",
-          "y": 898
+          "y": 898,
+          "size": 28
         },
         "small-6": {
           "text": "בשעה 8:30",
@@ -805,7 +828,8 @@
           "size": 22,
           "color": "#3b2a14",
           "y": 142,
-          "line_height": 1.2
+          "line_height": 1.2,
+          "arc": null
         },
         "small-1": {
           "text": "ברוב שבח והודאה להשי״ת",
@@ -849,12 +873,15 @@
           "text": "Friday night, Dec. 11, 2026",
           "color": "#3b2a14",
           "y": 778,
-          "dir": "ltr"
+          "dir": "ltr",
+          "role": "english",
+          "size": 27
         },
         "english-2": {
           "font": "David Libre Medium",
           "color": "#3b2a14",
-          "y": 898
+          "y": 898,
+          "size": 28
         },
         "small-6": {
           "text": "בשעה 8:30",
@@ -910,7 +937,8 @@
           "size": 22,
           "color": "#3b2a14",
           "y": 142,
-          "line_height": 1.2
+          "line_height": 1.2,
+          "arc": null
         },
         "small-1": {
           "text": "ברוב שבח והודאה להשי״ת",
@@ -955,12 +983,15 @@
           "text": "Friday night, Dec. 11, 2026",
           "color": "#3b2a14",
           "y": 778,
-          "dir": "ltr"
+          "dir": "ltr",
+          "role": "english",
+          "size": 27
         },
         "english-2": {
           "font": "David Libre Medium",
           "color": "#3b2a14",
-          "y": 898
+          "y": 898,
+          "size": 28
         },
         "small-6": {
           "text": "בשעה 8:30",
@@ -1089,7 +1120,8 @@
           "size": 22,
           "color": "#3b2a14",
           "y": 142,
-          "line_height": 1.2
+          "line_height": 1.2,
+          "arc": null
         },
         "small-1": {
           "text": "ברוב שבח והודאה להשי״ת",
@@ -1140,7 +1172,9 @@
           "text": "Friday night, Dec. 11, 2026",
           "color": "#3b2a14",
           "y": 778,
-          "dir": "ltr"
+          "dir": "ltr",
+          "role": "english",
+          "size": 27
         },
         "big-3": {
           "text": "בבית המדרש צאנז קלויזנבורג",
@@ -1152,7 +1186,8 @@
         "english-2": {
           "font": "David Libre Medium",
           "color": "#3b2a14",
-          "y": 898
+          "y": 898,
+          "size": 28
         },
         "small-6": {
           "text": "בשעה 8:30",
@@ -1173,6 +1208,82 @@
           "size": 58,
           "color": "#3b2a14",
           "y": 1082
+        }
+      }
+    },
+    {
+      "id": "P1",
+      "label": "Straight copy of his screenshot (Dec 15)",
+      "note": "The main look of Dec 15: his lines and Lulav, the pasuk on two straight lines, the Hebrew date under the day",
+      "swatch": "#1e3448",
+      "set": {
+        "small-0": {
+          "text": "אודה ד׳ מאד בפי\nובתוך רבים אהללנו",
+          "color": "#7a4e0e",
+          "y": 205,
+          "arc": 0,
+          "line_height": 1.25
+        },
+        "small-1": {
+          "size": 24,
+          "color": "#33404f",
+          "y": 312
+        },
+        "small-2": {
+          "size": 44,
+          "y": 366
+        },
+        "small-3": {
+          "size": 24,
+          "color": "#33404f",
+          "y": 418
+        },
+        "headline": {
+          "size": 120,
+          "y": 562
+        },
+        "small-7": {
+          "size": 34,
+          "y": 462
+        },
+        "big-2": {
+          "size": 46,
+          "y": 714
+        },
+        "small-4": {
+          "size": 24,
+          "color": "#33404f",
+          "y": 660
+        },
+        "english-1": {
+          "text": "ב׳ טבת תשפ״ז",
+          "role": "english",
+          "size": 27,
+          "color": "#33404f",
+          "y": 772
+        },
+        "big-3": {
+          "size": 46,
+          "y": 828
+        },
+        "english-2": {
+          "size": 28,
+          "color": "#7a4e0e",
+          "y": 880
+        },
+        "small-6": {
+          "size": 24,
+          "color": "#33404f",
+          "y": 1062,
+          "line_height": 1.4
+        },
+        "small-5": {
+          "size": 24,
+          "color": "#33404f",
+          "y": 944
+        },
+        "script-1": {
+          "y": 992
         }
       }
     }

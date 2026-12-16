@@ -3,7 +3,7 @@
    GitHub. Every save writes designs/<ID>/design.json + a row per change in changes.md + designs/<ID>/edits/<time>_<WHO>.json
    (before -> after), so Claude learns how Moshe and the designer change things.
    Idea taken (only these parts) from the designer's poster maker. Uses helpers from index.html:
-   renderCanvas, fontFace, familyOf, weightOf, catalog, getTok, getWho, getLogin, REPO_API, b64, toast, esc, $ */
+   renderCanvas, arcRadius, fontFace, familyOf, weightOf, catalog, getTok, getWho, getLogin, REPO_API, b64, toast, esc, $ */
 (function () {
   const EFFECTS = [
     ['flat', 'Plain'], ['foil', 'Gold foil'], ['silver', 'Silver foil'], ['gradient', 'Two-colour gradient'],
@@ -59,6 +59,16 @@
       x.textAlign = L.align === 'right' ? 'right' : 'center';
       x.save();
       if (L.rotate) { x.translate(L.x, L.y); x.rotate(L.rotate * Math.PI / 180); x.translate(-L.x, -L.y); }
+      if (L.arc && rows.length === 1 && !L.gradient) {           // a curved line (index.html arcRadius): letter by letter on the circle
+        const chars = [...rows[0]], ws = chars.map(ch => x.measureText(ch).width), w = ws.reduce((a, b) => a + b, 0);
+        const R = arcRadius(w, +L.arc), sg = Math.sign(+L.arc), base = top + (lh - (asc + des)) / 2 + asc;
+        const ltr = L.dir === 'ltr'; let run = 0; x.textAlign = 'center'; x.fillStyle = L.color;
+        chars.forEach((ch, i) => {
+          const dx = ltr ? run + ws[i] / 2 - w / 2 : w / 2 - run - ws[i] / 2, a = dx / R; run += ws[i];
+          x.save(); x.translate(L.x + R * Math.sin(a), base + sg * R * (1 - Math.cos(a))); x.rotate(sg * a); x.fillText(ch, 0, 0); x.restore();
+        });
+        x.restore(); continue;
+      }
       rows.forEach((t, i) => {
         const base = top + i * lh + (lh - (asc + des)) / 2 + asc;
         let fill = L.color;

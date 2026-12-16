@@ -16,7 +16,7 @@ request really can't be understood.
   - `id` (like `headline`, `name-1`, `big-2`, `small-3`, `english-1`), `role`, `text` (`\n` = new line inside the same block)
   - `font` (a name from `fonts/catalog.json`), `size` (px on a 1080x1440 canvas), `color` (hex)
   - `x`, `y`: the CENTER of the line, in px. Bigger `y` = lower. Bigger `x` = more to the right.
-  - optional: `italic`, `letter_spacing`, `shadow`, `gradient` + `filter` (the gold headline), `dir: "ltr"` for English.
+  - optional: `italic`, `letter_spacing`, `shadow`, `gradient` + `filter` (the gold headline), `dir: "ltr"` for English. `arc: 52` bends a one-line line into an arch (its ends 52 px lower than its middle; a minus number bends it the other way).
   - `ornaments`: the small divider line under the headline (`x`, `y`, `width`, `color`).
   - `status`: `new`, `needs-work` or `approved`. `background`: the scene picture. Don't replace it unless asked.
 - `designs/<ID>/changes.md`: the change log for that design (a table). YOU must add to it.

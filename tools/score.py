@@ -21,6 +21,20 @@ def variants(d):
         for L in c['lines']: L.update(o['set'].get(L['id'], {})); L.update(o['set'].get('*', {}))
         out.append((o['id'], c))
     return out
+BEND = """<script>
+function arcRadius(w, sag) { let lo = 1e-4, hi = Math.PI;
+  for (let i = 0; i < 40; i++) { const t = (lo + hi) / 2; if ((w / t) * (1 - Math.cos(t / 2)) < Math.abs(sag)) lo = t; else hi = t; }
+  return w / ((lo + hi) / 2); }
+const bendAll = () => document.querySelectorAll('[data-arc]').forEach(p => {
+  if (!p.dataset.split) { const t = p.textContent; p.textContent = ''; [...t].forEach(ch => { const s = document.createElement('span');
+    s.textContent = ch; s.style.cssText = 'display:inline-block;white-space:pre'; p.appendChild(s); }); p.dataset.split = 1; }
+  const spans = [...p.children], at = spans.map(s => [s.offsetLeft, s.offsetWidth]);
+  const min = Math.min(...at.map(a => a[0])), max = Math.max(...at.map(a => a[0] + a[1])); if (!(max > min)) return;
+  const sag = +p.dataset.arc, R = arcRadius(max - min, sag), mid = (min + max) / 2, sg = Math.sign(sag);
+  spans.forEach((s, i) => { const dx = at[i][0] + at[i][1] / 2 - mid, a = dx / R;
+    s.style.transform = `translate(${R * Math.sin(a) - dx}px,${sg * R * (1 - Math.cos(a))}px) rotate(${sg * a}rad)`; }); });
+bendAll(); document.fonts.ready.then(bendAll); document.fonts.addEventListener('loadingdone', bendAll);
+</script>"""
 def page(d, only=None):
     fonts = {L['font'] for L in d['lines']}
     css = ''.join(f"@font-face{{font-family:'{f}';src:url('{font_url(f)}')}}" for f in fonts if font_url(f))
@@ -31,9 +45,10 @@ def page(d, only=None):
         st = (f"position:absolute;{pos}font-family:'{L['font']}';"
               f"font-size:{L['size']}px;color:{L['color']};white-space:pre;line-height:{L.get('line_height', 1.2)};direction:{L.get('dir', 'rtl')};"
               f"letter-spacing:{L.get('letter_spacing', 0)}px;visibility:{vis}")
-        h += f"<div data-id='{L['id']}' style=\"{st}\">{html.escape(L['text'])}</div>"
+        arc = f" data-arc='{float(L['arc'])}'" if L.get('arc') and '\n' not in L['text'] else ''   # a curved line, as index.html bendLine
+        h += f"<div data-id='{L['id']}'{arc} style=\"{st}\">{html.escape(L['text'])}</div>"
     bg = f'background:url("file://{R}/{d["background"]}") 0 0/1080px 1440px' if only is None else ''
-    return f"<meta charset=utf-8><style>{css}body{{margin:0}}</style><div id=c style='position:relative;width:1080px;height:1440px;{bg}'>{h}</div>"
+    return f"<meta charset=utf-8><style>{css}body{{margin:0}}</style><div id=c style='position:relative;width:1080px;height:1440px;{bg}'>{h}</div>{BEND}"
 def boxes(pg, d, tmp):
     res = {}
     for L in d['lines']:
