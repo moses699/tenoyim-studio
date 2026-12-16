@@ -1,0 +1,39 @@
+{
+ "id": "SB6",
+ "title": "SB6 Sheva Brachos - card on champagne satin, sage ribbon, eucalyptus (remake of his SB-023)",
+ "status": "new",
+ "category": "sheva-brachos",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/SB6/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/card/sb-023",
+ "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/sb-023-thumb-wm-1780318032809.jpg?width=520&quality=72&resize=contain",
+ "idea": "Split out of SB3 (Moshe Dec 16: designs were mixed in one card). Remake of his SB-023: a white card on champagne satin with a sage ribbon under it and eucalyptus over its corner (holder idea: his SB-001). Shown EMPTY first - Moshe picks which of HIS font setups and which fonts go on it; the 'first try' options are pictures of Claude's own earlier font picks, kept as add-ons.",
+ "ornaments": [],
+ "options": [
+  {
+   "id": "empty-n3",
+   "label": "picture 3 EMPTY - card on satin, ribbon under, eucalyptus over (idea: his SB-001)",
+   "swatch": "#e9dcc8",
+   "background": "designs/SB6/empty_n3.jpg",
+   "set": {}
+  },
+  {
+   "id": "try-n3-P1",
+   "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n3 Noto Serif Black",
+   "swatch": "#999999",
+   "background": "designs/SB6/try_n3_P1.jpg",
+   "set": {}
+  },
+  {
+   "id": "try-n3-P2",
+   "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n3 Frank Ruhl Black",
+   "swatch": "#999999",
+   "background": "designs/SB6/try_n3_P2.jpg",
+   "set": {}
+  }
+ ],
+ "lines": []
+}

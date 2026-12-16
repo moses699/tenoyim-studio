@@ -928,7 +928,7 @@
   },
   {
    "id": "SB3",
-   "title": "SB3 Sheva Brachos (English) - remake of his SB-023: frosted panel, layout from his SB-008",
+   "title": "SB3 Sheva Brachos (English) - frosted panel in a bright hall, layout from his SB-008 (remake of his SB-023)",
    "category": "sheva-brachos"
   },
   {
@@ -940,6 +940,21 @@
    "id": "VN2",
    "title": "VN2 Vach Nacht - The White Marble",
    "category": "its-a-boy"
+  },
+  {
+   "id": "SB4",
+   "title": "SB4 Sheva Brachos - navy velvet, thin gold frame, flowers over 2 corners (remake of his SB-023)",
+   "category": "sheva-brachos"
+  },
+  {
+   "id": "SB5",
+   "title": "SB5 Sheva Brachos - forest green velvet, gold arch frame, blush roses (remake of his SB-023)",
+   "category": "sheva-brachos"
+  },
+  {
+   "id": "SB6",
+   "title": "SB6 Sheva Brachos - card on champagne satin, sage ribbon, eucalyptus (remake of his SB-023)",
+   "category": "sheva-brachos"
   }
  ],
  "categories": [
