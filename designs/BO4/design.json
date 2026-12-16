@@ -19,10 +19,10 @@
       "size": 34,
       "color": "#555616",
       "x": 540,
-      "y": 314,
+      "y": 252,
       "align": "center",
       "line_height": 1.2,
-      "arc": 90
+      "arc": 140
     },
     {
       "id": "small-1",
@@ -32,7 +32,7 @@
       "size": 22,
       "color": "#4f4e33",
       "x": 540,
-      "y": 426,
+      "y": 374,
       "align": "center",
       "line_height": 1.2
     },
@@ -44,7 +44,7 @@
       "size": 28,
       "color": "#555616",
       "x": 540,
-      "y": 466,
+      "y": 417,
       "align": "center",
       "line_height": 1.2
     },
@@ -56,7 +56,7 @@
       "size": 22,
       "color": "#4f4e33",
       "x": 540,
-      "y": 515,
+      "y": 473,
       "align": "center",
       "line_height": 1.2
     },
@@ -68,7 +68,7 @@
       "size": 110,
       "color": "#555616",
       "x": 540,
-      "y": 652,
+      "y": 617,
       "align": "center",
       "line_height": 1.2
     },
@@ -80,7 +80,7 @@
       "size": 26,
       "color": "#555616",
       "x": 540,
-      "y": 558,
+      "y": 520,
       "align": "center",
       "line_height": 1.2
     },
@@ -92,7 +92,7 @@
       "size": 42,
       "color": "#555616",
       "x": 540,
-      "y": 788,
+      "y": 766,
       "align": "center",
       "line_height": 1.2
     },
@@ -104,7 +104,7 @@
       "size": 22,
       "color": "#4f4e33",
       "x": 540,
-      "y": 732,
+      "y": 706,
       "align": "center",
       "line_height": 1.2
     },
@@ -129,7 +129,7 @@
       "size": 42,
       "color": "#555616",
       "x": 540,
-      "y": 858,
+      "y": 839,
       "align": "center",
       "line_height": 1.2
     },
@@ -141,7 +141,7 @@
       "size": 27,
       "color": "#555616",
       "x": 540,
-      "y": 909,
+      "y": 893,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -154,7 +154,7 @@
       "size": 22,
       "color": "#4f4e33",
       "x": 540,
-      "y": 1093,
+      "y": 1095,
       "align": "center",
       "line_height": 1.45
     },
@@ -166,7 +166,7 @@
       "size": 22,
       "color": "#4f4e33",
       "x": 540,
-      "y": 978,
+      "y": 973,
       "align": "center",
       "line_height": 1.2
     },
@@ -178,7 +178,7 @@
       "size": 38,
       "color": "#555616",
       "x": 540,
-      "y": 1033,
+      "y": 1032,
       "align": "center",
       "line_height": 1.2
     }
@@ -1301,7 +1301,8 @@
       "set": {
         "small-0": {
           "color": "#1e3448",
-          "arc": 52
+          "arc": 52,
+          "y": 314
         },
         "small-1": {
           "color": "#3f4d5e",
@@ -1353,6 +1354,54 @@
         "script-1": {
           "color": "#1e3448",
           "y": 1032
+        }
+      }
+    },
+    {
+      "id": "P3",
+      "label": "Olive, first round curve (Dec 16)",
+      "note": "The olive look before the pasuk went up into the arch",
+      "swatch": "#555616",
+      "set": {
+        "small-0": {
+          "y": 314,
+          "arc": 90
+        },
+        "small-1": {
+          "y": 426
+        },
+        "small-2": {
+          "y": 466
+        },
+        "small-3": {
+          "y": 515
+        },
+        "headline": {
+          "y": 652
+        },
+        "small-7": {
+          "y": 558
+        },
+        "big-2": {
+          "y": 788
+        },
+        "small-4": {
+          "y": 732
+        },
+        "big-3": {
+          "y": 858
+        },
+        "english-2": {
+          "y": 909
+        },
+        "small-6": {
+          "y": 1093
+        },
+        "small-5": {
+          "y": 978
+        },
+        "script-1": {
+          "y": 1033
         }
       }
     }

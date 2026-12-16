@@ -4,7 +4,7 @@ not under the prop, no overlaps, fills the card. Writes designs/<ID>/score_machi
 scored by Claude looking at the picture (LOOP.md)."""
 import sys, json, os, copy, html, subprocess, pathlib
 from playwright.sync_api import sync_playwright
-from PIL import Image
+from PIL import Image, ImageChops, ImageFilter
 R = str(pathlib.Path(__file__).resolve().parents[1]); CAT = json.load(open(f'{R}/fonts/catalog.json'))
 # google: fonts load from the web in the studio; here use a local copy of the same font when this machine has one
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from fontpaths import load as _load_fonts
@@ -49,14 +49,27 @@ def page(d, only=None):
         h += f"<div data-id='{L['id']}'{arc} style=\"{st}\">{html.escape(L['text'])}</div>"
     bg = f'background:url("file://{R}/{d["background"]}") 0 0/1080px 1440px' if only is None else ''
     return f"<meta charset=utf-8><style>{css}body{{margin:0}}</style><div id=c style='position:relative;width:1080px;height:1440px;{bg}'>{h}</div>{BEND}"
+MASKS = {}   # the letters of each curved line (line "arc") from the last boxes() call
 def boxes(pg, d, tmp):
-    res = {}
+    res = {}; MASKS.clear()
     for L in d['lines']:
         open(tmp, 'w').write(page(d, L['id'])); pg.goto('file://' + tmp); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(150)
         pg.screenshot(path=tmp + '.png', omit_background=True)
-        bb = Image.open(tmp + '.png').getchannel('A').point(lambda a: 255 if a > 90 else 0).getbbox()
+        a = Image.open(tmp + '.png').getchannel('A').point(lambda a: 255 if a > 90 else 0); bb = a.getbbox()
         if bb: res[L['id']] = bb
+        if bb and L.get('arc'): MASKS[L['id']] = a
     return res
+def touches(i, A, j=None, C=None, pad=0):
+    """does line i (box A) touch box C (another line j, or a prop box) within pad px? A curved line is checked letter by
+    letter: the empty corners of its box (inside the bow, past its ends) may hold other lines or props (Yaakov Dec 16, BO4)"""
+    if not (A[0] < C[2] + pad and C[0] < A[2] + pad and A[1] < C[3] + pad and C[1] < A[3] + pad): return False
+    mi, mj = MASKS.get(i), MASKS.get(j)
+    if mi is None and mj is None: return True
+    if mi is not None and mj is not None:
+        return ImageChops.multiply(mi.filter(ImageFilter.MaxFilter(2 * pad + 1)) if pad else mi, mj).getbbox() is not None
+    m, R = (mi, C) if mi is not None else (mj, A)
+    box = (max(0, R[0] - pad), max(0, R[1] - pad), min(m.width, R[2] + pad), min(m.height, R[3] + pad))
+    return box[0] < box[2] and box[1] < box[3] and m.crop(box).getbbox() is not None
 def score(ID, pg):
     d = json.load(open(f'{R}/designs/{ID}/design.json')); tmp = f'/tmp/_score_{ID}.html'
     pts, lost = {}, []
@@ -84,11 +97,11 @@ def score(ID, pg):
             for i, (l, t, r, bt) in b.items():
                 if s[0] == 'rect' and not (s[1] <= l and r <= s[3] and s[2] <= t and bt <= s[4]): ins += 1; lost.append(f'{name}: {i} outside the card')
                 for (a, bb, c, e) in lay['block']:
-                    if l < c and a < r and t < e and bb < bt: ins += 1; lost.append(f'{name}: {i} under the prop')
+                    if touches(i, (l, t, r, bt), None, (a, bb, c, e)): ins += 1; lost.append(f'{name}: {i} under the prop')
         items = sorted(b.items(), key=lambda kv: kv[1][1])
         for k, (i, A) in enumerate(items):
             for j, C in items[k + 1:]:
-                if A[0] < C[2] + 6 and C[0] < A[2] + 6 and A[1] < C[3] + 6 and C[1] < A[3] + 6: ovl += 1; lost.append(f'{name}: overlap {i} / {j}')
+                if touches(i, A, j, C, 6): ovl += 1; lost.append(f'{name}: overlap {i} / {j}')
         if lay and lay['shape'][0] == 'rect' and items:
             H = lay['shape'][4] - lay['shape'][2]; span = (items[-1][1][3] - items[0][1][1]) / H
             gaps = [items[k + 1][1][1] - items[k][1][3] for k in range(len(items) - 1)]; g = max(gaps) / H if gaps else 0
