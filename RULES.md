@@ -825,3 +825,11 @@ L151 (Dec 13, Moshe: "Every time I ask you to make a change, don't delete, just 
   of them."): a requested change is an ADD-ON, never a replacement. Keep every earlier version (pictures, layouts, font mixes,
   colours) and show the new one next to them; on the studio the new look goes in as an extra option or a new numbered version,
   and the old ones stay (see also keep_old_bg and "nothing removed" on B25/B27).
+L152 (Dec 15, Moshe on the SB-023 remake): (1) WORDS: a picture has two parts - the BACKGROUND (the room or scene behind) and
+  the HOLDER (what the words sit on: panel, card, frame, banner, stone...). (2) The remake plan is said to Moshe BEFORE any work,
+  "from which to what": which of his cards gives the background/holder idea, which of HIS font SETUPS (layout, line order,
+  sizes, spacing - always one of his, never ours) and which of our fonts (fontmatch), then wait for his OK. (3) Our holders were
+  "too square and too traditional": a plain rectangle with a gold edge is not enough. Study his holders (rulebooks/06d) and give
+  each option a real shape or way of standing - die-cut silhouette on a stand, hanging banner, arch sign on an easel with a
+  flower spray, a layered panel - like his SB-023 dark layer behind the white panel that makes it stand out. Several different
+  holder concepts per design, the rooms may stay.
