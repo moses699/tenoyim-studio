@@ -1,0 +1,108 @@
+{
+ "id": "SB3",
+ "title": "SB3 Sheva Brachos - remake of his SB-023 (empty pictures, Moshe picks the fonts)",
+ "status": "new",
+ "category": "sheva-brachos",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/SB3/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/card/sb-023",
+ "idea": "Remake of his SB-023 (L152/L153): background + holder in his ways - 1 a see-through frosted panel with flowers behind and a table in front (his SB-021), 2 navy velvet with a thin gold frame and flowers over 2 corners (his SB-014), 2B our own forest-green velvet with a gold arch frame and one cluster of blush roses at the bottom, 3 a card on champagne satin with a sage ribbon under and eucalyptus over (his SB-001). The pictures are shown EMPTY first: Moshe picks which of HIS font setups and which of our fonts go on each (Dec 15). The 'first try' options are pictures of Claude's own font picks, kept as add-ons.",
+ "ornaments": [],
+ "options": [
+  {
+   "id": "empty-n1",
+   "label": "picture 1 EMPTY - frosted panel, flowers behind, table in front (idea: his SB-021)",
+   "swatch": "#f3e6dc",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {}
+  },
+  {
+   "id": "empty-n2",
+   "label": "picture 2 EMPTY - navy velvet, thin gold frame, flowers in 2 corners (idea: his SB-014)",
+   "swatch": "#1c2640",
+   "background": "designs/SB3/empty_n2.jpg",
+   "set": {}
+  },
+  {
+   "id": "empty-n2b",
+   "label": "picture 2B EMPTY - forest green velvet, gold arch frame, roses at the bottom",
+   "swatch": "#1f3a2c",
+   "background": "designs/SB3/empty_n2b.jpg",
+   "set": {}
+  },
+  {
+   "id": "empty-n3",
+   "label": "picture 3 EMPTY - card on satin, ribbon under, eucalyptus over (idea: his SB-001)",
+   "swatch": "#e9dcc8",
+   "background": "designs/SB3/empty_n3.jpg",
+   "set": {}
+  },
+  {
+   "id": "try-n1-P1",
+   "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n1 Rubik",
+   "swatch": "#999999",
+   "background": "designs/SB3/try_n1_P1.jpg",
+   "set": {}
+  },
+  {
+   "id": "try-n1-P2",
+   "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n1 Assistant",
+   "swatch": "#999999",
+   "background": "designs/SB3/try_n1_P2.jpg",
+   "set": {}
+  },
+  {
+   "id": "try-n1-P3",
+   "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n1 IBM Plex",
+   "swatch": "#999999",
+   "background": "designs/SB3/try_n1_P3.jpg",
+   "set": {}
+  },
+  {
+   "id": "try-n2-P1",
+   "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n2 Keter YG",
+   "swatch": "#999999",
+   "background": "designs/SB3/try_n2_P1.jpg",
+   "set": {}
+  },
+  {
+   "id": "try-n2-P2",
+   "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n2 Bona Nova",
+   "swatch": "#999999",
+   "background": "designs/SB3/try_n2_P2.jpg",
+   "set": {}
+  },
+  {
+   "id": "try-n2b-P1",
+   "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n2b Keter YG",
+   "swatch": "#999999",
+   "background": "designs/SB3/try_n2b_P1.jpg",
+   "set": {}
+  },
+  {
+   "id": "try-n2b-P2",
+   "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n2b Bona Nova",
+   "swatch": "#999999",
+   "background": "designs/SB3/try_n2b_P2.jpg",
+   "set": {}
+  },
+  {
+   "id": "try-n3-P1",
+   "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n3 Noto Serif Black",
+   "swatch": "#999999",
+   "background": "designs/SB3/try_n3_P1.jpg",
+   "set": {}
+  },
+  {
+   "id": "try-n3-P2",
+   "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n3 Frank Ruhl Black",
+   "swatch": "#999999",
+   "background": "designs/SB3/try_n3_P2.jpg",
+   "set": {}
+  }
+ ],
+ "lines": []
+}
