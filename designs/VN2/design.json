@@ -1,0 +1,201 @@
+{
+  "id": "VN2",
+  "title": "VN2 Vach Nacht - The White Marble",
+  "status": "new",
+  "category": "its-a-boy",
+  "kind": "scene",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/VN2/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/vn-114",
+  "idea": "THE WHITE MARBLE (Vach Nacht, the night before the bris). A cream torn-edge paper on white marble; a mug of beer comes in from the right edge and a few pistachios sit at the lower left (no arbes - those belong to a Shalom Zachar). HIS-LAYOUT REMAKE (L136, L149): the text layout and line order follow his vn-114 - four short opening lines, the big word on two lines, the day and the place in the display font, the address, the hour, the name on two lines, then the two small lines; the picture is our own idea (background inspiration: his vn-098, a beer bottle in ice - ours is a different set-up). Words are our own, not his nusach (Moshe, Dec 16: \"have to change wording its a copy from him\"; \"lets pic a diffrenet font and do the same thing diffrenet layout of words that make sense\"). Our fonts: Lulav CLM for his pen-style display font (big word, day, place, name), Heebo Medium for the small lines, David Libre Medium for the address. Colour from the beer: amber big word and name, dark brown for the rest. This is sample 1A of the Vach Nacht samples; Moshe, Dec 16: \"Post 1A\". The picture is a soft preview (480 px enlarged) until a sharp one is made.",
+  "ornaments": [
+    {
+      "type": "divider",
+      "x": 468,
+      "y": 925,
+      "width": 220,
+      "color": "#8a4a0c"
+    }
+  ],
+  "lines": [
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בהודאה להשי״ת על כל טובותיו",
+      "font": "Heebo Medium",
+      "size": 25,
+      "color": "#3b2412",
+      "x": 468,
+      "y": 198,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "אשר זיכני בהולדת בני שיחי׳ למזל טוב",
+      "font": "Heebo Medium",
+      "size": 25,
+      "color": "#3b2412",
+      "x": 468,
+      "y": 234,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "אתכבד להזמין את קרובי ידידי ומכירי",
+      "font": "Heebo Medium",
+      "size": 25,
+      "color": "#3b2412",
+      "x": 468,
+      "y": 270,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "לבוא ולשמוח עמי בשמחת",
+      "font": "Heebo Medium",
+      "size": 25,
+      "color": "#3b2412",
+      "x": 468,
+      "y": 306,
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "וואך\nנאכט",
+      "font": "Lulav CLM",
+      "size": 176,
+      "color": "#8a4a0c",
+      "x": 468,
+      "y": 490,
+      "line_height": 0.84
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "Lulav CLM",
+      "size": 58,
+      "color": "#3b2412",
+      "x": 468,
+      "y": 712,
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "בביתי",
+      "font": "Lulav CLM",
+      "size": 58,
+      "color": "#3b2412",
+      "x": 468,
+      "y": 780,
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1315 46th Street",
+      "font": "David Libre Medium",
+      "size": 29,
+      "color": "#3b2412",
+      "x": 468,
+      "y": 834,
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "משעה 8:30 בערב",
+      "font": "Heebo Medium",
+      "size": 27,
+      "color": "#3b2412",
+      "x": 468,
+      "y": 878,
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "name",
+      "text": "אברהם יהושע",
+      "font": "Lulav CLM",
+      "size": 70,
+      "color": "#8a4a0c",
+      "x": 468,
+      "y": 986,
+      "line_height": 1.2
+    },
+    {
+      "id": "name-2",
+      "role": "name",
+      "text": "ראזענבערג",
+      "font": "Lulav CLM",
+      "size": 70,
+      "color": "#8a4a0c",
+      "x": 468,
+      "y": 1060,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "בן מו״ה נפתלי הירצקא הי״ו",
+      "font": "Heebo Medium",
+      "size": 24,
+      "color": "#3b2412",
+      "x": 468,
+      "y": 1128,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "חתן מו״ה יעקב יוסף גרינפעלד הי״ו",
+      "font": "Heebo Medium",
+      "size": 24,
+      "color": "#3b2412",
+      "x": 468,
+      "y": 1162,
+      "line_height": 1.2
+    }
+  ],
+  "options": [],
+  "layout": {
+    "shape": [
+      "rect",
+      100,
+      100,
+      835,
+      1280
+    ],
+    "block": [
+      [
+        830,
+        180,
+        1080,
+        760
+      ],
+      [
+        0,
+        1050,
+        110,
+        1180
+      ],
+      [
+        0,
+        1180,
+        320,
+        1400
+      ]
+    ],
+    "cx": 468
+  },
+  "made_by": "[CLAUDE-PC]"
+}
