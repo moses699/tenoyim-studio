@@ -833,3 +833,10 @@ L152 (Dec 15, Moshe on the SB-023 remake): (1) WORDS: a picture has two parts - 
   each option a real shape or way of standing - die-cut silhouette on a stand, hanging banner, arch sign on an easel with a
   flower spray, a layered panel - like his SB-023 dark layer behind the white panel that makes it stand out. Several different
   holder concepts per design, the rooms may stay.
+L153 (Dec 15, Moshe: "look at all his cards percentage wise, how tall it goes"; measured on 18 of his sheva brachos cards on a
+  10% grid): his HOLDER is usually about 65% of the picture width (x ~17-83%) and about 75% of its height (y ~12-88%), so the
+  background shows clearly above and below (SB-021 15-84 x 13-90, SB-023 17-83 x 10-87, SB-009/010 18-80 x 12-88, SB-001
+  20-80 x 18-87); only frames that ARE the decoration go near-full (SB-006, SB-011, SB-014, SB-025) and die-cut cards may bleed
+  (SB-012/013). Ours were 72% x 88% - too big. And his holder BLENDS with what is behind it (cream on cream, white on white roses,
+  a frosted panel in a bright pale hall): ask for a lighter, softer, high-key room and an ivory holder close to the room's tones,
+  not a bright white board on a dark room.
