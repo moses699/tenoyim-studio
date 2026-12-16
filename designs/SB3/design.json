@@ -1,108 +1,2487 @@
 {
  "id": "SB3",
- "title": "SB3 Sheva Brachos - remake of his SB-023 (empty pictures, Moshe picks the fonts)",
+ "title": "SB3 Sheva Brachos (English) - remake of his SB-023: frosted panel, layout from his SB-008",
  "status": "new",
  "category": "sheva-brachos",
  "size": [
   1080,
   1440
  ],
- "background": "designs/SB3/background.jpg",
+ "background": "designs/SB3/empty_n1.jpg",
  "competitor_link": "https://ihopetoseeyou.com/card/sb-023",
- "idea": "Remake of his SB-023 (L152/L153): background + holder in his ways - 1 a see-through frosted panel with flowers behind and a table in front (his SB-021), 2 navy velvet with a thin gold frame and flowers over 2 corners (his SB-014), 2B our own forest-green velvet with a gold arch frame and one cluster of blush roses at the bottom, 3 a card on champagne satin with a sage ribbon under and eucalyptus over (his SB-001). The pictures are shown EMPTY first: Moshe picks which of HIS font setups and which of our fonts go on each (Dec 15). The 'first try' options are pictures of Claude's own font picks, kept as add-ons.",
+ "idea": "Remake of his SB-023 (L152/L153): background + holder in his ways - 1 a see-through frosted panel with flowers behind and a table in front (his SB-021), 2 navy velvet with a thin gold frame and flowers over 2 corners (his SB-014), 2B our own forest-green velvet with a gold arch frame and one cluster of blush roses at the bottom, 3 a card on champagne satin with a sage ribbon under and eucalyptus over (his SB-001). The pictures are shown EMPTY first: Moshe picks which of HIS font setups and which of our fonts go on each (Dec 15). The 'first try' options are pictures of Claude's own font picks, kept as add-ons. Dec 15: picture 1 (frosted panel) set in ENGLISH with the LAYOUT of his SB-008 (Moshe's pick), first in his SB-013 font style (Assistant), then in fonts Claude chose at Moshe's word ('find a font that is nice'): Cormorant SC, Playfair Display, Bodoni Moda, Marcellus; colours from the picture: wine-rose, then antique gold + sage, sage + taupe, dusty rose + warm grey (Moshe: 'too strong ... a different colour'). Empty pictures and first tries kept as options (text hidden on them).",
  "ornaments": [],
  "options": [
+  {
+   "id": "en-F1C1",
+   "label": "picture 1 F1 Cormorant SC + Cormorant italic - antique gold + sage",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#6b4f22",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 287,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 321,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Cormorant SC Bold",
+     "size": 158,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 458,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Cormorant SC Bold",
+     "size": 158,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 592,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 719,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Cormorant SC Bold",
+     "size": 34,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 757,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 850,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Cormorant Garamond Italic",
+     "size": 32,
+     "color": "#46533f",
+     "x": 535,
+     "y": 895,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 932,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 1021,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Cormorant Garamond Italic",
+     "size": 29,
+     "color": "#46533f",
+     "x": 535,
+     "y": 1065,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F1C2",
+   "label": "picture 1 F1 Cormorant SC + Cormorant italic - sage green + taupe",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#4f6047",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 287,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 321,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Cormorant SC Bold",
+     "size": 158,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 458,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Cormorant SC Bold",
+     "size": 158,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 592,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 719,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Cormorant SC Bold",
+     "size": 34,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 757,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 850,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Cormorant Garamond Italic",
+     "size": 32,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 895,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 932,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 1021,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Cormorant Garamond Italic",
+     "size": 29,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 1065,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F1C3",
+   "label": "picture 1 F1 Cormorant SC + Cormorant italic - dusty rose + warm grey",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#7d434c",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 287,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 321,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Cormorant SC Bold",
+     "size": 158,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 458,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Cormorant SC Bold",
+     "size": 158,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 592,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 719,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Cormorant SC Bold",
+     "size": 34,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 757,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 850,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Cormorant Garamond Italic",
+     "size": 32,
+     "color": "#55504c",
+     "x": 535,
+     "y": 895,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 932,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 1021,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Cormorant Garamond Italic",
+     "size": 29,
+     "color": "#55504c",
+     "x": 535,
+     "y": 1065,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F2C1",
+   "label": "picture 1 F2 Playfair Display + Montserrat - antique gold + sage",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#6b4f22",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 287,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 321,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Playfair Display Regular",
+     "size": 158,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 453,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Playfair Display Regular",
+     "size": 158,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 599,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 731,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Playfair Display SC Bold",
+     "size": 34,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 769,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 859,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Montserrat Regular",
+     "size": 32,
+     "color": "#46533f",
+     "x": 535,
+     "y": 904,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 941,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 1026,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Montserrat Regular",
+     "size": 29,
+     "color": "#46533f",
+     "x": 535,
+     "y": 1069,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F2C2",
+   "label": "picture 1 F2 Playfair Display + Montserrat - sage green + taupe",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#4f6047",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 287,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 321,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Playfair Display Regular",
+     "size": 158,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 453,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Playfair Display Regular",
+     "size": 158,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 599,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 731,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Playfair Display SC Bold",
+     "size": 34,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 769,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 859,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Montserrat Regular",
+     "size": 32,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 904,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 941,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 1026,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Montserrat Regular",
+     "size": 29,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 1069,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F2C3",
+   "label": "picture 1 F2 Playfair Display + Montserrat - dusty rose + warm grey",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#7d434c",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 287,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 321,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Playfair Display Regular",
+     "size": 158,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 453,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Playfair Display Regular",
+     "size": 158,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 599,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 731,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Playfair Display SC Bold",
+     "size": 34,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 769,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 859,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Montserrat Regular",
+     "size": 32,
+     "color": "#55504c",
+     "x": 535,
+     "y": 904,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 941,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 1026,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Montserrat Regular",
+     "size": 29,
+     "color": "#55504c",
+     "x": 535,
+     "y": 1069,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F3C1",
+   "label": "picture 1 F3 Bodoni Moda + Tenor Sans - antique gold + sage",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#6b4f22",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 287,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 321,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Bodoni Moda Regular",
+     "size": 158,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 453,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Bodoni Moda Regular",
+     "size": 158,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 599,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 731,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Bodoni Moda Bold",
+     "size": 34,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 769,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 859,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Tenor Sans",
+     "size": 32,
+     "color": "#46533f",
+     "x": 535,
+     "y": 904,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#46533f",
+     "x": 535,
+     "y": 941,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 1026,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Tenor Sans",
+     "size": 29,
+     "color": "#46533f",
+     "x": 535,
+     "y": 1069,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#6b4f22",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F3C2",
+   "label": "picture 1 F3 Bodoni Moda + Tenor Sans - sage green + taupe",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#4f6047",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 287,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 321,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Bodoni Moda Regular",
+     "size": 158,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 453,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Bodoni Moda Regular",
+     "size": 158,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 599,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 731,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Bodoni Moda Bold",
+     "size": 34,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 769,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 859,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Tenor Sans",
+     "size": 32,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 904,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 941,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 1026,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Tenor Sans",
+     "size": 29,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 1069,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#4f6047",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F3C3",
+   "label": "picture 1 F3 Bodoni Moda + Tenor Sans - dusty rose + warm grey",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#7d434c",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 287,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 321,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Bodoni Moda Regular",
+     "size": 158,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 453,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Bodoni Moda Regular",
+     "size": 158,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 599,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 731,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Bodoni Moda Bold",
+     "size": 34,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 769,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 859,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Tenor Sans",
+     "size": 32,
+     "color": "#55504c",
+     "x": 535,
+     "y": 904,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#55504c",
+     "x": 535,
+     "y": 941,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 1026,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Tenor Sans",
+     "size": 29,
+     "color": "#55504c",
+     "x": 535,
+     "y": 1069,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#7d434c",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F1W",
+   "label": "picture 1 F1 Cormorant SC + Cormorant italic - wine-rose + taupe",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#7a2e3f",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 287,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 321,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Cormorant SC Bold",
+     "size": 158,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 458,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Cormorant SC Bold",
+     "size": 158,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 592,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 719,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Cormorant SC Bold",
+     "size": 34,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 757,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 850,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Cormorant Garamond Italic",
+     "size": 32,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 895,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Cormorant Garamond Italic",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 932,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1021,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Cormorant Garamond Italic",
+     "size": 29,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 1065,
+     "italic": true,
+     "dir": "ltr",
+     "role": "small"
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Cormorant SC Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F2W",
+   "label": "picture 1 F2 Playfair Display + Montserrat - wine-rose + taupe",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#7a2e3f",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 287,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 321,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Playfair Display Regular",
+     "size": 158,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 453,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Playfair Display Regular",
+     "size": 158,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 599,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 731,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Playfair Display SC Bold",
+     "size": 34,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 769,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 859,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Montserrat Regular",
+     "size": 32,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 904,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Montserrat Regular",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 941,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1026,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Montserrat Regular",
+     "size": 29,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 1069,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Playfair Display SC Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F3W",
+   "label": "picture 1 F3 Bodoni Moda + Tenor Sans - wine-rose + taupe",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#7a2e3f",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 287,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 321,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Bodoni Moda Regular",
+     "size": 158,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 453,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Bodoni Moda Regular",
+     "size": 158,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 599,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 731,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Bodoni Moda Bold",
+     "size": 34,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 769,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 859,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Tenor Sans",
+     "size": 32,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 904,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Tenor Sans",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 941,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1026,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Tenor Sans",
+     "size": 29,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 1069,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Bodoni Moda Bold",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-F4W",
+   "label": "picture 1 F4 Marcellus SC + Marcellus - wine-rose + taupe",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#7a2e3f",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Marcellus",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 287,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Marcellus",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 321,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "headline-1": {
+     "text": "Sheva",
+     "font": "Marcellus SC",
+     "size": 158,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 456,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "Brachos",
+     "font": "Marcellus SC",
+     "size": 158,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 594,
+     "line_height": 0.92,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Marcellus",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 722,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Marcellus SC",
+     "size": 34,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 761,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Marcellus SC",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 853,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Marcellus",
+     "size": 32,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 898,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Marcellus",
+     "size": 27,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 935,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Marcellus SC",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1023,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Marcellus",
+     "size": 29,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 1066,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Marcellus SC",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1155,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Marcellus SC",
+     "size": 40,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1205,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "en-A0",
+   "label": "picture 1 Assistant SemiBold + Light (his SB-013 font match) - wine-rose + taupe",
+   "note": "English, layout from HIS SB-008",
+   "swatch": "#7a2e3f",
+   "background": "designs/SB3/empty_n1.jpg",
+   "set": {
+    "small-1": {
+     "text": "With thanks to Hashem",
+     "font": "Assistant Light",
+     "size": 25,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 276,
+     "line_height": 1.2,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-2": {
+     "text": "we joyfully invite you to the",
+     "font": "Assistant Light",
+     "size": 25,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 304,
+     "line_height": 1.2,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "headline-1": {
+     "text": "SHEVA",
+     "font": "Assistant SemiBold",
+     "size": 158,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 450,
+     "line_height": 0.9,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "headline": {
+     "text": "BRACHOS",
+     "font": "Assistant SemiBold",
+     "size": 158,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 568,
+     "line_height": 0.9,
+     "dir": "ltr",
+     "role": "headline",
+     "italic": false
+    },
+    "small-3": {
+     "text": "in honour of our dear children",
+     "font": "Assistant Light",
+     "size": 25,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 721,
+     "line_height": 1.2,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-1": {
+     "text": "SHMUEL & SARA RIVKA GROSS",
+     "font": "Assistant SemiBold",
+     "size": 34,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 751,
+     "line_height": 1.2,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "big-1": {
+     "text": "MONDAY EVENING",
+     "font": "Assistant SemiBold",
+     "size": 38,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 859,
+     "line_height": 1.2,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-4": {
+     "text": "December 21st",
+     "font": "Assistant Light",
+     "size": 30,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 894,
+     "line_height": 1.2,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "small-5": {
+     "text": "At 8:00 in the evening",
+     "font": "Assistant Light",
+     "size": 25,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 924,
+     "line_height": 1.2,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "big-2": {
+     "text": "ATERES CHAYA HALL",
+     "font": "Assistant SemiBold",
+     "size": 38,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1035,
+     "line_height": 1.2,
+     "dir": "ltr",
+     "role": "big",
+     "italic": false
+    },
+    "small-6": {
+     "text": "1365 39th Street, Brooklyn NY",
+     "font": "Assistant Light",
+     "size": 28,
+     "color": "#5c4b46",
+     "x": 535,
+     "y": 1069,
+     "line_height": 1.2,
+     "dir": "ltr",
+     "role": "small",
+     "italic": false
+    },
+    "name-2": {
+     "text": "AHARON MOSHE HIRSCHFELD",
+     "font": "Assistant SemiBold",
+     "size": 38,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1180,
+     "line_height": 1.2,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    },
+    "name-3": {
+     "text": "& FAMILY",
+     "font": "Assistant SemiBold",
+     "size": 38,
+     "color": "#7a2e3f",
+     "x": 535,
+     "y": 1216,
+     "line_height": 1.2,
+     "dir": "ltr",
+     "role": "name",
+     "italic": false
+    }
+   }
+  },
   {
    "id": "empty-n1",
    "label": "picture 1 EMPTY - frosted panel, flowers behind, table in front (idea: his SB-021)",
    "swatch": "#f3e6dc",
    "background": "designs/SB3/empty_n1.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "empty-n2",
    "label": "picture 2 EMPTY - navy velvet, thin gold frame, flowers in 2 corners (idea: his SB-014)",
    "swatch": "#1c2640",
    "background": "designs/SB3/empty_n2.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "empty-n2b",
    "label": "picture 2B EMPTY - forest green velvet, gold arch frame, roses at the bottom",
    "swatch": "#1f3a2c",
    "background": "designs/SB3/empty_n2b.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "empty-n3",
    "label": "picture 3 EMPTY - card on satin, ribbon under, eucalyptus over (idea: his SB-001)",
    "swatch": "#e9dcc8",
    "background": "designs/SB3/empty_n3.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "try-n1-P1",
    "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n1 Rubik",
    "swatch": "#999999",
    "background": "designs/SB3/try_n1_P1.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "try-n1-P2",
    "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n1 Assistant",
    "swatch": "#999999",
    "background": "designs/SB3/try_n1_P2.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "try-n1-P3",
    "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n1 IBM Plex",
    "swatch": "#999999",
    "background": "designs/SB3/try_n1_P3.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "try-n2-P1",
    "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n2 Keter YG",
    "swatch": "#999999",
    "background": "designs/SB3/try_n2_P1.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "try-n2-P2",
    "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n2 Bona Nova",
    "swatch": "#999999",
    "background": "designs/SB3/try_n2_P2.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "try-n2b-P1",
    "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n2b Keter YG",
    "swatch": "#999999",
    "background": "designs/SB3/try_n2b_P1.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "try-n2b-P2",
    "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n2b Bona Nova",
    "swatch": "#999999",
    "background": "designs/SB3/try_n2b_P2.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "try-n3-P1",
    "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n3 Noto Serif Black",
    "swatch": "#999999",
    "background": "designs/SB3/try_n3_P1.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "try-n3-P2",
    "label": "first try (Claude picked the fonts - waiting for Moshe's pick): n3 Frank Ruhl Black",
    "swatch": "#999999",
    "background": "designs/SB3/try_n3_P2.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   }
  ],
- "lines": []
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "With thanks to Hashem",
+   "font": "Cormorant Garamond Italic",
+   "size": 27,
+   "color": "#46533f",
+   "x": 535,
+   "y": 287,
+   "dir": "ltr",
+   "italic": true
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "we joyfully invite you to the",
+   "font": "Cormorant Garamond Italic",
+   "size": 27,
+   "color": "#46533f",
+   "x": 535,
+   "y": 321,
+   "dir": "ltr",
+   "italic": true
+  },
+  {
+   "id": "headline-1",
+   "role": "headline",
+   "text": "Sheva",
+   "font": "Cormorant SC Bold",
+   "size": 158,
+   "color": "#6b4f22",
+   "x": 535,
+   "y": 458,
+   "dir": "ltr",
+   "line_height": 0.92,
+   "italic": false
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "Brachos",
+   "font": "Cormorant SC Bold",
+   "size": 158,
+   "color": "#6b4f22",
+   "x": 535,
+   "y": 592,
+   "dir": "ltr",
+   "line_height": 0.92,
+   "italic": false
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "in honour of our dear children",
+   "font": "Cormorant Garamond Italic",
+   "size": 27,
+   "color": "#46533f",
+   "x": 535,
+   "y": 719,
+   "dir": "ltr",
+   "italic": true
+  },
+  {
+   "id": "name-1",
+   "role": "name",
+   "text": "SHMUEL & SARA RIVKA GROSS",
+   "font": "Cormorant SC Bold",
+   "size": 34,
+   "color": "#6b4f22",
+   "x": 535,
+   "y": 757,
+   "dir": "ltr",
+   "italic": false
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "MONDAY EVENING",
+   "font": "Cormorant SC Bold",
+   "size": 40,
+   "color": "#6b4f22",
+   "x": 535,
+   "y": 850,
+   "dir": "ltr",
+   "italic": false
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "December 21st",
+   "font": "Cormorant Garamond Italic",
+   "size": 32,
+   "color": "#46533f",
+   "x": 535,
+   "y": 895,
+   "dir": "ltr",
+   "italic": true
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "At 8:00 in the evening",
+   "font": "Cormorant Garamond Italic",
+   "size": 27,
+   "color": "#46533f",
+   "x": 535,
+   "y": 932,
+   "dir": "ltr",
+   "italic": true
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "ATERES CHAYA HALL",
+   "font": "Cormorant SC Bold",
+   "size": 40,
+   "color": "#6b4f22",
+   "x": 535,
+   "y": 1021,
+   "dir": "ltr",
+   "italic": false
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "1365 39th Street, Brooklyn NY",
+   "font": "Cormorant Garamond Italic",
+   "size": 29,
+   "color": "#46533f",
+   "x": 535,
+   "y": 1065,
+   "dir": "ltr",
+   "italic": true
+  },
+  {
+   "id": "name-2",
+   "role": "name",
+   "text": "AHARON MOSHE HIRSCHFELD",
+   "font": "Cormorant SC Bold",
+   "size": 40,
+   "color": "#6b4f22",
+   "x": 535,
+   "y": 1155,
+   "dir": "ltr",
+   "italic": false
+  },
+  {
+   "id": "name-3",
+   "role": "name",
+   "text": "& FAMILY",
+   "font": "Cormorant SC Bold",
+   "size": 40,
+   "color": "#6b4f22",
+   "x": 535,
+   "y": 1205,
+   "dir": "ltr",
+   "italic": false
+  }
+ ],
+ "language": "en"
 }
