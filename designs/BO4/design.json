@@ -17,12 +17,12 @@
       "text": "אודה ד׳ מאד בפי ובתוך רבים אהללנו",
       "font": "Lulav CLM",
       "size": 34,
-      "color": "#1e3448",
+      "color": "#555616",
       "x": 540,
       "y": 314,
       "align": "center",
       "line_height": 1.2,
-      "arc": 52
+      "arc": 90
     },
     {
       "id": "small-1",
@@ -30,9 +30,9 @@
       "text": "ברוב שבח והודאה להשי״ת על כל הטוב אשר גמלנו",
       "font": "David Libre Medium",
       "size": 22,
-      "color": "#3f4d5e",
+      "color": "#4f4e33",
       "x": 540,
-      "y": 391,
+      "y": 426,
       "align": "center",
       "line_height": 1.2
     },
@@ -42,9 +42,9 @@
       "text": "בהולדת בננו נ״י",
       "font": "Lulav CLM",
       "size": 28,
-      "color": "#1e3448",
+      "color": "#555616",
       "x": 540,
-      "y": 433,
+      "y": 466,
       "align": "center",
       "line_height": 1.2
     },
@@ -54,9 +54,9 @@
       "text": "הננו בזה להזמין את כל קרובינו ומכירינו שיחיו",
       "font": "David Libre Medium",
       "size": 22,
-      "color": "#3f4d5e",
+      "color": "#4f4e33",
       "x": 540,
-      "y": 487,
+      "y": 515,
       "align": "center",
       "line_height": 1.2
     },
@@ -66,9 +66,9 @@
       "text": "השלום זכר",
       "font": "Lulav CLM",
       "size": 110,
-      "color": "#1e3448",
+      "color": "#555616",
       "x": 540,
-      "y": 628,
+      "y": 652,
       "align": "center",
       "line_height": 1.2
     },
@@ -78,9 +78,9 @@
       "text": "לשמחת",
       "font": "Lulav CLM",
       "size": 26,
-      "color": "#1e3448",
+      "color": "#555616",
       "x": 540,
-      "y": 532,
+      "y": 558,
       "align": "center",
       "line_height": 1.2
     },
@@ -90,9 +90,9 @@
       "text": "בליל שב״ק פרשת מקץ",
       "font": "Lulav CLM",
       "size": 42,
-      "color": "#1e3448",
+      "color": "#555616",
       "x": 540,
-      "y": 773,
+      "y": 788,
       "align": "center",
       "line_height": 1.2
     },
@@ -102,9 +102,9 @@
       "text": "שתתקיים אי״ה",
       "font": "David Libre Medium",
       "size": 22,
-      "color": "#3f4d5e",
+      "color": "#4f4e33",
       "x": 540,
-      "y": 714,
+      "y": 732,
       "align": "center",
       "line_height": 1.2
     },
@@ -114,7 +114,7 @@
       "text": "בס״ד",
       "font": "David Libre Medium",
       "size": 22,
-      "color": "#3f4d5e",
+      "color": "#4f4e33",
       "x": 540,
       "y": 170,
       "align": "center",
@@ -127,9 +127,9 @@
       "text": "בביהמ״ד צאנז קלויזנבורג",
       "font": "Lulav CLM",
       "size": 42,
-      "color": "#1e3448",
+      "color": "#555616",
       "x": 540,
-      "y": 845,
+      "y": 858,
       "align": "center",
       "line_height": 1.2
     },
@@ -139,9 +139,9 @@
       "text": "1420 50th Street, Brooklyn",
       "font": "David Libre Bold",
       "size": 27,
-      "color": "#1e3448",
+      "color": "#555616",
       "x": 540,
-      "y": 898,
+      "y": 909,
       "align": "center",
       "line_height": 1.2,
       "dir": "ltr"
@@ -152,9 +152,9 @@
       "text": "בן מו״ה אברהם יצחק הי״ו\nחתן מו״ה ברוך ווייס הי״ו",
       "font": "David Libre Medium",
       "size": 22,
-      "color": "#3f4d5e",
+      "color": "#4f4e33",
       "x": 540,
-      "y": 1094,
+      "y": 1093,
       "align": "center",
       "line_height": 1.45
     },
@@ -164,9 +164,9 @@
       "text": "ידידיכם המצפים לקבל פניכם",
       "font": "David Libre Medium",
       "size": 22,
-      "color": "#3f4d5e",
+      "color": "#4f4e33",
       "x": 540,
-      "y": 974,
+      "y": 978,
       "align": "center",
       "line_height": 1.2
     },
@@ -176,9 +176,9 @@
       "text": "שמואל יוסף פריעדמאן",
       "font": "Lulav CLM",
       "size": 38,
-      "color": "#1e3448",
+      "color": "#555616",
       "x": 540,
-      "y": 1032,
+      "y": 1033,
       "align": "center",
       "line_height": 1.2
     }
@@ -1231,7 +1231,8 @@
         },
         "small-2": {
           "size": 44,
-          "y": 366
+          "y": 366,
+          "color": "#1e3448"
         },
         "small-3": {
           "size": 24,
@@ -1240,15 +1241,18 @@
         },
         "headline": {
           "size": 120,
-          "y": 562
+          "y": 562,
+          "color": "#1e3448"
         },
         "small-7": {
           "size": 34,
-          "y": 462
+          "y": 462,
+          "color": "#1e3448"
         },
         "big-2": {
           "size": 46,
-          "y": 714
+          "y": 714,
+          "color": "#1e3448"
         },
         "small-4": {
           "size": 24,
@@ -1264,7 +1268,8 @@
         },
         "big-3": {
           "size": 46,
-          "y": 828
+          "y": 828,
+          "color": "#1e3448"
         },
         "english-2": {
           "size": 28,
@@ -1283,7 +1288,71 @@
           "y": 944
         },
         "script-1": {
-          "y": 992
+          "y": 992,
+          "color": "#1e3448"
+        }
+      }
+    },
+    {
+      "id": "P2",
+      "label": "Navy, gentle curve (Dec 16)",
+      "note": "The main look of Dec 16: navy from the wall, the pasuk on a gentle curve",
+      "swatch": "#1e3448",
+      "set": {
+        "small-0": {
+          "color": "#1e3448",
+          "arc": 52
+        },
+        "small-1": {
+          "color": "#3f4d5e",
+          "y": 391
+        },
+        "small-2": {
+          "color": "#1e3448",
+          "y": 433
+        },
+        "small-3": {
+          "color": "#3f4d5e",
+          "y": 487
+        },
+        "headline": {
+          "color": "#1e3448",
+          "y": 628
+        },
+        "small-7": {
+          "color": "#1e3448",
+          "y": 532
+        },
+        "big-2": {
+          "color": "#1e3448",
+          "y": 773
+        },
+        "small-4": {
+          "color": "#3f4d5e",
+          "y": 714
+        },
+        "english-1": {
+          "color": "#3f4d5e"
+        },
+        "big-3": {
+          "color": "#1e3448",
+          "y": 845
+        },
+        "english-2": {
+          "color": "#1e3448",
+          "y": 898
+        },
+        "small-6": {
+          "color": "#3f4d5e",
+          "y": 1094
+        },
+        "small-5": {
+          "color": "#3f4d5e",
+          "y": 974
+        },
+        "script-1": {
+          "color": "#1e3448",
+          "y": 1032
         }
       }
     }
