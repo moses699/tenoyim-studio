@@ -1,0 +1,241 @@
+{
+  "id": "VN1",
+  "title": "VN1 Vach Nacht - The Dark Blue Stone",
+  "status": "new",
+  "category": "its-a-boy",
+  "kind": "scene",
+  "size": [
+    1080,
+    1440
+  ],
+  "background": "designs/VN1/background.jpg",
+  "competitor_link": "https://ihopetoseeyou.com/card/vn-103",
+  "idea": "THE DARK BLUE STONE (Vach Nacht, the night before the bris). A cream torn-edge paper with a thin gold line, lying on wet dark blue stone; a mug of beer comes in from the right edge and a few pistachios sit at the lower left. HIS-LAYOUT REMAKE (L136, L149): the text layout, line order and sizes follow his vn-103; the picture is our own idea (the background inspiration was his vn-098, a beer bottle in ice - ours is a different set-up: stone, mug, nuts; no arbes, which belong to a Shalom Zachar). Words are NOT his: Moshe, Dec 16: \"have to change wording its a copy from him so take from another nusach keeping the exact same font layout and sizes and colors\" - our own opening built from the usual phrases, and the pasuk Tehillim 121:4 (shmira) in place of his pasuk. Our fonts for his three kinds of letters: Shlomo Stam (pasuk + big word), Hillel CLM Medium (all other Hebrew), David Libre Medium (address). Colour from the picture: dark blue ink like the stone, gold pasuk like the beer and the gold line. This is look 2E of the Vach Nacht samples; Moshe, Dec 16: \"2 e post on studio\". The picture is a soft preview (480 px enlarged) until a sharp one is made.",
+  "ornaments": [
+    {
+      "type": "divider",
+      "x": 474,
+      "y": 321,
+      "width": 260,
+      "color": "#865f21"
+    },
+    {
+      "type": "divider",
+      "x": 474,
+      "y": 963,
+      "width": 260,
+      "color": "#865f21"
+    }
+  ],
+  "lines": [
+    {
+      "id": "pasuk-1",
+      "role": "small",
+      "text": "הנה לא ינום ולא יישן",
+      "font": "Shlomo Stam",
+      "size": 46,
+      "color": "#865f21",
+      "x": 474,
+      "y": 190,
+      "line_height": 1.2
+    },
+    {
+      "id": "pasuk-2",
+      "role": "small",
+      "text": "שומר ישראל",
+      "font": "Shlomo Stam",
+      "size": 46,
+      "color": "#865f21",
+      "x": 474,
+      "y": 247,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-1",
+      "role": "small",
+      "text": "בשבח והודיה להשי״ת",
+      "font": "Hillel CLM Medium",
+      "size": 25,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 381,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-2",
+      "role": "small",
+      "text": "על רוב חסדיו וטובו הגדול אשר גמלנו",
+      "font": "Hillel CLM Medium",
+      "size": 25,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 421,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-3",
+      "role": "small",
+      "text": "בהולדת בני נ״י למזל טוב",
+      "font": "Hillel CLM Medium",
+      "size": 27,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 460,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-4",
+      "role": "small",
+      "text": "הנני מתכבד להזמין את קרובי ומכירי שיחיו",
+      "font": "Hillel CLM Medium",
+      "size": 25,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 527,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-5",
+      "role": "small",
+      "text": "להשתתף עמי בשמחת",
+      "font": "Hillel CLM Medium",
+      "size": 25,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 563,
+      "line_height": 1.2
+    },
+    {
+      "id": "headline",
+      "role": "headline",
+      "text": "הוואך נאכט",
+      "font": "Shlomo Stam",
+      "size": 110,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 655,
+      "line_height": 1
+    },
+    {
+      "id": "small-6",
+      "role": "small",
+      "text": "שתתקיים בעז״ה",
+      "font": "Hillel CLM Medium",
+      "size": 25,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 763,
+      "line_height": 1.2
+    },
+    {
+      "id": "big-1",
+      "role": "big",
+      "text": "ביום ה׳ פרשת וישב",
+      "font": "Hillel CLM Medium",
+      "size": 46,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 806,
+      "line_height": 1.2
+    },
+    {
+      "id": "big-2",
+      "role": "big",
+      "text": "בבית מו״ח",
+      "font": "Hillel CLM Medium",
+      "size": 46,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 866,
+      "line_height": 1.2
+    },
+    {
+      "id": "english-1",
+      "role": "english",
+      "text": "1315 46th Street",
+      "font": "David Libre Medium",
+      "size": 28,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 913,
+      "line_height": 1.2,
+      "dir": "ltr"
+    },
+    {
+      "id": "small-7",
+      "role": "small",
+      "text": "המצפה לקבל פניכם בשמחה",
+      "font": "Hillel CLM Medium",
+      "size": 24,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 1006,
+      "line_height": 1.2
+    },
+    {
+      "id": "name-1",
+      "role": "name",
+      "text": "אברהם יהושע ראזענבערג",
+      "font": "Hillel CLM Medium",
+      "size": 58,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 1066,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-8",
+      "role": "small",
+      "text": "בן מו״ה נפתלי הירצקא הי״ו",
+      "font": "Hillel CLM Medium",
+      "size": 24,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 1124,
+      "line_height": 1.2
+    },
+    {
+      "id": "small-9",
+      "role": "small",
+      "text": "חתן מו״ה יעקב יוסף גרינפעלד הי״ו",
+      "font": "Hillel CLM Medium",
+      "size": 24,
+      "color": "#0e2038",
+      "x": 474,
+      "y": 1160,
+      "line_height": 1.2
+    }
+  ],
+  "options": [],
+  "made_by": "[CLAUDE-PC]",
+  "layout": {
+    "shape": [
+      "rect",
+      135,
+      115,
+      825,
+      1245
+    ],
+    "block": [
+      [
+        840,
+        180,
+        1080,
+        900
+      ],
+      [
+        0,
+        1020,
+        150,
+        1100
+      ],
+      [
+        0,
+        1100,
+        275,
+        1400
+      ]
+    ],
+    "cx": 474
+  }
+}

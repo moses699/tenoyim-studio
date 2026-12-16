@@ -14,6 +14,6 @@ commit and push it, THEN start - so two chats never take the same card. Update t
 | bfm-006 | B28-B31 | [CLAUDE-MAIN] | posted Dec 11 (4 font versions, Moshe's Favorites) | his layout flipped: our whiskey bottle on the RIGHT, text on the left; B28 Horev, B29 Romm Vilna, B30 Karantina, B31 Ptilnarrow (L139-L142) |
 | tca-005 | TC2 | [CLAUDE-PC] | posted Dec 13-14 (no checker yet) | Chassan card; his drum layout, our barrel (L149); 6 fonts, 6 colours, light wood and light front + dark rim add-ons - Moshe: "1 Good" |
 | tca-003 | TC3, TC4, TC5, TC6 | [CLAUDE-PC] | posted Dec 14 to Moshe's Favorites, one card per picture, 4 choices each (no checker yet) | Chassan card; his one-column layout in a line frame; our own picture idea (L149) |
-| vn-103 (Vach Nacht; background idea from vn-098) | VN1 | [CLAUDE-PC] | started Dec 16 | Vach Nacht; his vn-103 text layout, our dark blue stone picture with the bottle (L149), our own wording (not his nusach) - Moshe: "2 e post on studio" |
+| vn-103 (Vach Nacht; background idea from vn-098) | VN1 | [CLAUDE-PC] | posted Dec 16 to Moshe's Favorites (no checker yet; soft preview picture) | Vach Nacht; his vn-103 text layout, our dark blue stone picture with the bottle (L149), our own wording (not his nusach) - Moshe: "2 e post on studio" |
 
 Reserved IDs: T21, T22, T23 (simchacard T-0077), T24 (simchacard T-5002), B25, B26, B27, B28, B29, B30, B31, BM3-BM9 = [CLAUDE-MAIN]. TC1-TC6 (Chassan cards), VN1 (Vach Nacht) = [CLAUDE-PC].
