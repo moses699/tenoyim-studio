@@ -840,3 +840,8 @@ L153 (Dec 15, Moshe: "look at all his cards percentage wise, how tall it goes"; 
   (SB-012/013). Ours were 72% x 88% - too big. And his holder BLENDS with what is behind it (cream on cream, white on white roses,
   a frosted panel in a bright pale hall): ask for a lighter, softer, high-key room and an ivory holder close to the room's tones,
   not a bright white board on a dark room.
+L154 (2026-12-17, Moshe on our first 3 Kiddush backgrounds for his k-155: "look at his he has more life to it") A flat lay must
+  feel ALIVE, not a catalogue mockup: three layers with depth (background surface -> a layer under the card, e.g. torn handmade
+  paper, muslin, a slab -> the card), warm directional light with real soft shadows, a warm colour mood over the whole picture
+  (not bright white), airy flowers that spill DIAGONALLY and cross the card's edges at 2 corners, a few loose petals, rich
+  textures (silk folds, wood grain, plaster, dappled leaf shadow). One even surface with objects set neatly at the sides = dead.
