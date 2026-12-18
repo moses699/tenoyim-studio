@@ -7,19 +7,1553 @@
   1080,
   1440
  ],
- "background": "designs/G3/background.jpg",
+ "background": "designs/G3/bg_k4.jpg",
  "competitor_link": "https://ihopetoseeyou.com/card/k-155",
  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/k-155-thumb-wm-1789762156592.jpg?width=520&quality=72&resize=contain",
- "idea": "Kiddusha Rabba for a baby girl. Concept from his K-155 (white card lying flat in front, a surface behind, flowers around) - our own surfaces and flowers, no stone, no dried flowers, no eucalyptus. Backgrounds 4-6 have 'more life' (L154: layers, warm light, flowers crossing the card). Shown EMPTY: Moshe picks which of HIS cards gives the font setup and which fonts; colours ours.",
+ "idea": "Kiddusha Rabba for a baby girl. Concept from his K-155 (white card lying flat in front, a surface behind, flowers around) - our own surfaces and flowers, no stone, no dried flowers, no eucalyptus. Backgrounds 4-6 have 'more life' (L154: layers, warm light, flowers crossing the card). Shown EMPTY: Moshe picks which of HIS cards gives the font setup and which fonts; colours ours. Dec 18: text layout from HIS K-166 (Moshe: 'U suggest one layout of font use a diffrenet font and bring me 3 samples'); fonts NOT his: S1 Ellinia CLM Bold + Frank Ruhl + Miriwin, S2 Makabi YG + David Libre, S3 Keter YG Bold + Frank Ruhl; colours ours: plum-brown ink #4a2a2e + dusty-rose accent #8a4352 on headline, reason line and father's name.",
  "ornaments": [],
  "options": [
+  {
+   "id": "k4-S1",
+   "label": "S1 on 4",
+   "note": "His K-166 layout, font S1: Ellinia CLM + Frank Ruhl + Miriwin name, background 4 (silk)",
+   "swatch": "#8a4352",
+   "background": "designs/G3/bg_k4.jpg",
+   "set": {
+    "small-1": {
+     "role": "small",
+     "text": "ברוב שבח והודאה להשי״ת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 248,
+     "line_height": 1.2
+    },
+    "small-2": {
+     "role": "small",
+     "text": "על כל החסד אשר עשה עמנו ברחמיו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 278,
+     "line_height": 1.2
+    },
+    "small-3": {
+     "role": "small",
+     "text": "ובפרט בהולדת בתי שתחי׳ למז״ט",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 32,
+     "color": "#8a4352",
+     "x": 520,
+     "y": 312,
+     "line_height": 1.2
+    },
+    "small-4": {
+     "role": "small",
+     "text": "הנני מתכבד להזמין את קרובי וידידי",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 345,
+     "line_height": 1.2
+    },
+    "small-5": {
+     "role": "small",
+     "text": "להשתתף בשמחת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 379,
+     "line_height": 1.2
+    },
+    "script-0": {
+     "role": "headline",
+     "text": "קידושא",
+     "font": "Ellinia CLM Bold",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 520,
+     "y": 513
+    },
+    "headline": {
+     "role": "headline",
+     "text": "רבא",
+     "font": "Ellinia CLM Bold",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 520,
+     "y": 638
+    },
+    "small-6": {
+     "role": "small",
+     "text": "שתתקיים אי״ה",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 770,
+     "line_height": 1.2
+    },
+    "big-1": {
+     "role": "big",
+     "text": "שבת קודש פרשת מקץ",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 803,
+     "line_height": 1.2
+    },
+    "big-2": {
+     "role": "big",
+     "text": "בבית המדרש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 845,
+     "line_height": 1.2
+    },
+    "big-3": {
+     "role": "big",
+     "text": "אהל יעקב ד׳טאהש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 889,
+     "line_height": 1.2
+    },
+    "english-1": {
+     "role": "english",
+     "text": "1450 48th Street",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "color": "#4a2a2e",
+     "dir": "ltr",
+     "x": 520,
+     "y": 929,
+     "line_height": 1.2
+    },
+    "small-7": {
+     "role": "small",
+     "text": "שחרית בשעה 9:15",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 30,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 958,
+     "line_height": 1.2
+    },
+    "name-1": {
+     "role": "name",
+     "text": "יעקב יצחק ליכטנשטיין",
+     "font": "Miriwin",
+     "size": 39,
+     "color": "#8a4352",
+     "x": 520,
+     "y": 1073,
+     "line_height": 1.2
+    },
+    "small-8": {
+     "role": "small",
+     "text": "בן מו״ה שמואל דוד הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 1134,
+     "line_height": 1.2
+    },
+    "small-9": {
+     "role": "small",
+     "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 1168,
+     "line_height": 1.2
+    }
+   }
+  },
+  {
+   "id": "k4-S2",
+   "label": "S2 on 4",
+   "note": "His K-166 layout, font S2: Makabi YG + David Libre, background 4 (silk)",
+   "swatch": "#8a4352",
+   "background": "designs/G3/bg_k4.jpg",
+   "set": {
+    "small-1": {
+     "role": "small",
+     "text": "ברוב שבח והודאה להשי״ת",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 248,
+     "line_height": 1.2
+    },
+    "small-2": {
+     "role": "small",
+     "text": "על כל החסד אשר עשה עמנו ברחמיו",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 275,
+     "line_height": 1.2
+    },
+    "small-3": {
+     "role": "small",
+     "text": "ובפרט בהולדת בתי שתחי׳ למז״ט",
+     "font": "David Libre Bold",
+     "size": 32,
+     "color": "#8a4352",
+     "x": 520,
+     "y": 305,
+     "line_height": 1.2
+    },
+    "small-4": {
+     "role": "small",
+     "text": "הנני מתכבד להזמין את קרובי וידידי",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 334,
+     "line_height": 1.2
+    },
+    "small-5": {
+     "role": "small",
+     "text": "להשתתף בשמחת",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 365,
+     "line_height": 1.2
+    },
+    "script-0": {
+     "role": "headline",
+     "text": "קידושא",
+     "font": "Makabi YG",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 520,
+     "y": 487
+    },
+    "headline": {
+     "role": "headline",
+     "text": "רבא",
+     "font": "Makabi YG",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 520,
+     "y": 627
+    },
+    "small-6": {
+     "role": "small",
+     "text": "שתתקיים אי״ה",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 792,
+     "line_height": 1.2
+    },
+    "big-1": {
+     "role": "big",
+     "text": "שבת קודש פרשת מקץ",
+     "font": "David Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 824,
+     "line_height": 1.2
+    },
+    "big-2": {
+     "role": "big",
+     "text": "בבית המדרש",
+     "font": "David Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 865,
+     "line_height": 1.2
+    },
+    "big-3": {
+     "role": "big",
+     "text": "אהל יעקב ד׳טאהש",
+     "font": "David Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 904,
+     "line_height": 1.2
+    },
+    "english-1": {
+     "role": "english",
+     "text": "1450 48th Street",
+     "font": "David Libre Medium",
+     "size": 27,
+     "color": "#4a2a2e",
+     "dir": "ltr",
+     "x": 520,
+     "y": 946,
+     "line_height": 1.2
+    },
+    "small-7": {
+     "role": "small",
+     "text": "שחרית בשעה 9:15",
+     "font": "David Libre Medium",
+     "size": 30,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 972,
+     "line_height": 1.2
+    },
+    "name-1": {
+     "role": "name",
+     "text": "יעקב יצחק ליכטנשטיין",
+     "font": "Makabi YG",
+     "size": 42,
+     "color": "#8a4352",
+     "x": 520,
+     "y": 1088,
+     "line_height": 1.2
+    },
+    "small-8": {
+     "role": "small",
+     "text": "בן מו״ה שמואל דוד הי״ו",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 1137,
+     "line_height": 1.2
+    },
+    "small-9": {
+     "role": "small",
+     "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 1168,
+     "line_height": 1.2
+    }
+   }
+  },
+  {
+   "id": "k4-S3",
+   "label": "S3 on 4",
+   "note": "His K-166 layout, font S3: Keter YG + Frank Ruhl, background 4 (silk)",
+   "swatch": "#8a4352",
+   "background": "designs/G3/bg_k4.jpg",
+   "set": {
+    "small-1": {
+     "role": "small",
+     "text": "ברוב שבח והודאה להשי״ת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 248,
+     "line_height": 1.2
+    },
+    "small-2": {
+     "role": "small",
+     "text": "על כל החסד אשר עשה עמנו ברחמיו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 278,
+     "line_height": 1.2
+    },
+    "small-3": {
+     "role": "small",
+     "text": "ובפרט בהולדת בתי שתחי׳ למז״ט",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 32,
+     "color": "#8a4352",
+     "x": 520,
+     "y": 312,
+     "line_height": 1.2
+    },
+    "small-4": {
+     "role": "small",
+     "text": "הנני מתכבד להזמין את קרובי וידידי",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 345,
+     "line_height": 1.2
+    },
+    "small-5": {
+     "role": "small",
+     "text": "להשתתף בשמחת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 379,
+     "line_height": 1.2
+    },
+    "script-0": {
+     "role": "headline",
+     "text": "קידושא",
+     "font": "Keter YG Bold",
+     "size": 173,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 520,
+     "y": 516
+    },
+    "headline": {
+     "role": "headline",
+     "text": "רבא",
+     "font": "Keter YG Bold",
+     "size": 173,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 520,
+     "y": 666
+    },
+    "small-6": {
+     "role": "small",
+     "text": "שתתקיים אי״ה",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 792,
+     "line_height": 1.2
+    },
+    "big-1": {
+     "role": "big",
+     "text": "שבת קודש פרשת מקץ",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 825,
+     "line_height": 1.2
+    },
+    "big-2": {
+     "role": "big",
+     "text": "בבית המדרש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 867,
+     "line_height": 1.2
+    },
+    "big-3": {
+     "role": "big",
+     "text": "אהל יעקב ד׳טאהש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 911,
+     "line_height": 1.2
+    },
+    "english-1": {
+     "role": "english",
+     "text": "1450 48th Street",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "color": "#4a2a2e",
+     "dir": "ltr",
+     "x": 520,
+     "y": 951,
+     "line_height": 1.2
+    },
+    "small-7": {
+     "role": "small",
+     "text": "שחרית בשעה 9:15",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 30,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 980,
+     "line_height": 1.2
+    },
+    "name-1": {
+     "role": "name",
+     "text": "יעקב יצחק ליכטנשטיין",
+     "font": "Keter YG Bold",
+     "size": 50,
+     "color": "#8a4352",
+     "x": 520,
+     "y": 1088,
+     "line_height": 1.2
+    },
+    "small-8": {
+     "role": "small",
+     "text": "בן מו״ה שמואל דוד הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 1134,
+     "line_height": 1.2
+    },
+    "small-9": {
+     "role": "small",
+     "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 520,
+     "y": 1168,
+     "line_height": 1.2
+    }
+   }
+  },
+  {
+   "id": "k5-S1",
+   "label": "S1 on 5",
+   "note": "His K-166 layout, font S1: Ellinia CLM + Frank Ruhl + Miriwin name, background 5 (oak + muslin)",
+   "swatch": "#8a4352",
+   "background": "designs/G3/bg_k5.jpg",
+   "set": {
+    "small-1": {
+     "role": "small",
+     "text": "ברוב שבח והודאה להשי״ת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 312,
+     "line_height": 1.2
+    },
+    "small-2": {
+     "role": "small",
+     "text": "על כל החסד אשר עשה עמנו ברחמיו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 342,
+     "line_height": 1.2
+    },
+    "small-3": {
+     "role": "small",
+     "text": "ובפרט בהולדת בתי שתחי׳ למז״ט",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 32,
+     "color": "#8a4352",
+     "x": 543,
+     "y": 376,
+     "line_height": 1.2
+    },
+    "small-4": {
+     "role": "small",
+     "text": "הנני מתכבד להזמין את קרובי וידידי",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 409,
+     "line_height": 1.2
+    },
+    "small-5": {
+     "role": "small",
+     "text": "להשתתף בשמחת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 443,
+     "line_height": 1.2
+    },
+    "script-0": {
+     "role": "headline",
+     "text": "קידושא",
+     "font": "Ellinia CLM Bold",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 543,
+     "y": 559
+    },
+    "headline": {
+     "role": "headline",
+     "text": "רבא",
+     "font": "Ellinia CLM Bold",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 543,
+     "y": 684
+    },
+    "small-6": {
+     "role": "small",
+     "text": "שתתקיים אי״ה",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 798,
+     "line_height": 1.2
+    },
+    "big-1": {
+     "role": "big",
+     "text": "שבת קודש פרשת מקץ",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 831,
+     "line_height": 1.2
+    },
+    "big-2": {
+     "role": "big",
+     "text": "בבית המדרש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 873,
+     "line_height": 1.2
+    },
+    "big-3": {
+     "role": "big",
+     "text": "אהל יעקב ד׳טאהש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 917,
+     "line_height": 1.2
+    },
+    "english-1": {
+     "role": "english",
+     "text": "1450 48th Street",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "color": "#4a2a2e",
+     "dir": "ltr",
+     "x": 543,
+     "y": 957,
+     "line_height": 1.2
+    },
+    "small-7": {
+     "role": "small",
+     "text": "שחרית בשעה 9:15",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 30,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 986,
+     "line_height": 1.2
+    },
+    "name-1": {
+     "role": "name",
+     "text": "יעקב יצחק ליכטנשטיין",
+     "font": "Miriwin",
+     "size": 39,
+     "color": "#8a4352",
+     "x": 543,
+     "y": 1083,
+     "line_height": 1.2
+    },
+    "small-8": {
+     "role": "small",
+     "text": "בן מו״ה שמואל דוד הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 1144,
+     "line_height": 1.2
+    },
+    "small-9": {
+     "role": "small",
+     "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 1178,
+     "line_height": 1.2
+    }
+   }
+  },
+  {
+   "id": "k5-S2",
+   "label": "S2 on 5",
+   "note": "His K-166 layout, font S2: Makabi YG + David Libre, background 5 (oak + muslin)",
+   "swatch": "#8a4352",
+   "background": "designs/G3/bg_k5.jpg",
+   "set": {
+    "small-1": {
+     "role": "small",
+     "text": "ברוב שבח והודאה להשי״ת",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 312,
+     "line_height": 1.2
+    },
+    "small-2": {
+     "role": "small",
+     "text": "על כל החסד אשר עשה עמנו ברחמיו",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 339,
+     "line_height": 1.2
+    },
+    "small-3": {
+     "role": "small",
+     "text": "ובפרט בהולדת בתי שתחי׳ למז״ט",
+     "font": "David Libre Bold",
+     "size": 32,
+     "color": "#8a4352",
+     "x": 543,
+     "y": 369,
+     "line_height": 1.2
+    },
+    "small-4": {
+     "role": "small",
+     "text": "הנני מתכבד להזמין את קרובי וידידי",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 398,
+     "line_height": 1.2
+    },
+    "small-5": {
+     "role": "small",
+     "text": "להשתתף בשמחת",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 429,
+     "line_height": 1.2
+    },
+    "script-0": {
+     "role": "headline",
+     "text": "קידושא",
+     "font": "Makabi YG",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 543,
+     "y": 533
+    },
+    "headline": {
+     "role": "headline",
+     "text": "רבא",
+     "font": "Makabi YG",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 543,
+     "y": 673
+    },
+    "small-6": {
+     "role": "small",
+     "text": "שתתקיים אי״ה",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 820,
+     "line_height": 1.2
+    },
+    "big-1": {
+     "role": "big",
+     "text": "שבת קודש פרשת מקץ",
+     "font": "David Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 852,
+     "line_height": 1.2
+    },
+    "big-2": {
+     "role": "big",
+     "text": "בבית המדרש",
+     "font": "David Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 893,
+     "line_height": 1.2
+    },
+    "big-3": {
+     "role": "big",
+     "text": "אהל יעקב ד׳טאהש",
+     "font": "David Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 932,
+     "line_height": 1.2
+    },
+    "english-1": {
+     "role": "english",
+     "text": "1450 48th Street",
+     "font": "David Libre Medium",
+     "size": 27,
+     "color": "#4a2a2e",
+     "dir": "ltr",
+     "x": 543,
+     "y": 974,
+     "line_height": 1.2
+    },
+    "small-7": {
+     "role": "small",
+     "text": "שחרית בשעה 9:15",
+     "font": "David Libre Medium",
+     "size": 30,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 1000,
+     "line_height": 1.2
+    },
+    "name-1": {
+     "role": "name",
+     "text": "יעקב יצחק ליכטנשטיין",
+     "font": "Makabi YG",
+     "size": 42,
+     "color": "#8a4352",
+     "x": 543,
+     "y": 1098,
+     "line_height": 1.2
+    },
+    "small-8": {
+     "role": "small",
+     "text": "בן מו״ה שמואל דוד הי״ו",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 1147,
+     "line_height": 1.2
+    },
+    "small-9": {
+     "role": "small",
+     "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 1178,
+     "line_height": 1.2
+    }
+   }
+  },
+  {
+   "id": "k5-S3",
+   "label": "S3 on 5",
+   "note": "His K-166 layout, font S3: Keter YG + Frank Ruhl, background 5 (oak + muslin)",
+   "swatch": "#8a4352",
+   "background": "designs/G3/bg_k5.jpg",
+   "set": {
+    "small-1": {
+     "role": "small",
+     "text": "ברוב שבח והודאה להשי״ת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 312,
+     "line_height": 1.2
+    },
+    "small-2": {
+     "role": "small",
+     "text": "על כל החסד אשר עשה עמנו ברחמיו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 342,
+     "line_height": 1.2
+    },
+    "small-3": {
+     "role": "small",
+     "text": "ובפרט בהולדת בתי שתחי׳ למז״ט",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 32,
+     "color": "#8a4352",
+     "x": 543,
+     "y": 376,
+     "line_height": 1.2
+    },
+    "small-4": {
+     "role": "small",
+     "text": "הנני מתכבד להזמין את קרובי וידידי",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 409,
+     "line_height": 1.2
+    },
+    "small-5": {
+     "role": "small",
+     "text": "להשתתף בשמחת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 443,
+     "line_height": 1.2
+    },
+    "script-0": {
+     "role": "headline",
+     "text": "קידושא",
+     "font": "Keter YG Bold",
+     "size": 173,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 543,
+     "y": 562
+    },
+    "headline": {
+     "role": "headline",
+     "text": "רבא",
+     "font": "Keter YG Bold",
+     "size": 173,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 543,
+     "y": 712
+    },
+    "small-6": {
+     "role": "small",
+     "text": "שתתקיים אי״ה",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 820,
+     "line_height": 1.2
+    },
+    "big-1": {
+     "role": "big",
+     "text": "שבת קודש פרשת מקץ",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 853,
+     "line_height": 1.2
+    },
+    "big-2": {
+     "role": "big",
+     "text": "בבית המדרש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 895,
+     "line_height": 1.2
+    },
+    "big-3": {
+     "role": "big",
+     "text": "אהל יעקב ד׳טאהש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 939,
+     "line_height": 1.2
+    },
+    "english-1": {
+     "role": "english",
+     "text": "1450 48th Street",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "color": "#4a2a2e",
+     "dir": "ltr",
+     "x": 543,
+     "y": 979,
+     "line_height": 1.2
+    },
+    "small-7": {
+     "role": "small",
+     "text": "שחרית בשעה 9:15",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 30,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 1008,
+     "line_height": 1.2
+    },
+    "name-1": {
+     "role": "name",
+     "text": "יעקב יצחק ליכטנשטיין",
+     "font": "Keter YG Bold",
+     "size": 50,
+     "color": "#8a4352",
+     "x": 543,
+     "y": 1098,
+     "line_height": 1.2
+    },
+    "small-8": {
+     "role": "small",
+     "text": "בן מו״ה שמואל דוד הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 1144,
+     "line_height": 1.2
+    },
+    "small-9": {
+     "role": "small",
+     "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 543,
+     "y": 1178,
+     "line_height": 1.2
+    }
+   }
+  },
+  {
+   "id": "k6-S1",
+   "label": "S1 on 6",
+   "note": "His K-166 layout, font S1: Ellinia CLM + Frank Ruhl + Miriwin name, background 6 (almond blossom)",
+   "swatch": "#8a4352",
+   "background": "designs/G3/bg_k6.jpg",
+   "set": {
+    "small-1": {
+     "role": "small",
+     "text": "ברוב שבח והודאה להשי״ת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 262,
+     "line_height": 1.2
+    },
+    "small-2": {
+     "role": "small",
+     "text": "על כל החסד אשר עשה עמנו ברחמיו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 292,
+     "line_height": 1.2
+    },
+    "small-3": {
+     "role": "small",
+     "text": "ובפרט בהולדת בתי שתחי׳ למז״ט",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 32,
+     "color": "#8a4352",
+     "x": 538,
+     "y": 326,
+     "line_height": 1.2
+    },
+    "small-4": {
+     "role": "small",
+     "text": "הנני מתכבד להזמין את קרובי וידידי",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 359,
+     "line_height": 1.2
+    },
+    "small-5": {
+     "role": "small",
+     "text": "להשתתף בשמחת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 393,
+     "line_height": 1.2
+    },
+    "script-0": {
+     "role": "headline",
+     "text": "קידושא",
+     "font": "Ellinia CLM Bold",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 538,
+     "y": 531
+    },
+    "headline": {
+     "role": "headline",
+     "text": "רבא",
+     "font": "Ellinia CLM Bold",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 538,
+     "y": 656
+    },
+    "small-6": {
+     "role": "small",
+     "text": "שתתקיים אי״ה",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 790,
+     "line_height": 1.2
+    },
+    "big-1": {
+     "role": "big",
+     "text": "שבת קודש פרשת מקץ",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 823,
+     "line_height": 1.2
+    },
+    "big-2": {
+     "role": "big",
+     "text": "בבית המדרש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 865,
+     "line_height": 1.2
+    },
+    "big-3": {
+     "role": "big",
+     "text": "אהל יעקב ד׳טאהש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 909,
+     "line_height": 1.2
+    },
+    "english-1": {
+     "role": "english",
+     "text": "1450 48th Street",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "color": "#4a2a2e",
+     "dir": "ltr",
+     "x": 538,
+     "y": 949,
+     "line_height": 1.2
+    },
+    "small-7": {
+     "role": "small",
+     "text": "שחרית בשעה 9:15",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 30,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 978,
+     "line_height": 1.2
+    },
+    "name-1": {
+     "role": "name",
+     "text": "יעקב יצחק ליכטנשטיין",
+     "font": "Miriwin",
+     "size": 39,
+     "color": "#8a4352",
+     "x": 538,
+     "y": 1097,
+     "line_height": 1.2
+    },
+    "small-8": {
+     "role": "small",
+     "text": "בן מו״ה שמואל דוד הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 1158,
+     "line_height": 1.2
+    },
+    "small-9": {
+     "role": "small",
+     "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 1192,
+     "line_height": 1.2
+    }
+   }
+  },
+  {
+   "id": "k6-S2",
+   "label": "S2 on 6",
+   "note": "His K-166 layout, font S2: Makabi YG + David Libre, background 6 (almond blossom)",
+   "swatch": "#8a4352",
+   "background": "designs/G3/bg_k6.jpg",
+   "set": {
+    "small-1": {
+     "role": "small",
+     "text": "ברוב שבח והודאה להשי״ת",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 262,
+     "line_height": 1.2
+    },
+    "small-2": {
+     "role": "small",
+     "text": "על כל החסד אשר עשה עמנו ברחמיו",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 289,
+     "line_height": 1.2
+    },
+    "small-3": {
+     "role": "small",
+     "text": "ובפרט בהולדת בתי שתחי׳ למז״ט",
+     "font": "David Libre Bold",
+     "size": 32,
+     "color": "#8a4352",
+     "x": 538,
+     "y": 319,
+     "line_height": 1.2
+    },
+    "small-4": {
+     "role": "small",
+     "text": "הנני מתכבד להזמין את קרובי וידידי",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 348,
+     "line_height": 1.2
+    },
+    "small-5": {
+     "role": "small",
+     "text": "להשתתף בשמחת",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 379,
+     "line_height": 1.2
+    },
+    "script-0": {
+     "role": "headline",
+     "text": "קידושא",
+     "font": "Makabi YG",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 538,
+     "y": 505
+    },
+    "headline": {
+     "role": "headline",
+     "text": "רבא",
+     "font": "Makabi YG",
+     "size": 158,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 538,
+     "y": 645
+    },
+    "small-6": {
+     "role": "small",
+     "text": "שתתקיים אי״ה",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 812,
+     "line_height": 1.2
+    },
+    "big-1": {
+     "role": "big",
+     "text": "שבת קודש פרשת מקץ",
+     "font": "David Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 844,
+     "line_height": 1.2
+    },
+    "big-2": {
+     "role": "big",
+     "text": "בבית המדרש",
+     "font": "David Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 885,
+     "line_height": 1.2
+    },
+    "big-3": {
+     "role": "big",
+     "text": "אהל יעקב ד׳טאהש",
+     "font": "David Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 924,
+     "line_height": 1.2
+    },
+    "english-1": {
+     "role": "english",
+     "text": "1450 48th Street",
+     "font": "David Libre Medium",
+     "size": 27,
+     "color": "#4a2a2e",
+     "dir": "ltr",
+     "x": 538,
+     "y": 966,
+     "line_height": 1.2
+    },
+    "small-7": {
+     "role": "small",
+     "text": "שחרית בשעה 9:15",
+     "font": "David Libre Medium",
+     "size": 30,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 992,
+     "line_height": 1.2
+    },
+    "name-1": {
+     "role": "name",
+     "text": "יעקב יצחק ליכטנשטיין",
+     "font": "Makabi YG",
+     "size": 42,
+     "color": "#8a4352",
+     "x": 538,
+     "y": 1112,
+     "line_height": 1.2
+    },
+    "small-8": {
+     "role": "small",
+     "text": "בן מו״ה שמואל דוד הי״ו",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 1161,
+     "line_height": 1.2
+    },
+    "small-9": {
+     "role": "small",
+     "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 1192,
+     "line_height": 1.2
+    }
+   }
+  },
+  {
+   "id": "k6-S3",
+   "label": "S3 on 6",
+   "note": "His K-166 layout, font S3: Keter YG + Frank Ruhl, background 6 (almond blossom)",
+   "swatch": "#8a4352",
+   "background": "designs/G3/bg_k6.jpg",
+   "set": {
+    "small-1": {
+     "role": "small",
+     "text": "ברוב שבח והודאה להשי״ת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 262,
+     "line_height": 1.2
+    },
+    "small-2": {
+     "role": "small",
+     "text": "על כל החסד אשר עשה עמנו ברחמיו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 292,
+     "line_height": 1.2
+    },
+    "small-3": {
+     "role": "small",
+     "text": "ובפרט בהולדת בתי שתחי׳ למז״ט",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 32,
+     "color": "#8a4352",
+     "x": 538,
+     "y": 326,
+     "line_height": 1.2
+    },
+    "small-4": {
+     "role": "small",
+     "text": "הנני מתכבד להזמין את קרובי וידידי",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 359,
+     "line_height": 1.2
+    },
+    "small-5": {
+     "role": "small",
+     "text": "להשתתף בשמחת",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 393,
+     "line_height": 1.2
+    },
+    "script-0": {
+     "role": "headline",
+     "text": "קידושא",
+     "font": "Keter YG Bold",
+     "size": 172,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 538,
+     "y": 533
+    },
+    "headline": {
+     "role": "headline",
+     "text": "רבא",
+     "font": "Keter YG Bold",
+     "size": 172,
+     "color": "#8a4352",
+     "line_height": 0.95,
+     "x": 538,
+     "y": 682
+    },
+    "small-6": {
+     "role": "small",
+     "text": "שתתקיים אי״ה",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 812,
+     "line_height": 1.2
+    },
+    "big-1": {
+     "role": "big",
+     "text": "שבת קודש פרשת מקץ",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 845,
+     "line_height": 1.2
+    },
+    "big-2": {
+     "role": "big",
+     "text": "בבית המדרש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 887,
+     "line_height": 1.2
+    },
+    "big-3": {
+     "role": "big",
+     "text": "אהל יעקב ד׳טאהש",
+     "font": "Frank Ruhl Libre Bold",
+     "size": 44,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 931,
+     "line_height": 1.2
+    },
+    "english-1": {
+     "role": "english",
+     "text": "1450 48th Street",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 27,
+     "color": "#4a2a2e",
+     "dir": "ltr",
+     "x": 538,
+     "y": 971,
+     "line_height": 1.2
+    },
+    "small-7": {
+     "role": "small",
+     "text": "שחרית בשעה 9:15",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 30,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 1000,
+     "line_height": 1.2
+    },
+    "name-1": {
+     "role": "name",
+     "text": "יעקב יצחק ליכטנשטיין",
+     "font": "Keter YG Bold",
+     "size": 50,
+     "color": "#8a4352",
+     "x": 538,
+     "y": 1112,
+     "line_height": 1.2
+    },
+    "small-8": {
+     "role": "small",
+     "text": "בן מו״ה שמואל דוד הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 1158,
+     "line_height": 1.2
+    },
+    "small-9": {
+     "role": "small",
+     "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+     "font": "Frank Ruhl Libre Medium",
+     "size": 26,
+     "color": "#4a2a2e",
+     "x": 538,
+     "y": 1192,
+     "line_height": 1.2
+    }
+   }
+  },
   {
    "id": "bg4",
    "label": "Background 4",
    "note": "silk + spray roses + torn paper - empty, waiting for Moshe to pick his font setup and fonts",
    "swatch": "#e8c4c0",
    "background": "designs/G3/bg_k4.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "bg5",
@@ -27,7 +1561,11 @@
    "note": "oak table + muslin + lisianthus - empty, waiting for Moshe to pick his font setup and fonts",
    "swatch": "#e8c4c0",
    "background": "designs/G3/bg_k5.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "bg6",
@@ -35,7 +1573,11 @@
    "note": "blush plaster + almond blossom + leaf shadows - empty, waiting for Moshe to pick his font setup and fonts",
    "swatch": "#e8c4c0",
    "background": "designs/G3/bg_k6.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "bg1",
@@ -43,7 +1585,11 @@
    "note": "cream knit baby blanket + sweet peas - empty, waiting for Moshe to pick his font setup and fonts",
    "swatch": "#e8c4c0",
    "background": "designs/G3/bg_k1.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "bg2",
@@ -51,7 +1597,11 @@
    "note": "whitewashed tray + pink and peach roses - empty, waiting for Moshe to pick his font setup and fonts",
    "swatch": "#e8c4c0",
    "background": "designs/G3/bg_k2.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "bg3",
@@ -59,8 +1609,190 @@
    "note": "pink marble + cherry blossom + petit-fours - empty, waiting for Moshe to pick his font setup and fonts",
    "swatch": "#e8c4c0",
    "background": "designs/G3/bg_k3.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   }
  ],
- "lines": []
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "ברוב שבח והודאה להשי״ת",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#4a2a2e",
+   "x": 520,
+   "y": 248,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "על כל החסד אשר עשה עמנו ברחמיו",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#4a2a2e",
+   "x": 520,
+   "y": 278,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "ובפרט בהולדת בתי שתחי׳ למז״ט",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 32,
+   "color": "#8a4352",
+   "x": 520,
+   "y": 312,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "הנני מתכבד להזמין את קרובי וידידי",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#4a2a2e",
+   "x": 520,
+   "y": 345,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "להשתתף בשמחת",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#4a2a2e",
+   "x": 520,
+   "y": 379,
+   "line_height": 1.2
+  },
+  {
+   "id": "script-0",
+   "role": "headline",
+   "text": "קידושא",
+   "font": "Ellinia CLM Bold",
+   "size": 158,
+   "color": "#8a4352",
+   "line_height": 0.95,
+   "x": 520,
+   "y": 513
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "רבא",
+   "font": "Ellinia CLM Bold",
+   "size": 158,
+   "color": "#8a4352",
+   "line_height": 0.95,
+   "x": 520,
+   "y": 638
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "שתתקיים אי״ה",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#4a2a2e",
+   "x": 520,
+   "y": 770,
+   "line_height": 1.2
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "שבת קודש פרשת מקץ",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 44,
+   "color": "#4a2a2e",
+   "x": 520,
+   "y": 803,
+   "line_height": 1.2
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "בבית המדרש",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 44,
+   "color": "#4a2a2e",
+   "x": 520,
+   "y": 845,
+   "line_height": 1.2
+  },
+  {
+   "id": "big-3",
+   "role": "big",
+   "text": "אהל יעקב ד׳טאהש",
+   "font": "Frank Ruhl Libre Bold",
+   "size": 44,
+   "color": "#4a2a2e",
+   "x": 520,
+   "y": 889,
+   "line_height": 1.2
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "1450 48th Street",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 27,
+   "color": "#4a2a2e",
+   "dir": "ltr",
+   "x": 520,
+   "y": 929,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-7",
+   "role": "small",
+   "text": "שחרית בשעה 9:15",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 30,
+   "color": "#4a2a2e",
+   "x": 520,
+   "y": 958,
+   "line_height": 1.2
+  },
+  {
+   "id": "name-1",
+   "role": "name",
+   "text": "יעקב יצחק ליכטנשטיין",
+   "font": "Miriwin",
+   "size": 39,
+   "color": "#8a4352",
+   "x": 520,
+   "y": 1073,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-8",
+   "role": "small",
+   "text": "בן מו״ה שמואל דוד הי״ו",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#4a2a2e",
+   "x": 520,
+   "y": 1134,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-9",
+   "role": "small",
+   "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+   "font": "Frank Ruhl Libre Medium",
+   "size": 26,
+   "color": "#4a2a2e",
+   "x": 520,
+   "y": 1168,
+   "line_height": 1.2
+  }
+ ]
 }
