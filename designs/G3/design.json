@@ -1,0 +1,66 @@
+{
+ "id": "G3",
+ "title": "G3 It's a Girl Kiddush - white card flat lay, 6 backgrounds (remake of his K-155)",
+ "status": "new",
+ "category": "its-a-girl",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/G3/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/card/k-155",
+ "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/k-155-thumb-wm-1789762156592.jpg?width=520&quality=72&resize=contain",
+ "idea": "Kiddusha Rabba for a baby girl. Concept from his K-155 (white card lying flat in front, a surface behind, flowers around) - our own surfaces and flowers, no stone, no dried flowers, no eucalyptus. Backgrounds 4-6 have 'more life' (L154: layers, warm light, flowers crossing the card). Shown EMPTY: Moshe picks which of HIS cards gives the font setup and which fonts; colours ours.",
+ "ornaments": [],
+ "options": [
+  {
+   "id": "bg4",
+   "label": "Background 4",
+   "note": "silk + spray roses + torn paper - empty, waiting for Moshe to pick his font setup and fonts",
+   "swatch": "#e8c4c0",
+   "background": "designs/G3/bg_k4.jpg",
+   "set": {}
+  },
+  {
+   "id": "bg5",
+   "label": "Background 5",
+   "note": "oak table + muslin + lisianthus - empty, waiting for Moshe to pick his font setup and fonts",
+   "swatch": "#e8c4c0",
+   "background": "designs/G3/bg_k5.jpg",
+   "set": {}
+  },
+  {
+   "id": "bg6",
+   "label": "Background 6",
+   "note": "blush plaster + almond blossom + leaf shadows - empty, waiting for Moshe to pick his font setup and fonts",
+   "swatch": "#e8c4c0",
+   "background": "designs/G3/bg_k6.jpg",
+   "set": {}
+  },
+  {
+   "id": "bg1",
+   "label": "Background 1",
+   "note": "cream knit baby blanket + sweet peas - empty, waiting for Moshe to pick his font setup and fonts",
+   "swatch": "#e8c4c0",
+   "background": "designs/G3/bg_k1.jpg",
+   "set": {}
+  },
+  {
+   "id": "bg2",
+   "label": "Background 2",
+   "note": "whitewashed tray + pink and peach roses - empty, waiting for Moshe to pick his font setup and fonts",
+   "swatch": "#e8c4c0",
+   "background": "designs/G3/bg_k2.jpg",
+   "set": {}
+  },
+  {
+   "id": "bg3",
+   "label": "Background 3",
+   "note": "pink marble + cherry blossom + petit-fours - empty, waiting for Moshe to pick his font setup and fonts",
+   "swatch": "#e8c4c0",
+   "background": "designs/G3/bg_k3.jpg",
+   "set": {}
+  }
+ ],
+ "lines": []
+}
