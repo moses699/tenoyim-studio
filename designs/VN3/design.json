@@ -7,19 +7,365 @@
   1080,
   1440
  ],
- "background": "designs/VN3/background.jpg",
+ "background": "designs/VN3/bg_F.jpg",
  "competitor_link": "https://ihopetoseeyou.com/card/vnb-236",
  "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/vnb-236-thumb-wm-1794790392901.jpg?width=520&quality=72&resize=contain",
- "idea": "Vachnacht + Bris. Concept from his VNB-236 (a pale-blue card presented upright, symmetrical, tall things at both sides, flowers climbing, light rays) - our own scenes in boy blues, none of his gold deco pillars, fan crown or marble stage. Moshe picked F (nursery corner, his soft modern style) and C (velvet curtain stage); A, B, D, E kept as add-ons. Pictures captured from ChatGPT at about 800 px and upscaled to 1080 (scripts were blocked after a sign-in). Shown EMPTY: Moshe picks the font setup and fonts.",
+ "idea": "Vachnacht + Bris. Concept from his VNB-236 (a pale-blue card presented upright, symmetrical, tall things at both sides, flowers climbing, light rays) - our own scenes in boy blues, none of his gold deco pillars, fan crown or marble stage. Moshe picked F (nursery corner, his soft modern style) and C (velvet curtain stage); A, B, D, E kept as add-ons. Pictures captured from ChatGPT at about 800 px and upscaled to 1080 (scripts were blocked after a sign-in). Shown EMPTY: Moshe picks the font setup and fonts. Dec 23: text layout = HIS VNB-225 (Moshe: 'i want to use this font layout', 'first get the idea the same exact layout', 'then we will pick our own fonts'); placeholder fonts until he picks; day/hall lines at our 42 minimum (his are smaller).",
  "ornaments": [],
  "options": [
+  {
+   "id": "L225-F",
+   "label": "His VNB-225 layout on F",
+   "note": "Exact line order and spacing of his VNB-225, our words; PLACEHOLDER fonts (Karantina / Miriwin / David Libre) until Moshe picks the fonts; background F",
+   "swatch": "#41639b",
+   "background": "designs/VN3/bg_F.jpg",
+   "set": {
+    "small-1": {
+     "role": "small",
+     "text": "ברוב שבח והודאה להשי״ת",
+     "font": "David Libre Medium",
+     "size": 22,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 248,
+     "line_height": 1.2
+    },
+    "small-2": {
+     "role": "small",
+     "text": "הנני מתכבד להזמין את קרובי ידידי ומכירי",
+     "font": "David Libre Medium",
+     "size": 22,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 271,
+     "line_height": 1.2
+    },
+    "small-3": {
+     "role": "small",
+     "text": "להשתתף בשמחת",
+     "font": "David Libre Medium",
+     "size": 22,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 298,
+     "line_height": 1.2
+    },
+    "headline": {
+     "role": "headline",
+     "text": "וואך נאכט",
+     "font": "Karantina Regular",
+     "size": 199,
+     "color": "#41639b",
+     "line_height": 1.0,
+     "x": 530,
+     "y": 392
+    },
+    "big-1": {
+     "role": "big",
+     "text": "ביום ג׳ פרשת מקץ",
+     "font": "David Libre Bold",
+     "size": 42,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 529,
+     "line_height": 1.2
+    },
+    "big-2": {
+     "role": "big",
+     "text": "בבית מו״ח",
+     "font": "David Libre Bold",
+     "size": 42,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 570,
+     "line_height": 1.2
+    },
+    "english-1": {
+     "role": "english",
+     "text": "1450 48th Street",
+     "font": "David Libre Medium",
+     "size": 27,
+     "color": "#2f5683",
+     "dir": "ltr",
+     "x": 530,
+     "y": 603,
+     "line_height": 1.2
+    },
+    "small-4": {
+     "role": "small",
+     "text": "משעה 8:30 בערב",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 627,
+     "line_height": 1.2
+    },
+    "script-0": {
+     "role": "headline",
+     "text": "הברית מילה",
+     "font": "Karantina Regular",
+     "size": 110,
+     "color": "#41639b",
+     "line_height": 1.0,
+     "x": 530,
+     "y": 705
+    },
+    "big-3": {
+     "role": "big",
+     "text": "תתקיים אי״ה למחרתו ביום ד׳",
+     "font": "David Libre Bold",
+     "size": 42,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 796,
+     "line_height": 1.2
+    },
+    "big-4": {
+     "role": "big",
+     "text": "בביהמ״ד אהל יעקב ד׳טאהש",
+     "font": "David Libre Bold",
+     "size": 42,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 840,
+     "line_height": 1.2
+    },
+    "english-2": {
+     "role": "english",
+     "text": "5310 New Utrecht Ave",
+     "font": "David Libre Medium",
+     "size": 27,
+     "color": "#2f5683",
+     "dir": "ltr",
+     "x": 530,
+     "y": 880,
+     "line_height": 1.2
+    },
+    "small-5": {
+     "role": "small",
+     "text": "שחרית בשעה 8:00 - הברית בשעה 9:00",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 904,
+     "line_height": 1.2
+    },
+    "name-1": {
+     "role": "name",
+     "text": "יוסף מאיר גרין",
+     "font": "Miriwin",
+     "size": 52,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 972,
+     "line_height": 1.2
+    },
+    "small-6": {
+     "role": "small",
+     "text": "בן מו״ה שמואל דוד הי״ו",
+     "font": "David Libre Medium",
+     "size": 22,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 1069,
+     "line_height": 1.2
+    },
+    "small-7": {
+     "role": "small",
+     "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+     "font": "David Libre Medium",
+     "size": 22,
+     "color": "#2f5683",
+     "x": 530,
+     "y": 1096,
+     "line_height": 1.2
+    }
+   }
+  },
+  {
+   "id": "L225-C",
+   "label": "His VNB-225 layout on C",
+   "note": "Exact line order and spacing of his VNB-225, our words; PLACEHOLDER fonts (Karantina / Miriwin / David Libre) until Moshe picks the fonts; background C",
+   "swatch": "#41639b",
+   "background": "designs/VN3/bg_C.jpg",
+   "set": {
+    "small-1": {
+     "role": "small",
+     "text": "ברוב שבח והודאה להשי״ת",
+     "font": "David Libre Medium",
+     "size": 22,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 296,
+     "line_height": 1.2
+    },
+    "small-2": {
+     "role": "small",
+     "text": "הנני מתכבד להזמין את קרובי ידידי ומכירי",
+     "font": "David Libre Medium",
+     "size": 22,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 319,
+     "line_height": 1.2
+    },
+    "small-3": {
+     "role": "small",
+     "text": "להשתתף בשמחת",
+     "font": "David Libre Medium",
+     "size": 22,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 346,
+     "line_height": 1.2
+    },
+    "headline": {
+     "role": "headline",
+     "text": "וואך נאכט",
+     "font": "Karantina Regular",
+     "size": 173,
+     "color": "#41639b",
+     "line_height": 1.0,
+     "x": 536,
+     "y": 423
+    },
+    "big-1": {
+     "role": "big",
+     "text": "ביום ג׳ פרשת מקץ",
+     "font": "David Libre Bold",
+     "size": 42,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 539,
+     "line_height": 1.2
+    },
+    "big-2": {
+     "role": "big",
+     "text": "בבית מו״ח",
+     "font": "David Libre Bold",
+     "size": 42,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 580,
+     "line_height": 1.2
+    },
+    "english-1": {
+     "role": "english",
+     "text": "1450 48th Street",
+     "font": "David Libre Medium",
+     "size": 27,
+     "color": "#2f5683",
+     "dir": "ltr",
+     "x": 536,
+     "y": 613,
+     "line_height": 1.2
+    },
+    "small-4": {
+     "role": "small",
+     "text": "משעה 8:30 בערב",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 637,
+     "line_height": 1.2
+    },
+    "script-0": {
+     "role": "headline",
+     "text": "הברית מילה",
+     "font": "Karantina Regular",
+     "size": 110,
+     "color": "#41639b",
+     "line_height": 1.0,
+     "x": 536,
+     "y": 705
+    },
+    "big-3": {
+     "role": "big",
+     "text": "תתקיים אי״ה למחרתו ביום ד׳",
+     "font": "David Libre Bold",
+     "size": 42,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 786,
+     "line_height": 1.2
+    },
+    "big-4": {
+     "role": "big",
+     "text": "בביהמ״ד אהל יעקב ד׳טאהש",
+     "font": "David Libre Bold",
+     "size": 42,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 830,
+     "line_height": 1.2
+    },
+    "english-2": {
+     "role": "english",
+     "text": "5310 New Utrecht Ave",
+     "font": "David Libre Medium",
+     "size": 27,
+     "color": "#2f5683",
+     "dir": "ltr",
+     "x": 536,
+     "y": 870,
+     "line_height": 1.2
+    },
+    "small-5": {
+     "role": "small",
+     "text": "שחרית בשעה 8:00 - הברית בשעה 9:00",
+     "font": "David Libre Medium",
+     "size": 26,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 894,
+     "line_height": 1.2
+    },
+    "name-1": {
+     "role": "name",
+     "text": "יוסף מאיר גרין",
+     "font": "Miriwin",
+     "size": 52,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 952,
+     "line_height": 1.2
+    },
+    "small-6": {
+     "role": "small",
+     "text": "בן מו״ה שמואל דוד הי״ו",
+     "font": "David Libre Medium",
+     "size": 22,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 1039,
+     "line_height": 1.2
+    },
+    "small-7": {
+     "role": "small",
+     "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+     "font": "David Libre Medium",
+     "size": 22,
+     "color": "#2f5683",
+     "x": 536,
+     "y": 1066,
+     "line_height": 1.2
+    }
+   }
+  },
   {
    "id": "bgF",
    "label": "Background F",
    "note": "nursery corner: card on a white shelf, sheer blue curtains, white crib, knitted booties, delphinium in a glass bottle (his soft modern style) - empty, waiting for Moshe to pick the font setup and fonts",
    "swatch": "#bcd3ea",
    "background": "designs/VN3/bg_F.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "bgC",
@@ -27,7 +373,11 @@
    "note": "royal-blue velvet curtains with silver tassels, card on a silver stand on a lit stage - empty, waiting for Moshe to pick the font setup and fonts",
    "swatch": "#bcd3ea",
    "background": "designs/VN3/bg_C.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "bgA",
@@ -35,7 +385,11 @@
    "note": "sky-blue arch between white fluted columns, marble steps, blue and white hydrangeas - empty, waiting for Moshe to pick the font setup and fonts",
    "swatch": "#bcd3ea",
    "background": "designs/VN3/bg_A.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "bgB",
@@ -43,7 +397,11 @@
    "note": "navy panelled wall, carved silver frame, wall lamps, orchids and delphinium in silver urns - empty, waiting for Moshe to pick the font setup and fonts",
    "swatch": "#bcd3ea",
    "background": "designs/VN3/bg_B.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "bgD",
@@ -51,7 +409,11 @@
    "note": "powder-blue domed niche with skylight, silver pedestal and urns, roses and hydrangeas - empty, waiting for Moshe to pick the font setup and fonts",
    "swatch": "#bcd3ea",
    "background": "designs/VN3/bg_D.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   },
   {
    "id": "bgE",
@@ -59,8 +421,191 @@
    "note": "flat lay on powder-blue silk, torn white paper, hydrangeas on two corners, navy ribbon (his soft modern style) - empty, waiting for Moshe to pick the font setup and fonts",
    "swatch": "#bcd3ea",
    "background": "designs/VN3/bg_E.jpg",
-   "set": {}
+   "set": {
+    "*": {
+     "color": "transparent"
+    }
+   }
   }
  ],
- "lines": []
+ "lines": [
+  {
+   "id": "small-1",
+   "role": "small",
+   "text": "ברוב שבח והודאה להשי״ת",
+   "font": "David Libre Medium",
+   "size": 22,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 248,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-2",
+   "role": "small",
+   "text": "הנני מתכבד להזמין את קרובי ידידי ומכירי",
+   "font": "David Libre Medium",
+   "size": 22,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 271,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-3",
+   "role": "small",
+   "text": "להשתתף בשמחת",
+   "font": "David Libre Medium",
+   "size": 22,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 298,
+   "line_height": 1.2
+  },
+  {
+   "id": "headline",
+   "role": "headline",
+   "text": "וואך נאכט",
+   "font": "Karantina Regular",
+   "size": 199,
+   "color": "#41639b",
+   "line_height": 1.0,
+   "x": 530,
+   "y": 392
+  },
+  {
+   "id": "big-1",
+   "role": "big",
+   "text": "ביום ג׳ פרשת מקץ",
+   "font": "David Libre Bold",
+   "size": 42,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 529,
+   "line_height": 1.2
+  },
+  {
+   "id": "big-2",
+   "role": "big",
+   "text": "בבית מו״ח",
+   "font": "David Libre Bold",
+   "size": 42,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 570,
+   "line_height": 1.2
+  },
+  {
+   "id": "english-1",
+   "role": "english",
+   "text": "1450 48th Street",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#2f5683",
+   "dir": "ltr",
+   "x": 530,
+   "y": 603,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-4",
+   "role": "small",
+   "text": "משעה 8:30 בערב",
+   "font": "David Libre Medium",
+   "size": 26,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 627,
+   "line_height": 1.2
+  },
+  {
+   "id": "script-0",
+   "role": "headline",
+   "text": "הברית מילה",
+   "font": "Karantina Regular",
+   "size": 110,
+   "color": "#41639b",
+   "line_height": 1.0,
+   "x": 530,
+   "y": 705
+  },
+  {
+   "id": "big-3",
+   "role": "big",
+   "text": "תתקיים אי״ה למחרתו ביום ד׳",
+   "font": "David Libre Bold",
+   "size": 42,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 796,
+   "line_height": 1.2
+  },
+  {
+   "id": "big-4",
+   "role": "big",
+   "text": "בביהמ״ד אהל יעקב ד׳טאהש",
+   "font": "David Libre Bold",
+   "size": 42,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 840,
+   "line_height": 1.2
+  },
+  {
+   "id": "english-2",
+   "role": "english",
+   "text": "5310 New Utrecht Ave",
+   "font": "David Libre Medium",
+   "size": 27,
+   "color": "#2f5683",
+   "dir": "ltr",
+   "x": 530,
+   "y": 880,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-5",
+   "role": "small",
+   "text": "שחרית בשעה 8:00 - הברית בשעה 9:00",
+   "font": "David Libre Medium",
+   "size": 26,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 904,
+   "line_height": 1.2
+  },
+  {
+   "id": "name-1",
+   "role": "name",
+   "text": "יוסף מאיר גרין",
+   "font": "Miriwin",
+   "size": 52,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 972,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-6",
+   "role": "small",
+   "text": "בן מו״ה שמואל דוד הי״ו",
+   "font": "David Libre Medium",
+   "size": 22,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 1069,
+   "line_height": 1.2
+  },
+  {
+   "id": "small-7",
+   "role": "small",
+   "text": "חתן מו״ה אליהו מרדכי ברייער הי״ו",
+   "font": "David Libre Medium",
+   "size": 22,
+   "color": "#2f5683",
+   "x": 530,
+   "y": 1096,
+   "line_height": 1.2
+  }
+ ]
 }
