@@ -845,3 +845,7 @@ L154 (2026-12-17, Moshe on our first 3 Kiddush backgrounds for his k-155: "look 
   paper, muslin, a slab -> the card), warm directional light with real soft shadows, a warm colour mood over the whole picture
   (not bright white), airy flowers that spill DIAGONALLY and cross the card's edges at 2 corners, a few loose petals, rich
   textures (silk folds, wood grain, plaster, dappled leaf shadow). One even surface with objects set neatly at the sides = dead.
+L155 (2026-12-23, Moshe on VN3: "dont put any more on studio and lets review one design" / "one design only s6 we dont focus 2 at a time from now on")
+  Once Moshe has picked, review ONE design only: one picture + one font set. Do not show it on two pictures side by side, do not
+  add new options to the studio while reviewing; show the change as a preview in the chat (before / after of that one design)
+  and update the studio only when he says.
