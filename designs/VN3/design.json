@@ -1,0 +1,66 @@
+{
+ "id": "VN3",
+ "title": "VN3 Vach Nacht + Bris - nursery corner, 6 backgrounds (remake of his VNB-236)",
+ "status": "new",
+ "category": "its-a-boy",
+ "size": [
+  1080,
+  1440
+ ],
+ "background": "designs/VN3/background.jpg",
+ "competitor_link": "https://ihopetoseeyou.com/card/vnb-236",
+ "competitor_image": "https://assets.ihopetoseeyou.com/storage/v1/render/image/public/card-assets/previews/vnb-236-thumb-wm-1794790392901.jpg?width=520&quality=72&resize=contain",
+ "idea": "Vachnacht + Bris. Concept from his VNB-236 (a pale-blue card presented upright, symmetrical, tall things at both sides, flowers climbing, light rays) - our own scenes in boy blues, none of his gold deco pillars, fan crown or marble stage. Moshe picked F (nursery corner, his soft modern style) and C (velvet curtain stage); A, B, D, E kept as add-ons. Pictures captured from ChatGPT at about 800 px and upscaled to 1080 (scripts were blocked after a sign-in). Shown EMPTY: Moshe picks the font setup and fonts.",
+ "ornaments": [],
+ "options": [
+  {
+   "id": "bgF",
+   "label": "Background F",
+   "note": "nursery corner: card on a white shelf, sheer blue curtains, white crib, knitted booties, delphinium in a glass bottle (his soft modern style) - empty, waiting for Moshe to pick the font setup and fonts",
+   "swatch": "#bcd3ea",
+   "background": "designs/VN3/bg_F.jpg",
+   "set": {}
+  },
+  {
+   "id": "bgC",
+   "label": "Background C",
+   "note": "royal-blue velvet curtains with silver tassels, card on a silver stand on a lit stage - empty, waiting for Moshe to pick the font setup and fonts",
+   "swatch": "#bcd3ea",
+   "background": "designs/VN3/bg_C.jpg",
+   "set": {}
+  },
+  {
+   "id": "bgA",
+   "label": "Background A",
+   "note": "sky-blue arch between white fluted columns, marble steps, blue and white hydrangeas - empty, waiting for Moshe to pick the font setup and fonts",
+   "swatch": "#bcd3ea",
+   "background": "designs/VN3/bg_A.jpg",
+   "set": {}
+  },
+  {
+   "id": "bgB",
+   "label": "Background B",
+   "note": "navy panelled wall, carved silver frame, wall lamps, orchids and delphinium in silver urns - empty, waiting for Moshe to pick the font setup and fonts",
+   "swatch": "#bcd3ea",
+   "background": "designs/VN3/bg_B.jpg",
+   "set": {}
+  },
+  {
+   "id": "bgD",
+   "label": "Background D",
+   "note": "powder-blue domed niche with skylight, silver pedestal and urns, roses and hydrangeas - empty, waiting for Moshe to pick the font setup and fonts",
+   "swatch": "#bcd3ea",
+   "background": "designs/VN3/bg_D.jpg",
+   "set": {}
+  },
+  {
+   "id": "bgE",
+   "label": "Background E",
+   "note": "flat lay on powder-blue silk, torn white paper, hydrangeas on two corners, navy ribbon (his soft modern style) - empty, waiting for Moshe to pick the font setup and fonts",
+   "swatch": "#bcd3ea",
+   "background": "designs/VN3/bg_E.jpg",
+   "set": {}
+  }
+ ],
+ "lines": []
+}
